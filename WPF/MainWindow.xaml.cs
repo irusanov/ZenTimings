@@ -220,7 +220,8 @@ namespace ZenTimings
                 CheckForDriver();
 
                 SplashWindow.Loading("Core");
-                // Core initialization does most of the startup work; show each of its stages.
+                // Core initialization does most of the startup work; its stages are shown when
+                // CpuSingleton.VerboseProgress is on (off by default, the splash just says "Core").
                 CpuSingleton.InitProgress = stage => SplashWindow.Loading($"Core: {stage}");
                 cpu = CpuSingleton.Instance;
                 CpuSingleton.InitProgress = null;
@@ -302,7 +303,7 @@ namespace ZenTimings
                     {
                         SplashWindow.Loading("Power table error!");
                     }
-                    // I/O driver currently used for APOB, AOD and Agesa version
+                    // I/O driver currently used for AOD (memory impedance values) and the BCLK clock registers
                     SplashWindow.Loading("IO Driver");
                     if (!WaitForInpoutDriverLoad() && settings.ShowInpOutDriverError)
                     {
@@ -339,10 +340,15 @@ namespace ZenTimings
 
                 DataContext = mainViewModel;
 
-                // The memory side BCLK is measured in the background after start. With the power table the next refresh
-                // picks it up through MCLK; without it the frequency is only read here, so it is updated on the event.
+                // Both BCLK measurements run in the background while the core starts, so the memory side value can still
+                // be missing here. When it arrives the core corrects the power table clocks (MCLK, FCLK, UCLK) and raises
+                // the event, which updates the frequency read above. It may also have arrived between the read above
+                // and the subscription, so the frequency is read once more after subscribing.
                 if (cpu.bclk != null)
+                {
                     cpu.bclk.MemoryBclkChanged += Bclk_MemoryBclkChanged;
+                    Bclk_MemoryBclkChanged(cpu.bclk, EventArgs.Empty);
+                }
 
                 SplashWindow.Loading("Done");
 
@@ -1487,9 +1493,28 @@ namespace ZenTimings
             SplashWindow.HideIfOpen();
             try
             {
+                string reason;
+                try
+                {
+                    // Finds out why the driver is not usable: service state, Win32 errors, Windows settings.
+                    // Names the program that keeps the driver open (same scan the driver cleanup uses).
+                    ZenStates.Core.Drivers.IODriverDiagnostics.FindDriverUser = () =>
+                    {
+                        string user;
+                        return InpOutUsage.IsUsedByOtherProcess(0, out user) ? user : null;
+                    };
+                    reason = ZenStates.Core.Drivers.IODriverDiagnostics.Diagnose().ToMessage();
+                }
+                catch (Exception ex)
+                {
+                    Debug.WriteLine($"I/O driver diagnostics failed: {ex.Message}");
+                    reason = "I/O driver is not responding or not loaded.";
+                }
+
                 MessageBoxButtonModel pressed = ProblemReport.ShowErrorWithButtons(
-                    "I/O driver is not responding or not loaded.\n\n" +
-                    "Information that needs it, such as AOD and the AGESA version, is not shown. " +
+                    reason + "\n\n" +
+                    "Without the driver, " + ZenStates.Core.Drivers.IODriverDiagnostics.FeatureLossText + ". " +
+                    "The rest of ZenTimings works as usual. " +
                     "You can turn this message back on in Options.",
                     "Error",
                     null,

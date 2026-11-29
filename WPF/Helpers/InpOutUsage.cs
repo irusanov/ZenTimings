@@ -41,6 +41,18 @@ namespace ZenTimings.Helpers
 
         private const int NameBufferSize = 2048;
 
+        // Access masks of handles whose name query is known to block forever: synchronous pipes (and the like)
+        // with a read or write pending. A thread stuck in that query can't be ended, not even when the process exits,
+        // so the process stays in Task Manager without a window and keeps its files locked. Skipping them is safe:
+        // the inpoutx64 device is opened with other access rights.
+        private static bool MayBlockNameQuery(uint grantedAccess)
+        {
+            return grantedAccess == 0x0012019F
+                || grantedAccess == 0x001A019F
+                || grantedAccess == 0x00120189
+                || grantedAccess == 0x00100000;
+        }
+
         private const int SystemExtendedHandleInformation = 0x40;
         private const int ObjectNameInformation = 1;
 
@@ -309,6 +321,10 @@ namespace ZenTimings.Helpers
                 int pid = (int)Marshal.ReadInt64(entry, 8);
 
                 if (pid == currentId || pid == ignoreId || pid <= 4)
+                    continue;
+
+                // GrantedAccess follows the handle value in SYSTEM_HANDLE_TABLE_ENTRY_INFO_EX.
+                if (MayBlockNameQuery((uint)Marshal.ReadInt32(entry, 24)))
                     continue;
 
                 // The same file object can be reached through several handles.

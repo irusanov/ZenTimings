@@ -71,6 +71,9 @@
                     <controls:ChangelogItem Text="ASUS WMI sensors are shown in the Sensors window on boards that have them" />
                     <controls:ChangelogItem Text="A window opened from a debug report shows the ASUS WMI sensors captured in it (old and new reports)" />
                     <controls:ChangelogItem Text="The I/O driver error at startup has a Don't show again button; it can be turned back on in Options" />
+                    <controls:ChangelogItem Text="The I/O driver error at startup now says why the driver failed (service stuck stopping or marked for deletion, blocked by Windows or an anti-cheat, missing files, no administrator rights) and how to fix it" />
+                    <controls:ChangelogItem Text="Auto-remove asks before deleting an I/O driver service that is disabled (start type 4), since Windows or an administrator probably disabled it on purpose" />
+                    <controls:ChangelogItem Text="Debug report: the MMIO section says the I/O driver is not available (and why) instead of failing with an error" />
                     <controls:ChangelogItem Text="Sensors window: a section named after the CPU with the measured CPU and memory BCLK" />
                     <controls:ChangelogItem Text="Sensors window: value columns widen when a value no longer fits, and a sensor without a value yet shows - instead of recording 0" />
                     <controls:ChangelogItem Text="Sensors window: WHEA error counter (errors logged since boot, updated as Windows logs them)" />
@@ -96,6 +99,7 @@
                     <controls:ChangelogItem Text="BCLK: eCLK mode (sync / async) is detected from the CPU reference clock selection, fixes async mode not being detected" />
                     <controls:ChangelogItem Text="MCLK, FCLK, UCLK, memory frequency and timings in ns follow the measured memory BCLK, measured at start and again periodically" />
                     <controls:ChangelogItem Text="BCLK code moved to its own class, with both measurements in the debug report" />
+                    <controls:ChangelogItem Text="BCLK: both initial measurements run in the background, so the start no longer waits for them; the clocks and timings in ns are corrected as soon as the measured value is there" />
                     <controls:ChangelogItem Text="SuperIO: added ROG STRIX X570-E GAMING" />
                     <controls:ChangelogItem Text="SuperIO: DDR4 VDIMM display should work on Gigabyte X570 AORUS MASTER / ULTRA / PRO, X570 GAMING X, X470 AORUS GAMING 7 WIFI and A320M-S2H" />
                 </StackPanel>

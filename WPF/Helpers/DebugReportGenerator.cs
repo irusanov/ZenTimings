@@ -691,7 +691,7 @@ namespace ZenTimings.Helpers
             }
 
             AddLine();
-            AddReport(() => Mmio.Instance.GetReport());
+            AddReport(() => Mmio.Instance != null ? Mmio.Instance.GetReport() : Mmio.GetUnavailableReport());
             AddLine();
             AddReport(() => cpu.bclk?.GetMeasurementReport() ?? string.Empty);
         }
