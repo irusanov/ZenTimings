@@ -1,0 +1,2603 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Machine translation, not reviewed by a native speaker.
+  User interface texts in Magyar (hu). See LOCALIZATION.md: same keys and {0}, {1}... placeholders as Strings.resx.
+-->
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="About" xml:space="preserve">
+    <value>Névjegy</value>
+  </data>
+  <data name="AboutMenu" xml:space="preserve">
+    <value>_Névjegy</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>Aktív</value>
+  </data>
+  <data name="ActiveApcbInstance" xml:space="preserve">
+    <value>Aktív APCB-példány</value>
+  </data>
+  <data name="ActiveMemoryClock" xml:space="preserve">
+    <value>Aktív MemClk</value>
+  </data>
+  <data name="Address" xml:space="preserve">
+    <value>Cím</value>
+  </data>
+  <data name="Addressing" xml:space="preserve">
+    <value>Címzés</value>
+  </data>
+  <data name="AddressRange" xml:space="preserve">
+    <value>Címtartomány</value>
+  </data>
+  <data name="AddressUnavailableFromFile" xml:space="preserve">
+    <value>nem érhető el (fájlból betöltve)</value>
+  </data>
+  <data name="AdvancedInfo" xml:space="preserve">
+    <value>Részletes információ</value>
+  </data>
+  <data name="AdvancedMode" xml:space="preserve">
+    <value>Haladó mód</value>
+  </data>
+  <data name="AdvancedTimings" xml:space="preserve">
+    <value>Haladó időzítések</value>
+  </data>
+  <data name="All" xml:space="preserve">
+    <value>Összes</value>
+  </data>
+  <data name="AllChannelsSideBySide" xml:space="preserve">
+    <value>Minden csatorna egymás mellett</value>
+  </data>
+  <data name="AllDimmsSnapshot" xml:space="preserve">
+    <value>Minden DIMM (pillanatkép)</value>
+  </data>
+  <data name="AllDimmsTitle" xml:space="preserve">
+    <value>{0} - Minden DIMM</value>
+  </data>
+  <data name="Am5BiosList" xml:space="preserve">
+    <value>AM5 AGESA/UEFI/BIOS-lista (Reous)</value>
+  </data>
+  <data name="AnotherProgram" xml:space="preserve">
+    <value>egy másik program</value>
+  </data>
+  <data name="AnyReleaseChannel" xml:space="preserve">
+    <value>Bármelyik</value>
+  </data>
+  <data name="AnyReleaseChannelHint" xml:space="preserve">
+    <value>Stabil és béta kiadások, amelyik újabb</value>
+  </data>
+  <data name="AodTable" xml:space="preserve">
+    <value>AOD-tábla</value>
+  </data>
+  <data name="ApcbAutoValueTooltip" xml:space="preserve">
+    <value>{0}
+Nincs tárolva az APCB-ben (Auto)</value>
+  </data>
+  <data name="ApcbDisplayFailed" xml:space="preserve">
+    <value>Az APCB nem jeleníthető meg: {0}</value>
+  </data>
+  <data name="ApcbEntryBackup" xml:space="preserve">
+    <value>0x{0:X2} biztonsági másolat</value>
+  </data>
+  <data name="ApcbEntryWritable" xml:space="preserve">
+    <value>0x{0:X2} írható</value>
+  </data>
+  <data name="ApcbImageError" xml:space="preserve">
+    <value>hiba: {0}</value>
+  </data>
+  <data name="ApcbImages" xml:space="preserve">
+    <value>APCB-képek (SPI flash)</value>
+  </data>
+  <data name="ApcbImageTokensChecksumBad.one" xml:space="preserve">
+    <value>{0} token, ellenőrzőösszeg HIBÁS</value>
+  </data>
+  <data name="ApcbImageTokensChecksumBad.other" xml:space="preserve">
+    <value>{0} token, ellenőrzőösszeg HIBÁS</value>
+  </data>
+  <data name="ApcbImageTokensChecksumBadBooted.one" xml:space="preserve">
+    <value>{0} token, ellenőrzőösszeg HIBÁS, betöltve</value>
+  </data>
+  <data name="ApcbImageTokensChecksumBadBooted.other" xml:space="preserve">
+    <value>{0} token, ellenőrzőösszeg HIBÁS, betöltve</value>
+  </data>
+  <data name="ApcbImageTokensChecksumOk.one" xml:space="preserve">
+    <value>{0} token, ellenőrzőösszeg OK</value>
+  </data>
+  <data name="ApcbImageTokensChecksumOk.other" xml:space="preserve">
+    <value>{0} token, ellenőrzőösszeg OK</value>
+  </data>
+  <data name="ApcbImageTokensChecksumOkBooted.one" xml:space="preserve">
+    <value>{0} token, ellenőrzőösszeg OK, betöltve</value>
+  </data>
+  <data name="ApcbImageTokensChecksumOkBooted.other" xml:space="preserve">
+    <value>{0} token, ellenőrzőösszeg OK, betöltve</value>
+  </data>
+  <data name="ApcbInfo" xml:space="preserve">
+    <value>APCB-információ</value>
+  </data>
+  <data name="ApcbLiveSystemOnly" xml:space="preserve">
+    <value>Az APCB csak a futó rendszerből olvasható (hibakeresési jelentésből vagy dumpból nem).</value>
+  </data>
+  <data name="ApcbNamedOptionsCount" xml:space="preserve">
+    <value>{0} ({1} névvel)</value>
+  </data>
+  <data name="ApcbNeedsApob" xml:space="preserve">
+    <value>Az APOB-tábla nem érhető el ezen a rendszeren, így az APCB nem található meg.</value>
+  </data>
+  <data name="ApcbNotFound" xml:space="preserve">
+    <value>A BIOS-könyvtárakban nem található APCB.</value>
+  </data>
+  <data name="ApcbOptionsHint" xml:space="preserve">
+    <value>Az Auto értéken hagyott beállítások nem kerülnek az APCB-be, ezért a lista csak a BIOS-ban (vagy az alaplap alapértelmezései által) beállított értékeket tartalmazza.</value>
+  </data>
+  <data name="ApcbReadFailed" xml:space="preserve">
+    <value>Az APCB nem olvasható: {0}</value>
+  </data>
+  <data name="ApcbSetOptions" xml:space="preserve">
+    <value>Beállított opciók</value>
+  </data>
+  <data name="ApcbTokenDescription" xml:space="preserve">
+    <value>Token 0x{0:X8}, {1}, példány {2}, prioritás 0x{3:X2}</value>
+  </data>
+  <data name="ApobBiosCopy" xml:space="preserve">
+    <value>APOB (BIOS-másolat)</value>
+  </data>
+  <data name="ApobDump" xml:space="preserve">
+    <value>APOB-dump</value>
+  </data>
+  <data name="ApobDumpError" xml:space="preserve">
+    <value>APOB-dump hiba</value>
+  </data>
+  <data name="ApobDumpFailed" xml:space="preserve">
+    <value>Hiba az APOB dumpolása közben:
+{0}</value>
+  </data>
+  <data name="ApobDumpSaved" xml:space="preserve">
+    <value>Az APOB-tábla sikeresen exportálva ide:
+{0}</value>
+  </data>
+  <data name="ApobEncryptedEntry" xml:space="preserve">
+    <value>{0} (titkosított)</value>
+  </data>
+  <data name="ApobEntries" xml:space="preserve">
+    <value>APOB-bejegyzések</value>
+  </data>
+  <data name="ApobEntriesCount" xml:space="preserve">
+    <value>{0} ({1} titkosított)</value>
+  </data>
+  <data name="ApobEntryCount" xml:space="preserve">
+    <value>{0} bejegyzés</value>
+  </data>
+  <data name="ApobFileFilter" xml:space="preserve">
+    <value>Bináris fájlok (*.bin)|*.bin|APOB-fájlok (*.apob)|*.apob|Minden fájl (*.*)|*.*</value>
+  </data>
+  <data name="ApobInfo" xml:space="preserve">
+    <value>APOB-információ</value>
+  </data>
+  <data name="ApobTable" xml:space="preserve">
+    <value>APOB-tábla</value>
+  </data>
+  <data name="ApobTableUnavailable" xml:space="preserve">
+    <value>Az APOB-tábla nem érhető el ezen a rendszeren.</value>
+  </data>
+  <data name="ApobUnavailable" xml:space="preserve">
+    <value>Az APOB-tábla nem érhető el ezen a rendszeren.</value>
+  </data>
+  <data name="Appearance" xml:space="preserve">
+    <value>Megjelenés</value>
+  </data>
+  <data name="Application" xml:space="preserve">
+    <value>Alkalmazás</value>
+  </data>
+  <data name="Apply" xml:space="preserve">
+    <value>Alkalmaz</value>
+  </data>
+  <data name="ApplyingUpdate" xml:space="preserve">
+    <value>Frissítés telepítése...</value>
+  </data>
+  <data name="AppUpToDate" xml:space="preserve">
+    <value>A ZenTimings naprakész.</value>
+  </data>
+  <data name="AppWindow" xml:space="preserve">
+    <value>Alkalmazásablak</value>
+  </data>
+  <data name="AsusWmiSensors" xml:space="preserve">
+    <value>ASUS WMI-szenzorok</value>
+  </data>
+  <data name="AtLeastTwoDfeTaps" xml:space="preserve">
+    <value>2 vagy több (2. tap betanítva)</value>
+  </data>
+  <data name="AutoFit" xml:space="preserve">
+    <value>Automatikus méretezés</value>
+  </data>
+  <data name="AutoFitTimingsHint" xml:space="preserve">
+    <value>Átméretezi az ablakot, hogy minden megjelenített időzítés görgetés nélkül látható legyen. Az ablak először a képernyő magasságáig nő, és csak akkor ad hozzá egymás melletti oszlopokat, ha egy oszlop nem fér el. Figyelembe veszi a keresést és a "Csak eltérések" szűrőt.</value>
+  </data>
+  <data name="Automatic" xml:space="preserve">
+    <value>Auto</value>
+  </data>
+  <data name="AutomaticWithValue" xml:space="preserve">
+    <value>Auto ({0})</value>
+  </data>
+  <data name="AutoOpen" xml:space="preserve">
+    <value>Automatikus megnyitás</value>
+  </data>
+  <data name="AutoRefresh" xml:space="preserve">
+    <value>Automatikus frissítés</value>
+  </data>
+  <data name="AutoRefreshOff" xml:space="preserve">
+    <value>Automatikus frissítés ki</value>
+  </data>
+  <data name="AutostartOnLogon" xml:space="preserve">
+    <value>Automatikus indítás bejelentkezéskor</value>
+  </data>
+  <data name="AutostartWritablePathWarning" xml:space="preserve">
+    <value>Az automatikus indítási feladat minden bejelentkezéskor rendszergazdai jogokkal futtatja a ZenTimingst, a(z) {0} pedig ezek nélkül a jogok nélkül is módosítható. Egy a fiókja alatt futó program lecserélhetné a ZenTimingst, és a következő bejelentkezéskor rendszergazdai jogokat szerezhetne.
+
+Ennek elkerüléséhez helyezze át a ZenTimingst egy olyan mappába, amelybe csak rendszergazdák írhatnak (például a Program Files mappába).
+
+Bekapcsolja mégis az automatikus indítást?</value>
+  </data>
+  <data name="AvailableVersion" xml:space="preserve">
+    <value>Elérhető verzió:</value>
+  </data>
+  <data name="Average" xml:space="preserve">
+    <value>Átlag</value>
+  </data>
+  <data name="BackupApcbDefaults" xml:space="preserve">
+    <value>Alapértelmezések (tartalék APCB)</value>
+  </data>
+  <data name="Banks" xml:space="preserve">
+    <value>Bankok</value>
+  </data>
+  <data name="BaseAddress" xml:space="preserve">
+    <value>Kezdet</value>
+  </data>
+  <data name="BclkStatus.Failed" xml:space="preserve">
+    <value>Sikertelen</value>
+  </data>
+  <data name="BclkStatus.Ok" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="BclkStatus.Unavailable" xml:space="preserve">
+    <value>Nem érhető el</value>
+  </data>
+  <data name="Beta" xml:space="preserve">
+    <value>Béta</value>
+  </data>
+  <data name="BetaBadge" xml:space="preserve">
+    <value>BÉTA</value>
+  </data>
+  <data name="BetaChannelSkipped" xml:space="preserve">
+    <value>A béta csatorna kihagyva, csak a stabil csatorna ellenőrizve.</value>
+  </data>
+  <data name="BetaOnly" xml:space="preserve">
+    <value>Csak béta kiadások</value>
+  </data>
+  <data name="BetaUpdateAvailable" xml:space="preserve">
+    <value>BÉTA frissítés érhető el</value>
+  </data>
+  <data name="BetaUpdateCheckFailed" xml:space="preserve">
+    <value>A béta frissítések ellenőrzése sikertelen</value>
+  </data>
+  <data name="BetaVersionNumber" xml:space="preserve">
+    <value>{0} verzió - béta</value>
+  </data>
+  <data name="BiosApcb" xml:space="preserve">
+    <value>BIOS (APCB)</value>
+  </data>
+  <data name="BiosOptions" xml:space="preserve">
+    <value>BIOS-beállítások (betöltött APCB)</value>
+  </data>
+  <data name="BootedApcbInstance" xml:space="preserve">
+    <value>Betöltött APCB-példány</value>
+  </data>
+  <data name="BootedApcbNotFound" xml:space="preserve">
+    <value>0x{0:X} (nem található a flashben, minden írható APCB listázva)</value>
+  </data>
+  <data name="BootedApcbUnknown" xml:space="preserve">
+    <value>ismeretlen (minden írható APCB listázva)</value>
+  </data>
+  <data name="Browse" xml:space="preserve">
+    <value>Tallózás</value>
+  </data>
+  <data name="BrowseEllipsis" xml:space="preserve">
+    <value>Tallózás...</value>
+  </data>
+  <data name="BundledPawnIoMissing" xml:space="preserve">
+    <value>A mellékelt PawnIO-telepítő hiányzik.</value>
+  </data>
+  <data name="Burst" xml:space="preserve">
+    <value>Burst</value>
+  </data>
+  <data name="BusWidth" xml:space="preserve">
+    <value>Buszszélesség</value>
+  </data>
+  <data name="ByteCount" xml:space="preserve">
+    <value>{0} bájt</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Mégse</value>
+  </data>
+  <data name="Capacity" xml:space="preserve">
+    <value>Kapacitás</value>
+  </data>
+  <data name="ChangedFromDefault" xml:space="preserve">
+    <value>Eltér az alapértelmezettől</value>
+  </data>
+  <data name="Changelog" xml:space="preserve">
+    <value>Változásnapló</value>
+  </data>
+  <data name="ChangelogAgesa" xml:space="preserve">
+    <value>AGESA-verzió: javított felismerés a régi BIOS-régióból, a BIOS-képből és az SMBIOS-ból, SMBIOS tartalékkal, ha a régió üres</value>
+  </data>
+  <data name="ChangelogAntivirus" xml:space="preserve">
+    <value>Nem használt kód eltávolítva, hogy a legújabb víruskereső-definíciók (remélhetőleg) ne jelöljék meg a kiadást</value>
+  </data>
+  <data name="ChangelogApcbDebugReport" xml:space="preserve">
+    <value>APCB: a BIOS-beállítás tokenjei igény szerint az SPI flashből olvashatók és bekerülnek a hibakeresési jelentésbe</value>
+  </data>
+  <data name="ChangelogApcbWindow" xml:space="preserve">
+    <value>Új APCB-ablak (haladó mód): a betöltött APCB BIOS-beállításai nevekkel és alapértelmezésekkel, valamint a DFE / 2D betanítási beállítások a betanított értékek mellett</value>
+  </data>
+  <data name="ChangelogApobAddress" xml:space="preserve">
+    <value>APOB: a tábla a BIOS-képben lévő címe alapján található meg (ROM2 és ROM3 flash-ablakok), ismert címekkel tartalékként</value>
+  </data>
+  <data name="ChangelogApobDdr4" xml:space="preserve">
+    <value>APOB: dekódolt DDR4 csatornaidőzítések Raven Ridge, Picasso és Dali esetén</value>
+  </data>
+  <data name="ChangelogApobDfPstate" xml:space="preserve">
+    <value>APOB: a bővített DF P-state tábla frissíthető</value>
+  </data>
+  <data name="ChangelogApobDriver" xml:space="preserve">
+    <value>APOB: a PawnIO-modul és az InpOut-olvasás közös illesztőprogram-alapot használ, amely beállítással vagy kódban választható</value>
+  </data>
+  <data name="ChangelogApobTimingBlock" xml:space="preserve">
+    <value>APOB: az aktív időzítési blokk a memória aktív P-state-jéből származik</value>
+  </data>
+  <data name="ChangelogApobTraining" xml:space="preserve">
+    <value>APOB: dekódolt betanított PHY-adatok (S3 replay) és DRAM-betanítási eredmények (PMU message block, TX DFE tapek)</value>
+  </data>
+  <data name="ChangelogApuPstate" xml:space="preserve">
+    <value>APU-k: az időzítések és a memóriafrekvencia követik a memória aktív P-state-jét</value>
+  </data>
+  <data name="ChangelogAutoRemoveAsksBeforeDeleting" xml:space="preserve">
+    <value>Az automatikus eltávolítás rákérdez, mielőtt törölne egy letiltott I/O-illesztőprogram-szolgáltatást (4-es indítási típus), mert a Windows vagy egy rendszergazda valószínűleg szándékosan tiltotta le</value>
+  </data>
+  <data name="ChangelogBackgroundSpd" xml:space="preserve">
+    <value>Gyorsabb indítás: az SPD és a DIMM-telemetria a háttérben töltődik be</value>
+  </data>
+  <data name="ChangelogBCLKBothInitialMeasurementsRun" xml:space="preserve">
+    <value>BCLK: mindkét kezdeti mérés a háttérben fut, így az indítás már nem vár rájuk; az órajelek és az ns-ban megadott időzítések a mért érték megérkezésekor javulnak</value>
+  </data>
+  <data name="ChangelogBclkClass" xml:space="preserve">
+    <value>A BCLK-kód saját osztályba került, mindkét mérés a hibakeresési jelentésben</value>
+  </data>
+  <data name="ChangelogBclkMemory" xml:space="preserve">
+    <value>BCLK: a memóriaoldali referencia-órajel az UMC órajelszámlálójával (AM5, aszinkron eCLK módban is) vagy a TSC-vel (AM4, APU-k) mérve</value>
+  </data>
+  <data name="ChangelogBclkMode" xml:space="preserve">
+    <value>BCLK: az eCLK mód (sync / async) a CPU referencia-órajelének kiválasztásából derül ki; javítja az aszinkron mód fel nem ismerését</value>
+  </data>
+  <data name="ChangelogBclkSensors" xml:space="preserve">
+    <value>Szenzorok ablak: a CPU-ról elnevezett szakasz a mért CPU- és memória-BCLK-val</value>
+  </data>
+  <data name="ChangelogBclkValues" xml:space="preserve">
+    <value>Az MCLK, FCLK, UCLK, a memóriafrekvencia és az ns-ban megadott időzítések a mért memória-BCLK-t követik, amelyet indításkor, majd rendszeresen mérünk</value>
+  </data>
+  <data name="ChangelogDdr5TimingDetection" xml:space="preserve">
+    <value>DDR5: javított tWRWRSD (15 felett), BGS és rank-felismerés</value>
+  </data>
+  <data name="ChangelogDebugReportMMIOSectionSays" xml:space="preserve">
+    <value>Hibakeresési jelentés: az MMIO szakasz jelzi, hogy az I/O-illesztőprogram nem érhető el (és miért), ahelyett hogy hibával leállna</value>
+  </data>
+  <data name="ChangelogDebugUi" xml:space="preserve">
+    <value>Fejlesztések a hibakeresési képernyőképben és a felhasználói felületen</value>
+  </data>
+  <data name="ChangelogExit" xml:space="preserve">
+    <value>A kilépés már nem fagyasztja le az ablakot a frissítés befejezése közben</value>
+  </data>
+  <data name="ChangelogHideDriverError" xml:space="preserve">
+    <value>Az indításkori I/O-illesztőprogram-hiba "Ne jelenjen meg újra" gombot kapott; a Beállításokban visszakapcsolható</value>
+  </data>
+  <data name="ChangelogIODriverErrorStartup" xml:space="preserve">
+    <value>Az indításkori I/O-illesztőprogram-hiba most elmagyarázza, miért nem sikerült (leállításban ragadt vagy törlésre jelölt szolgáltatás, a Windows vagy egy anti-cheat blokkolta, hiányzó fájlok, nincsenek rendszergazdai jogok), és hogyan javítható</value>
+  </data>
+  <data name="ChangelogKeepDriverInUse" xml:space="preserve">
+    <value>Az inpoutx64 illesztőprogram kilépéskor telepítve marad, ha egy másik alkalmazás használja</value>
+  </data>
+  <data name="ChangelogModulesDropdown" xml:space="preserve">
+    <value>A modulok legördülő listája kihasználja a rendelkezésre álló szélességet</value>
+  </data>
+  <data name="ChangelogNotFound" xml:space="preserve">
+    <value>A változásnapló nem található: {0}</value>
+  </data>
+  <data name="ChangelogPawnIoPrompt" xml:space="preserve">
+    <value>PawnIO-telepítési kérdés: érthetőbb szöveg, gomb a PawnIO GitHub-oldalához, megjelenik a tálcán, és már nem marad a többi ablak fölött</value>
+  </data>
+  <data name="ChangelogPerformance" xml:space="preserve">
+    <value>Teljesítményjavítások és további null-ellenőrzések</value>
+  </data>
+  <data name="ChangelogPowerTableRefresh" xml:space="preserve">
+    <value>Javított teljesítménytábla-frissítés és állapotkövetés</value>
+  </data>
+  <data name="ChangelogPowerTableResume" xml:space="preserve">
+    <value>A teljesítménytábla értékei alvásból ébredéskor érvénytelenítődnek</value>
+  </data>
+  <data name="ChangelogRefreshDetection" xml:space="preserve">
+    <value>DDR5: javított frissítési mód (Normal, FGR, Mixed, Per-Bank Only) és tRFC (ns) felismerés</value>
+  </data>
+  <data name="ChangelogRefreshHighlight" xml:space="preserve">
+    <value>DDR5 / LPDDR5: csak a használt frissítési időzítések vannak kiemelve (tRFC, tRFC2, tRFCsb)</value>
+  </data>
+  <data name="ChangelogReleaseChannel" xml:space="preserve">
+    <value>A béta frissítések jelölőnégyzetét legördülő lista váltotta fel</value>
+  </data>
+  <data name="ChangelogReportWmi" xml:space="preserve">
+    <value>A hibakeresési jelentésből megnyitott ablak a benne tárolt ASUS WMI-szenzorokat mutatja (régi és új jelentések)</value>
+  </data>
+  <data name="ChangelogRfcDimm" xml:space="preserve">
+    <value>A tRFC a beszerelt DIMM-ből olvasva (javítja a hibás tRFC2 / tRFC4 értékeket, ha egy csatornán egy DIMM van a második foglalatban)</value>
+  </data>
+  <data name="ChangelogSendDebugReport" xml:space="preserve">
+    <value>Hibakeresési jelentések küldése közvetlenül a Debug ablakból</value>
+  </data>
+  <data name="ChangelogSensorColumns" xml:space="preserve">
+    <value>Szenzorok ablak: az értékoszlopok kiszélesednek, ha egy érték már nem fér el, és a még érték nélküli szenzor - jelet mutat 0 rögzítése helyett</value>
+  </data>
+  <data name="ChangelogSettingsBackup" xml:space="preserve">
+    <value>A beállítások mentése atomikus, és az olvashatatlan beállításfájlról csere előtt biztonsági másolat készül</value>
+  </data>
+  <data name="ChangelogSpdVendors" xml:space="preserve">
+    <value>Bővített SPD-dekódolás (tCCD-csoportok) és rövid gyártónevek a memóriamodulokhoz</value>
+  </data>
+  <data name="ChangelogStartupWarning" xml:space="preserve">
+    <value>Figyelmeztetés, ha az automatikus indítást olyan mappából kapcsolják be, amelybe nem rendszergazdák is írhatnak</value>
+  </data>
+  <data name="ChangelogSuperIoBoards" xml:space="preserve">
+    <value>SuperIO: szinkronizálva az LHWM-mel, hozzáadva a ROG CROSSHAIR X870E GLACIAL és a MAG B650 TOMAHAWK WIFI (MS-7D75), frissítve a ROG STRIX B850-I GAMING WIFI, X670E Hero és Gene</value>
+  </data>
+  <data name="ChangelogSuperIoVdimm" xml:space="preserve">
+    <value>SuperIO: a DDR4 VDIMM-figyelésnek működnie kell a Gigabyte X570 AORUS MASTER / ULTRA / PRO, X570 GAMING X, X470 AORUS GAMING 7 WIFI és A320M-S2H alaplapokon</value>
+  </data>
+  <data name="ChangelogSuperIoX570E" xml:space="preserve">
+    <value>SuperIO: hozzáadva a ROG STRIX X570-E GAMING</value>
+  </data>
+  <data name="ChangelogUpdater" xml:space="preserve">
+    <value>Frissítő: az ablak a frissítés letöltése közben is reagál, és a sikertelen frissítést jelzi</value>
+  </data>
+  <data name="ChangelogWheaCounter" xml:space="preserve">
+    <value>Szenzorok ablak: WHEA-hibaszámláló (az indítás óta naplózott hibák, frissül, amikor a Windows naplózza őket)</value>
+  </data>
+  <data name="ChangelogWmiSensorGroup" xml:space="preserve">
+    <value>Az ASUS WMI-szenzorok szenzorcsoportként a magba kerültek</value>
+  </data>
+  <data name="ChangelogWmiSensors" xml:space="preserve">
+    <value>Az ASUS WMI-szenzorok megjelennek a Szenzorok ablakban azokon az alaplapokon, amelyeken vannak</value>
+  </data>
+  <data name="ChannelInterleave" xml:space="preserve">
+    <value>Csatorna-átlapolás</value>
+  </data>
+  <data name="ChannelShort" xml:space="preserve">
+    <value>Cs. {0}</value>
+  </data>
+  <data name="ChannelShortPState" xml:space="preserve">
+    <value>Cs. {0} P{1}</value>
+  </data>
+  <data name="ChannelTimings" xml:space="preserve">
+    <value>Csatornaidőzítések</value>
+  </data>
+  <data name="CheckForUpdate" xml:space="preserve">
+    <value>Frissítés keresése</value>
+  </data>
+  <data name="CheckForUpdates" xml:space="preserve">
+    <value>Frissítések keresése</value>
+  </data>
+  <data name="Checking" xml:space="preserve">
+    <value>Ellenőrzés...</value>
+  </data>
+  <data name="CheckingForUpdates" xml:space="preserve">
+    <value>Frissítések keresése...</value>
+  </data>
+  <data name="Checksum" xml:space="preserve">
+    <value>Ellenőrzőösszeg</value>
+  </data>
+  <data name="ChecksumBad" xml:space="preserve">
+    <value>Hibás</value>
+  </data>
+  <data name="ChecksumDownloadFailed" xml:space="preserve">
+    <value>Az ellenőrzőösszeg-fájl nem tölthető le.
+A frissítés biztonsági okokból megszakítva.</value>
+  </data>
+  <data name="ChecksumOk" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="ChooseExportSections" xml:space="preserve">
+    <value>Válassza ki a felveendő részeket</value>
+  </data>
+  <data name="ChooseVisibleSensors" xml:space="preserve">
+    <value>Válassza ki a látható szenzorokat</value>
+  </data>
+  <data name="Class" xml:space="preserve">
+    <value>Osztály</value>
+  </data>
+  <data name="Clipboard" xml:space="preserve">
+    <value>Vágólap</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>Bezárás</value>
+  </data>
+  <data name="CodeContributors" xml:space="preserve">
+    <value>Kódhozzájárulók: mann1x, Erruar, tsg2k2, deadfellow34, b1zya</value>
+  </data>
+  <data name="Collecting" xml:space="preserve">
+    <value>Gyűjtés...</value>
+  </data>
+  <data name="CollectingSystemInfo" xml:space="preserve">
+    <value>Rendszerinformációk gyűjtése...</value>
+  </data>
+  <data name="Components" xml:space="preserve">
+    <value>Összetevők</value>
+  </data>
+  <data name="ConfiguredSpeed" xml:space="preserve">
+    <value>Beállított sebesség</value>
+  </data>
+  <data name="ConfiguredVoltage" xml:space="preserve">
+    <value>Beállított feszültség</value>
+  </data>
+  <data name="ConfirmAppUpdate" xml:space="preserve">
+    <value>Szeretné most frissíteni az alkalmazást?</value>
+  </data>
+  <data name="ConfirmResetSettings" xml:space="preserve">
+    <value>Visszaállítja az összes alkalmazásbeállítást az alapértékekre?</value>
+  </data>
+  <data name="ConfirmResetTitle" xml:space="preserve">
+    <value>Visszaállítás megerősítése</value>
+  </data>
+  <data name="Connecting" xml:space="preserve">
+    <value>Csatlakozás...</value>
+  </data>
+  <data name="Continue" xml:space="preserve">
+    <value>Folytatás</value>
+  </data>
+  <data name="CopiedCharacterCount" xml:space="preserve">
+    <value>Vágólapra másolva ({0} karakter).</value>
+  </data>
+  <data name="Copy" xml:space="preserve">
+    <value>Másolás</value>
+  </data>
+  <data name="CopyFailed" xml:space="preserve">
+    <value>A másolás sikertelen: {0}</value>
+  </data>
+  <data name="CopyReferenceId" xml:space="preserve">
+    <value>Hivatkozási azonosító másolása</value>
+  </data>
+  <data name="CopyScreenshotFailed" xml:space="preserve">
+    <value>A képernyőkép nem másolható a vágólapra: {0}</value>
+  </data>
+  <data name="CopySelectedTab" xml:space="preserve">
+    <value>A kijelölt lap másolása a vágólapra</value>
+  </data>
+  <data name="CopyToClipboard" xml:space="preserve">
+    <value>Másolás a vágólapra</value>
+  </data>
+  <data name="CopyVisibleTimings" xml:space="preserve">
+    <value>A megjelenített időzítések másolása a vágólapra</value>
+  </data>
+  <data name="Core" xml:space="preserve">
+    <value>Mag</value>
+  </data>
+  <data name="Core.AcpiRsdpChecksumFailed" xml:space="preserve">
+    <value>ACPI: az RSDP ellenőrzőösszeg-ellenőrzése sikertelen</value>
+  </data>
+  <data name="Core.AcpiRsdpNotFound" xml:space="preserve">
+    <value>ACPI: az RSDP aláírás nem található</value>
+  </data>
+  <data name="Core.AcpiRsdpReadFailed" xml:space="preserve">
+    <value>ACPI: az RSDP régió nem olvasható</value>
+  </data>
+  <data name="Core.AcpiRsdpTruncated" xml:space="preserve">
+    <value>ACPI: az RSDP a régió végén csonka</value>
+  </data>
+  <data name="Core.ApcbFlashReadFailed" xml:space="preserve">
+    <value>a flash olvasása sikertelen</value>
+  </data>
+  <data name="Core.ApcbGroupHeaderInvalid" xml:space="preserve">
+    <value>érvénytelen csoportfejléc itt: +0x{0:X}</value>
+  </data>
+  <data name="Core.ApcbHeaderSizeInvalid" xml:space="preserve">
+    <value>érvénytelen fejlécméret</value>
+  </data>
+  <data name="Core.ApcbInvalidSignature" xml:space="preserve">
+    <value>nem APCB</value>
+  </data>
+  <data name="Core.ApcbSizeMismatch" xml:space="preserve">
+    <value>a 0x{0:X} méretű APCB nem fér el a 0x{1:X} méretű helyén</value>
+  </data>
+  <data name="Core.ApcbTypeHeaderInvalid" xml:space="preserve">
+    <value>érvénytelen típusfejléc itt: +0x{0:X}</value>
+  </data>
+  <data name="Core.ApcbVersionUnsupported" xml:space="preserve">
+    <value>a 0x{0:X} APCB-verzió nincs dekódolva</value>
+  </data>
+  <data name="Core.ApobDriverUnavailable" xml:space="preserve">
+    <value>A(z) {0} APOB-illesztőprogram nem érhető el.</value>
+  </data>
+  <data name="Core.ApobHeaderInvalid" xml:space="preserve">
+    <value>A 0x{0:X8} címen lévő APOB-fejléc nem értelmezhető.</value>
+  </data>
+  <data name="Core.ApobMainConfigMissing" xml:space="preserve">
+    <value>Az elsődleges APOB-konfigurációs blokk nem található vagy nem ellenőrizhető.</value>
+  </data>
+  <data name="Core.ApobNoDriver" xml:space="preserve">
+    <value>Nincs elérhető APOB-illesztőprogram: sem az AMDAPOB PawnIO-modul, sem az I/O-illesztőprogram nem tölthető be.</value>
+  </data>
+  <data name="Core.ApobNoEntries" xml:space="preserve">
+    <value>Az APOB-táblában nem található érvényes bejegyzés.</value>
+  </data>
+  <data name="Core.ApobNotFound" xml:space="preserve">
+    <value>Az APOB-tábla nem található a(z) {0} illesztőprogramon keresztül.</value>
+  </data>
+  <data name="Core.ApobRawHeaderSizeInvalid" xml:space="preserve">
+    <value>A nyers tábla fejlécmérete érvénytelen.</value>
+  </data>
+  <data name="Core.ApobRawSignatureMissing" xml:space="preserve">
+    <value>A nyers tábla nem APOB-aláírással kezdődik.</value>
+  </data>
+  <data name="Core.ApobReadFailed" xml:space="preserve">
+    <value>Az APOB-tábla ({0} bájt) a 0x{1:X8} címen nem olvasható a(z) {2} illesztőprogramon keresztül.</value>
+  </data>
+  <data name="Core.ApobReportBufferTooLarge" xml:space="preserve">
+    <value>Az APOB-adatok eltolásai és méretei meghaladják a támogatott pufferhosszt.</value>
+  </data>
+  <data name="Core.ApobReportOffsetsOutOfRange" xml:space="preserve">
+    <value>Az APOB-adatok eltolásai meghaladják a támogatott tartományt.</value>
+  </data>
+  <data name="Core.ApobReportRawDataMissing" xml:space="preserve">
+    <value>A megadott hibakeresési jelentésben nem található APOB 'Raw Data' szakasz.</value>
+  </data>
+  <data name="Core.ApobUnsupportedFamily" xml:space="preserve">
+    <value>A CPU-család ({0}) nem támogatott az APOB-feldolgozásban; az eltolások elrendezését nem találgatjuk.</value>
+  </data>
+  <data name="Core.CpuInitFailed" xml:space="preserve">
+    <value>A CPU-modul inicializálása sikertelen.</value>
+  </data>
+  <data name="Core.DllLoadFailed" xml:space="preserve">
+    <value>A(z) {0} nem tölthető be</value>
+  </data>
+  <data name="Core.IoModuleInitFailed" xml:space="preserve">
+    <value>Hiba az IO-modul inicializálásakor.</value>
+  </data>
+  <data name="Core.IsaBusTimeout" xml:space="preserve">
+    <value>Időtúllépés az ISA-busz zárolására várva {0} ms után.</value>
+  </data>
+  <data name="Core.NoDdr5Modules" xml:space="preserve">
+    <value>Nem található DDR5-modul.</value>
+  </data>
+  <data name="Core.None" xml:space="preserve">
+    <value>Nincs hiba.</value>
+  </data>
+  <data name="Core.NotAmdCpu" xml:space="preserve">
+    <value>Nem AMD processzor</value>
+  </data>
+  <data name="Core.PawnIoAmdModuleInitFailed" xml:space="preserve">
+    <value>Hiba a PawnIO AMD-modul inicializálásakor.</value>
+  </data>
+  <data name="Core.PawnIoModuleFileNotFound" xml:space="preserve">
+    <value>A PawnIO-modul nem található: {0}</value>
+  </data>
+  <data name="Core.PawnIoNotInstalled" xml:space="preserve">
+    <value>A PawnIO nincs telepítve.</value>
+  </data>
+  <data name="Core.PawnIoResourceNotFound" xml:space="preserve">
+    <value>A(z) '{0}' beágyazott erőforrás nem található.</value>
+  </data>
+  <data name="Core.PawnIoSmnModuleNotLoaded" xml:space="preserve">
+    <value>A Ryzen SMN PawnIO-modul nem tölthető be. Ellenőrizze, hogy a PawnIO-illesztőprogram telepítve van és fut, és hogy az alkalmazás rendszergazdaként fut.</value>
+  </data>
+  <data name="Core.PawnIoSmuModuleNotLoaded" xml:space="preserve">
+    <value>A Ryzen SMU PawnIO-modul nem tölthető be. Ellenőrizze, hogy a PawnIO-illesztőprogram telepítve van és fut, és hogy az alkalmazás rendszergazdaként fut.</value>
+  </data>
+  <data name="Core.PciBusTimeout" xml:space="preserve">
+    <value>Időtúllépés a PCI-busz zárolására várva {0} ms után.</value>
+  </data>
+  <data name="Core.PmTableReadFailed" xml:space="preserve">
+    <value>A PM-tábla nem olvasható (0x{0:X8}).</value>
+  </data>
+  <data name="Core.PmTableResolveFailed" xml:space="preserve">
+    <value>A PM-tábla nem határozható meg (0x{0:X8}, visszaadott értékek: {1}).</value>
+  </data>
+  <data name="Core.PowerTableInvalidSize" xml:space="preserve">
+    <value>Érvénytelen táblaméret.</value>
+  </data>
+  <data name="Core.SmbusTimeout" xml:space="preserve">
+    <value>Időtúllépés az SMBus zárolására várva {0} ms után.</value>
+  </data>
+  <data name="Core.SpdReadFailed" xml:space="preserve">
+    <value>A 0x{0:X2} címen lévő DIMM SPD-je nem olvasható.</value>
+  </data>
+  <data name="Core.SpdReadIncomplete" xml:space="preserve">
+    <value>A 0x{0:X2} címen lévő DIMM teljes SPD-je nem olvasható.</value>
+  </data>
+  <data name="Core.WmiConnectFailed" xml:space="preserve">
+    <value>Nem sikerült csatlakozni ehhez: {0}</value>
+  </data>
+  <data name="Core.WmiServiceNotRunning" xml:space="preserve">
+    <value>A Windows Management Instrumentation szolgáltatás nem fut</value>
+  </data>
+  <data name="CoreLoading" xml:space="preserve">
+    <value>Mag: {0}</value>
+  </data>
+  <data name="CoreMap" xml:space="preserve">
+    <value>Magtérkép</value>
+  </data>
+  <data name="CoreStage.Aod" xml:space="preserve">
+    <value>AOD</value>
+  </data>
+  <data name="CoreStage.Apob" xml:space="preserve">
+    <value>APOB</value>
+  </data>
+  <data name="CoreStage.AsusWmi" xml:space="preserve">
+    <value>ASUS WMI</value>
+  </data>
+  <data name="CoreStage.Bclk" xml:space="preserve">
+    <value>BCLK</value>
+  </data>
+  <data name="CoreStage.Cpuid" xml:space="preserve">
+    <value>CPUID</value>
+  </data>
+  <data name="CoreStage.CpuTopology" xml:space="preserve">
+    <value>CPU-topológia</value>
+  </data>
+  <data name="CoreStage.MemoryConfiguration" xml:space="preserve">
+    <value>Memóriakonfiguráció</value>
+  </data>
+  <data name="CoreStage.PawnIoModules" xml:space="preserve">
+    <value>PawnIO-modulok</value>
+  </data>
+  <data name="CoreStage.PowerTable" xml:space="preserve">
+    <value>Teljesítménytábla</value>
+  </data>
+  <data name="CoreStage.Smu" xml:space="preserve">
+    <value>SMU</value>
+  </data>
+  <data name="CoreStage.SmuTest" xml:space="preserve">
+    <value>SMU-teszt</value>
+  </data>
+  <data name="CoreStage.SystemInfo" xml:space="preserve">
+    <value>Rendszerinformáció</value>
+  </data>
+  <data name="CornerRadius" xml:space="preserve">
+    <value>Sarokkerekítés (Win 11)</value>
+  </data>
+  <data name="CpuNameError" xml:space="preserve">
+    <value>Hiba a CPU nevének lekérésekor</value>
+  </data>
+  <data name="CreateDebugReportMenu" xml:space="preserve">
+    <value>Hibakeresési jelentés _létrehozása, mentése vagy küldése...</value>
+  </data>
+  <data name="Current" xml:space="preserve">
+    <value>Aktuális</value>
+  </data>
+  <data name="CurrentReadings" xml:space="preserve">
+    <value>Aktuális értékek</value>
+  </data>
+  <data name="CurrentVersion" xml:space="preserve">
+    <value>Aktuális verzió:</value>
+  </data>
+  <data name="Cycles" xml:space="preserve">
+    <value>Ciklusok</value>
+  </data>
+  <data name="DataA" xml:space="preserve">
+    <value>Adat A</value>
+  </data>
+  <data name="DataB" xml:space="preserve">
+    <value>Adat B</value>
+  </data>
+  <data name="DataRate" xml:space="preserve">
+    <value>Adatátviteli sebesség</value>
+  </data>
+  <data name="Debug" xml:space="preserve">
+    <value>Debug</value>
+  </data>
+  <data name="DebugMenu" xml:space="preserve">
+    <value>_Debug</value>
+  </data>
+  <data name="DebugReport" xml:space="preserve">
+    <value>Hibakeresési jelentés</value>
+  </data>
+  <data name="DebugReportGenerationFailed" xml:space="preserve">
+    <value>Hiba történt a hibakeresési jelentés létrehozásakor:
+{0}</value>
+  </data>
+  <data name="DebugReportInstructions" xml:space="preserve">
+    <value>Kattintson a Debug gombra a jelentés létrehozásához.</value>
+  </data>
+  <data name="DebugReportSaved" xml:space="preserve">
+    <value>Hibakeresési jelentés mentve: {0}</value>
+  </data>
+  <data name="DebugReportSaveFailed" xml:space="preserve">
+    <value>A hibakeresési jelentés nem menthető ide: {0}:
+{1}</value>
+  </data>
+  <data name="DebugReportTimedOut" xml:space="preserve">
+    <value>A hibakeresési jelentés nem készült el időben; az összegyűjtött adatokat mutatja.</value>
+  </data>
+  <data name="DebugReportVersion" xml:space="preserve">
+    <value>Hibakeresési jelentés v{0}</value>
+  </data>
+  <data name="DebugReportWindow" xml:space="preserve">
+    <value>Jelentésablak</value>
+  </data>
+  <data name="Decrease" xml:space="preserve">
+    <value>Csökkentés</value>
+  </data>
+  <data name="Default" xml:space="preserve">
+    <value>Alapértelmezett</value>
+  </data>
+  <data name="DefaultRadius" xml:space="preserve">
+    <value>Alapértelmezett kerekítés</value>
+  </data>
+  <data name="DefaultTokens" xml:space="preserve">
+    <value>Alapértelmezett tokenek</value>
+  </data>
+  <data name="DeleteLiveFileOnExit" xml:space="preserve">
+    <value>A fájl törlése a ZenTimings bezárásakor</value>
+  </data>
+  <data name="DeleteLiveSnapshot" xml:space="preserve">
+    <value>Az élő pillanatkép most ki van kapcsolva.
+
+Törli a kiírt fájlt?
+{0}</value>
+  </data>
+  <data name="DerivedByAmdOverclocking" xml:space="preserve">
+    <value>Az AMD Overclocking más beállításokból számítja</value>
+  </data>
+  <data name="DescribeProblem" xml:space="preserve">
+    <value>Írja le a problémát: mit csinált, mit várt, és mi történt helyette.</value>
+  </data>
+  <data name="DfeTraining" xml:space="preserve">
+    <value>DFE- és 2D-betanítás</value>
+  </data>
+  <data name="DfeTrainingDescription" xml:space="preserve">
+    <value>RX/TX DFE és RX2D/TX2D beállítások: a BIOS-beállítás (betöltött APCB) amellett, amit az APOB a betanításról mutat</value>
+  </data>
+  <data name="DieDensity" xml:space="preserve">
+    <value>Lapkasűrűség</value>
+  </data>
+  <data name="DifferencesOnly" xml:space="preserve">
+    <value>Csak eltérések</value>
+  </data>
+  <data name="Dimms" xml:space="preserve">
+    <value>DIMM-ek</value>
+  </data>
+  <data name="DimmSlot" xml:space="preserve">
+    <value>DIMM-foglalat</value>
+  </data>
+  <data name="DimmsPerChannel" xml:space="preserve">
+    <value>DIMM/csatorna</value>
+  </data>
+  <data name="DimmTemperature" xml:space="preserve">
+    <value>DIMM-hőm.</value>
+  </data>
+  <data name="DisabledZero" xml:space="preserve">
+    <value>Kikapcsolva (0)</value>
+  </data>
+  <data name="DismissScreenshot" xml:space="preserve">
+    <value>Kattintson vagy nyomja meg az Esc billentyűt a bezáráshoz</value>
+  </data>
+  <data name="DonatePayPal" xml:space="preserve">
+    <value>Támogatás _PayPallal</value>
+  </data>
+  <data name="DonateRevolut" xml:space="preserve">
+    <value>Támogatás _Revoluttal</value>
+  </data>
+  <data name="Done" xml:space="preserve">
+    <value>Kész</value>
+  </data>
+  <data name="DontCheckOnStartup" xml:space="preserve">
+    <value>Ne ellenőrizze indításkor</value>
+  </data>
+  <data name="DontShowAgain" xml:space="preserve">
+    <value>Ne jelenjen meg újra</value>
+  </data>
+  <data name="DownloadingUpdate" xml:space="preserve">
+    <value>Frissítés letöltése...</value>
+  </data>
+  <data name="DownloadingVerificationFiles" xml:space="preserve">
+    <value>Ellenőrző fájlok letöltése...</value>
+  </data>
+  <data name="DramCaOdtHint" xml:space="preserve">
+    <value>DRAM CA ODT (MR11)</value>
+  </data>
+  <data name="DramCkCsOdtHint" xml:space="preserve">
+    <value>DRAM CK / CS ODT engedélyezve (MR17 ODTD-CK / ODTD-CS)</value>
+  </data>
+  <data name="DramDqOdtHint" xml:space="preserve">
+    <value>DRAM DQ ODT (MR11)</value>
+  </data>
+  <data name="DramMaker" xml:space="preserve">
+    <value>DRAM-gyártó</value>
+  </data>
+  <data name="DramManufacturer" xml:space="preserve">
+    <value>DRAM-gyártó</value>
+  </data>
+  <data name="DramNonTargetDqOdtHint" xml:space="preserve">
+    <value>DRAM non-target DQ ODT (MR11 / MR41)</value>
+  </data>
+  <data name="DramPullDownStrengthHint" xml:space="preserve">
+    <value>DRAM pull-down meghajtóerősség (MR3)</value>
+  </data>
+  <data name="DramStepping" xml:space="preserve">
+    <value>DRAM stepping</value>
+  </data>
+  <data name="DramVrefCaHint" xml:space="preserve">
+    <value>DRAM VrefCA, ahonnan a betanítás indul (MR12)</value>
+  </data>
+  <data name="DramVrefDqHint" xml:space="preserve">
+    <value>DRAM VrefDQ, ahonnan a betanítás indul (MR14 / MR15)</value>
+  </data>
+  <data name="DramWckOdtHint" xml:space="preserve">
+    <value>DRAM WCK ODT (MR18)</value>
+  </data>
+  <data name="Driver" xml:space="preserve">
+    <value>Illesztőprogram</value>
+  </data>
+  <data name="DriverCleanupBusy" xml:space="preserve">
+    <value>Az inpoutx64 illesztőprogram leállítása már folyamatban van, vagy éppen használatban van. A tisztítás megszakítva.</value>
+  </data>
+  <data name="DriverCleanupDisabledService" xml:space="preserve">
+    <value>Az inpoutx64 illesztőprogram-szolgáltatás le van tiltva.
+
+Valószínűleg szándékosan tiltották le, a Windows ezen illesztőprogramra vonatkozó biztonsági intézkedése vagy egy rendszergazda. Az eltávolítás ezt visszavonja, és a ZenTimings a következő indításkor újra telepíti az illesztőprogramot.
+
+Eltávolítja mégis a szolgáltatást?</value>
+  </data>
+  <data name="DriverCleanupDisabledServiceYesNo" xml:space="preserve">
+    <value>Az inpoutx64 illesztőprogram-szolgáltatás le van tiltva.
+
+Valószínűleg szándékosan tiltották le, a Windows ezen illesztőprogramra vonatkozó biztonsági intézkedése vagy egy rendszergazda. Az eltávolítás ezt visszavonja, és a ZenTimings a következő indításkor újra telepíti az illesztőprogramot.
+
+Eltávolítja mégis a szolgáltatást?
+
+Igen: az illesztőprogram és szolgáltatása eltávolítása.
+Nem: marad, ahogy van.</value>
+  </data>
+  <data name="DriverCleanupFileKept" xml:space="preserve">
+    <value>A szolgáltatás eltávolítva, de az illesztőprogram-fájl nem törölhető.</value>
+  </data>
+  <data name="DriverCleanupInUse" xml:space="preserve">
+    <value>Az inpoutx64 illesztőprogram telepítve maradt, mert a(z) {0} használja.</value>
+  </data>
+  <data name="DriverCleanupRemoved" xml:space="preserve">
+    <value>Az inpoutx64 illesztőprogram sikeresen eltávolítva.</value>
+  </data>
+  <data name="DriverCleanupScmOpenFailed" xml:space="preserve">
+    <value>A Szolgáltatásvezérlő nem nyitható meg. Hiba: {0}</value>
+  </data>
+  <data name="DriverCleanupServiceDeleteFailed" xml:space="preserve">
+    <value>Az inpoutx64 illesztőprogram leállt, de a szolgáltatás nem törölhető.</value>
+  </data>
+  <data name="DriverCleanupServiceOpenFailed" xml:space="preserve">
+    <value>Az inpoutx64 szolgáltatás nem nyitható meg. Hiba: {0}</value>
+  </data>
+  <data name="DriverCleanupServiceQueryFailed" xml:space="preserve">
+    <value>Az inpoutx64 szolgáltatás nem kérdezhető le. Hiba: {0}</value>
+  </data>
+  <data name="DriverCleanupServiceRemovedFileKept" xml:space="preserve">
+    <value>Az inpoutx64 szolgáltatás eltávolítva, de az illesztőprogram-fájl nem törölhető.</value>
+  </data>
+  <data name="DriverCleanupStopFailed" xml:space="preserve">
+    <value>Az inpoutx64 illesztőprogram nem állítható le. Hiba: {0}</value>
+  </data>
+  <data name="DriverCleanupStopTimeout" xml:space="preserve">
+    <value>Az inpoutx64 illesztőprogram nem állítható le. Lehet, hogy egy másik alkalmazás használja. A tisztítás megszakítva.</value>
+  </data>
+  <data name="DriverError" xml:space="preserve">
+    <value>Illesztőprogram-hiba</value>
+  </data>
+  <data name="DriverUpdateDescription" xml:space="preserve">
+    <value>Új PawnIO-illesztőprogram-verzió érhető el. A frissítés a legjobb teljesítményt, stabilitást és kompatibilitást biztosítja.</value>
+  </data>
+  <data name="DriverUpdateRestartHint" xml:space="preserve">
+    <value>A frissítés újraindítást igényelhet, de a 'Később újraindítás' választásával elhalaszthatja. Az alkalmazás először eltávolítja az előző illesztőprogramot, majd telepíti az új verziót.</value>
+  </data>
+  <data name="DriverUpdateTitle" xml:space="preserve">
+    <value>PawnIO-illesztőprogram frissítése érhető el</value>
+  </data>
+  <data name="DumpApobMenu" xml:space="preserve">
+    <value>_APOB-tábla dumpolása</value>
+  </data>
+  <data name="DumpingSpd" xml:space="preserve">
+    <value>SPD dumpolása: {0}…</value>
+  </data>
+  <data name="DumpSpd" xml:space="preserve">
+    <value>SPD dumpolása</value>
+  </data>
+  <data name="EccDetected" xml:space="preserve">
+    <value>Hibajavító (ECC) memória észlelve</value>
+  </data>
+  <data name="EccEnabled" xml:space="preserve">
+    <value>ECC engedélyezve</value>
+  </data>
+  <data name="EmailHint" xml:space="preserve">
+    <value>Csak akkor szükséges, ha választ szeretne</value>
+  </data>
+  <data name="EnableAdvancedForDebug" xml:space="preserve">
+    <value>A hibakeresési funkciókhoz haladó mód szükséges.
+
+Bekapcsolja most (az alkalmazás automatikusan újraindul)?</value>
+  </data>
+  <data name="EnabledOne" xml:space="preserve">
+    <value>Engedélyezve (1)</value>
+  </data>
+  <data name="EnableLiveSnapshot" xml:space="preserve">
+    <value>Élő pillanatkép-fájl bekapcsolása</value>
+  </data>
+  <data name="EndAddress" xml:space="preserve">
+    <value>Vége</value>
+  </data>
+  <data name="Entries" xml:space="preserve">
+    <value>Bejegyzések</value>
+  </data>
+  <data name="Error" xml:space="preserve">
+    <value>Hiba</value>
+  </data>
+  <data name="ErrorsOnly" xml:space="preserve">
+    <value>Csak hibák</value>
+  </data>
+  <data name="Event" xml:space="preserve">
+    <value>Esemény</value>
+  </data>
+  <data name="EventCount" xml:space="preserve">
+    <value>{0} esemény</value>
+  </data>
+  <data name="EventLog" xml:space="preserve">
+    <value>Eseménynapló</value>
+  </data>
+  <data name="EventLogSentence" xml:space="preserve">
+    <value>Eseménynapló</value>
+  </data>
+  <data name="Exit" xml:space="preserve">
+    <value>Kilépés</value>
+  </data>
+  <data name="ExitMenu" xml:space="preserve">
+    <value>_Kilépés</value>
+  </data>
+  <data name="ExpoBadChecksum" xml:space="preserve">
+    <value>{0} (hibás ellenőrzőösszeg)</value>
+  </data>
+  <data name="ExpoProfileOneTaa" xml:space="preserve">
+    <value>1. profil tAA</value>
+  </data>
+  <data name="ExpoProfileOneTck" xml:space="preserve">
+    <value>1. profil tCK</value>
+  </data>
+  <data name="ExpoProfiles" xml:space="preserve">
+    <value>EXPO-profilok</value>
+  </data>
+  <data name="ExpoRevision" xml:space="preserve">
+    <value>EXPO-revízió</value>
+  </data>
+  <data name="Export" xml:space="preserve">
+    <value>Exportálás</value>
+  </data>
+  <data name="ExportAllTimings" xml:space="preserve">
+    <value>Időzítések, minden csatorna</value>
+  </data>
+  <data name="ExportAod" xml:space="preserve">
+    <value>AOD-tábla (DDR5 / LPDDR5)</value>
+  </data>
+  <data name="ExportApob" xml:space="preserve">
+    <value>APOB-tábla (DDR5 / LPDDR5)</value>
+  </data>
+  <data name="ExportBiosMemoryController" xml:space="preserve">
+    <value>BIOS memóriavezérlő (DDR4 / LPDDR4)</value>
+  </data>
+  <data name="ExportDimmReadings" xml:space="preserve">
+    <value>DIMM-feszültségek és -hőmérsékletek (DDR5 / LPDDR5)</value>
+  </data>
+  <data name="ExportMemoryRegisters" xml:space="preserve">
+    <value>Memóriavezérlő-regiszterek (alacsony szintű, DDR5 / LPDDR5)</value>
+  </data>
+  <data name="ExportMenu" xml:space="preserve">
+    <value>Exportálás...</value>
+  </data>
+  <data name="ExportPowerTable" xml:space="preserve">
+    <value>Teljesítménytábla (órajelek, SoC-feszültségek)</value>
+  </data>
+  <data name="ExportSaved" xml:space="preserve">
+    <value>Mentve: {0}</value>
+  </data>
+  <data name="ExportSpd" xml:space="preserve">
+    <value>SPD, XMP/EXPO-profilok, PMIC-beállítás (DDR5 / LPDDR5)</value>
+  </data>
+  <data name="ExportSystem" xml:space="preserve">
+    <value>Rendszer (CPU, alaplap, BIOS, SMU)</value>
+  </data>
+  <data name="ExpoVersion" xml:space="preserve">
+    <value>EXPO-verzió</value>
+  </data>
+  <data name="ExtendedDriver" xml:space="preserve">
+    <value>Bővített</value>
+  </data>
+  <data name="ExtractingUpdate" xml:space="preserve">
+    <value>Frissítés kicsomagolása...</value>
+  </data>
+  <data name="FewerThanTwoDfeTaps" xml:space="preserve">
+    <value>1 vagy ki (2. tap nem használt)</value>
+  </data>
+  <data name="FileMenu" xml:space="preserve">
+    <value>_Fájl</value>
+  </data>
+  <data name="FileName" xml:space="preserve">
+    <value>Fájlnév</value>
+  </data>
+  <data name="FileNotFound" xml:space="preserve">
+    <value>A fájl nem található</value>
+  </data>
+  <data name="FileWriteFailed" xml:space="preserve">
+    <value>Hiba a fájl írásakor:
+{0}</value>
+  </data>
+  <data name="Format" xml:space="preserve">
+    <value>Formátum:</value>
+  </data>
+  <data name="FromAmdCbs" xml:space="preserve">
+    <value>Az AMD CBS menüben beállítva</value>
+  </data>
+  <data name="FromAmdOverclocking" xml:space="preserve">
+    <value>Az AMD Overclocking menüben beállítva</value>
+  </data>
+  <data name="FromOxideApcb" xml:space="preserve">
+    <value>Név az Oxide amd-apcb projektjéből</value>
+  </data>
+  <data name="FullDesktop" xml:space="preserve">
+    <value>Teljes asztal</value>
+  </data>
+  <data name="General" xml:space="preserve">
+    <value>Általános</value>
+  </data>
+  <data name="Group" xml:space="preserve">
+    <value>Csoport</value>
+  </data>
+  <data name="Hardware" xml:space="preserve">
+    <value>Hardver</value>
+  </data>
+  <data name="Height" xml:space="preserve">
+    <value>Magasság</value>
+  </data>
+  <data name="HeightWithHeatSpreader" xml:space="preserve">
+    <value>{0}, hőelosztóval</value>
+  </data>
+  <data name="HelpMenu" xml:space="preserve">
+    <value>_Súgó</value>
+  </data>
+  <data name="HiddenValue" xml:space="preserve">
+    <value>(rejtett)</value>
+  </data>
+  <data name="Hide" xml:space="preserve">
+    <value>Elrejtés</value>
+  </data>
+  <data name="HideAllFans" xml:space="preserve">
+    <value>Minden ventilátor elrejtése</value>
+  </data>
+  <data name="HideAllTemperatures" xml:space="preserve">
+    <value>Minden hőmérséklet elrejtése</value>
+  </data>
+  <data name="HideAllVoltages" xml:space="preserve">
+    <value>Minden feszültség elrejtése</value>
+  </data>
+  <data name="HideAllZeroSensors" xml:space="preserve">
+    <value>Minden nulla értékű szenzor elrejtése</value>
+  </data>
+  <data name="HideSelected" xml:space="preserve">
+    <value>Kijelöltek elrejtése</value>
+  </data>
+  <data name="HtmlFileFilter" xml:space="preserve">
+    <value>HTML-fájlok (*.html)|*.html|Minden fájl (*.*)|*.*</value>
+  </data>
+  <data name="ImpedanceTable" xml:space="preserve">
+    <value>Impedanciatábla</value>
+  </data>
+  <data name="IncludeErrorDetails" xml:space="preserve">
+    <value>Hibarészletek hozzáadása</value>
+  </data>
+  <data name="IncludeLegend" xml:space="preserve">
+    <value>Rövid jelmagyarázat hozzáadása (segít az MI-asszisztenseknek a fájl olvasásában)</value>
+  </data>
+  <data name="IncludeScreenshot" xml:space="preserve">
+    <value>Képernyőkép hozzáadása</value>
+  </data>
+  <data name="IncludeSerialNumbers" xml:space="preserve">
+    <value>Memóriamodulok sorozatszámainak hozzáadása</value>
+  </data>
+  <data name="Increase" xml:space="preserve">
+    <value>Növelés</value>
+  </data>
+  <data name="Info" xml:space="preserve">
+    <value>Info</value>
+  </data>
+  <data name="Initializing" xml:space="preserve">
+    <value>Inicializálás...</value>
+  </data>
+  <data name="InpOutDriverNotResponding" xml:space="preserve">
+    <value>Az I/O-illesztőprogram nem válaszol, vagy nincs betöltve.</value>
+  </data>
+  <data name="InpOutDriverUnavailable" xml:space="preserve">
+    <value>{0}
+
+Az illesztőprogram nélkül {1}. A ZenTimings többi része a szokásos módon működik. Ez az üzenet a Beállításokban visszakapcsolható.</value>
+  </data>
+  <data name="InstallPawnIo" xml:space="preserve">
+    <value>PawnIO telepítése</value>
+  </data>
+  <data name="Instance" xml:space="preserve">
+    <value>Példány</value>
+  </data>
+  <data name="Interleaved" xml:space="preserve">
+    <value>Átlapolt</value>
+  </data>
+  <data name="InterleaveMode" xml:space="preserve">
+    <value>Átlapolási mód</value>
+  </data>
+  <data name="InterleaveModeDetails" xml:space="preserve">
+    <value>0x{0:X} (képesség 0x{1:X}, méret 0x{2:X})</value>
+  </data>
+  <data name="InvalidEmail" xml:space="preserve">
+    <value>Ez az e-mail-cím nem tűnik helyesnek. Javítsa ki, vagy hagyja üresen a mezőt.</value>
+  </data>
+  <data name="IoDriver" xml:space="preserve">
+    <value>IO-illesztőprogram</value>
+  </data>
+  <data name="IODriver.AntiCheatActive" xml:space="preserve">
+    <value>Egy anti-cheat illesztőprogram fut, és valószínűleg blokkolja az I/O-illesztőprogramot: {0}.</value>
+  </data>
+  <data name="IODriver.DeviceAccessDenied" xml:space="preserve">
+    <value>Az InpOut eszközhöz való hozzáférés megtagadva, pedig a ZenTimings rendszergazdaként fut. Egy másik alkalmazás vagy egy anti-cheat korlátozta az eszközt.</value>
+  </data>
+  <data name="IODriver.DllBadImage" xml:space="preserve">
+    <value>A(z) {0} sérült, vagy nem ehhez a Windows-verzióhoz készült.</value>
+  </data>
+  <data name="IODriver.DllBlockedByAntivirus" xml:space="preserve">
+    <value>A víruskereső blokkolta ezt: {0}.</value>
+  </data>
+  <data name="IODriver.DllBlockedByPolicy" xml:space="preserve">
+    <value>A Windows házirend alapján blokkolta ezt: {0} (Smart App Control, AppLocker vagy csoportházirend).</value>
+  </data>
+  <data name="IODriver.DllDependencyMissing" xml:space="preserve">
+    <value>A(z) {0} nem tölthető be, mert hiányzik egy szükséges könyvtár.</value>
+  </data>
+  <data name="IODriver.DllLoadFailed" xml:space="preserve">
+    <value>A(z) {0} nem tölthető be: {1}.</value>
+  </data>
+  <data name="IODriver.DllMissing" xml:space="preserve">
+    <value>A(z) {0} nem található a ZenTimings mappájában.</value>
+  </data>
+  <data name="IODriver.DriverBlockedByBlocklist" xml:space="preserve">
+    <value>A Windows blokkolta az InpOut illesztőprogram betöltését. Az illesztőprogram valószínűleg szerepel a bekapcsolt Microsoft sebezhető illesztőprogramok tiltólistáján.</value>
+  </data>
+  <data name="IODriver.DriverBlockedByHvci" xml:space="preserve">
+    <value>A Windows blokkolta az InpOut illesztőprogram betöltését. A memóriaintegritás (HVCI) be van kapcsolva, és nem engedi a vele nem kompatibilis illesztőprogramokat.</value>
+  </data>
+  <data name="IODriver.DriverBlockedByPolicy" xml:space="preserve">
+    <value>A Windows blokkolta az InpOut illesztőprogram betöltését. Ennek oka lehet a memóriaintegritás, a sebezhető illesztőprogramok tiltólistája vagy egy kódintegritási házirend.</value>
+  </data>
+  <data name="IODriver.DriverFileDeleted" xml:space="preserve">
+    <value>Az InpOut illesztőprogram-fájl hiányzik: törölték, valószínűleg egy víruskereső.</value>
+  </data>
+  <data name="IODriver.DriverFileNotFound" xml:space="preserve">
+    <value>A szolgáltatás által hivatkozott InpOut illesztőprogram-fájl nem található.</value>
+  </data>
+  <data name="IODriver.DriverSignatureRejected" xml:space="preserve">
+    <value>A Windows elutasította az InpOut illesztőprogram-fájl aláírását (aláíratlan, módosított, vagy az aláíró tanúsítványát már nem fogadja el).</value>
+  </data>
+  <data name="IODriver.DriverStartFailed" xml:space="preserve">
+    <value>Az InpOut illesztőprogram-szolgáltatás nem indítható el: {0}.</value>
+  </data>
+  <data name="IODriver.FixAntiCheatActive" xml:space="preserve">
+    <value>Zárja be a játékot és az anti-cheatet (vagy állítsa le a szolgáltatását), majd indítsa újra a ZenTimingst. Egyes anti-cheatek a számítógép újraindításáig aktívak maradnak.</value>
+  </data>
+  <data name="IODriver.FixDeviceAccessDenied" xml:space="preserve">
+    <value>Zárja be a többi hardverfigyelő eszközt és anti-cheat szoftvert, majd indítsa újra a számítógépet.</value>
+  </data>
+  <data name="IODriver.FixDllBadImage" xml:space="preserve">
+    <value>Töltse le újra a ZenTimingst, és cserélje le a teljes mappát.</value>
+  </data>
+  <data name="IODriver.FixDllBlockedByAntivirus" xml:space="preserve">
+    <value>Adja hozzá a ZenTimings mappáját a víruskereső kivételeihez, állítsa vissza a fájlt a karanténból, és indítsa újra a ZenTimingst.</value>
+  </data>
+  <data name="IODriver.FixDllBlockedByPolicy" xml:space="preserve">
+    <value>Kapcsolja ki a Smart App Controlt (Windows biztonság &gt; Alkalmazás- és böngészővezérlés), vagy engedélyezze a ZenTimingst a házirendben, majd indítsa újra.</value>
+  </data>
+  <data name="IODriver.FixDllDependencyMissing" xml:space="preserve">
+    <value>Telepítse a legújabb Microsoft Visual C++ Redistributable (x64) csomagot, és ellenőrizze, hogy a ZenTimings mappája teljesen ki van-e csomagolva.</value>
+  </data>
+  <data name="IODriver.FixDllLoadFailed" xml:space="preserve">
+    <value>Töltse le újra a ZenTimingst, csomagolja ki egy saját mappába, és indítsa rendszergazdaként.</value>
+  </data>
+  <data name="IODriver.FixDllMissing" xml:space="preserve">
+    <value>Telepítse vagy csomagolja ki újra a ZenTimingst. Ha a fájl folyamatosan eltűnik, valószínűleg a víruskereső törli: adja hozzá a ZenTimings mappáját a kivételeihez, és állítsa vissza a fájlt.</value>
+  </data>
+  <data name="IODriver.FixDriverBlocked" xml:space="preserve">
+    <value>Az illesztőprogram engedélyezéséhez kapcsolja ki a memóriaintegritást (Windows biztonság &gt; Eszközbiztonság &gt; Magelkülönítés) és/vagy a Microsoft sebezhető illesztőprogramok tiltólistáját, majd indítsa újra a számítógépet. Vegye figyelembe, hogy ezek a védelmek az egész rendszerre kikapcsolnak, nem csak a ZenTimingsre.</value>
+  </data>
+  <data name="IODriver.FixDriverFileDeleted" xml:space="preserve">
+    <value>Állítsa vissza a fájlt a víruskereső karanténjából, vagy indítsa újra a ZenTimingst, hogy az illesztőprogram újra kicsomagolódjon, és adja hozzá a ZenTimings mappáját a víruskereső kivételeihez.</value>
+  </data>
+  <data name="IODriver.FixDriverFileNotFound" xml:space="preserve">
+    <value>Indítsa újra a ZenTimingst, hogy az illesztőprogram újra kicsomagolódjon. Ha a fájl eltűnik, valószínűleg egy víruskereső törli.</value>
+  </data>
+  <data name="IODriver.FixDriverSignatureRejected" xml:space="preserve">
+    <value>Töltse le újra a ZenTimingst egy módosítatlan illesztőprogramért. Ha a probléma továbbra is fennáll, a Smart App Control vagy a memóriaintegritás blokkolhatja (lásd a részleteket).</value>
+  </data>
+  <data name="IODriver.FixDriverStartFailed" xml:space="preserve">
+    <value>Indítsa újra a számítógépet, és indítsa a ZenTimingst rendszergazdaként.</value>
+  </data>
+  <data name="IODriver.FixNotDetermined" xml:space="preserve">
+    <value>Zárja be az InpOut vagy WinIo illesztőprogramot használó egyéb eszközöket (HWiNFO, OpenHardwareMonitor, játékok anti-cheatje), indítsa újra a számítógépet, és futtassa a ZenTimingst rendszergazdaként.</value>
+  </data>
+  <data name="IODriver.FixRecovered" xml:space="preserve">
+    <value>Indítsa újra a ZenTimingst a használatához.</value>
+  </data>
+  <data name="IODriver.FixRunAsAdministrator" xml:space="preserve">
+    <value>Zárja be a ZenTimingst, és indítsa újra a "Futtatás rendszergazdaként" paranccsal.</value>
+  </data>
+  <data name="IODriver.FixRunningButNotAvailableAtStart" xml:space="preserve">
+    <value>Indítsa újra a ZenTimingst. Ha ez ismétlődik, ellenőrizze a szolgáltatás indítási típusát (lásd a részleteket), és hogy mi más indítja vagy állítja le az illesztőprogramot.</value>
+  </data>
+  <data name="IODriver.FixRunningButNotResponding" xml:space="preserve">
+    <value>Lehet, hogy egy másik alkalmazás kizárólagos állapotban tartja az illesztőprogramot, vagy törlésre van jelölve. Zárja be a többi hardverfigyelő eszközt; a számítógép újraindítása is megoldja, de nem szükséges.</value>
+  </data>
+  <data name="IODriver.FixServiceAccessDenied" xml:space="preserve">
+    <value>Zárja be a többi biztonsági vagy anti-cheat szoftvert, és indítsa újra a számítógépet.</value>
+  </data>
+  <data name="IODriver.FixServiceConfigChanged" xml:space="preserve">
+    <value>Állítsa vissza a "sc config inpoutx64 start= demand" paranccsal egy rendszergazdai parancssorban, majd indítsa újra a ZenTimingst. Ha ezt elutasítja, futtassa rendszergazdaként a ZenTimings mappájában lévő uninstall_inpoutx64_driver.bat fájlt az illesztőprogram-szolgáltatás eltávolításához.</value>
+  </data>
+  <data name="IODriver.FixServiceConfigChangedManaged" xml:space="preserve">
+    <value>Állítsa vissza a "sc config inpoutx64 start= demand" paranccsal egy rendszergazdai parancssorban, majd indítsa újra a ZenTimingst. Ha ezt elutasítja, a szolgáltatás saját eltávolítása helyett forduljon az informatikai rendszergazdához (ez a gép szervezet által felügyeltnek tűnik).</value>
+  </data>
+  <data name="IODriver.FixServiceDisabled" xml:space="preserve">
+    <value>Ha nem Ön tiltotta le, valószínűleg egy Windows-frissítés vagy biztonsági eszköz tette meg az illesztőprogram ismert biztonsági problémái miatt. A ZenTimings nélküle is fut, de {0}. Ha mégis használni szeretné, saját felelősségére futtassa a "sc config inpoutx64 start= demand" parancsot egy rendszergazdai parancssorban, és indítsa újra a számítógépet.</value>
+  </data>
+  <data name="IODriver.FixServiceDisabledManaged" xml:space="preserve">
+    <value>A módosítás előtt forduljon az informatikai rendszergazdához: valószínűleg szándékosan tiltották le, és az újraengedélyezése vagy eltávolítása megkerülné a szervezet beállításait. A ZenTimings nélküle is fut, de {0}.</value>
+  </data>
+  <data name="IODriver.FixServiceNotCreated" xml:space="preserve">
+    <value>Indítsa újra a számítógépet, és indítsa a ZenTimingst rendszergazdaként. Ha továbbra sem sikerül, ellenőrizze, hogy a memóriaintegritás és a Microsoft sebezhető illesztőprogramok tiltólistája nem blokkolja-e az illesztőprogramot (lásd a részleteket).</value>
+  </data>
+  <data name="IODriver.FixServiceStartDenied" xml:space="preserve">
+    <value>Zárja be a biztonsági vagy anti-cheat szoftvert, és indítsa újra a ZenTimingst.</value>
+  </data>
+  <data name="IODriver.FixWaitForDriverUser" xml:space="preserve">
+    <value>Zárja be ezt: {0}: nyitva tartja az illesztőprogramot. A szolgáltatás magától helyreáll, amint minden azt használó program bezárult; ezután indítsa újra a ZenTimingst. A számítógép újraindítása is megoldja, de nem szükséges. Ha a bezárásuk után is beragadva marad, futtassa rendszergazdaként a ZenTimings mappájában lévő uninstall_inpoutx64_driver.bat fájlt az illesztőprogram-szolgáltatás eltávolításához.</value>
+  </data>
+  <data name="IODriver.FixWaitForDriverUserManaged" xml:space="preserve">
+    <value>Zárja be ezt: {0}: nyitva tartja az illesztőprogramot. A szolgáltatás magától helyreáll, amint minden azt használó program bezárult; ezután indítsa újra a ZenTimingst. A számítógép újraindítása is megoldja, de nem szükséges. Ha a bezárásuk után is beragadva marad, a szolgáltatás saját eltávolítása helyett forduljon az informatikai rendszergazdához (ez a gép szervezet által felügyeltnek tűnik).</value>
+  </data>
+  <data name="IODriver.FixWaitForDriverUsers" xml:space="preserve">
+    <value>Zárja be az I/O-illesztőprogramokat használó programokat (HWiNFO, egyéb hardverfigyelők, további ZenTimings-ablakok, játékok anti-cheatje). A szolgáltatás magától helyreáll, amint bezárultak; ezután indítsa újra a ZenTimingst. A számítógép újraindítása is megoldja, de nem szükséges. Ha a bezárásuk után is beragadva marad, futtassa rendszergazdaként a ZenTimings mappájában lévő uninstall_inpoutx64_driver.bat fájlt az illesztőprogram-szolgáltatás eltávolításához.</value>
+  </data>
+  <data name="IODriver.FixWaitForDriverUsersManaged" xml:space="preserve">
+    <value>Zárja be az I/O-illesztőprogramokat használó programokat (HWiNFO, egyéb hardverfigyelők, további ZenTimings-ablakok, játékok anti-cheatje). A szolgáltatás magától helyreáll, amint bezárultak; ezután indítsa újra a ZenTimingst. A számítógép újraindítása is megoldja, de nem szükséges. Ha a bezárásuk után is beragadva marad, a szolgáltatás saját eltávolítása helyett forduljon az informatikai rendszergazdához (ez a gép szervezet által felügyeltnek tűnik).</value>
+  </data>
+  <data name="IODriver.NotAdministrator" xml:space="preserve">
+    <value>A ZenTimings nem rendszergazdaként fut, így az I/O-illesztőprogram nem telepíthető és nem nyitható meg.</value>
+  </data>
+  <data name="IODriver.NotDetermined" xml:space="preserve">
+    <value>Az I/O-illesztőprogram nincs betöltve, és a pontos ok nem állapítható meg.</value>
+  </data>
+  <data name="IODriver.Recovered" xml:space="preserve">
+    <value>Az InpOut illesztőprogram-szolgáltatás le volt állítva. Most már elindítható.</value>
+  </data>
+  <data name="IODriver.RunningButNotAvailableAtStart" xml:space="preserve">
+    <value>Az InpOut illesztőprogram fut és most már megnyitható, de a ZenTimings indításakor nem volt elérhető. Valószínűleg abban a pillanatban le volt állítva vagy blokkolva, és később indult el.</value>
+  </data>
+  <data name="IODriver.RunningButNotResponding" xml:space="preserve">
+    <value>Az InpOut illesztőprogram-szolgáltatás fut, de a ZenTimings nem tudott kommunikálni vele.</value>
+  </data>
+  <data name="IODriver.ServiceAccessDenied" xml:space="preserve">
+    <value>Az InpOut illesztőprogram-szolgáltatáshoz való hozzáférés megtagadva, pedig a ZenTimings rendszergazdaként fut. Valószínűleg egy biztonsági termék vagy anti-cheat védi.</value>
+  </data>
+  <data name="IODriver.ServiceConfigChanged" xml:space="preserve">
+    <value>Az InpOut illesztőprogram-szolgáltatás le van állítva, és nem indítható: az indítási típusa "{0}", de az illesztőprogram igény szerinti indításra van telepítve. Egy másik program vagy egy tweak módosította a szolgáltatás beállításait.</value>
+  </data>
+  <data name="IODriver.ServiceDisabled" xml:space="preserve">
+    <value>Az InpOut illesztőprogram-szolgáltatás le van tiltva (az indítási típusa 4), így a Windows nem tölti be. Ez valószínűleg szándékos: a Windows vagy a Microsoft ezen illesztőprogramra vonatkozó biztonsági intézkedése, egy biztonsági eszköz vagy egy rendszergazda így kapcsolhatja ki az illesztőprogramokat.</value>
+  </data>
+  <data name="IODriver.ServiceMarkedForDeletion" xml:space="preserve">
+    <value>Az InpOut illesztőprogram-szolgáltatás törlésre van jelölve, ezért nem indítható. Egy másik alkalmazás eltávolította, miközben egy program még nyitva tartotta az illesztőprogramot.</value>
+  </data>
+  <data name="IODriver.ServiceNotCreated" xml:space="preserve">
+    <value>Az InpOut illesztőprogram-szolgáltatás nem jött létre. Lehet, hogy egy másik alkalmazás eltávolította, vagy a Windows vagy egy biztonsági termék megtagadta az illesztőprogram telepítését.</value>
+  </data>
+  <data name="IODriver.ServiceStartDenied" xml:space="preserve">
+    <value>A Windows megtagadta az InpOut illesztőprogram-szolgáltatás indítását. Valószínűleg egy biztonsági szoftver vagy anti-cheat védi a szolgáltatásvezérlőt.</value>
+  </data>
+  <data name="IODriver.ServiceStopPending" xml:space="preserve">
+    <value>Az InpOut illesztőprogram-szolgáltatás "leállítás alatt" állapotban van, ezért most nem használható. A Windows nem tudja befejezni a leállítást, amíg egy program nyitva tartja az illesztőprogramot, például miután egy másik alkalmazás megpróbálta eltávolítani.</value>
+  </data>
+  <data name="IODriverDetailLine" xml:space="preserve">
+    <value>- {0}</value>
+  </data>
+  <data name="IODriverFeature.BclkDetection" xml:space="preserve">
+    <value>a BCLK-felismerés nem érhető el</value>
+  </data>
+  <data name="IODriverFeature.MemoryImpedance" xml:space="preserve">
+    <value>a memória impedanciaértékei (ProcODT, RTT, meghajtóerősségek) nem érhetők el</value>
+  </data>
+  <data name="IODriverFeature.MemoryImpedanceBclkDetection" xml:space="preserve">
+    <value>a memória impedanciaértékei (ProcODT, RTT, meghajtóerősségek) és a BCLK-felismerés nem érhetők el</value>
+  </data>
+  <data name="IODriverHeadlineAndFix" xml:space="preserve">
+    <value>{0}
+
+{1}</value>
+  </data>
+  <data name="IODriverStartType.Automatic" xml:space="preserve">
+    <value>automatikus</value>
+  </data>
+  <data name="IODriverStartType.Boot" xml:space="preserve">
+    <value>rendszerbetöltés</value>
+  </data>
+  <data name="IODriverStartType.Disabled" xml:space="preserve">
+    <value>LETILTVA</value>
+  </data>
+  <data name="IODriverStartType.Manual" xml:space="preserve">
+    <value>kézi</value>
+  </data>
+  <data name="IODriverStartType.System" xml:space="preserve">
+    <value>rendszer</value>
+  </data>
+  <data name="IODriverStartType.Unknown" xml:space="preserve">
+    <value>ismeretlen ({0})</value>
+  </data>
+  <data name="IODriverTextAndDetails" xml:space="preserve">
+    <value>{0}
+
+Részletek:
+{1}</value>
+  </data>
+  <data name="JedecBase" xml:space="preserve">
+    <value>JEDEC alap</value>
+  </data>
+  <data name="JsonFileFilter" xml:space="preserve">
+    <value>JSON-fájlok (*.json)|*.json|Minden fájl (*.*)|*.*</value>
+  </data>
+  <data name="KnownTokens" xml:space="preserve">
+    <value>{0} ismert token (AM5 / Phoenix / Strix CBS és AOD)</value>
+  </data>
+  <data name="Language" xml:space="preserve">
+    <value>Nyelv</value>
+  </data>
+  <data name="LanguageName" xml:space="preserve">
+    <value>Magyar</value>
+  </data>
+  <data name="LanguageRestartHint" xml:space="preserve">
+    <value>A nyelvváltás alkalmazásához indítsa újra a ZenTimingst.</value>
+  </data>
+  <data name="LastMemoryTraining" xml:space="preserve">
+    <value>Utolsó memóriabetanítás</value>
+  </data>
+  <data name="Later" xml:space="preserve">
+    <value>Később</value>
+  </data>
+  <data name="LayoutProfile" xml:space="preserve">
+    <value>Elrendezési profil</value>
+  </data>
+  <data name="LeaveServiceAsIs" xml:space="preserve">
+    <value>Maradjon, ahogy van</value>
+  </data>
+  <data name="LegacyDriver" xml:space="preserve">
+    <value>Régi</value>
+  </data>
+  <data name="LiveSnapshot" xml:space="preserve">
+    <value>Élő pillanatkép</value>
+  </data>
+  <data name="LiveSnapshotActiveHint" xml:space="preserve">
+    <value>Az élő pillanatkép be van kapcsolva, kattintson a módosításhoz
+{0}
+Az automatikus frissítéssel írva, legfeljebb {1:0.#} másodpercenként</value>
+  </data>
+  <data name="LiveSnapshotDescription" xml:space="preserve">
+    <value>Alapértelmezés szerint ki. Bekapcsolt állapotban a fájl a főablak frissítésével együtt íródik újra (automatikus frissítés haladó módban), további hardverolvasás nélkül. Itt kapcsolja ki, és nyomja meg az OK gombot az írás leállításához és a fájl eltávolításához.</value>
+  </data>
+  <data name="LiveSnapshotFile" xml:space="preserve">
+    <value>Élő pillanatkép-fájl</value>
+  </data>
+  <data name="LiveSnapshotFileCollision" xml:space="preserve">
+    <value>A(z) {0} már létezik, és nem ZenTimings-pillanatkép, válasszon másik fájlnevet.</value>
+  </data>
+  <data name="LiveSnapshotFolder" xml:space="preserve">
+    <value>Az élő pillanatkép-fájl mappája</value>
+  </data>
+  <data name="LiveSnapshotInterval" xml:space="preserve">
+    <value>Írás legfeljebb ennyi időnként:</value>
+  </data>
+  <data name="LiveSnapshotIntervalRange" xml:space="preserve">
+    <value>Az időköznek {0} és {1} másodperc között kell lennie.</value>
+  </data>
+  <data name="LiveSnapshotInvalidName" xml:space="preserve">
+    <value>Ez a fájlnév nem használható, próbálja ezt: "{0}".</value>
+  </data>
+  <data name="LiveSnapshotLinkedFolder" xml:space="preserve">
+    <value>A(z) {0} egy hivatkozás, nem írunk bele.</value>
+  </data>
+  <data name="LiveSnapshotMenu" xml:space="preserve">
+    <value>Élő pillanatkép-fájl...</value>
+  </data>
+  <data name="LiveSnapshotPrivacyHint" xml:space="preserve">
+    <value>A sorozatszámok soha nem kerülnek a fájlba. Bárki, aki írhat a kiválasztott mappába, lecserélheti a fájlt; ha más programok is használják, tartsa egy megbízható mappában.</value>
+  </data>
+  <data name="LiveSnapshotUseAppFolder" xml:space="preserve">
+    <value>A fájl írása a ZenTimings mellé</value>
+  </data>
+  <data name="LiveSnapshotWriteFailed" xml:space="preserve">
+    <value>Az élő pillanatkép-fájl nem írható.
+{0}</value>
+  </data>
+  <data name="LoadAdvancedTimingsError" xml:space="preserve">
+    <value>A haladó időzítések betöltése sikertelen:
+{0}</value>
+  </data>
+  <data name="LoadAdvancedTimingsFailed" xml:space="preserve">
+    <value>A haladó időzítések betöltése sikertelen.</value>
+  </data>
+  <data name="Loading" xml:space="preserve">
+    <value>Betöltés...</value>
+  </data>
+  <data name="LoadModuleDataFailed" xml:space="preserve">
+    <value>Hiba a moduladatok betöltésekor:
+{0}</value>
+  </data>
+  <data name="LoadModulesFailed" xml:space="preserve">
+    <value>Hiba a modulok betöltésekor: {0}</value>
+  </data>
+  <data name="Location" xml:space="preserve">
+    <value>Hely</value>
+  </data>
+  <data name="Logical" xml:space="preserve">
+    <value>Logikai</value>
+  </data>
+  <data name="LogicalCore" xml:space="preserve">
+    <value>Logikai mag</value>
+  </data>
+  <data name="MainWindowContents" xml:space="preserve">
+    <value>Amit a főablak mutat</value>
+  </data>
+  <data name="ManageSensors" xml:space="preserve">
+    <value>Szenzorok kezelése</value>
+  </data>
+  <data name="Manufactured" xml:space="preserve">
+    <value>Gyártva</value>
+  </data>
+  <data name="Manufacturer" xml:space="preserve">
+    <value>Gyártó</value>
+  </data>
+  <data name="Max" xml:space="preserve">
+    <value>Max.</value>
+  </data>
+  <data name="Maximize" xml:space="preserve">
+    <value>Teljes méret</value>
+  </data>
+  <data name="MbistResult" xml:space="preserve">
+    <value>MBIST-eredmény</value>
+  </data>
+  <data name="MemoryBoost" xml:space="preserve">
+    <value>Memory boost</value>
+  </data>
+  <data name="MemoryConfiguration" xml:space="preserve">
+    <value>Memóriakonfiguráció</value>
+  </data>
+  <data name="MemoryController" xml:space="preserve">
+    <value>Memóriavezérlő</value>
+  </data>
+  <data name="MemoryControllerReadFailed" xml:space="preserve">
+    <value>A memóriavezérlő konfigurációja nem olvasható.</value>
+  </data>
+  <data name="MemoryMap" xml:space="preserve">
+    <value>Memóriatérkép</value>
+  </data>
+  <data name="MemoryModule" xml:space="preserve">
+    <value>Modul</value>
+  </data>
+  <data name="MemoryModules" xml:space="preserve">
+    <value>Memóriamodulok</value>
+  </data>
+  <data name="MemoryProfileExpo" xml:space="preserve">
+    <value>Memóriaprofil (EXPO)</value>
+  </data>
+  <data name="MemoryPstateHint" xml:space="preserve">
+    <value>A memóriavezérlő által használt memória-P-state (P0 = teljes sebesség); az APU-k üresjáratban alacsonyabbra váltanak</value>
+  </data>
+  <data name="MemorySettings" xml:space="preserve">
+    <value>Memóriabeállítások</value>
+  </data>
+  <data name="MemorySpeed" xml:space="preserve">
+    <value>Sebesség</value>
+  </data>
+  <data name="MemoryTimings" xml:space="preserve">
+    <value>Memóriaidőzítések</value>
+  </data>
+  <data name="MemoryType" xml:space="preserve">
+    <value>Memóriatípus</value>
+  </data>
+  <data name="MemoryTypeEccCapable" xml:space="preserve">
+    <value>{0}, ECC-képes</value>
+  </data>
+  <data name="Min" xml:space="preserve">
+    <value>Min.</value>
+  </data>
+  <data name="Minimize" xml:space="preserve">
+    <value>Kis méret</value>
+  </data>
+  <data name="MinimizeToTray" xml:space="preserve">
+    <value>Kis méret a tálcára</value>
+  </data>
+  <data name="Missing" xml:space="preserve">
+    <value>hiányzik</value>
+  </data>
+  <data name="Mode" xml:space="preserve">
+    <value>Mód</value>
+  </data>
+  <data name="ModuleManufacturer" xml:space="preserve">
+    <value>Modulgyártó</value>
+  </data>
+  <data name="Modules" xml:space="preserve">
+    <value>Modulok</value>
+  </data>
+  <data name="ModulesAndThermalSensorsLoaded" xml:space="preserve">
+    <value>{0} modul betöltve - {1} hőszenzor</value>
+  </data>
+  <data name="ModulesLoaded" xml:space="preserve">
+    <value>{0} modul betöltve</value>
+  </data>
+  <data name="ModulesLoadedLimitedInfo" xml:space="preserve">
+    <value>{0} modul betöltve - korlátozott információ (nincs SPD/PMIC-adat)</value>
+  </data>
+  <data name="ModuleType" xml:space="preserve">
+    <value>Modultípus</value>
+  </data>
+  <data name="MotherboardSensors" xml:space="preserve">
+    <value>Alaplapi szenzorok</value>
+  </data>
+  <data name="MotherboardUnavailable" xml:space="preserve">
+    <value>Alaplap: n/a</value>
+  </data>
+  <data name="Name" xml:space="preserve">
+    <value>Név</value>
+  </data>
+  <data name="Names" xml:space="preserve">
+    <value>Nevek</value>
+  </data>
+  <data name="NewVersionAvailable" xml:space="preserve">
+    <value>Új verzió érhető el: {0}.
+Ön a(z) {1} verziót használja.</value>
+  </data>
+  <data name="No" xml:space="preserve">
+    <value>Nem</value>
+  </data>
+  <data name="NoApcbOptions" xml:space="preserve">
+    <value>A betöltött APCB nem tartalmaz beállítási tokent (minden beállítás Auto).</value>
+  </data>
+  <data name="NoBackupApcb" xml:space="preserve">
+    <value>nincs tartalék APCB</value>
+  </data>
+  <data name="NoData" xml:space="preserve">
+    <value>Nincs adat</value>
+  </data>
+  <data name="NoDimmSlotSelected" xml:space="preserve">
+    <value>Nincs kiválasztva DIMM-foglalat.</value>
+  </data>
+  <data name="NoEvents" xml:space="preserve">
+    <value>Nincs esemény</value>
+  </data>
+  <data name="NoMemoryTimings" xml:space="preserve">
+    <value>Nincs elérhető memóriaidőzítés.</value>
+  </data>
+  <data name="NoModulesDetected" xml:space="preserve">
+    <value>Nem észlelhető memóriamodul</value>
+  </data>
+  <data name="NoModuleTelemetry" xml:space="preserve">
+    <value>Ehhez a modulhoz nincs telemetriai adat</value>
+  </data>
+  <data name="None" xml:space="preserve">
+    <value>Nincs</value>
+  </data>
+  <data name="NonZeroByteCount" xml:space="preserve">
+    <value>{0} nem nulla bájt</value>
+  </data>
+  <data name="NoRadius" xml:space="preserve">
+    <value>Nincs kerekítés</value>
+  </data>
+  <data name="NoSectionsSelected" xml:space="preserve">
+    <value>Nincs semmi kijelölve.</value>
+  </data>
+  <data name="NoSensorsAvailable" xml:space="preserve">
+    <value>Ezen a rendszeren nincs elérhető szenzor</value>
+  </data>
+  <data name="NoSpdData" xml:space="preserve">
+    <value>Nincs elérhető SPD-adat.</value>
+  </data>
+  <data name="NotAvailable" xml:space="preserve">
+    <value>Nem érhető el</value>
+  </data>
+  <data name="NotAvailableShort" xml:space="preserve">
+    <value>n/a</value>
+  </data>
+  <data name="NoTimingProfiles" xml:space="preserve">
+    <value>Nincs elérhető időzítési profil.</value>
+  </data>
+  <data name="NotInApob" xml:space="preserve">
+    <value>nincs az APOB-ban</value>
+  </data>
+  <data name="NotNow" xml:space="preserve">
+    <value>Most nem</value>
+  </data>
+  <data name="NotSet" xml:space="preserve">
+    <value>Nincs beállítva</value>
+  </data>
+  <data name="NoUpdateData" xml:space="preserve">
+    <value>Nem érkezett adat.</value>
+  </data>
+  <data name="OdtDriveStrength" xml:space="preserve">
+    <value>ODT és meghajtóerősség</value>
+  </data>
+  <data name="OdtDriveStrengthByBlock" xml:space="preserve">
+    <value>ODT és meghajtóerősség időzítési blokkonként</value>
+  </data>
+  <data name="Off" xml:space="preserve">
+    <value>Ki</value>
+  </data>
+  <data name="OfferCrashReport" xml:space="preserve">
+    <value>A ZenTimings váratlanul bezárult: {0}.
+
+Szeretne hibakeresési jelentést küldeni a fejlesztőnek?</value>
+  </data>
+  <data name="OfferErrorReport" xml:space="preserve">
+    <value>{0}
+
+Hibakeresési jelentést küldhet a fejlesztőnek, hogy segítsen a javításban.</value>
+  </data>
+  <data name="Offset" xml:space="preserve">
+    <value>Eltolás</value>
+  </data>
+  <data name="OK" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="OpenApcbFailed" xml:space="preserve">
+    <value>Hiba az APCB megnyitásakor:
+{0}</value>
+  </data>
+  <data name="OpenApobFailed" xml:space="preserve">
+    <value>Hiba az APOB megnyitásakor:
+{0}</value>
+  </data>
+  <data name="OpenChangelogFailed" xml:space="preserve">
+    <value>A változásnapló megnyitása sikertelen: {0}</value>
+  </data>
+  <data name="OpenDebugReport" xml:space="preserve">
+    <value>ZenTimings hibakeresési jelentés megnyitása</value>
+  </data>
+  <data name="OpenDebugReportFailed" xml:space="preserve">
+    <value>Hiba a hibakeresési jelentés megnyitásakor:
+{0}</value>
+  </data>
+  <data name="OpenDebugReportMenu" xml:space="preserve">
+    <value>Hibakeresési jelentés _megnyitása (béta)...</value>
+  </data>
+  <data name="OpenFolder" xml:space="preserve">
+    <value>Mappa megnyitása</value>
+  </data>
+  <data name="OpenGitHub" xml:space="preserve">
+    <value>GitHub-oldal megnyitása</value>
+  </data>
+  <data name="OpenLinkFailed" xml:space="preserve">
+    <value>Nem nyitható meg: {0} {1}</value>
+  </data>
+  <data name="OpenSensorsFailed" xml:space="preserve">
+    <value>Hiba a Szenzorok ablak megnyitásakor:
+{0}</value>
+  </data>
+  <data name="OpenSpdFailed" xml:space="preserve">
+    <value>Hiba az SPD-információ megnyitásakor:
+{0}</value>
+  </data>
+  <data name="Option" xml:space="preserve">
+    <value>Beállítás</value>
+  </data>
+  <data name="OptionalEmail" xml:space="preserve">
+    <value>E-mail (nem kötelező)</value>
+  </data>
+  <data name="Options" xml:space="preserve">
+    <value>Beállítások</value>
+  </data>
+  <data name="OptionsMenu" xml:space="preserve">
+    <value>_Beállítások</value>
+  </data>
+  <data name="Overview" xml:space="preserve">
+    <value>Áttekintés</value>
+  </data>
+  <data name="Package" xml:space="preserve">
+    <value>Tokozás</value>
+  </data>
+  <data name="PartNumber" xml:space="preserve">
+    <value>Cikkszám</value>
+  </data>
+  <data name="PawnIoInstallerExitCode" xml:space="preserve">
+    <value>A PawnIO-telepítő {0} kóddal lépett ki.</value>
+  </data>
+  <data name="PawnIoInstallerStartFailed" xml:space="preserve">
+    <value>A PawnIO-telepítő nem indítható el.</value>
+  </data>
+  <data name="PawnIoInstallFailed" xml:space="preserve">
+    <value>A PawnIO nem telepíthető.
+{0}</value>
+  </data>
+  <data name="PawnIoInstallPrompt" xml:space="preserve">
+    <value>A ZenTimings a PawnIO-illesztőprogramon keresztül olvassa a memóriaidőzítéseket és a szenzorokat, amely nincs telepítve ezen a rendszeren.
+
+Telepíti most a mellékelt PawnIO{0} programot? Megnyílik a PawnIO-telepítő, és a ZenTimings a befejezésekor újraindul.
+
+Az illesztőprogram nélkül a ZenTimings nem tud futni, és kilép.
+
+A PawnIO nyílt forráskódú: {1}</value>
+  </data>
+  <data name="PawnIoRequired" xml:space="preserve">
+    <value>PawnIO-illesztőprogram szükséges</value>
+  </data>
+  <data name="Physical" xml:space="preserve">
+    <value>Fizikai</value>
+  </data>
+  <data name="Plugins" xml:space="preserve">
+    <value>Bővítmények</value>
+  </data>
+  <data name="PmicHighTemperature" xml:space="preserve">
+    <value>PMIC max. hőm.</value>
+  </data>
+  <data name="PmicTemperature" xml:space="preserve">
+    <value>PMIC-hőm.</value>
+  </data>
+  <data name="PmicVendorRevision" xml:space="preserve">
+    <value>{0} rev {1}</value>
+  </data>
+  <data name="PmuTrainingFailure" xml:space="preserve">
+    <value>PMU-betanítási hiba</value>
+  </data>
+  <data name="PngFileFilter" xml:space="preserve">
+    <value>png-fájlok (*.png)|*.png|Minden fájl (*.*)|*.*</value>
+  </data>
+  <data name="PowerTableError" xml:space="preserve">
+    <value>Teljesítménytábla-hiba!</value>
+  </data>
+  <data name="PowerTableInitFailed" xml:space="preserve">
+    <value>A teljesítménytábla nem inicializálható.
+
+Zárja be az alkalmazást, és próbálja újra. Ha a probléma továbbra is fennáll, próbálja meg újraindítani a rendszert.</value>
+  </data>
+  <data name="PowerTableSkipped" xml:space="preserve">
+    <value>A teljesítménytábla nem kérhető le.
+Kihagyva.</value>
+  </data>
+  <data name="PreparingUpdate" xml:space="preserve">
+    <value>Frissítés előkészítése...</value>
+  </data>
+  <data name="PrintSerialNumbers" xml:space="preserve">
+    <value>Sorozatszámok megjelenítése</value>
+  </data>
+  <data name="ProcessorOdtPullDownHint" xml:space="preserve">
+    <value>Processzor ODT-impedancia, pull-down</value>
+  </data>
+  <data name="ProcessorOdtPullUpHint" xml:space="preserve">
+    <value>Processzor ODT-impedancia, pull-up</value>
+  </data>
+  <data name="Profiles" xml:space="preserve">
+    <value>Profilok</value>
+  </data>
+  <data name="Rank" xml:space="preserve">
+    <value>Rank</value>
+  </data>
+  <data name="RawCard" xml:space="preserve">
+    <value>Raw card</value>
+  </data>
+  <data name="ReadingApcb" xml:space="preserve">
+    <value>Az APCB olvasása az SPI flashből...</value>
+  </data>
+  <data name="ReadingPowerTable" xml:space="preserve">
+    <value>Teljesítménytábla olvasása</value>
+  </data>
+  <data name="ReadingPowerTableElapsed" xml:space="preserve">
+    <value>Teljesítménytábla olvasása ({0} mp)</value>
+  </data>
+  <data name="ReadingSpd" xml:space="preserve">
+    <value>SPD-adatok olvasása…</value>
+  </data>
+  <data name="ReadSpdFailed" xml:space="preserve">
+    <value>Hiba az SPD olvasásakor: {0}</value>
+  </data>
+  <data name="ReadSpdWarning" xml:space="preserve">
+    <value>Figyelmeztetés: az SPD-adatok nem olvashatók - {0}</value>
+  </data>
+  <data name="Ready" xml:space="preserve">
+    <value>Kész</value>
+  </data>
+  <data name="ReferenceId" xml:space="preserve">
+    <value>Hivatkozási azonosító</value>
+  </data>
+  <data name="ReferenceIdHint" xml:space="preserve">
+    <value>Említse meg ezt az azonosítót, ha a GitHubon vagy a fórumokon jelentkezik a problémával.</value>
+  </data>
+  <data name="RefreshingPartialSpd" xml:space="preserve">
+    <value>Részleges SPD észlelve, frissítés…</value>
+  </data>
+  <data name="RefreshMode" xml:space="preserve">
+    <value>Frissítés</value>
+  </data>
+  <data name="RefreshSensorsFailed" xml:space="preserve">
+    <value>Hiba a szenzorok frissítésekor: {0}</value>
+  </data>
+  <data name="RefreshTelemetryFailed" xml:space="preserve">
+    <value>Hiba a telemetria frissítésekor: {0}</value>
+  </data>
+  <data name="Register" xml:space="preserve">
+    <value>Regiszter</value>
+  </data>
+  <data name="ReleaseChannel" xml:space="preserve">
+    <value>Kiadási csatorna</value>
+  </data>
+  <data name="RemoveService" xml:space="preserve">
+    <value>Szolgáltatás eltávolítása</value>
+  </data>
+  <data name="ReportAdvancedModeOff" xml:space="preserve">
+    <value>A haladó mód ki van kapcsolva, így a teljesítménytábla, az APOB, az AOD és az AGESA-adatok nincsenek a jelentésben.</value>
+  </data>
+  <data name="ReportCopyFailed" xml:space="preserve">
+    <value>A jelentés elküldve, de másolat nem menthető</value>
+  </data>
+  <data name="ReportCopySaved" xml:space="preserve">
+    <value>A jelentés másolata mentve</value>
+  </data>
+  <data name="ReportCopySaveFailed" xml:space="preserve">
+    <value>Az elküldött jelentés nem menthető: {0}</value>
+  </data>
+  <data name="ReportErrorDetailsHint" xml:space="preserve">
+    <value>A hibaüzenet és a hozzá tartozó összeomlási naplósorok, a jelentés végéhez fűzve.</value>
+  </data>
+  <data name="ReportFileFilter" xml:space="preserve">
+    <value>Szövegfájlok (*.txt;*.log)|*.txt;*.log|Minden fájl (*.*)|*.*</value>
+  </data>
+  <data name="ReportIntro" xml:space="preserve">
+    <value>A jelentés közvetlenül a ZenTimings fejlesztőjéhez kerül, és segít felderíteni a problémát.</value>
+  </data>
+  <data name="ReportPrivacyHint" xml:space="preserve">
+    <value>Csak a fent látható adatok kerülnek elküldésre. A sorozatszámok csak akkor szerepelnek, ha a jelentés létrehozásakor a 'Sorozatszámok megjelenítése' be volt kapcsolva.</value>
+  </data>
+  <data name="ReportProblem" xml:space="preserve">
+    <value>Probléma jelentése...</value>
+  </data>
+  <data name="ReportProblemMenu" xml:space="preserve">
+    <value>Probléma _jelentése...</value>
+  </data>
+  <data name="ReportRateLimit" xml:space="preserve">
+    <value>Túl sok jelentést küldtek az Ön kapcsolatáról. Próbálja újra később.</value>
+  </data>
+  <data name="ReportScreenshotFailed" xml:space="preserve">
+    <value>A főablak nem rögzíthető.</value>
+  </data>
+  <data name="ReportScreenshotHint" xml:space="preserve">
+    <value>Kép a főablakról, hogy a fejlesztő azt lássa, amit Ön.</value>
+  </data>
+  <data name="ReportSendFailed" xml:space="preserve">
+    <value>A jelentés nem küldhető el: {0}</value>
+  </data>
+  <data name="ReportSent" xml:space="preserve">
+    <value>Jelentés elküldve</value>
+  </data>
+  <data name="ReportServerError" xml:space="preserve">
+    <value>A kiszolgáló hibát adott vissza ({0}).</value>
+  </data>
+  <data name="ReportServerTimeout" xml:space="preserve">
+    <value>A kiszolgáló nem válaszolt időben. Próbálja újra később.</value>
+  </data>
+  <data name="ReportServerUnavailable" xml:space="preserve">
+    <value>A kiszolgáló nem érhető el. Ellenőrizze az internetkapcsolatot, és próbálja újra.</value>
+  </data>
+  <data name="ReportTextSize" xml:space="preserve">
+    <value>{0} szöveg</value>
+  </data>
+  <data name="ReportThankYou" xml:space="preserve">
+    <value>Köszönjük! A fejlesztő megvizsgálja.</value>
+  </data>
+  <data name="ReportThankYouWithEmail" xml:space="preserve">
+    <value>Köszönjük! A fejlesztő megvizsgálja, és e-mailben felveheti Önnel a kapcsolatot.</value>
+  </data>
+  <data name="ReportUnexpectedResponse" xml:space="preserve">
+    <value>A kiszolgáló váratlan választ küldött.</value>
+  </data>
+  <data name="RequiresWindows11" xml:space="preserve">
+    <value>Windows 11 szükséges</value>
+  </data>
+  <data name="ResetSettings" xml:space="preserve">
+    <value>Visszaállítás</value>
+  </data>
+  <data name="ResetStats" xml:space="preserve">
+    <value>Statisztikák nullázása</value>
+  </data>
+  <data name="ResizeWindowHint" xml:space="preserve">
+    <value>Dupla kattintás: automatikus méretezés, húzás: átméretezés</value>
+  </data>
+  <data name="Resources" xml:space="preserve">
+    <value>Erőforrások</value>
+  </data>
+  <data name="Restart" xml:space="preserve">
+    <value>Újraindítás</value>
+  </data>
+  <data name="RestartFailed" xml:space="preserve">
+    <value>Nem indítható újra: {0}.
+{1}</value>
+  </data>
+  <data name="RestoreWindow" xml:space="preserve">
+    <value>Visszaállítás</value>
+  </data>
+  <data name="RowColumnAddressBits" xml:space="preserve">
+    <value>{0} sor- / {1} oszlopbit</value>
+  </data>
+  <data name="Save" xml:space="preserve">
+    <value>Mentés</value>
+  </data>
+  <data name="SaveAs" xml:space="preserve">
+    <value>Mentés másként</value>
+  </data>
+  <data name="SaveAsMenu" xml:space="preserve">
+    <value>Mentés másként...</value>
+  </data>
+  <data name="SaveEllipsis" xml:space="preserve">
+    <value>Mentés...</value>
+  </data>
+  <data name="SaveFailed" xml:space="preserve">
+    <value>Nem menthető: {0}</value>
+  </data>
+  <data name="SaveScreenshotFailed" xml:space="preserve">
+    <value>A képernyőkép mentése sikertelen: {0}</value>
+  </data>
+  <data name="SaveSettingsFailed" xml:space="preserve">
+    <value>A beállítások nem menthetők fájlba!</value>
+  </data>
+  <data name="SaveWindowPosition" xml:space="preserve">
+    <value>Pozíció mentése az alkalmazás bezárásakor</value>
+  </data>
+  <data name="Screenshot" xml:space="preserve">
+    <value>Képernyőkép</value>
+  </data>
+  <data name="ScreenshotCopied" xml:space="preserve">
+    <value>A képernyőkép a vágólapra másolva.</value>
+  </data>
+  <data name="ScreenshotTitle" xml:space="preserve">
+    <value>ZenTimings képernyőkép</value>
+  </data>
+  <data name="SdramWidth" xml:space="preserve">
+    <value>SDRAM-szélesség</value>
+  </data>
+  <data name="SearchTimings" xml:space="preserve">
+    <value>Időzítések keresése...</value>
+  </data>
+  <data name="Second" xml:space="preserve">
+    <value>mp</value>
+  </data>
+  <data name="Seconds" xml:space="preserve">
+    <value>másodperc</value>
+  </data>
+  <data name="SelectScreenshotFolder" xml:space="preserve">
+    <value>Válasszon mappát a képernyőképek mentéséhez</value>
+  </data>
+  <data name="Send" xml:space="preserve">
+    <value>Küldés</value>
+  </data>
+  <data name="SendDebugReport" xml:space="preserve">
+    <value>Hibakeresési jelentés küldése</value>
+  </data>
+  <data name="SendEllipsis" xml:space="preserve">
+    <value>Küldés...</value>
+  </data>
+  <data name="Sending" xml:space="preserve">
+    <value>Küldés...</value>
+  </data>
+  <data name="SendReportEllipsis" xml:space="preserve">
+    <value>Jelentés küldése...</value>
+  </data>
+  <data name="SendToDeveloper" xml:space="preserve">
+    <value>Küldés a fejlesztőnek</value>
+  </data>
+  <data name="Sensor" xml:space="preserve">
+    <value>Szenzor</value>
+  </data>
+  <data name="Sensors" xml:space="preserve">
+    <value>Szenzorok</value>
+  </data>
+  <data name="SensorsMenu" xml:space="preserve">
+    <value>_Szenzorok</value>
+  </data>
+  <data name="SensorSources" xml:space="preserve">
+    <value>Szenzorforrások</value>
+  </data>
+  <data name="SensorsRunningTime" xml:space="preserve">
+    <value>Futásidő: {0}</value>
+  </data>
+  <data name="SerialNumber" xml:space="preserve">
+    <value>Sorozatszám</value>
+  </data>
+  <data name="SerialNumberShort" xml:space="preserve">
+    <value>Sorozatsz.</value>
+  </data>
+  <data name="Setting" xml:space="preserve">
+    <value>Beállítás</value>
+  </data>
+  <data name="SettingsApplyOnRestart" xml:space="preserve">
+    <value>Egyes beállítások a következő indításkor lépnek életbe.</value>
+  </data>
+  <data name="SettingsSaved" xml:space="preserve">
+    <value>Beállítások mentve.</value>
+  </data>
+  <data name="SettingStatus" xml:space="preserve">
+    <value>{0} (állapot 0x{1:X4})</value>
+  </data>
+  <data name="Show" xml:space="preserve">
+    <value>Megjelenítés</value>
+  </data>
+  <data name="ShowDriverError" xml:space="preserve">
+    <value>Hiba megjelenítése, ha az illesztőprogram nincs betöltve</value>
+  </data>
+  <data name="ShowingSpd" xml:space="preserve">
+    <value>SPD: {0}</value>
+  </data>
+  <data name="SignatureDownloadFailed" xml:space="preserve">
+    <value>Az aláírásfájl nem tölthető le.
+A frissítés biztonsági okokból megszakítva.</value>
+  </data>
+  <data name="SingleInstance" xml:space="preserve">
+    <value>Egyetlen példány</value>
+  </data>
+  <data name="Size" xml:space="preserve">
+    <value>Méret</value>
+  </data>
+  <data name="Skip" xml:space="preserve">
+    <value>Kihagyás</value>
+  </data>
+  <data name="SkipAppUpdateVersion" xml:space="preserve">
+    <value>Ne kérdezzen rá újra erre a frissítésre</value>
+  </data>
+  <data name="SkipDriverUpdateVersion" xml:space="preserve">
+    <value>Ne emlékeztessen újra erre a verzióra</value>
+  </data>
+  <data name="Slot" xml:space="preserve">
+    <value>Foglalat</value>
+  </data>
+  <data name="SmallRadius" xml:space="preserve">
+    <value>Kis kerekítés</value>
+  </data>
+  <data name="SmbiosHandle" xml:space="preserve">
+    <value>SMBIOS-leíró</value>
+  </data>
+  <data name="SmuDriverMissing" xml:space="preserve">
+    <value>A Ryzen SMU modul nincs betöltve.
+Ellenőrizze, hogy a PawnIO-illesztőprogram megfelelően telepítve van.</value>
+  </data>
+  <data name="SnapWindows" xml:space="preserve">
+    <value>Ablakok egymáshoz illesztése</value>
+  </data>
+  <data name="SocOdtHint" xml:space="preserve">
+    <value>A DRAM-nak jelzett SoC ODT (MR17)</value>
+  </data>
+  <data name="Source" xml:space="preserve">
+    <value>Forrás</value>
+  </data>
+  <data name="SpdBankGroups.one" xml:space="preserve">
+    <value>{0} csoport x {1} = {2} bank</value>
+  </data>
+  <data name="SpdBankGroups.other" xml:space="preserve">
+    <value>{0} csoport x {1} = {2} bank</value>
+  </data>
+  <data name="SpdBusWidth" xml:space="preserve">
+    <value>{0} bites</value>
+  </data>
+  <data name="SpdBusWidthEcc" xml:space="preserve">
+    <value>{0} bites + {1} bites ECC</value>
+  </data>
+  <data name="SpdBusWidthEccPerSubChannel" xml:space="preserve">
+    <value>{0} bites + {1} bites ECC alcsatornánként</value>
+  </data>
+  <data name="SpdBusWidthSubChannels" xml:space="preserve">
+    <value>{0} bites ({1}x {2} bites alcsatorna)</value>
+  </data>
+  <data name="SpdBusWidthSubChannelsEcc" xml:space="preserve">
+    <value>{0} bites ({1}x {2} bites alcsatorna) + {3} bites ECC alcsatornánként</value>
+  </data>
+  <data name="SpdDataUnavailable" xml:space="preserve">
+    <value>n/a (nincs SPD-adat)</value>
+  </data>
+  <data name="SpdDieDensityDies" xml:space="preserve">
+    <value>{0}, tokozásonként {1} lapka</value>
+  </data>
+  <data name="SpdDieDensityDiesOddRanks" xml:space="preserve">
+    <value>{0}, tokozásonként {1} lapka (páratlan rankok: {2})</value>
+  </data>
+  <data name="SpdDieDensityOddRanks" xml:space="preserve">
+    <value>{0} (páratlan rankok: {1})</value>
+  </data>
+  <data name="SpdDumpError" xml:space="preserve">
+    <value>Az SPD dumpolása sikertelen: {0}</value>
+  </data>
+  <data name="SpdDumpFailed" xml:space="preserve">
+    <value>A dumpolás sikertelen.</value>
+  </data>
+  <data name="SpdDumpReturnedFalse" xml:space="preserve">
+    <value>Az SPD dumpolása sikertelen. A művelet false értéket adott vissza.</value>
+  </data>
+  <data name="SpdDumpSaved" xml:space="preserve">
+    <value>SPD dumpolva ide: {0}</value>
+  </data>
+  <data name="SpdFileFilter" xml:space="preserve">
+    <value>SPD-fájlok (*.spd)|*.spd|Bináris fájlok (*.bin)|*.bin|Minden fájl (*.*)|*.*</value>
+  </data>
+  <data name="SpdHub" xml:space="preserve">
+    <value>SPD hub</value>
+  </data>
+  <data name="SpdHubTemperature" xml:space="preserve">
+    <value>SPD Hub hőm.</value>
+  </data>
+  <data name="SpdInformation" xml:space="preserve">
+    <value>SPD-információ</value>
+  </data>
+  <data name="SpdModulesLoaded" xml:space="preserve">
+    <value>{0} SPD-modul betöltve</value>
+  </data>
+  <data name="SpdNoProfiles" xml:space="preserve">
+    <value>nincs</value>
+  </data>
+  <data name="SpdNotDetected" xml:space="preserve">
+    <value>Nem észlelhető SPD-adat</value>
+  </data>
+  <data name="SpdProfileList.one" xml:space="preserve">
+    <value>profil: {1}</value>
+  </data>
+  <data name="SpdProfileList.other" xml:space="preserve">
+    <value>profilok: {1}</value>
+  </data>
+  <data name="SpdRanks.one" xml:space="preserve">
+    <value>{0} rank</value>
+  </data>
+  <data name="SpdRanks.other" xml:space="preserve">
+    <value>{0} rank</value>
+  </data>
+  <data name="SpdRanksLogical.one" xml:space="preserve">
+    <value>{0} rank, {1} logikai</value>
+  </data>
+  <data name="SpdRanksLogical.other" xml:space="preserve">
+    <value>{0} rank, {1} logikai</value>
+  </data>
+  <data name="SpdRegisterRevision" xml:space="preserve">
+    <value>{0} (rev 0x{1:X2})</value>
+  </data>
+  <data name="SpdRevision" xml:space="preserve">
+    <value>SPD-revízió</value>
+  </data>
+  <data name="SpdTimingMinimum" xml:space="preserve">
+    <value>{0} ps, min. {1} nCK</value>
+  </data>
+  <data name="Speed" xml:space="preserve">
+    <value>Sebesség</value>
+  </data>
+  <data name="Stable" xml:space="preserve">
+    <value>Stabil</value>
+  </data>
+  <data name="StableOnly" xml:space="preserve">
+    <value>Csak stabil kiadások</value>
+  </data>
+  <data name="StableUpdateAvailable" xml:space="preserve">
+    <value>Stabil frissítés érhető el</value>
+  </data>
+  <data name="StartMinimized" xml:space="preserve">
+    <value>Indítás kis méretben</value>
+  </data>
+  <data name="StartupAndWindow" xml:space="preserve">
+    <value>Indítás és ablak</value>
+  </data>
+  <data name="StartupTask" xml:space="preserve">
+    <value>Indítási feladat</value>
+  </data>
+  <data name="SupportedCl" xml:space="preserve">
+    <value>Támogatott CL</value>
+  </data>
+  <data name="Svi2Plugin" xml:space="preserve">
+    <value>SVI2-bővítmény</value>
+  </data>
+  <data name="System" xml:space="preserve">
+    <value>Rendszer</value>
+  </data>
+  <data name="SystemDefaultLanguage" xml:space="preserve">
+    <value>Rendszer alapértelmezése</value>
+  </data>
+  <data name="SystemInfo" xml:space="preserve">
+    <value>Rendszerinformáció</value>
+  </data>
+  <data name="SystemInfoWindowTitle" xml:space="preserve">
+    <value>Rendszerinformáció</value>
+  </data>
+  <data name="TableSize" xml:space="preserve">
+    <value>Táblaméret</value>
+  </data>
+  <data name="Temperature" xml:space="preserve">
+    <value>Hőmérséklet</value>
+  </data>
+  <data name="TextExportFormat" xml:space="preserve">
+    <value>Szöveg (útvonal = érték)</value>
+  </data>
+  <data name="TextFileFilter" xml:space="preserve">
+    <value>Szövegfájlok (*.txt)|*.txt|Minden fájl (*.*)|*.*</value>
+  </data>
+  <data name="TextFileFilterLower" xml:space="preserve">
+    <value>szövegfájlok (*.txt)|*.txt|Minden fájl (*.*)|*.*</value>
+  </data>
+  <data name="Theme" xml:space="preserve">
+    <value>Téma</value>
+  </data>
+  <data name="ThemeBlack" xml:space="preserve">
+    <value>Black</value>
+  </data>
+  <data name="ThemeBurntOrange" xml:space="preserve">
+    <value>Burnt Orange</value>
+  </data>
+  <data name="ThemeDark" xml:space="preserve">
+    <value>Dark</value>
+  </data>
+  <data name="ThemeDarkMint" xml:space="preserve">
+    <value>Dark Mint</value>
+  </data>
+  <data name="ThemeDarkMintGradient" xml:space="preserve">
+    <value>Dark Mint Gradient</value>
+  </data>
+  <data name="ThemeLight" xml:space="preserve">
+    <value>Light</value>
+  </data>
+  <data name="ThemeRetroWave" xml:space="preserve">
+    <value>Retro Wave</value>
+  </data>
+  <data name="ThermalSensor" xml:space="preserve">
+    <value>Hőszenzor</value>
+  </data>
+  <data name="ThermalSensors" xml:space="preserve">
+    <value>Hőszenzorok</value>
+  </data>
+  <data name="Thickness" xml:space="preserve">
+    <value>Vastagság</value>
+  </data>
+  <data name="Threads" xml:space="preserve">
+    <value>Szálak</value>
+  </data>
+  <data name="Timing" xml:space="preserve">
+    <value>Időzítés</value>
+  </data>
+  <data name="TimingBlockCount" xml:space="preserve">
+    <value>{0} időzítési blokk</value>
+  </data>
+  <data name="Timings" xml:space="preserve">
+    <value>Időzítések</value>
+  </data>
+  <data name="TimingsPanelUnavailable" xml:space="preserve">
+    <value>Ehhez a memóriatípushoz nincs időzítési panel.</value>
+  </data>
+  <data name="TimingsShown" xml:space="preserve">
+    <value>{0} időzítés látható {1} csatornán.</value>
+  </data>
+  <data name="ToggleModuleInfo" xml:space="preserve">
+    <value>Modulinformáció megjelenítése/elrejtése</value>
+  </data>
+  <data name="ToggleSection" xml:space="preserve">
+    <value>Szakasz összecsukása / kibontása</value>
+  </data>
+  <data name="Token" xml:space="preserve">
+    <value>Token</value>
+  </data>
+  <data name="TokensAndStatus" xml:space="preserve">
+    <value>Tokenek / állapot</value>
+  </data>
+  <data name="ToolsMenu" xml:space="preserve">
+    <value>_Eszközök</value>
+  </data>
+  <data name="TopOfSystemMemory" xml:space="preserve">
+    <value>Memória teteje</value>
+  </data>
+  <data name="TotalPower" xml:space="preserve">
+    <value>Teljes teljesítmény</value>
+  </data>
+  <data name="TrademarkNotice" xml:space="preserve">
+    <value>Az ASUS, G.Skill, MSI, Colorful, OriginCode, Biwin logók és egyéb védjegyek a megfelelő tulajdonosaik tulajdonát képezik.</value>
+  </data>
+  <data name="TrainedApob" xml:space="preserve">
+    <value>Betanított (APOB)</value>
+  </data>
+  <data name="Type" xml:space="preserve">
+    <value>Típus</value>
+  </data>
+  <data name="UclkRatio" xml:space="preserve">
+    <value>UCLK-arány</value>
+  </data>
+  <data name="UnexpectedError" xml:space="preserve">
+    <value>Váratlan hiba történt: {0}</value>
+  </data>
+  <data name="UnexpectedErrorWithLog" xml:space="preserve">
+    <value>Váratlan hiba történt: {0}
+
+A részletek ide lettek írva: {1}</value>
+  </data>
+  <data name="UninstallInpOutOnExit" xml:space="preserve">
+    <value>Az inpoutx64 illesztőprogram eltávolítása bezáráskor</value>
+  </data>
+  <data name="UninstallNotifications" xml:space="preserve">
+    <value>Eltávolítási értesítések</value>
+  </data>
+  <data name="Unknown" xml:space="preserve">
+    <value>Ismeretlen</value>
+  </data>
+  <data name="UnknownCpu" xml:space="preserve">
+    <value>Ismeretlen CPU</value>
+  </data>
+  <data name="UnknownDieStepping" xml:space="preserve">
+    <value>(Ismeretlen 0x{0:X2})</value>
+  </data>
+  <data name="UnknownError" xml:space="preserve">
+    <value>ismeretlen hiba</value>
+  </data>
+  <data name="UnknownToken" xml:space="preserve">
+    <value>Ismeretlen token</value>
+  </data>
+  <data name="UnreadableSettings" xml:space="preserve">
+    <value>Érvénytelen vagy elavult beállításfájl!
+A beállítások visszaállnak az alapértékekre, és minden egyéni beállítás elvész.</value>
+  </data>
+  <data name="UnreadableSettingsBackup" xml:space="preserve">
+    <value>Érvénytelen vagy elavult beállításfájl!
+A beállítások visszaállnak az alapértékekre, és minden egyéni beállítás elvész.
+
+A régi fájl megmaradt ezen a néven: {0}</value>
+  </data>
+  <data name="Unsupported" xml:space="preserve">
+    <value>Nem támogatott</value>
+  </data>
+  <data name="UnsupportedCpu" xml:space="preserve">
+    <value>Nem támogatott CPU</value>
+  </data>
+  <data name="UnsupportedCpuFamily" xml:space="preserve">
+    <value>A CPU-család nem támogatott.</value>
+  </data>
+  <data name="UnsupportedCpuModel" xml:space="preserve">
+    <value>A CPU-modell nem támogatott.</value>
+  </data>
+  <data name="UnsupportedCpuModelTitle" xml:space="preserve">
+    <value>Nem támogatott CPU-modell</value>
+  </data>
+  <data name="UnsupportedSpd" xml:space="preserve">
+    <value>Érvénytelen vagy nem támogatott SPD (eszköztípus 0x{0:X2})</value>
+  </data>
+  <data name="Update" xml:space="preserve">
+    <value>Frissítés</value>
+  </data>
+  <data name="UpdateAvailable" xml:space="preserve">
+    <value>Frissítés érhető el</value>
+  </data>
+  <data name="UpdateCheckError" xml:space="preserve">
+    <value>Hiba történt a frissítések keresésekor:
+{0}</value>
+  </data>
+  <data name="UpdateCheckFailed" xml:space="preserve">
+    <value>A frissítések keresése sikertelen</value>
+  </data>
+  <data name="UpdateCheckFailedWithHint" xml:space="preserve">
+    <value>{0}
+
+Az indításkori ellenőrzés itt kikapcsolható, és a Beállításokban visszakapcsolható.</value>
+  </data>
+  <data name="UpdateChecksumMismatch" xml:space="preserve">
+    <value>A frissítés ellenőrzése sikertelen. A letöltött fájl ellenőrzőösszege nem egyezik a várt értékkel.
+A frissítés biztonsági okokból megszakítva.</value>
+  </data>
+  <data name="UpdateDownloadFailed" xml:space="preserve">
+    <value>A frissítés letöltése sikertelen:
+{0}</value>
+  </data>
+  <data name="UpdateExeMissing" xml:space="preserve">
+    <value>A letöltött frissítés nem tartalmazza a ZenTimings.exe fájlt.
+A frissítés megszakítva.</value>
+  </data>
+  <data name="UpdateFailed" xml:space="preserve">
+    <value>A frissítés sikertelen</value>
+  </data>
+  <data name="UpdateMetadataSignatureInvalid" xml:space="preserve">
+    <value>A frissítési metaadatok aláírásának ellenőrzése sikertelen. Lehet, hogy a frissítési XML-t módosították. A frissítés biztonsági okokból megszakítva.</value>
+  </data>
+  <data name="UpdateNotNewer" xml:space="preserve">
+    <value>A letöltött verzió ({0}) nem újabb a telepítettnél ({1}).
+A frissítés biztonsági okokból megszakítva.</value>
+  </data>
+  <data name="UpdateNow" xml:space="preserve">
+    <value>Frissítés most</value>
+  </data>
+  <data name="UpdateServerUnavailable" xml:space="preserve">
+    <value>Probléma van a frissítési kiszolgáló elérésével. Ellenőrizze az internetkapcsolatot, és próbálja újra később.</value>
+  </data>
+  <data name="UpdateSignatureInvalid" xml:space="preserve">
+    <value>A frissítés aláírásának ellenőrzése sikertelen. Lehet, hogy a letöltött fájlt módosították.
+A frissítés biztonsági okokból megszakítva.</value>
+  </data>
+  <data name="UpdateStartupTaskFailed" xml:space="preserve">
+    <value>A Windows indítási feladata nem frissíthető.</value>
+  </data>
+  <data name="UpdateTitle" xml:space="preserve">
+    <value>ZenTimings frissítés</value>
+  </data>
+  <data name="Value" xml:space="preserve">
+    <value>Érték</value>
+  </data>
+  <data name="VerifyingChecksum" xml:space="preserve">
+    <value>Ellenőrzőösszeg ellenőrzése...</value>
+  </data>
+  <data name="VerifyingSignature" xml:space="preserve">
+    <value>Digitális aláírás ellenőrzése...</value>
+  </data>
+  <data name="VerifyingUpdate" xml:space="preserve">
+    <value>Frissítés ellenőrzése...</value>
+  </data>
+  <data name="Version" xml:space="preserve">
+    <value>Verzió</value>
+  </data>
+  <data name="VersionNumber" xml:space="preserve">
+    <value>{0} verzió</value>
+  </data>
+  <data name="ViewFullScreenshot" xml:space="preserve">
+    <value>Teljes képernyőkép megtekintése</value>
+  </data>
+  <data name="VisitMotherboardPage" xml:space="preserve">
+    <value>Kattintson a(z) {0} oldal megnyitásához</value>
+  </data>
+  <data name="Voltage" xml:space="preserve">
+    <value>Feszültség</value>
+  </data>
+  <data name="Voltages" xml:space="preserve">
+    <value>Feszültségek</value>
+  </data>
+  <data name="WaitingForDriverCleanup" xml:space="preserve">
+    <value>Várakozás az illesztőprogram tisztítására...</value>
+  </data>
+  <data name="Warning" xml:space="preserve">
+    <value>Figyelmeztetés</value>
+  </data>
+  <data name="WckCkRatioHint" xml:space="preserve">
+    <value>WCK és CK aránya, az adat a WCK-n fut</value>
+  </data>
+  <data name="WhatHappened" xml:space="preserve">
+    <value>Mi történt?</value>
+  </data>
+  <data name="WhatsNew" xml:space="preserve">
+    <value>Újdonságok</value>
+  </data>
+  <data name="WheaErrorsSinceBoot" xml:space="preserve">
+    <value>Hibák az indítás óta</value>
+  </data>
+  <data name="Win32ErrorDescription" xml:space="preserve">
+    <value>{0} ({1}. hiba)</value>
+  </data>
+  <data name="Yes" xml:space="preserve">
+    <value>Igen</value>
+  </data>
+</root>

@@ -544,6 +544,102 @@
     <EmbeddedResource Include="Localization\Strings.resx">
       <LogicalName>ZenTimings.Localization.Strings.resources</LogicalName>
     </EmbeddedResource>
+    <EmbeddedResource Include="Localization\Strings.bg.resx">
+      <WithCulture>false</WithCulture>
+      <LogicalName>ZenTimings.Localization.Strings.bg.resources</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Localization\Strings.cs.resx">
+      <WithCulture>false</WithCulture>
+      <LogicalName>ZenTimings.Localization.Strings.cs.resources</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Localization\Strings.da.resx">
+      <WithCulture>false</WithCulture>
+      <LogicalName>ZenTimings.Localization.Strings.da.resources</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Localization\Strings.de.resx">
+      <WithCulture>false</WithCulture>
+      <LogicalName>ZenTimings.Localization.Strings.de.resources</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Localization\Strings.el.resx">
+      <WithCulture>false</WithCulture>
+      <LogicalName>ZenTimings.Localization.Strings.el.resources</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Localization\Strings.es.resx">
+      <WithCulture>false</WithCulture>
+      <LogicalName>ZenTimings.Localization.Strings.es.resources</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Localization\Strings.fi.resx">
+      <WithCulture>false</WithCulture>
+      <LogicalName>ZenTimings.Localization.Strings.fi.resources</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Localization\Strings.fr.resx">
+      <WithCulture>false</WithCulture>
+      <LogicalName>ZenTimings.Localization.Strings.fr.resources</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Localization\Strings.hu.resx">
+      <WithCulture>false</WithCulture>
+      <LogicalName>ZenTimings.Localization.Strings.hu.resources</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Localization\Strings.it.resx">
+      <WithCulture>false</WithCulture>
+      <LogicalName>ZenTimings.Localization.Strings.it.resources</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Localization\Strings.ja.resx">
+      <WithCulture>false</WithCulture>
+      <LogicalName>ZenTimings.Localization.Strings.ja.resources</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Localization\Strings.ko.resx">
+      <WithCulture>false</WithCulture>
+      <LogicalName>ZenTimings.Localization.Strings.ko.resources</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Localization\Strings.lv.resx">
+      <WithCulture>false</WithCulture>
+      <LogicalName>ZenTimings.Localization.Strings.lv.resources</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Localization\Strings.nb.resx">
+      <WithCulture>false</WithCulture>
+      <LogicalName>ZenTimings.Localization.Strings.nb.resources</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Localization\Strings.nl.resx">
+      <WithCulture>false</WithCulture>
+      <LogicalName>ZenTimings.Localization.Strings.nl.resources</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Localization\Strings.pl.resx">
+      <WithCulture>false</WithCulture>
+      <LogicalName>ZenTimings.Localization.Strings.pl.resources</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Localization\Strings.pt.resx">
+      <WithCulture>false</WithCulture>
+      <LogicalName>ZenTimings.Localization.Strings.pt.resources</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Localization\Strings.ru.resx">
+      <WithCulture>false</WithCulture>
+      <LogicalName>ZenTimings.Localization.Strings.ru.resources</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Localization\Strings.sk.resx">
+      <WithCulture>false</WithCulture>
+      <LogicalName>ZenTimings.Localization.Strings.sk.resources</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Localization\Strings.sv.resx">
+      <WithCulture>false</WithCulture>
+      <LogicalName>ZenTimings.Localization.Strings.sv.resources</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Localization\Strings.tr.resx">
+      <WithCulture>false</WithCulture>
+      <LogicalName>ZenTimings.Localization.Strings.tr.resources</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Localization\Strings.uk.resx">
+      <WithCulture>false</WithCulture>
+      <LogicalName>ZenTimings.Localization.Strings.uk.resources</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Localization\Strings.vi.resx">
+      <WithCulture>false</WithCulture>
+      <LogicalName>ZenTimings.Localization.Strings.vi.resources</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Localization\Strings.zh-Hans.resx">
+      <WithCulture>false</WithCulture>
+      <LogicalName>ZenTimings.Localization.Strings.zh-Hans.resources</LogicalName>
+    </EmbeddedResource>
     <None Include="app.config" />
     <None Include="app.manifest" />
     <Compile Include="Controls\NumericTextBox.cs" />

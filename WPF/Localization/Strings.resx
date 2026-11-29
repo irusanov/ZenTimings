@@ -536,7 +536,7 @@ The update has been cancelled for security reasons.</value>
     <value>Choose which sensors are visible</value>
   </data>
   <data name="Class" xml:space="preserve">
-    <value>#</value>
+    <value>Class</value>
   </data>
   <data name="Clipboard" xml:space="preserve">
     <value>Clipboard</value>
@@ -864,10 +864,10 @@ The update has been cancelled for security reasons.</value>
     <value>Cycles</value>
   </data>
   <data name="DataA" xml:space="preserve">
-    <value>Event</value>
+    <value>Data A</value>
   </data>
   <data name="DataB" xml:space="preserve">
-    <value>Data A</value>
+    <value>Data B</value>
   </data>
   <data name="DataRate" xml:space="preserve">
     <value>Data rate</value>
@@ -1122,7 +1122,7 @@ Do you want to enable it now (the application will restart automatically)?</valu
     <value>Errors only</value>
   </data>
   <data name="Event" xml:space="preserve">
-    <value>Class</value>
+    <value>Event</value>
   </data>
   <data name="EventCount" xml:space="preserve">
     <value>{0} event(s)</value>

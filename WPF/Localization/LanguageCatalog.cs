@@ -51,6 +51,17 @@ namespace ZenTimings.Localization
         private static readonly Dictionary<string, Dictionary<string, string>> tables =
             new Dictionary<string, Dictionary<string, string>>(StringComparer.OrdinalIgnoreCase);
 
+        // Cultures that use another language's file, checked while walking up the parent chain when the culture itself
+        // has none. Everything else follows the parent chain: zh-CN and zh-SG reach zh-Hans, es-MX reaches es, while
+        // zh-TW, zh-HK and zh-MO (parent zh-Hant) find no file and fall back to English.
+        private static readonly Dictionary<string, string> cultureAliases =
+            new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase)
+            {
+                { "no", "nb" },             // Norwegian, parent of nb and nn
+                { "nn", "nb" },             // Nynorsk (nn-NO): the Bokmål texts
+                { "zh-CHS", "zh-Hans" },    // the legacy name of Simplified Chinese
+            };
+
         private static ReadOnlyCollection<LanguageInfo> languages;
 
         static LanguageCatalog()
@@ -77,21 +88,40 @@ namespace ZenTimings.Localization
 
         /// <summary>
         /// The cultures with a text file, from <paramref name="culture"/> up through its parents (e.g. de-AT, de;
-        /// zh-CN, zh-Hans), most specific first. Empty when none has one.
+        /// zh-CN, zh-Hans; pt-PT, pt), most specific first. Empty when none has one.
         /// </summary>
         internal static List<string> Resolve(CultureInfo culture)
+        {
+            return Resolve(culture, resourceNames.Keys);
+        }
+
+        /// <summary>
+        /// <see cref="Resolve(CultureInfo)"/> against the given culture names instead of the embedded files: each culture
+        /// of the parent chain that is in <paramref name="available"/>, or else whose alias is.
+        /// </summary>
+        internal static List<string> Resolve(CultureInfo culture, ICollection<string> available)
         {
             var result = new List<string>();
             for (CultureInfo c = culture; c != null && !string.IsNullOrEmpty(c.Name); c = c.Parent)
             {
-                if (resourceNames.TryGetValue(c.Name, out _) && !ContainsIgnoreCase(result, c.Name))
-                    result.Add(CanonicalName(c.Name));
+                string found = FindIgnoreCase(available, c.Name);
+                if (found == null && cultureAliases.TryGetValue(c.Name, out string alias))
+                    found = FindIgnoreCase(available, alias);
+
+                if (found != null && !ContainsIgnoreCase(result, found))
+                    result.Add(found);
 
                 if (c.Parent == null || c.Parent.Equals(c))
                     break;
             }
 
             return result;
+        }
+
+        /// <summary>The culture whose file <paramref name="cultureName"/> uses instead of its own, or null.</summary>
+        internal static string GetAlias(string cultureName)
+        {
+            return cultureName != null && cultureAliases.TryGetValue(cultureName, out string alias) ? alias : null;
         }
 
         /// <summary>The texts of one culture, loaded on first use; null when there is no file for it.</summary>
@@ -226,15 +256,16 @@ namespace ZenTimings.Localization
             return culture != null ? culture.NativeName : cultureName;
         }
 
-        private static string CanonicalName(string cultureName)
+        // The entry of names equal to cultureName ignoring case (as the names spell it), or null
+        private static string FindIgnoreCase(ICollection<string> names, string cultureName)
         {
-            foreach (string key in resourceNames.Keys)
+            foreach (string name in names)
             {
-                if (string.Equals(key, cultureName, StringComparison.OrdinalIgnoreCase))
-                    return key;
+                if (string.Equals(name, cultureName, StringComparison.OrdinalIgnoreCase))
+                    return name;
             }
 
-            return cultureName;
+            return null;
         }
 
         private static bool ContainsIgnoreCase(List<string> list, string value)

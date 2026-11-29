@@ -233,6 +233,190 @@ internal static class Program
                 CheckLanguageFile(file);
         });
 
+        Run("Language files have every key and a LanguageName of their own", () =>
+        {
+            foreach (string file in LanguageFiles())
+            {
+                Dictionary<string, string> texts = ReadResx(file);
+                foreach (string key in neutral.Keys)
+                {
+                    // Plural forms are checked by language below
+                    if (PluralBase(key) == null && !texts.ContainsKey(key))
+                        Fail(Path.GetFileName(file) + ": missing key " + key);
+                }
+
+                string name;
+                checks++;
+                if (!texts.TryGetValue("LanguageName", out name) || string.IsNullOrWhiteSpace(name) ||
+                    string.Equals(name.Trim(), neutral["LanguageName"], StringComparison.OrdinalIgnoreCase))
+                    Fail(Path.GetFileName(file) + ": LanguageName is empty or the English one: '" + name + "'");
+            }
+        });
+
+        Run("Plural forms: English has one/other, each language exactly the forms of its rule", () =>
+        {
+            List<string> bases = neutral.Keys.Where(k => k.EndsWith(".other", StringComparison.Ordinal))
+                .Select(k => k.Substring(0, k.Length - ".other".Length)).ToList();
+            Equal(true, bases.Count > 0);
+
+            CheckPluralForms("Strings.resx", neutral, bases, new[] { "one", "other" }, false);
+            foreach (string file in LanguageFiles())
+            {
+                string culture = CultureOf(file);
+                string[] categories = UiText.GetPluralCategories(culture);
+                // Languages without plurals keep a .one equal to .other
+                bool oneAllowed = categories.Length == 1;
+                CheckPluralForms(Path.GetFileName(file), ReadResx(file), bases, categories, oneAllowed);
+            }
+        });
+
+        Run("Plural rules return only the forms their files have", () =>
+        {
+            var languages = new List<string> { "en" };
+            languages.AddRange(LanguageFiles().Select(CultureOf));
+            foreach (string language in languages)
+            {
+                string[] categories = UiText.GetPluralCategories(language);
+                UiText.PluralRule rule = UiText.GetPluralRule(language);
+                var returned = new HashSet<string>();
+                for (long n = 0; n <= 1000; n++)
+                    returned.Add(rule(n));
+                returned.Add(rule(-1));
+                returned.Add(rule(long.MinValue));
+                returned.Add(rule(long.MaxValue));
+
+                foreach (string category in returned)
+                {
+                    checks++;
+                    if (Array.IndexOf(categories, category) < 0)
+                        Fail(language + ": the rule returns '" + category + "', which its file has no form for");
+                }
+
+                // Every form but the .other fallback is reachable
+                foreach (string category in categories)
+                {
+                    checks++;
+                    if (category != "other" && !returned.Contains(category))
+                        Fail(language + ": the rule never returns '" + category + "'");
+                }
+            }
+
+            string[][] samples =
+            {
+                new[] { "en", "0 other", "1 one", "2 other", "21 other" },
+                new[] { "fr", "0 one", "1 one", "2 other" },
+                new[] { "pt", "0 one", "1 one", "2 other", "100 other" },
+                new[] { "pt-BR", "0 one", "1 one", "2 other" },
+                new[] { "pt-PT", "0 one", "1 one", "2 other" },
+                new[] { "cs", "0 other", "1 one", "2 few", "4 few", "5 other", "22 other" },
+                new[] { "sk", "1 one", "3 few", "11 other" },
+                new[] { "pl", "0 many", "1 one", "2 few", "5 many", "12 many", "14 many", "21 many", "22 few", "112 many", "124 few" },
+                new[] { "ru", "0 many", "1 one", "2 few", "5 many", "11 many", "12 many", "21 one", "22 few", "111 many", "101 one" },
+                new[] { "uk", "1 one", "3 few", "15 many", "31 one" },
+                new[] { "lv", "0 zero", "1 one", "2 other", "10 zero", "11 zero", "19 zero", "20 zero", "21 one", "111 zero", "101 one" },
+                new[] { "ja", "0 other", "1 other", "2 other" },
+                new[] { "zh-Hans", "1 other" },
+                new[] { "ko", "1 other" },
+                new[] { "vi", "1 other" },
+                new[] { "de", "1 one", "2 other" },
+            };
+            foreach (string[] sample in samples)
+            {
+                UiText.PluralRule rule = UiText.GetPluralRule(sample[0]);
+                for (int i = 1; i < sample.Length; i++)
+                {
+                    string[] parts = sample[i].Split(' ');
+                    string got = rule(long.Parse(parts[0], CultureInfo.InvariantCulture));
+                    checks++;
+                    if (got != parts[1])
+                        Fail(sample[0] + " " + parts[0] + ": expected '" + parts[1] + "', got '" + got + "'");
+                }
+            }
+        });
+
+        Run("Culture mapping: parent chain and aliases", () =>
+        {
+            var available = new List<string> { "en" };
+            available.AddRange(LanguageFiles().Select(CultureOf));
+
+            // Culture -> first file it uses ("" = none, i.e. English)
+            string[][] cases =
+            {
+                new[] { "zh-CN", "zh-Hans" }, new[] { "zh-SG", "zh-Hans" }, new[] { "zh-Hans", "zh-Hans" },
+                new[] { "zh-Hans-CN", "zh-Hans" }, new[] { "zh-CHS", "zh-Hans" },
+                new[] { "zh-TW", "" }, new[] { "zh-HK", "" }, new[] { "zh-MO", "" }, new[] { "zh-Hant", "" }, new[] { "zh", "" },
+                new[] { "pt-BR", "pt" }, new[] { "pt-PT", "pt" }, new[] { "pt", "pt" }, new[] { "pt-AO", "pt" }, new[] { "pt-MZ", "pt" },
+                new[] { "nb-NO", "nb" }, new[] { "nb", "nb" }, new[] { "nn-NO", "nb" }, new[] { "nn", "nb" }, new[] { "no", "nb" },
+                new[] { "es-ES", "es" }, new[] { "es-MX", "es" }, new[] { "es-AR", "es" }, new[] { "es-419", "es" },
+                new[] { "nl-BE", "nl" }, new[] { "nl-NL", "nl" }, new[] { "sv-FI", "sv" }, new[] { "sv-SE", "sv" },
+                new[] { "de-AT", "de" }, new[] { "de-CH", "de" }, new[] { "fr-CA", "fr" }, new[] { "fr-BE", "fr" },
+                new[] { "it-CH", "it" }, new[] { "ko-KR", "ko" }, new[] { "ja-JP", "ja" },
+                new[] { "ru-BY", "ru" }, new[] { "ru-KZ", "ru" }, new[] { "ru-UA", "ru" }, new[] { "uk-UA", "uk" },
+                new[] { "bg-BG", "bg" }, new[] { "cs-CZ", "cs" }, new[] { "sk-SK", "sk" }, new[] { "pl-PL", "pl" },
+                new[] { "hu-HU", "hu" }, new[] { "fi-FI", "fi" }, new[] { "da-DK", "da" }, new[] { "el-GR", "el" },
+                new[] { "tr-TR", "tr" }, new[] { "lv-LV", "lv" }, new[] { "vi-VN", "vi" },
+                new[] { "en-US", "en" }, new[] { "en-GB", "en" },
+                new[] { "ar-SA", "" }, new[] { "he-IL", "" }, new[] { "et-EE", "" },
+            };
+
+            int skipped = 0;
+            foreach (string[] c in cases)
+            {
+                CultureInfo culture = LanguageCatalog.TryGetCulture(c[0]);
+                if (culture == null)
+                {
+                    // Not every culture exists on every Windows version
+                    skipped++;
+                    Console.WriteLine("  (skipped " + c[0] + ": not a culture on this system)");
+                    continue;
+                }
+
+                List<string> files = LanguageCatalog.Resolve(culture, available);
+                Equal(c[0] + " -> " + c[1], c[0] + " -> " + (files.Count > 0 ? files[0] : ""));
+            }
+
+            Equal(true, skipped < 5);
+            Equal(null, LanguageCatalog.GetAlias("pt"));
+            Equal("nb", LanguageCatalog.GetAlias("nn"));
+            Equal(null, LanguageCatalog.GetAlias("zh"));
+        });
+
+        Run("Language files are embedded by the WPF project", () =>
+        {
+            string project = File.ReadAllText(Path.Combine(repoRoot, "WPF", "ZenTimings.csproj"));
+            foreach (string file in LanguageFiles())
+            {
+                string culture = CultureOf(file);
+                var entry = new Regex(@"<EmbeddedResource Include=""Localization\\Strings\." + Regex.Escape(culture) +
+                    @"\.resx"">\s*<WithCulture>false</WithCulture>\s*<LogicalName>ZenTimings\.Localization\.Strings\." +
+                    Regex.Escape(culture) + @"\.resources</LogicalName>");
+                checks++;
+                if (!entry.IsMatch(project))
+                    Fail("ZenTimings.csproj does not embed Strings." + culture + ".resx with WithCulture false and its LogicalName");
+            }
+        });
+
+        Run("LOCALIZATION.md lists exactly the language files", () =>
+        {
+            Dictionary<string, string[]> rows = ReadStatusTable(Path.Combine(repoRoot, "LOCALIZATION.md"));
+            var cultures = LanguageFiles().Select(CultureOf).ToList();
+            Equal(string.Join(",", cultures.OrderBy(c => c, StringComparer.OrdinalIgnoreCase)),
+                string.Join(",", rows.Keys.OrderBy(c => c, StringComparer.OrdinalIgnoreCase)));
+
+            foreach (string file in LanguageFiles())
+            {
+                string culture = CultureOf(file);
+                string[] row;
+                if (!rows.TryGetValue(culture, out row))
+                    continue;
+
+                Equal(culture + ": `" + Path.GetFileName(file) + "`", culture + ": " + row[1]);
+                Equal(culture + ": " + ReadResx(file)["LanguageName"], culture + ": " + row[2]);
+                Equal(true, row[3].Length > 0);
+                Equal(culture + ": " + string.Join(", ", UiText.GetPluralCategories(culture)), culture + ": " + row[4]);
+            }
+        });
+
         Run("Neutral placeholders are well formed", () =>
         {
             foreach (KeyValuePair<string, string> entry in neutral)
@@ -472,6 +656,81 @@ internal static class Program
             if (expected != actual)
                 Fail(Path.GetFileName(file) + ": " + entry.Key + " has placeholders {" + actual + "}, English has {" + expected + "}");
         }
+    }
+
+    // The shipped language files, WPF/Localization/Strings.<culture>.resx
+    private static IEnumerable<string> LanguageFiles()
+    {
+        return Directory.GetFiles(Path.Combine(repoRoot, "WPF", "Localization"), "Strings.*.resx")
+            .OrderBy(f => f, StringComparer.OrdinalIgnoreCase);
+    }
+
+    private static string CultureOf(string file)
+    {
+        return Path.GetFileNameWithoutExtension(file).Substring("Strings.".Length);
+    }
+
+    // The base of a plural form key (Key.one -> Key), or null when key is not one
+    private static string PluralBase(string key)
+    {
+        int dot = key.LastIndexOf('.');
+        return dot > 0 && Array.IndexOf(PluralCategories, key.Substring(dot + 1)) >= 0 ? key.Substring(0, dot) : null;
+    }
+
+    // Each plural key has exactly the given forms; a .one equal to .other may be there when oneAllowed
+    private static void CheckPluralForms(string fileName, Dictionary<string, string> texts, List<string> bases,
+        string[] categories, bool oneAllowed)
+    {
+        foreach (string key in bases)
+        {
+            foreach (string category in PluralCategories)
+            {
+                string text;
+                bool present = texts.TryGetValue(key + "." + category, out text);
+                bool required = Array.IndexOf(categories, category) >= 0;
+                checks++;
+                if (required && !present)
+                {
+                    Fail(fileName + ": missing plural form " + key + "." + category);
+                }
+                else if (!required && present)
+                {
+                    string other;
+                    if (!(oneAllowed && category == "one" && texts.TryGetValue(key + ".other", out other) && other == text))
+                        Fail(fileName + ": plural form " + key + "." + category + " is not used by its language");
+                }
+            }
+        }
+    }
+
+    // The rows of the "Translation status" table: culture -> cells (culture, file, language, status, plural forms)
+    private static Dictionary<string, string[]> ReadStatusTable(string path)
+    {
+        var rows = new Dictionary<string, string[]>(StringComparer.OrdinalIgnoreCase);
+        bool inSection = false;
+        foreach (string line in File.ReadAllLines(path))
+        {
+            if (line.StartsWith("## ", StringComparison.Ordinal))
+            {
+                inSection = line.Trim() == "## Translation status";
+                continue;
+            }
+
+            if (!inSection || !line.StartsWith("|", StringComparison.Ordinal))
+                continue;
+
+            string[] cells = line.Trim().Trim('|').Split('|').Select(c => c.Trim()).ToArray();
+            if (cells.Length != 5 || cells[0] == "Culture" || cells[0].StartsWith("-", StringComparison.Ordinal))
+                continue;
+
+            if (rows.ContainsKey(cells[0]))
+                Fail("LOCALIZATION.md: " + cells[0] + " is listed twice");
+            rows[cells[0]] = cells;
+        }
+
+        if (rows.Count == 0)
+            Fail("LOCALIZATION.md: no Translation status table");
+        return rows;
     }
 
     // The text of key must use exactly {0}..{count-1}; a plural form may leave out {0} (the count)

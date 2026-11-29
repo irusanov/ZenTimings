@@ -1,0 +1,2603 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Machine translation, not reviewed by a native speaker.
+  User interface texts in Ελληνικά (el). See LOCALIZATION.md: same keys and {0}, {1}... placeholders as Strings.resx.
+-->
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="About" xml:space="preserve">
+    <value>Πληροφορίες</value>
+  </data>
+  <data name="AboutMenu" xml:space="preserve">
+    <value>_Πληροφορίες</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>Ενεργό</value>
+  </data>
+  <data name="ActiveApcbInstance" xml:space="preserve">
+    <value>Ενεργό στιγμιότυπο APCB</value>
+  </data>
+  <data name="ActiveMemoryClock" xml:space="preserve">
+    <value>Ενεργό MemClk</value>
+  </data>
+  <data name="Address" xml:space="preserve">
+    <value>Διεύθυνση</value>
+  </data>
+  <data name="Addressing" xml:space="preserve">
+    <value>Διευθυνσιοδότηση</value>
+  </data>
+  <data name="AddressRange" xml:space="preserve">
+    <value>Εύρος διευθύνσεων</value>
+  </data>
+  <data name="AddressUnavailableFromFile" xml:space="preserve">
+    <value>μη διαθέσιμο (φορτώθηκε από αρχείο)</value>
+  </data>
+  <data name="AdvancedInfo" xml:space="preserve">
+    <value>Λεπτομερείς πληροφορίες</value>
+  </data>
+  <data name="AdvancedMode" xml:space="preserve">
+    <value>Λειτουργία για προχωρημένους</value>
+  </data>
+  <data name="AdvancedTimings" xml:space="preserve">
+    <value>Προχωρημένα timings</value>
+  </data>
+  <data name="All" xml:space="preserve">
+    <value>Όλα</value>
+  </data>
+  <data name="AllChannelsSideBySide" xml:space="preserve">
+    <value>Όλα τα κανάλια δίπλα-δίπλα</value>
+  </data>
+  <data name="AllDimmsSnapshot" xml:space="preserve">
+    <value>Όλα τα DIMM (στιγμιότυπο)</value>
+  </data>
+  <data name="AllDimmsTitle" xml:space="preserve">
+    <value>{0} - Όλα τα DIMM</value>
+  </data>
+  <data name="Am5BiosList" xml:space="preserve">
+    <value>Λίστα AGESA/UEFI/BIOS για AM5 (Reous)</value>
+  </data>
+  <data name="AnotherProgram" xml:space="preserve">
+    <value>άλλο πρόγραμμα</value>
+  </data>
+  <data name="AnyReleaseChannel" xml:space="preserve">
+    <value>Οποιοδήποτε</value>
+  </data>
+  <data name="AnyReleaseChannelHint" xml:space="preserve">
+    <value>Σταθερές και beta εκδόσεις, όποια είναι νεότερη</value>
+  </data>
+  <data name="AodTable" xml:space="preserve">
+    <value>Πίνακας AOD</value>
+  </data>
+  <data name="ApcbAutoValueTooltip" xml:space="preserve">
+    <value>{0}
+Δεν αποθηκεύεται στο APCB (Auto)</value>
+  </data>
+  <data name="ApcbDisplayFailed" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η εμφάνιση του APCB: {0}</value>
+  </data>
+  <data name="ApcbEntryBackup" xml:space="preserve">
+    <value>0x{0:X2} εφεδρικό</value>
+  </data>
+  <data name="ApcbEntryWritable" xml:space="preserve">
+    <value>0x{0:X2} εγγράψιμο</value>
+  </data>
+  <data name="ApcbImageError" xml:space="preserve">
+    <value>σφάλμα: {0}</value>
+  </data>
+  <data name="ApcbImages" xml:space="preserve">
+    <value>Εικόνες APCB (SPI flash)</value>
+  </data>
+  <data name="ApcbImageTokensChecksumBad.one" xml:space="preserve">
+    <value>{0} token, άθροισμα ελέγχου ΛΑΘΟΣ</value>
+  </data>
+  <data name="ApcbImageTokensChecksumBad.other" xml:space="preserve">
+    <value>{0} tokens, άθροισμα ελέγχου ΛΑΘΟΣ</value>
+  </data>
+  <data name="ApcbImageTokensChecksumBadBooted.one" xml:space="preserve">
+    <value>{0} token, άθροισμα ελέγχου ΛΑΘΟΣ, σε χρήση</value>
+  </data>
+  <data name="ApcbImageTokensChecksumBadBooted.other" xml:space="preserve">
+    <value>{0} tokens, άθροισμα ελέγχου ΛΑΘΟΣ, σε χρήση</value>
+  </data>
+  <data name="ApcbImageTokensChecksumOk.one" xml:space="preserve">
+    <value>{0} token, άθροισμα ελέγχου OK</value>
+  </data>
+  <data name="ApcbImageTokensChecksumOk.other" xml:space="preserve">
+    <value>{0} tokens, άθροισμα ελέγχου OK</value>
+  </data>
+  <data name="ApcbImageTokensChecksumOkBooted.one" xml:space="preserve">
+    <value>{0} token, άθροισμα ελέγχου OK, σε χρήση</value>
+  </data>
+  <data name="ApcbImageTokensChecksumOkBooted.other" xml:space="preserve">
+    <value>{0} tokens, άθροισμα ελέγχου OK, σε χρήση</value>
+  </data>
+  <data name="ApcbInfo" xml:space="preserve">
+    <value>Πληροφορίες APCB</value>
+  </data>
+  <data name="ApcbLiveSystemOnly" xml:space="preserve">
+    <value>Το APCB διαβάζεται μόνο από το σύστημα σε λειτουργία (όχι από αναφορά εντοπισμού σφαλμάτων ή dump).</value>
+  </data>
+  <data name="ApcbNamedOptionsCount" xml:space="preserve">
+    <value>{0} ({1} με όνομα)</value>
+  </data>
+  <data name="ApcbNeedsApob" xml:space="preserve">
+    <value>Ο πίνακας APOB δεν είναι διαθέσιμος σε αυτό το σύστημα, οπότε το APCB δεν μπορεί να εντοπιστεί.</value>
+  </data>
+  <data name="ApcbNotFound" xml:space="preserve">
+    <value>Δεν βρέθηκε APCB στους καταλόγους του BIOS.</value>
+  </data>
+  <data name="ApcbOptionsHint" xml:space="preserve">
+    <value>Οι επιλογές που έμειναν σε Auto δεν αποθηκεύονται στο APCB, οπότε η λίστα περιέχει μόνο τιμές που ορίστηκαν στο BIOS (ή από προεπιλογές της μητρικής).</value>
+  </data>
+  <data name="ApcbReadFailed" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η ανάγνωση του APCB: {0}</value>
+  </data>
+  <data name="ApcbSetOptions" xml:space="preserve">
+    <value>Ορισμένες επιλογές</value>
+  </data>
+  <data name="ApcbTokenDescription" xml:space="preserve">
+    <value>Token 0x{0:X8}, {1}, στιγμιότυπο {2}, προτεραιότητα 0x{3:X2}</value>
+  </data>
+  <data name="ApobBiosCopy" xml:space="preserve">
+    <value>APOB (αντίγραφο BIOS)</value>
+  </data>
+  <data name="ApobDump" xml:space="preserve">
+    <value>Dump APOB</value>
+  </data>
+  <data name="ApobDumpError" xml:space="preserve">
+    <value>Σφάλμα dump APOB</value>
+  </data>
+  <data name="ApobDumpFailed" xml:space="preserve">
+    <value>Σφάλμα κατά το dump του APOB:
+{0}</value>
+  </data>
+  <data name="ApobDumpSaved" xml:space="preserve">
+    <value>Ο πίνακας APOB εξήχθη με επιτυχία στο:
+{0}</value>
+  </data>
+  <data name="ApobEncryptedEntry" xml:space="preserve">
+    <value>{0} (κρυπτογραφημένο)</value>
+  </data>
+  <data name="ApobEntries" xml:space="preserve">
+    <value>Καταχωρίσεις APOB</value>
+  </data>
+  <data name="ApobEntriesCount" xml:space="preserve">
+    <value>{0} ({1} κρυπτογραφημένες)</value>
+  </data>
+  <data name="ApobEntryCount" xml:space="preserve">
+    <value>{0} καταχωρίσεις</value>
+  </data>
+  <data name="ApobFileFilter" xml:space="preserve">
+    <value>Δυαδικά αρχεία (*.bin)|*.bin|Αρχεία APOB (*.apob)|*.apob|Όλα τα αρχεία (*.*)|*.*</value>
+  </data>
+  <data name="ApobInfo" xml:space="preserve">
+    <value>Πληροφορίες APOB</value>
+  </data>
+  <data name="ApobTable" xml:space="preserve">
+    <value>Πίνακας APOB</value>
+  </data>
+  <data name="ApobTableUnavailable" xml:space="preserve">
+    <value>Ο πίνακας APOB δεν είναι διαθέσιμος σε αυτό το σύστημα.</value>
+  </data>
+  <data name="ApobUnavailable" xml:space="preserve">
+    <value>Ο πίνακας APOB δεν είναι διαθέσιμος σε αυτό το σύστημα.</value>
+  </data>
+  <data name="Appearance" xml:space="preserve">
+    <value>Εμφάνιση</value>
+  </data>
+  <data name="Application" xml:space="preserve">
+    <value>Εφαρμογή</value>
+  </data>
+  <data name="Apply" xml:space="preserve">
+    <value>Εφαρμογή</value>
+  </data>
+  <data name="ApplyingUpdate" xml:space="preserve">
+    <value>Εφαρμογή ενημέρωσης...</value>
+  </data>
+  <data name="AppUpToDate" xml:space="preserve">
+    <value>Το ZenTimings είναι ενημερωμένο.</value>
+  </data>
+  <data name="AppWindow" xml:space="preserve">
+    <value>Παράθυρο εφαρμογής</value>
+  </data>
+  <data name="AsusWmiSensors" xml:space="preserve">
+    <value>Αισθητήρες ASUS WMI</value>
+  </data>
+  <data name="AtLeastTwoDfeTaps" xml:space="preserve">
+    <value>2 ή περισσότερα (tap 2 εκπαιδευμένο)</value>
+  </data>
+  <data name="AutoFit" xml:space="preserve">
+    <value>Αυτόματη προσαρμογή</value>
+  </data>
+  <data name="AutoFitTimingsHint" xml:space="preserve">
+    <value>Αλλάζει το μέγεθος του παραθύρου ώστε όλα τα εμφανιζόμενα timings να φαίνονται χωρίς κύλιση. Το παράθυρο μεγαλώνει πρώτα σε ύψος έως το ύψος της οθόνης και προσθέτει στήλες δίπλα-δίπλα μόνο όταν μία στήλη δεν τα χωράει όλα. Λαμβάνει υπόψη την αναζήτηση και το φίλτρο "Μόνο διαφορές".</value>
+  </data>
+  <data name="Automatic" xml:space="preserve">
+    <value>Auto</value>
+  </data>
+  <data name="AutomaticWithValue" xml:space="preserve">
+    <value>Auto ({0})</value>
+  </data>
+  <data name="AutoOpen" xml:space="preserve">
+    <value>Αυτόματο άνοιγμα</value>
+  </data>
+  <data name="AutoRefresh" xml:space="preserve">
+    <value>Αυτόματη ανανέωση</value>
+  </data>
+  <data name="AutoRefreshOff" xml:space="preserve">
+    <value>Αυτόματη ανανέωση ανενεργή</value>
+  </data>
+  <data name="AutostartOnLogon" xml:space="preserve">
+    <value>Αυτόματη εκκίνηση κατά τη σύνδεση</value>
+  </data>
+  <data name="AutostartWritablePathWarning" xml:space="preserve">
+    <value>Η εργασία αυτόματης εκκίνησης εκτελεί το ZenTimings με δικαιώματα διαχειριστή σε κάθε σύνδεση, και το {0} μπορεί να τροποποιηθεί χωρίς αυτά τα δικαιώματα. Ένα πρόγραμμα που εκτελείται με τον λογαριασμό σας θα μπορούσε να αντικαταστήσει το ZenTimings και να αποκτήσει δικαιώματα διαχειριστή στην επόμενη σύνδεση.
+
+Για να το αποφύγετε, μετακινήστε το ZenTimings σε φάκελο όπου μόνο οι διαχειριστές μπορούν να γράψουν (για παράδειγμα στο Program Files).
+
+Ενεργοποίηση αυτόματης εκκίνησης ούτως ή άλλως;</value>
+  </data>
+  <data name="AvailableVersion" xml:space="preserve">
+    <value>Διαθέσιμη έκδοση:</value>
+  </data>
+  <data name="Average" xml:space="preserve">
+    <value>Μέσος όρος</value>
+  </data>
+  <data name="BackupApcbDefaults" xml:space="preserve">
+    <value>Προεπιλογές (εφεδρικό APCB)</value>
+  </data>
+  <data name="Banks" xml:space="preserve">
+    <value>Banks</value>
+  </data>
+  <data name="BaseAddress" xml:space="preserve">
+    <value>Αρχή</value>
+  </data>
+  <data name="BclkStatus.Failed" xml:space="preserve">
+    <value>Απέτυχε</value>
+  </data>
+  <data name="BclkStatus.Ok" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="BclkStatus.Unavailable" xml:space="preserve">
+    <value>Μη διαθέσιμο</value>
+  </data>
+  <data name="Beta" xml:space="preserve">
+    <value>Beta</value>
+  </data>
+  <data name="BetaBadge" xml:space="preserve">
+    <value>BETA</value>
+  </data>
+  <data name="BetaChannelSkipped" xml:space="preserve">
+    <value>Το κανάλι beta παραλείφθηκε, ελέγχεται μόνο το σταθερό κανάλι.</value>
+  </data>
+  <data name="BetaOnly" xml:space="preserve">
+    <value>Μόνο εκδόσεις beta</value>
+  </data>
+  <data name="BetaUpdateAvailable" xml:space="preserve">
+    <value>Διαθέσιμη ενημέρωση BETA</value>
+  </data>
+  <data name="BetaUpdateCheckFailed" xml:space="preserve">
+    <value>Ο έλεγχος για ενημερώσεις beta απέτυχε</value>
+  </data>
+  <data name="BetaVersionNumber" xml:space="preserve">
+    <value>Έκδοση {0} - beta</value>
+  </data>
+  <data name="BiosApcb" xml:space="preserve">
+    <value>BIOS (APCB)</value>
+  </data>
+  <data name="BiosOptions" xml:space="preserve">
+    <value>Επιλογές BIOS (APCB σε χρήση)</value>
+  </data>
+  <data name="BootedApcbInstance" xml:space="preserve">
+    <value>Στιγμιότυπο APCB σε χρήση</value>
+  </data>
+  <data name="BootedApcbNotFound" xml:space="preserve">
+    <value>0x{0:X} (δεν βρέθηκε στη flash, εμφανίζονται όλα τα εγγράψιμα APCB)</value>
+  </data>
+  <data name="BootedApcbUnknown" xml:space="preserve">
+    <value>άγνωστο (εμφανίζονται όλα τα εγγράψιμα APCB)</value>
+  </data>
+  <data name="Browse" xml:space="preserve">
+    <value>Αναζήτηση</value>
+  </data>
+  <data name="BrowseEllipsis" xml:space="preserve">
+    <value>Αναζήτηση...</value>
+  </data>
+  <data name="BundledPawnIoMissing" xml:space="preserve">
+    <value>Λείπει το ενσωματωμένο πρόγραμμα εγκατάστασης του PawnIO.</value>
+  </data>
+  <data name="Burst" xml:space="preserve">
+    <value>Burst</value>
+  </data>
+  <data name="BusWidth" xml:space="preserve">
+    <value>Πλάτος διαύλου</value>
+  </data>
+  <data name="ByteCount" xml:space="preserve">
+    <value>{0} byte</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Άκυρο</value>
+  </data>
+  <data name="Capacity" xml:space="preserve">
+    <value>Χωρητικότητα</value>
+  </data>
+  <data name="ChangedFromDefault" xml:space="preserve">
+    <value>Αλλαγμένο από την προεπιλογή</value>
+  </data>
+  <data name="Changelog" xml:space="preserve">
+    <value>Αρχείο αλλαγών</value>
+  </data>
+  <data name="ChangelogAgesa" xml:space="preserve">
+    <value>Έκδοση AGESA: διορθώθηκε η ανίχνευση από την παλαιά περιοχή BIOS, την εικόνα BIOS και το SMBIOS, με το SMBIOS ως εναλλακτική όταν η περιοχή είναι κενή</value>
+  </data>
+  <data name="ChangelogAntivirus" xml:space="preserve">
+    <value>Αφαιρέθηκε αχρησιμοποίητος κώδικας ώστε οι πιο πρόσφατοι ορισμοί antivirus (ελπίζουμε) να μην επισημαίνουν την έκδοση</value>
+  </data>
+  <data name="ChangelogApcbDebugReport" xml:space="preserve">
+    <value>APCB: τα tokens επιλογών BIOS διαβάζονται από την SPI flash κατ' απαίτηση και προστίθενται στην αναφορά εντοπισμού σφαλμάτων</value>
+  </data>
+  <data name="ChangelogApcbWindow" xml:space="preserve">
+    <value>Νέο παράθυρο APCB (λειτουργία για προχωρημένους): επιλογές BIOS από το APCB σε χρήση με ονόματα και προεπιλογές, και ρυθμίσεις εκπαίδευσης DFE / 2D δίπλα στις εκπαιδευμένες τιμές</value>
+  </data>
+  <data name="ChangelogApobAddress" xml:space="preserve">
+    <value>APOB: ο πίνακας εντοπίζεται από τη διεύθυνσή του στην εικόνα BIOS (παράθυρα flash ROM2 και ROM3), με γνωστές διευθύνσεις ως εναλλακτική</value>
+  </data>
+  <data name="ChangelogApobDdr4" xml:space="preserve">
+    <value>APOB: αποκωδικοποιημένα timings καναλιών DDR4 για Raven Ridge, Picasso και Dali</value>
+  </data>
+  <data name="ChangelogApobDfPstate" xml:space="preserve">
+    <value>APOB: ο εκτεταμένος πίνακας DF P-state μπορεί να ανανεωθεί</value>
+  </data>
+  <data name="ChangelogApobDriver" xml:space="preserve">
+    <value>APOB: η μονάδα PawnIO και η ανάγνωση μέσω InpOut μοιράζονται κοινή βάση οδηγού, που επιλέγεται από ρύθμιση ή στον κώδικα</value>
+  </data>
+  <data name="ChangelogApobTimingBlock" xml:space="preserve">
+    <value>APOB: το ενεργό μπλοκ timings προέρχεται από το ενεργό P-state μνήμης</value>
+  </data>
+  <data name="ChangelogApobTraining" xml:space="preserve">
+    <value>APOB: αποκωδικοποιημένα εκπαιδευμένα δεδομένα PHY (S3 replay) και αποτελέσματα εκπαίδευσης DRAM (PMU message block, taps TX DFE)</value>
+  </data>
+  <data name="ChangelogApuPstate" xml:space="preserve">
+    <value>APU: τα timings και η συχνότητα μνήμης ακολουθούν το ενεργό P-state μνήμης</value>
+  </data>
+  <data name="ChangelogAutoRemoveAsksBeforeDeleting" xml:space="preserve">
+    <value>Η αυτόματη αφαίρεση ρωτά πριν διαγράψει μια απενεργοποιημένη υπηρεσία οδηγού I/O (τύπος εκκίνησης 4), επειδή τα Windows ή ένας διαχειριστής πιθανότατα την απενεργοποίησαν σκόπιμα</value>
+  </data>
+  <data name="ChangelogBackgroundSpd" xml:space="preserve">
+    <value>Ταχύτερη εκκίνηση: το SPD και η τηλεμετρία DIMM φορτώνονται στο παρασκήνιο</value>
+  </data>
+  <data name="ChangelogBCLKBothInitialMeasurementsRun" xml:space="preserve">
+    <value>BCLK: και οι δύο αρχικές μετρήσεις εκτελούνται στο παρασκήνιο, οπότε η εκκίνηση δεν τις περιμένει πλέον· τα ρολόγια και τα timings σε ns διορθώνονται μόλις η μετρημένη τιμή είναι διαθέσιμη</value>
+  </data>
+  <data name="ChangelogBclkClass" xml:space="preserve">
+    <value>Ο κώδικας BCLK μεταφέρθηκε σε δική του κλάση, και οι δύο μετρήσεις στην αναφορά εντοπισμού σφαλμάτων</value>
+  </data>
+  <data name="ChangelogBclkMemory" xml:space="preserve">
+    <value>BCLK: το ρολόι αναφοράς της μνήμης μετριέται με τον μετρητή ρολογιού UMC (AM5, και σε ασύγχρονη λειτουργία eCLK) ή με το TSC (AM4, APU)</value>
+  </data>
+  <data name="ChangelogBclkMode" xml:space="preserve">
+    <value>BCLK: η λειτουργία eCLK (sync / async) ανιχνεύεται από την επιλογή ρολογιού αναφοράς της CPU· διορθώνει τη μη ανίχνευση της ασύγχρονης λειτουργίας</value>
+  </data>
+  <data name="ChangelogBclkSensors" xml:space="preserve">
+    <value>Παράθυρο αισθητήρων: ενότητα με το όνομα της CPU με τα μετρημένα BCLK CPU και μνήμης</value>
+  </data>
+  <data name="ChangelogBclkValues" xml:space="preserve">
+    <value>Τα MCLK, FCLK, UCLK, η συχνότητα μνήμης και τα timings σε ns ακολουθούν το μετρημένο BCLK μνήμης, που μετριέται κατά την εκκίνηση και μετά περιοδικά</value>
+  </data>
+  <data name="ChangelogDdr5TimingDetection" xml:space="preserve">
+    <value>DDR5: διορθώθηκε η ανίχνευση tWRWRSD (πάνω από 15), BGS και ranks</value>
+  </data>
+  <data name="ChangelogDebugReportMMIOSectionSays" xml:space="preserve">
+    <value>Αναφορά εντοπισμού σφαλμάτων: η ενότητα MMIO αναφέρει ότι ο οδηγός I/O δεν είναι διαθέσιμος (και γιατί), αντί να αποτυγχάνει με σφάλμα</value>
+  </data>
+  <data name="ChangelogDebugUi" xml:space="preserve">
+    <value>Βελτιώσεις στο στιγμιότυπο οθόνης εντοπισμού σφαλμάτων και στο περιβάλλον χρήσης</value>
+  </data>
+  <data name="ChangelogExit" xml:space="preserve">
+    <value>Η έξοδος δεν παγώνει πλέον το παράθυρο ενώ ολοκληρώνεται μια ενημέρωση</value>
+  </data>
+  <data name="ChangelogHideDriverError" xml:space="preserve">
+    <value>Το σφάλμα οδηγού I/O κατά την εκκίνηση έχει κουμπί "Να μην εμφανιστεί ξανά"· μπορεί να ενεργοποιηθεί ξανά από τις Επιλογές</value>
+  </data>
+  <data name="ChangelogIODriverErrorStartup" xml:space="preserve">
+    <value>Το σφάλμα οδηγού I/O κατά την εκκίνηση εξηγεί τώρα γιατί απέτυχε ο οδηγός (υπηρεσία κολλημένη στη διακοπή ή σημειωμένη για διαγραφή, αποκλεισμένη από τα Windows ή anti-cheat, αρχεία που λείπουν, χωρίς δικαιώματα διαχειριστή) και πώς να διορθωθεί</value>
+  </data>
+  <data name="ChangelogKeepDriverInUse" xml:space="preserve">
+    <value>Ο οδηγός inpoutx64 παραμένει εγκατεστημένος κατά την έξοδο όταν τον χρησιμοποιεί άλλη εφαρμογή</value>
+  </data>
+  <data name="ChangelogModulesDropdown" xml:space="preserve">
+    <value>Η αναπτυσσόμενη λίστα μονάδων χρησιμοποιεί το διαθέσιμο πλάτος</value>
+  </data>
+  <data name="ChangelogNotFound" xml:space="preserve">
+    <value>Δεν βρέθηκε αρχείο αλλαγών: {0}</value>
+  </data>
+  <data name="ChangelogPawnIoPrompt" xml:space="preserve">
+    <value>Ερώτηση εγκατάστασης PawnIO: σαφέστερο κείμενο, κουμπί για τη σελίδα GitHub του PawnIO, εμφανίζεται στη γραμμή εργασιών και δεν μένει πλέον πάνω από άλλα παράθυρα</value>
+  </data>
+  <data name="ChangelogPerformance" xml:space="preserve">
+    <value>Βελτιώσεις απόδοσης και περισσότεροι έλεγχοι null</value>
+  </data>
+  <data name="ChangelogPowerTableRefresh" xml:space="preserve">
+    <value>Βελτιωμένη ανανέωση πίνακα ισχύος και παρακολούθηση κατάστασης</value>
+  </data>
+  <data name="ChangelogPowerTableResume" xml:space="preserve">
+    <value>Οι τιμές του πίνακα ισχύος ακυρώνονται κατά την επαναφορά από αναστολή</value>
+  </data>
+  <data name="ChangelogRefreshDetection" xml:space="preserve">
+    <value>DDR5: διορθώθηκε η ανίχνευση λειτουργίας refresh (Normal, FGR, Mixed, Per-Bank Only) και tRFC (ns)</value>
+  </data>
+  <data name="ChangelogRefreshHighlight" xml:space="preserve">
+    <value>DDR5 / LPDDR5: επισημαίνονται μόνο τα timings refresh που χρησιμοποιούνται (tRFC, tRFC2, tRFCsb)</value>
+  </data>
+  <data name="ChangelogReleaseChannel" xml:space="preserve">
+    <value>Το πλαίσιο ελέγχου ενημερώσεων beta αντικαταστάθηκε από αναπτυσσόμενη λίστα</value>
+  </data>
+  <data name="ChangelogReportWmi" xml:space="preserve">
+    <value>Το παράθυρο που ανοίγει από αναφορά εντοπισμού σφαλμάτων δείχνει τους αισθητήρες ASUS WMI που είναι αποθηκευμένοι σε αυτή (παλιές και νέες αναφορές)</value>
+  </data>
+  <data name="ChangelogRfcDimm" xml:space="preserve">
+    <value>Το tRFC διαβάζεται από το εγκατεστημένο DIMM (διορθώνει λάθος τιμές tRFC2 / tRFC4 όταν ένα κανάλι έχει ένα DIMM στη δεύτερη υποδοχή)</value>
+  </data>
+  <data name="ChangelogSendDebugReport" xml:space="preserve">
+    <value>Αποστολή αναφορών εντοπισμού σφαλμάτων απευθείας από το παράθυρο Debug</value>
+  </data>
+  <data name="ChangelogSensorColumns" xml:space="preserve">
+    <value>Παράθυρο αισθητήρων: οι στήλες τιμών διευρύνονται όταν μια τιμή δεν χωράει πλέον, και ένας αισθητήρας χωρίς τιμή δείχνει - αντί να καταγράφει 0</value>
+  </data>
+  <data name="ChangelogSettingsBackup" xml:space="preserve">
+    <value>Οι ρυθμίσεις αποθηκεύονται ατομικά, και ένα μη αναγνώσιμο αρχείο ρυθμίσεων αποθηκεύεται ως αντίγραφο πριν αντικατασταθεί</value>
+  </data>
+  <data name="ChangelogSpdVendors" xml:space="preserve">
+    <value>Επέκταση αποκωδικοποίησης SPD (ομάδες tCCD) και σύντομα ονόματα κατασκευαστών για μονάδες μνήμης</value>
+  </data>
+  <data name="ChangelogStartupWarning" xml:space="preserve">
+    <value>Προειδοποίηση κατά την ενεργοποίηση αυτόματης εκκίνησης από φάκελο όπου μπορούν να γράψουν και μη διαχειριστές</value>
+  </data>
+  <data name="ChangelogSuperIoBoards" xml:space="preserve">
+    <value>SuperIO: συγχρονισμός με το LHWM, προστέθηκαν ROG CROSSHAIR X870E GLACIAL και MAG B650 TOMAHAWK WIFI (MS-7D75), ενημερώθηκαν ROG STRIX B850-I GAMING WIFI, X670E Hero και Gene</value>
+  </data>
+  <data name="ChangelogSuperIoVdimm" xml:space="preserve">
+    <value>SuperIO: η παρακολούθηση DDR4 VDIMM θα πρέπει να λειτουργεί σε Gigabyte X570 AORUS MASTER / ULTRA / PRO, X570 GAMING X, X470 AORUS GAMING 7 WIFI και A320M-S2H</value>
+  </data>
+  <data name="ChangelogSuperIoX570E" xml:space="preserve">
+    <value>SuperIO: προστέθηκε η ROG STRIX X570-E GAMING</value>
+  </data>
+  <data name="ChangelogUpdater" xml:space="preserve">
+    <value>Ενημέρωση: το παράθυρο παραμένει αποκρίσιμο κατά τη λήψη της ενημέρωσης, και αναφέρεται μια αποτυχημένη ενημέρωση</value>
+  </data>
+  <data name="ChangelogWheaCounter" xml:space="preserve">
+    <value>Παράθυρο αισθητήρων: μετρητής σφαλμάτων WHEA (σφάλματα από την εκκίνηση, ενημερώνεται καθώς τα καταγράφουν τα Windows)</value>
+  </data>
+  <data name="ChangelogWmiSensorGroup" xml:space="preserve">
+    <value>Οι αισθητήρες ASUS WMI μεταφέρθηκαν στον πυρήνα ως ομάδα αισθητήρων</value>
+  </data>
+  <data name="ChangelogWmiSensors" xml:space="preserve">
+    <value>Οι αισθητήρες ASUS WMI εμφανίζονται στο παράθυρο αισθητήρων σε μητρικές που τους διαθέτουν</value>
+  </data>
+  <data name="ChannelInterleave" xml:space="preserve">
+    <value>Interleave καναλιών</value>
+  </data>
+  <data name="ChannelShort" xml:space="preserve">
+    <value>Καν. {0}</value>
+  </data>
+  <data name="ChannelShortPState" xml:space="preserve">
+    <value>Καν. {0} P{1}</value>
+  </data>
+  <data name="ChannelTimings" xml:space="preserve">
+    <value>Timings καναλιών</value>
+  </data>
+  <data name="CheckForUpdate" xml:space="preserve">
+    <value>Έλεγχος για ενημέρωση</value>
+  </data>
+  <data name="CheckForUpdates" xml:space="preserve">
+    <value>Έλεγχος για ενημερώσεις</value>
+  </data>
+  <data name="Checking" xml:space="preserve">
+    <value>Έλεγχος...</value>
+  </data>
+  <data name="CheckingForUpdates" xml:space="preserve">
+    <value>Έλεγχος για ενημερώσεις...</value>
+  </data>
+  <data name="Checksum" xml:space="preserve">
+    <value>Άθροισμα ελέγχου</value>
+  </data>
+  <data name="ChecksumBad" xml:space="preserve">
+    <value>Λάθος</value>
+  </data>
+  <data name="ChecksumDownloadFailed" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η λήψη του αρχείου αθροίσματος ελέγχου.
+Η ενημέρωση ακυρώθηκε για λόγους ασφαλείας.</value>
+  </data>
+  <data name="ChecksumOk" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="ChooseExportSections" xml:space="preserve">
+    <value>Επιλέξτε τις ενότητες που θα συμπεριληφθούν</value>
+  </data>
+  <data name="ChooseVisibleSensors" xml:space="preserve">
+    <value>Επιλέξτε ορατούς αισθητήρες</value>
+  </data>
+  <data name="Class" xml:space="preserve">
+    <value>Κλάση</value>
+  </data>
+  <data name="Clipboard" xml:space="preserve">
+    <value>Πρόχειρο</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>Κλείσιμο</value>
+  </data>
+  <data name="CodeContributors" xml:space="preserve">
+    <value>Συνεισφέροντες κώδικα: mann1x, Erruar, tsg2k2, deadfellow34, b1zya</value>
+  </data>
+  <data name="Collecting" xml:space="preserve">
+    <value>Συλλογή...</value>
+  </data>
+  <data name="CollectingSystemInfo" xml:space="preserve">
+    <value>Συλλογή πληροφοριών συστήματος...</value>
+  </data>
+  <data name="Components" xml:space="preserve">
+    <value>Στοιχεία</value>
+  </data>
+  <data name="ConfiguredSpeed" xml:space="preserve">
+    <value>Ρυθμισμένη ταχύτητα</value>
+  </data>
+  <data name="ConfiguredVoltage" xml:space="preserve">
+    <value>Ρυθμισμένη τάση</value>
+  </data>
+  <data name="ConfirmAppUpdate" xml:space="preserve">
+    <value>Θέλετε να ενημερώσετε την εφαρμογή τώρα;</value>
+  </data>
+  <data name="ConfirmResetSettings" xml:space="preserve">
+    <value>Επαναφορά όλων των ρυθμίσεων της εφαρμογής στις προεπιλογές;</value>
+  </data>
+  <data name="ConfirmResetTitle" xml:space="preserve">
+    <value>Επιβεβαίωση επαναφοράς</value>
+  </data>
+  <data name="Connecting" xml:space="preserve">
+    <value>Σύνδεση...</value>
+  </data>
+  <data name="Continue" xml:space="preserve">
+    <value>Συνέχεια</value>
+  </data>
+  <data name="CopiedCharacterCount" xml:space="preserve">
+    <value>Αντιγράφηκε στο πρόχειρο ({0} χαρακτήρες).</value>
+  </data>
+  <data name="Copy" xml:space="preserve">
+    <value>Αντιγραφή</value>
+  </data>
+  <data name="CopyFailed" xml:space="preserve">
+    <value>Η αντιγραφή απέτυχε: {0}</value>
+  </data>
+  <data name="CopyReferenceId" xml:space="preserve">
+    <value>Αντιγραφή αναγνωριστικού αναφοράς</value>
+  </data>
+  <data name="CopyScreenshotFailed" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η αντιγραφή του στιγμιότυπου οθόνης στο πρόχειρο: {0}</value>
+  </data>
+  <data name="CopySelectedTab" xml:space="preserve">
+    <value>Αντιγραφή της επιλεγμένης καρτέλας στο πρόχειρο</value>
+  </data>
+  <data name="CopyToClipboard" xml:space="preserve">
+    <value>Αντιγραφή στο πρόχειρο</value>
+  </data>
+  <data name="CopyVisibleTimings" xml:space="preserve">
+    <value>Αντιγραφή των εμφανιζόμενων timings στο πρόχειρο</value>
+  </data>
+  <data name="Core" xml:space="preserve">
+    <value>Πυρήνας</value>
+  </data>
+  <data name="Core.AcpiRsdpChecksumFailed" xml:space="preserve">
+    <value>ACPI: η επαλήθευση αθροίσματος ελέγχου RSDP απέτυχε</value>
+  </data>
+  <data name="Core.AcpiRsdpNotFound" xml:space="preserve">
+    <value>ACPI: δεν βρέθηκε υπογραφή RSDP</value>
+  </data>
+  <data name="Core.AcpiRsdpReadFailed" xml:space="preserve">
+    <value>ACPI: δεν ήταν δυνατή η ανάγνωση της περιοχής RSDP</value>
+  </data>
+  <data name="Core.AcpiRsdpTruncated" xml:space="preserve">
+    <value>ACPI: το RSDP είναι περικομμένο στο τέλος της περιοχής</value>
+  </data>
+  <data name="Core.ApcbFlashReadFailed" xml:space="preserve">
+    <value>η ανάγνωση της flash απέτυχε</value>
+  </data>
+  <data name="Core.ApcbGroupHeaderInvalid" xml:space="preserve">
+    <value>μη έγκυρη κεφαλίδα ομάδας στο +0x{0:X}</value>
+  </data>
+  <data name="Core.ApcbHeaderSizeInvalid" xml:space="preserve">
+    <value>μη έγκυρο μέγεθος κεφαλίδας</value>
+  </data>
+  <data name="Core.ApcbInvalidSignature" xml:space="preserve">
+    <value>δεν είναι APCB</value>
+  </data>
+  <data name="Core.ApcbSizeMismatch" xml:space="preserve">
+    <value>το μέγεθος APCB 0x{0:X} δεν χωρά στην υποδοχή 0x{1:X}</value>
+  </data>
+  <data name="Core.ApcbTypeHeaderInvalid" xml:space="preserve">
+    <value>μη έγκυρη κεφαλίδα τύπου στο +0x{0:X}</value>
+  </data>
+  <data name="Core.ApcbVersionUnsupported" xml:space="preserve">
+    <value>η έκδοση APCB 0x{0:X} δεν αποκωδικοποιείται</value>
+  </data>
+  <data name="Core.ApobDriverUnavailable" xml:space="preserve">
+    <value>Ο οδηγός APOB {0} δεν είναι διαθέσιμος.</value>
+  </data>
+  <data name="Core.ApobHeaderInvalid" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η ανάλυση της κεφαλίδας APOB στη διεύθυνση 0x{0:X8}.</value>
+  </data>
+  <data name="Core.ApobMainConfigMissing" xml:space="preserve">
+    <value>Το κύριο μπλοκ ρυθμίσεων APOB δεν βρέθηκε ή δεν επαληθεύτηκε.</value>
+  </data>
+  <data name="Core.ApobNoDriver" xml:space="preserve">
+    <value>Δεν υπάρχει διαθέσιμος οδηγός APOB: ούτε η μονάδα PawnIO AMDAPOB ούτε ο οδηγός I/O φορτώθηκαν.</value>
+  </data>
+  <data name="Core.ApobNoEntries" xml:space="preserve">
+    <value>Δεν βρέθηκαν έγκυρες καταχωρίσεις στον πίνακα APOB.</value>
+  </data>
+  <data name="Core.ApobNotFound" xml:space="preserve">
+    <value>Ο πίνακας APOB δεν βρέθηκε μέσω του οδηγού {0}.</value>
+  </data>
+  <data name="Core.ApobRawHeaderSizeInvalid" xml:space="preserve">
+    <value>Το μέγεθος κεφαλίδας του ακατέργαστου πίνακα δεν είναι έγκυρο.</value>
+  </data>
+  <data name="Core.ApobRawSignatureMissing" xml:space="preserve">
+    <value>Ο ακατέργαστος πίνακας δεν ξεκινά με υπογραφή APOB.</value>
+  </data>
+  <data name="Core.ApobReadFailed" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η ανάγνωση του πίνακα APOB ({0} byte) στη διεύθυνση 0x{1:X8} μέσω του οδηγού {2}.</value>
+  </data>
+  <data name="Core.ApobReportBufferTooLarge" xml:space="preserve">
+    <value>Οι μετατοπίσεις και τα μεγέθη των δεδομένων APOB υπερβαίνουν το υποστηριζόμενο μήκος buffer.</value>
+  </data>
+  <data name="Core.ApobReportOffsetsOutOfRange" xml:space="preserve">
+    <value>Οι μετατοπίσεις των δεδομένων APOB υπερβαίνουν το υποστηριζόμενο εύρος.</value>
+  </data>
+  <data name="Core.ApobReportRawDataMissing" xml:space="preserve">
+    <value>Δεν βρέθηκε ενότητα APOB 'Raw Data' στην αναφορά εντοπισμού σφαλμάτων.</value>
+  </data>
+  <data name="Core.ApobUnsupportedFamily" xml:space="preserve">
+    <value>Η οικογένεια CPU ({0}) δεν υποστηρίζεται από την ανάλυση APOB· η διάταξη μετατοπίσεων δεν θα μαντευτεί.</value>
+  </data>
+  <data name="Core.CpuInitFailed" xml:space="preserve">
+    <value>Η αρχικοποίηση της μονάδας CPU απέτυχε.</value>
+  </data>
+  <data name="Core.DllLoadFailed" xml:space="preserve">
+    <value>Δεν είναι δυνατή η φόρτωση του {0}</value>
+  </data>
+  <data name="Core.IoModuleInitFailed" xml:space="preserve">
+    <value>Σφάλμα κατά την αρχικοποίηση της μονάδας IO.</value>
+  </data>
+  <data name="Core.IsaBusTimeout" xml:space="preserve">
+    <value>Λήξη χρόνου αναμονής για το κλείδωμα του διαύλου ISA μετά από {0} ms.</value>
+  </data>
+  <data name="Core.NoDdr5Modules" xml:space="preserve">
+    <value>Δεν βρέθηκαν μονάδες DDR5.</value>
+  </data>
+  <data name="Core.None" xml:space="preserve">
+    <value>Κανένα σφάλμα.</value>
+  </data>
+  <data name="Core.NotAmdCpu" xml:space="preserve">
+    <value>Δεν είναι επεξεργαστής AMD</value>
+  </data>
+  <data name="Core.PawnIoAmdModuleInitFailed" xml:space="preserve">
+    <value>Σφάλμα κατά την αρχικοποίηση της μονάδας PawnIO AMD.</value>
+  </data>
+  <data name="Core.PawnIoModuleFileNotFound" xml:space="preserve">
+    <value>Δεν βρέθηκε η μονάδα PawnIO: {0}</value>
+  </data>
+  <data name="Core.PawnIoNotInstalled" xml:space="preserve">
+    <value>Το PawnIO δεν είναι εγκατεστημένο.</value>
+  </data>
+  <data name="Core.PawnIoResourceNotFound" xml:space="preserve">
+    <value>Δεν βρέθηκε ο ενσωματωμένος πόρος '{0}'.</value>
+  </data>
+  <data name="Core.PawnIoSmnModuleNotLoaded" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η φόρτωση της μονάδας PawnIO Ryzen SMN. Βεβαιωθείτε ότι ο οδηγός PawnIO είναι εγκατεστημένος και σε λειτουργία και ότι η εφαρμογή εκτελείται ως διαχειριστής.</value>
+  </data>
+  <data name="Core.PawnIoSmuModuleNotLoaded" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η φόρτωση της μονάδας PawnIO Ryzen SMU. Βεβαιωθείτε ότι ο οδηγός PawnIO είναι εγκατεστημένος και σε λειτουργία και ότι η εφαρμογή εκτελείται ως διαχειριστής.</value>
+  </data>
+  <data name="Core.PciBusTimeout" xml:space="preserve">
+    <value>Λήξη χρόνου αναμονής για το κλείδωμα του διαύλου PCI μετά από {0} ms.</value>
+  </data>
+  <data name="Core.PmTableReadFailed" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η ανάγνωση του πίνακα PM (0x{0:X8}).</value>
+  </data>
+  <data name="Core.PmTableResolveFailed" xml:space="preserve">
+    <value>Δεν ήταν δυνατός ο προσδιορισμός του πίνακα PM (0x{0:X8}, επιστρεφόμενες τιμές: {1}).</value>
+  </data>
+  <data name="Core.PowerTableInvalidSize" xml:space="preserve">
+    <value>Μη έγκυρο μέγεθος πίνακα.</value>
+  </data>
+  <data name="Core.SmbusTimeout" xml:space="preserve">
+    <value>Λήξη χρόνου αναμονής για το κλείδωμα του SMBus μετά από {0} ms.</value>
+  </data>
+  <data name="Core.SpdReadFailed" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η ανάγνωση του SPD του DIMM στη διεύθυνση 0x{0:X2}.</value>
+  </data>
+  <data name="Core.SpdReadIncomplete" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η πλήρης ανάγνωση του SPD του DIMM στη διεύθυνση 0x{0:X2}.</value>
+  </data>
+  <data name="Core.WmiConnectFailed" xml:space="preserve">
+    <value>Αποτυχία σύνδεσης με {0}</value>
+  </data>
+  <data name="Core.WmiServiceNotRunning" xml:space="preserve">
+    <value>Η υπηρεσία Windows Management Instrumentation δεν εκτελείται</value>
+  </data>
+  <data name="CoreLoading" xml:space="preserve">
+    <value>Πυρήνας: {0}</value>
+  </data>
+  <data name="CoreMap" xml:space="preserve">
+    <value>Χάρτης πυρήνων</value>
+  </data>
+  <data name="CoreStage.Aod" xml:space="preserve">
+    <value>AOD</value>
+  </data>
+  <data name="CoreStage.Apob" xml:space="preserve">
+    <value>APOB</value>
+  </data>
+  <data name="CoreStage.AsusWmi" xml:space="preserve">
+    <value>ASUS WMI</value>
+  </data>
+  <data name="CoreStage.Bclk" xml:space="preserve">
+    <value>BCLK</value>
+  </data>
+  <data name="CoreStage.Cpuid" xml:space="preserve">
+    <value>CPUID</value>
+  </data>
+  <data name="CoreStage.CpuTopology" xml:space="preserve">
+    <value>Τοπολογία CPU</value>
+  </data>
+  <data name="CoreStage.MemoryConfiguration" xml:space="preserve">
+    <value>Διαμόρφωση μνήμης</value>
+  </data>
+  <data name="CoreStage.PawnIoModules" xml:space="preserve">
+    <value>Μονάδες PawnIO</value>
+  </data>
+  <data name="CoreStage.PowerTable" xml:space="preserve">
+    <value>Πίνακας ισχύος</value>
+  </data>
+  <data name="CoreStage.Smu" xml:space="preserve">
+    <value>SMU</value>
+  </data>
+  <data name="CoreStage.SmuTest" xml:space="preserve">
+    <value>Δοκιμή SMU</value>
+  </data>
+  <data name="CoreStage.SystemInfo" xml:space="preserve">
+    <value>Πληροφορίες συστήματος</value>
+  </data>
+  <data name="CornerRadius" xml:space="preserve">
+    <value>Στρογγύλεμα γωνιών (Win 11)</value>
+  </data>
+  <data name="CpuNameError" xml:space="preserve">
+    <value>Σφάλμα λήψης ονόματος CPU</value>
+  </data>
+  <data name="CreateDebugReportMenu" xml:space="preserve">
+    <value>_Δημιουργία, αποθήκευση ή αποστολή αναφοράς εντοπισμού σφαλμάτων...</value>
+  </data>
+  <data name="Current" xml:space="preserve">
+    <value>Τρέχον</value>
+  </data>
+  <data name="CurrentReadings" xml:space="preserve">
+    <value>Τρέχουσες τιμές</value>
+  </data>
+  <data name="CurrentVersion" xml:space="preserve">
+    <value>Τρέχουσα έκδοση:</value>
+  </data>
+  <data name="Cycles" xml:space="preserve">
+    <value>Κύκλοι</value>
+  </data>
+  <data name="DataA" xml:space="preserve">
+    <value>Δεδομένα A</value>
+  </data>
+  <data name="DataB" xml:space="preserve">
+    <value>Δεδομένα B</value>
+  </data>
+  <data name="DataRate" xml:space="preserve">
+    <value>Ρυθμός δεδομένων</value>
+  </data>
+  <data name="Debug" xml:space="preserve">
+    <value>Debug</value>
+  </data>
+  <data name="DebugMenu" xml:space="preserve">
+    <value>_Debug</value>
+  </data>
+  <data name="DebugReport" xml:space="preserve">
+    <value>Αναφορά εντοπισμού σφαλμάτων</value>
+  </data>
+  <data name="DebugReportGenerationFailed" xml:space="preserve">
+    <value>Παρουσιάστηκε σφάλμα κατά τη δημιουργία της αναφοράς εντοπισμού σφαλμάτων:
+{0}</value>
+  </data>
+  <data name="DebugReportInstructions" xml:space="preserve">
+    <value>Κάντε κλικ στο κουμπί Debug για να δημιουργήσετε αναφορά.</value>
+  </data>
+  <data name="DebugReportSaved" xml:space="preserve">
+    <value>Η αναφορά εντοπισμού σφαλμάτων αποθηκεύτηκε ως {0}</value>
+  </data>
+  <data name="DebugReportSaveFailed" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η αποθήκευση της αναφοράς στο {0}:
+{1}</value>
+  </data>
+  <data name="DebugReportTimedOut" xml:space="preserve">
+    <value>Η αναφορά εντοπισμού σφαλμάτων δεν ολοκληρώθηκε εγκαίρως· δείχνει τα δεδομένα που συλλέχθηκαν.</value>
+  </data>
+  <data name="DebugReportVersion" xml:space="preserve">
+    <value>Αναφορά εντοπισμού σφαλμάτων v{0}</value>
+  </data>
+  <data name="DebugReportWindow" xml:space="preserve">
+    <value>Παράθυρο αναφοράς</value>
+  </data>
+  <data name="Decrease" xml:space="preserve">
+    <value>Μείωση</value>
+  </data>
+  <data name="Default" xml:space="preserve">
+    <value>Προεπιλογή</value>
+  </data>
+  <data name="DefaultRadius" xml:space="preserve">
+    <value>Προεπιλεγμένο στρογγύλεμα</value>
+  </data>
+  <data name="DefaultTokens" xml:space="preserve">
+    <value>Προεπιλεγμένα tokens</value>
+  </data>
+  <data name="DeleteLiveFileOnExit" xml:space="preserve">
+    <value>Διαγραφή του αρχείου όταν κλείνει το ZenTimings</value>
+  </data>
+  <data name="DeleteLiveSnapshot" xml:space="preserve">
+    <value>Το ζωντανό στιγμιότυπο είναι πλέον ανενεργό.
+
+Διαγραφή του αρχείου που γράφτηκε;
+{0}</value>
+  </data>
+  <data name="DerivedByAmdOverclocking" xml:space="preserve">
+    <value>Υπολογίζεται από το AMD Overclocking από άλλες επιλογές</value>
+  </data>
+  <data name="DescribeProblem" xml:space="preserve">
+    <value>Περιγράψτε το πρόβλημα: τι κάνατε, τι περιμένατε και τι συνέβη αντί γι' αυτό.</value>
+  </data>
+  <data name="DfeTraining" xml:space="preserve">
+    <value>Εκπαίδευση DFE και 2D</value>
+  </data>
+  <data name="DfeTrainingDescription" xml:space="preserve">
+    <value>Ρυθμίσεις RX/TX DFE και RX2D/TX2D: η επιλογή BIOS (APCB σε χρήση) δίπλα σε όσα δείχνει το APOB για την εκπαίδευση</value>
+  </data>
+  <data name="DieDensity" xml:space="preserve">
+    <value>Πυκνότητα die</value>
+  </data>
+  <data name="DifferencesOnly" xml:space="preserve">
+    <value>Μόνο διαφορές</value>
+  </data>
+  <data name="Dimms" xml:space="preserve">
+    <value>DIMM</value>
+  </data>
+  <data name="DimmSlot" xml:space="preserve">
+    <value>Υποδοχή DIMM</value>
+  </data>
+  <data name="DimmsPerChannel" xml:space="preserve">
+    <value>DIMM/κανάλι</value>
+  </data>
+  <data name="DimmTemperature" xml:space="preserve">
+    <value>Θερμ. DIMM</value>
+  </data>
+  <data name="DisabledZero" xml:space="preserve">
+    <value>Ανενεργό (0)</value>
+  </data>
+  <data name="DismissScreenshot" xml:space="preserve">
+    <value>Κάντε κλικ ή πατήστε Esc για κλείσιμο</value>
+  </data>
+  <data name="DonatePayPal" xml:space="preserve">
+    <value>Δωρεά μέσω _PayPal</value>
+  </data>
+  <data name="DonateRevolut" xml:space="preserve">
+    <value>Δωρεά μέσω _Revolut</value>
+  </data>
+  <data name="Done" xml:space="preserve">
+    <value>Τέλος</value>
+  </data>
+  <data name="DontCheckOnStartup" xml:space="preserve">
+    <value>Να μη γίνεται έλεγχος κατά την εκκίνηση</value>
+  </data>
+  <data name="DontShowAgain" xml:space="preserve">
+    <value>Να μην εμφανιστεί ξανά</value>
+  </data>
+  <data name="DownloadingUpdate" xml:space="preserve">
+    <value>Λήψη ενημέρωσης...</value>
+  </data>
+  <data name="DownloadingVerificationFiles" xml:space="preserve">
+    <value>Λήψη αρχείων επαλήθευσης...</value>
+  </data>
+  <data name="DramCaOdtHint" xml:space="preserve">
+    <value>DRAM CA ODT (MR11)</value>
+  </data>
+  <data name="DramCkCsOdtHint" xml:space="preserve">
+    <value>DRAM CK / CS ODT ενεργό (MR17 ODTD-CK / ODTD-CS)</value>
+  </data>
+  <data name="DramDqOdtHint" xml:space="preserve">
+    <value>DRAM DQ ODT (MR11)</value>
+  </data>
+  <data name="DramMaker" xml:space="preserve">
+    <value>Κατασκευαστής DRAM</value>
+  </data>
+  <data name="DramManufacturer" xml:space="preserve">
+    <value>Κατασκευαστής DRAM</value>
+  </data>
+  <data name="DramNonTargetDqOdtHint" xml:space="preserve">
+    <value>DRAM non-target DQ ODT (MR11 / MR41)</value>
+  </data>
+  <data name="DramPullDownStrengthHint" xml:space="preserve">
+    <value>Ισχύς οδήγησης pull-down DRAM (MR3)</value>
+  </data>
+  <data name="DramStepping" xml:space="preserve">
+    <value>DRAM stepping</value>
+  </data>
+  <data name="DramVrefCaHint" xml:space="preserve">
+    <value>DRAM VrefCA από το οποίο ξεκινά η εκπαίδευση (MR12)</value>
+  </data>
+  <data name="DramVrefDqHint" xml:space="preserve">
+    <value>DRAM VrefDQ από το οποίο ξεκινά η εκπαίδευση (MR14 / MR15)</value>
+  </data>
+  <data name="DramWckOdtHint" xml:space="preserve">
+    <value>DRAM WCK ODT (MR18)</value>
+  </data>
+  <data name="Driver" xml:space="preserve">
+    <value>Οδηγός</value>
+  </data>
+  <data name="DriverCleanupBusy" xml:space="preserve">
+    <value>Ο οδηγός inpoutx64 ήδη διακόπτεται ή χρησιμοποιείται. Ο καθαρισμός ματαιώθηκε.</value>
+  </data>
+  <data name="DriverCleanupDisabledService" xml:space="preserve">
+    <value>Η υπηρεσία του οδηγού inpoutx64 είναι απενεργοποιημένη.
+
+Πιθανότατα απενεργοποιήθηκε σκόπιμα, από μέτρο ασφαλείας των Windows για αυτόν τον οδηγό ή από διαχειριστή. Η αφαίρεσή της το αναιρεί, και το ZenTimings θα εγκαταστήσει ξανά τον οδηγό στην επόμενη εκκίνηση.
+
+Αφαίρεση της υπηρεσίας ούτως ή άλλως;</value>
+  </data>
+  <data name="DriverCleanupDisabledServiceYesNo" xml:space="preserve">
+    <value>Η υπηρεσία του οδηγού inpoutx64 είναι απενεργοποιημένη.
+
+Πιθανότατα απενεργοποιήθηκε σκόπιμα, από μέτρο ασφαλείας των Windows για αυτόν τον οδηγό ή από διαχειριστή. Η αφαίρεσή της το αναιρεί, και το ZenTimings θα εγκαταστήσει ξανά τον οδηγό στην επόμενη εκκίνηση.
+
+Αφαίρεση της υπηρεσίας ούτως ή άλλως;
+
+Ναι: αφαίρεση του οδηγού και της υπηρεσίας του.
+Όχι: να μείνει ως έχει.</value>
+  </data>
+  <data name="DriverCleanupFileKept" xml:space="preserve">
+    <value>Η υπηρεσία αφαιρέθηκε, αλλά το αρχείο του οδηγού δεν διαγράφηκε.</value>
+  </data>
+  <data name="DriverCleanupInUse" xml:space="preserve">
+    <value>Ο οδηγός inpoutx64 παρέμεινε εγκατεστημένος επειδή τον χρησιμοποιεί το {0}.</value>
+  </data>
+  <data name="DriverCleanupRemoved" xml:space="preserve">
+    <value>Ο οδηγός inpoutx64 αφαιρέθηκε με επιτυχία.</value>
+  </data>
+  <data name="DriverCleanupScmOpenFailed" xml:space="preserve">
+    <value>Δεν ήταν δυνατό το άνοιγμα της Διαχείρισης ελέγχου υπηρεσιών. Σφάλμα: {0}</value>
+  </data>
+  <data name="DriverCleanupServiceDeleteFailed" xml:space="preserve">
+    <value>Ο οδηγός inpoutx64 σταμάτησε, αλλά η υπηρεσία δεν διαγράφηκε.</value>
+  </data>
+  <data name="DriverCleanupServiceOpenFailed" xml:space="preserve">
+    <value>Δεν ήταν δυνατό το άνοιγμα της υπηρεσίας inpoutx64. Σφάλμα: {0}</value>
+  </data>
+  <data name="DriverCleanupServiceQueryFailed" xml:space="preserve">
+    <value>Δεν ήταν δυνατό το ερώτημα στην υπηρεσία inpoutx64. Σφάλμα: {0}</value>
+  </data>
+  <data name="DriverCleanupServiceRemovedFileKept" xml:space="preserve">
+    <value>Η υπηρεσία inpoutx64 αφαιρέθηκε, αλλά το αρχείο του οδηγού δεν διαγράφηκε.</value>
+  </data>
+  <data name="DriverCleanupStopFailed" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η διακοπή του οδηγού inpoutx64. Σφάλμα: {0}</value>
+  </data>
+  <data name="DriverCleanupStopTimeout" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η διακοπή του οδηγού inpoutx64. Ίσως τον χρησιμοποιεί άλλη εφαρμογή. Ο καθαρισμός ματαιώθηκε.</value>
+  </data>
+  <data name="DriverError" xml:space="preserve">
+    <value>Σφάλμα οδηγού</value>
+  </data>
+  <data name="DriverUpdateDescription" xml:space="preserve">
+    <value>Είναι διαθέσιμη νέα έκδοση του οδηγού PawnIO. Η ενημέρωση εξασφαλίζει την καλύτερη απόδοση, σταθερότητα και συμβατότητα.</value>
+  </data>
+  <data name="DriverUpdateRestartHint" xml:space="preserve">
+    <value>Η ενημέρωση ίσως απαιτήσει επανεκκίνηση του συστήματος, αλλά μπορείτε να την αναβάλετε επιλέγοντας 'Επανεκκίνηση αργότερα'. Η εφαρμογή θα απεγκαταστήσει πρώτα τον προηγούμενο οδηγό και μετά θα εγκαταστήσει τη νέα έκδοση.</value>
+  </data>
+  <data name="DriverUpdateTitle" xml:space="preserve">
+    <value>Διαθέσιμη ενημέρωση οδηγού PawnIO</value>
+  </data>
+  <data name="DumpApobMenu" xml:space="preserve">
+    <value>Dump πίνακα _APOB</value>
+  </data>
+  <data name="DumpingSpd" xml:space="preserve">
+    <value>Dump SPD για {0}…</value>
+  </data>
+  <data name="DumpSpd" xml:space="preserve">
+    <value>Dump SPD</value>
+  </data>
+  <data name="EccDetected" xml:space="preserve">
+    <value>Εντοπίστηκε μνήμη με διόρθωση σφαλμάτων (ECC)</value>
+  </data>
+  <data name="EccEnabled" xml:space="preserve">
+    <value>ECC ενεργό</value>
+  </data>
+  <data name="EmailHint" xml:space="preserve">
+    <value>Χρειάζεται μόνο αν θέλετε απάντηση</value>
+  </data>
+  <data name="EnableAdvancedForDebug" xml:space="preserve">
+    <value>Οι λειτουργίες εντοπισμού σφαλμάτων απαιτούν τη λειτουργία για προχωρημένους.
+
+Θέλετε να την ενεργοποιήσετε τώρα (η εφαρμογή θα επανεκκινηθεί αυτόματα);</value>
+  </data>
+  <data name="EnabledOne" xml:space="preserve">
+    <value>Ενεργό (1)</value>
+  </data>
+  <data name="EnableLiveSnapshot" xml:space="preserve">
+    <value>Ενεργοποίηση αρχείου ζωντανού στιγμιότυπου</value>
+  </data>
+  <data name="EndAddress" xml:space="preserve">
+    <value>Τέλος</value>
+  </data>
+  <data name="Entries" xml:space="preserve">
+    <value>Καταχωρίσεις</value>
+  </data>
+  <data name="Error" xml:space="preserve">
+    <value>Σφάλμα</value>
+  </data>
+  <data name="ErrorsOnly" xml:space="preserve">
+    <value>Μόνο σφάλματα</value>
+  </data>
+  <data name="Event" xml:space="preserve">
+    <value>Συμβάν</value>
+  </data>
+  <data name="EventCount" xml:space="preserve">
+    <value>{0} συμβάντα</value>
+  </data>
+  <data name="EventLog" xml:space="preserve">
+    <value>Αρχείο συμβάντων</value>
+  </data>
+  <data name="EventLogSentence" xml:space="preserve">
+    <value>Αρχείο συμβάντων</value>
+  </data>
+  <data name="Exit" xml:space="preserve">
+    <value>Έξοδος</value>
+  </data>
+  <data name="ExitMenu" xml:space="preserve">
+    <value>Έ_ξοδος</value>
+  </data>
+  <data name="ExpoBadChecksum" xml:space="preserve">
+    <value>{0} (λάθος άθροισμα ελέγχου)</value>
+  </data>
+  <data name="ExpoProfileOneTaa" xml:space="preserve">
+    <value>Προφίλ 1 tAA</value>
+  </data>
+  <data name="ExpoProfileOneTck" xml:space="preserve">
+    <value>Προφίλ 1 tCK</value>
+  </data>
+  <data name="ExpoProfiles" xml:space="preserve">
+    <value>Προφίλ EXPO</value>
+  </data>
+  <data name="ExpoRevision" xml:space="preserve">
+    <value>Αναθεώρηση EXPO</value>
+  </data>
+  <data name="Export" xml:space="preserve">
+    <value>Εξαγωγή</value>
+  </data>
+  <data name="ExportAllTimings" xml:space="preserve">
+    <value>Timings, όλα τα κανάλια</value>
+  </data>
+  <data name="ExportAod" xml:space="preserve">
+    <value>Πίνακας AOD (DDR5 / LPDDR5)</value>
+  </data>
+  <data name="ExportApob" xml:space="preserve">
+    <value>Πίνακας APOB (DDR5 / LPDDR5)</value>
+  </data>
+  <data name="ExportBiosMemoryController" xml:space="preserve">
+    <value>Ελεγκτής μνήμης BIOS (DDR4 / LPDDR4)</value>
+  </data>
+  <data name="ExportDimmReadings" xml:space="preserve">
+    <value>Τάσεις και θερμοκρασίες DIMM (DDR5 / LPDDR5)</value>
+  </data>
+  <data name="ExportMemoryRegisters" xml:space="preserve">
+    <value>Καταχωρητές ελεγκτή μνήμης (χαμηλό επίπεδο, DDR5 / LPDDR5)</value>
+  </data>
+  <data name="ExportMenu" xml:space="preserve">
+    <value>Εξαγωγή...</value>
+  </data>
+  <data name="ExportPowerTable" xml:space="preserve">
+    <value>Πίνακας ισχύος (ρολόγια, τάσεις SoC)</value>
+  </data>
+  <data name="ExportSaved" xml:space="preserve">
+    <value>Αποθηκεύτηκε ως {0}</value>
+  </data>
+  <data name="ExportSpd" xml:space="preserve">
+    <value>SPD, προφίλ XMP/EXPO, ρύθμιση PMIC (DDR5 / LPDDR5)</value>
+  </data>
+  <data name="ExportSystem" xml:space="preserve">
+    <value>Σύστημα (CPU, μητρική, BIOS, SMU)</value>
+  </data>
+  <data name="ExpoVersion" xml:space="preserve">
+    <value>Έκδοση EXPO</value>
+  </data>
+  <data name="ExtendedDriver" xml:space="preserve">
+    <value>Εκτεταμένος</value>
+  </data>
+  <data name="ExtractingUpdate" xml:space="preserve">
+    <value>Αποσυμπίεση ενημέρωσης...</value>
+  </data>
+  <data name="FewerThanTwoDfeTaps" xml:space="preserve">
+    <value>1 ή ανενεργό (tap 2 αχρησιμοποίητο)</value>
+  </data>
+  <data name="FileMenu" xml:space="preserve">
+    <value>_Αρχείο</value>
+  </data>
+  <data name="FileName" xml:space="preserve">
+    <value>Όνομα αρχείου</value>
+  </data>
+  <data name="FileNotFound" xml:space="preserve">
+    <value>Το αρχείο δεν βρέθηκε</value>
+  </data>
+  <data name="FileWriteFailed" xml:space="preserve">
+    <value>Σφάλμα εγγραφής αρχείου:
+{0}</value>
+  </data>
+  <data name="Format" xml:space="preserve">
+    <value>Μορφή:</value>
+  </data>
+  <data name="FromAmdCbs" xml:space="preserve">
+    <value>Ορίστηκε από το μενού AMD CBS</value>
+  </data>
+  <data name="FromAmdOverclocking" xml:space="preserve">
+    <value>Ορίστηκε από το μενού AMD Overclocking</value>
+  </data>
+  <data name="FromOxideApcb" xml:space="preserve">
+    <value>Όνομα από το amd-apcb της Oxide</value>
+  </data>
+  <data name="FullDesktop" xml:space="preserve">
+    <value>Ολόκληρη η επιφάνεια εργασίας</value>
+  </data>
+  <data name="General" xml:space="preserve">
+    <value>Γενικά</value>
+  </data>
+  <data name="Group" xml:space="preserve">
+    <value>Ομάδα</value>
+  </data>
+  <data name="Hardware" xml:space="preserve">
+    <value>Υλικό</value>
+  </data>
+  <data name="Height" xml:space="preserve">
+    <value>Ύψος</value>
+  </data>
+  <data name="HeightWithHeatSpreader" xml:space="preserve">
+    <value>{0}, με ψύκτρα</value>
+  </data>
+  <data name="HelpMenu" xml:space="preserve">
+    <value>_Βοήθεια</value>
+  </data>
+  <data name="HiddenValue" xml:space="preserve">
+    <value>(κρυφό)</value>
+  </data>
+  <data name="Hide" xml:space="preserve">
+    <value>Απόκρυψη</value>
+  </data>
+  <data name="HideAllFans" xml:space="preserve">
+    <value>Απόκρυψη όλων των ανεμιστήρων</value>
+  </data>
+  <data name="HideAllTemperatures" xml:space="preserve">
+    <value>Απόκρυψη όλων των θερμοκρασιών</value>
+  </data>
+  <data name="HideAllVoltages" xml:space="preserve">
+    <value>Απόκρυψη όλων των τάσεων</value>
+  </data>
+  <data name="HideAllZeroSensors" xml:space="preserve">
+    <value>Απόκρυψη όλων των αισθητήρων με μηδενική τιμή</value>
+  </data>
+  <data name="HideSelected" xml:space="preserve">
+    <value>Απόκρυψη επιλεγμένων</value>
+  </data>
+  <data name="HtmlFileFilter" xml:space="preserve">
+    <value>Αρχεία HTML (*.html)|*.html|Όλα τα αρχεία (*.*)|*.*</value>
+  </data>
+  <data name="ImpedanceTable" xml:space="preserve">
+    <value>Πίνακας σύνθετων αντιστάσεων</value>
+  </data>
+  <data name="IncludeErrorDetails" xml:space="preserve">
+    <value>Συμπερίληψη λεπτομερειών σφάλματος</value>
+  </data>
+  <data name="IncludeLegend" xml:space="preserve">
+    <value>Συμπερίληψη σύντομου υπομνήματος (βοηθά τους βοηθούς AI να διαβάσουν το αρχείο)</value>
+  </data>
+  <data name="IncludeScreenshot" xml:space="preserve">
+    <value>Συμπερίληψη στιγμιότυπου οθόνης</value>
+  </data>
+  <data name="IncludeSerialNumbers" xml:space="preserve">
+    <value>Συμπερίληψη σειριακών αριθμών μονάδων μνήμης</value>
+  </data>
+  <data name="Increase" xml:space="preserve">
+    <value>Αύξηση</value>
+  </data>
+  <data name="Info" xml:space="preserve">
+    <value>Πληροφορίες</value>
+  </data>
+  <data name="Initializing" xml:space="preserve">
+    <value>Αρχικοποίηση...</value>
+  </data>
+  <data name="InpOutDriverNotResponding" xml:space="preserve">
+    <value>Ο οδηγός I/O δεν αποκρίνεται ή δεν έχει φορτωθεί.</value>
+  </data>
+  <data name="InpOutDriverUnavailable" xml:space="preserve">
+    <value>{0}
+
+Χωρίς τον οδηγό, {1}. Το υπόλοιπο ZenTimings λειτουργεί κανονικά. Μπορείτε να ενεργοποιήσετε ξανά αυτό το μήνυμα από τις Επιλογές.</value>
+  </data>
+  <data name="InstallPawnIo" xml:space="preserve">
+    <value>Εγκατάσταση PawnIO</value>
+  </data>
+  <data name="Instance" xml:space="preserve">
+    <value>Στιγμιότυπο</value>
+  </data>
+  <data name="Interleaved" xml:space="preserve">
+    <value>Με interleave</value>
+  </data>
+  <data name="InterleaveMode" xml:space="preserve">
+    <value>Λειτουργία interleave</value>
+  </data>
+  <data name="InterleaveModeDetails" xml:space="preserve">
+    <value>0x{0:X} (δυνατότητα 0x{1:X}, μέγεθος 0x{2:X})</value>
+  </data>
+  <data name="InvalidEmail" xml:space="preserve">
+    <value>Αυτή η διεύθυνση email δεν φαίνεται σωστή. Διορθώστε την ή αφήστε το πεδίο κενό.</value>
+  </data>
+  <data name="IoDriver" xml:space="preserve">
+    <value>Οδηγός IO</value>
+  </data>
+  <data name="IODriver.AntiCheatActive" xml:space="preserve">
+    <value>Εκτελείται οδηγός anti-cheat που πιθανότατα αποκλείει τον οδηγό I/O: {0}.</value>
+  </data>
+  <data name="IODriver.DeviceAccessDenied" xml:space="preserve">
+    <value>Η πρόσβαση στη συσκευή InpOut απορρίπτεται, παρόλο που το ZenTimings εκτελείται ως διαχειριστής. Άλλη εφαρμογή ή anti-cheat έχει περιορίσει τη συσκευή.</value>
+  </data>
+  <data name="IODriver.DllBadImage" xml:space="preserve">
+    <value>Το {0} είναι κατεστραμμένο ή δεν έχει δημιουργηθεί για αυτή την έκδοση των Windows.</value>
+  </data>
+  <data name="IODriver.DllBlockedByAntivirus" xml:space="preserve">
+    <value>Το antivirus σας απέκλεισε το {0}.</value>
+  </data>
+  <data name="IODriver.DllBlockedByPolicy" xml:space="preserve">
+    <value>Τα Windows απέκλεισαν το {0} βάσει πολιτικής (Smart App Control, AppLocker ή πολιτική ομάδας).</value>
+  </data>
+  <data name="IODriver.DllDependencyMissing" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η φόρτωση του {0} επειδή λείπει μια βιβλιοθήκη που χρειάζεται.</value>
+  </data>
+  <data name="IODriver.DllLoadFailed" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η φόρτωση του {0}: {1}.</value>
+  </data>
+  <data name="IODriver.DllMissing" xml:space="preserve">
+    <value>Το {0} δεν βρέθηκε στον φάκελο του ZenTimings.</value>
+  </data>
+  <data name="IODriver.DriverBlockedByBlocklist" xml:space="preserve">
+    <value>Τα Windows απέκλεισαν τη φόρτωση του οδηγού InpOut. Ο οδηγός πιθανότατα βρίσκεται στη λίστα αποκλεισμού ευάλωτων οδηγών της Microsoft, που είναι ενεργή.</value>
+  </data>
+  <data name="IODriver.DriverBlockedByHvci" xml:space="preserve">
+    <value>Τα Windows απέκλεισαν τη φόρτωση του οδηγού InpOut. Η ακεραιότητα μνήμης (HVCI) είναι ενεργή και δεν επιτρέπει οδηγούς που δεν είναι συμβατοί με αυτή.</value>
+  </data>
+  <data name="IODriver.DriverBlockedByPolicy" xml:space="preserve">
+    <value>Τα Windows απέκλεισαν τη φόρτωση του οδηγού InpOut. Αιτία μπορεί να είναι η ακεραιότητα μνήμης, η λίστα αποκλεισμού ευάλωτων οδηγών ή μια πολιτική ακεραιότητας κώδικα.</value>
+  </data>
+  <data name="IODriver.DriverFileDeleted" xml:space="preserve">
+    <value>Το αρχείο του οδηγού InpOut λείπει: διαγράφηκε, πιθανότατα από antivirus.</value>
+  </data>
+  <data name="IODriver.DriverFileNotFound" xml:space="preserve">
+    <value>Το αρχείο του οδηγού InpOut στο οποίο παραπέμπει η υπηρεσία δεν βρέθηκε.</value>
+  </data>
+  <data name="IODriver.DriverSignatureRejected" xml:space="preserve">
+    <value>Τα Windows απέρριψαν την υπογραφή του αρχείου οδηγού InpOut (δεν είναι υπογεγραμμένο, έχει αλλοιωθεί ή το πιστοποιητικό υπογραφής του δεν γίνεται πλέον δεκτό).</value>
+  </data>
+  <data name="IODriver.DriverStartFailed" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η εκκίνηση της υπηρεσίας του οδηγού InpOut: {0}.</value>
+  </data>
+  <data name="IODriver.FixAntiCheatActive" xml:space="preserve">
+    <value>Κλείστε το παιχνίδι και το anti-cheat του (ή σταματήστε την υπηρεσία του) και μετά επανεκκινήστε το ZenTimings. Ορισμένα anti-cheat παραμένουν ενεργά μέχρι την επανεκκίνηση του υπολογιστή.</value>
+  </data>
+  <data name="IODriver.FixDeviceAccessDenied" xml:space="preserve">
+    <value>Κλείστε άλλα εργαλεία παρακολούθησης υλικού και λογισμικό anti-cheat και μετά επανεκκινήστε τον υπολογιστή.</value>
+  </data>
+  <data name="IODriver.FixDllBadImage" xml:space="preserve">
+    <value>Κατεβάστε ξανά το ZenTimings και αντικαταστήστε ολόκληρο τον φάκελο.</value>
+  </data>
+  <data name="IODriver.FixDllBlockedByAntivirus" xml:space="preserve">
+    <value>Προσθέστε τον φάκελο του ZenTimings στις εξαιρέσεις του antivirus, επαναφέρετε το αρχείο από την καραντίνα και ξεκινήστε ξανά το ZenTimings.</value>
+  </data>
+  <data name="IODriver.FixDllBlockedByPolicy" xml:space="preserve">
+    <value>Απενεργοποιήστε το Smart App Control (Ασφάλεια των Windows &gt; Έλεγχος εφαρμογών και προγράμματος περιήγησης) ή επιτρέψτε το ZenTimings στην πολιτική και μετά ξεκινήστε το ξανά.</value>
+  </data>
+  <data name="IODriver.FixDllDependencyMissing" xml:space="preserve">
+    <value>Εγκαταστήστε το πιο πρόσφατο Microsoft Visual C++ Redistributable (x64) και βεβαιωθείτε ότι ο φάκελος του ZenTimings αποσυμπιέστηκε πλήρως.</value>
+  </data>
+  <data name="IODriver.FixDllLoadFailed" xml:space="preserve">
+    <value>Κατεβάστε ξανά το ZenTimings, αποσυμπιέστε το σε δικό του φάκελο και ξεκινήστε το ως διαχειριστής.</value>
+  </data>
+  <data name="IODriver.FixDllMissing" xml:space="preserve">
+    <value>Εγκαταστήστε ή αποσυμπιέστε ξανά το ZenTimings. Αν το αρχείο συνεχίζει να εξαφανίζεται, πιθανότατα το διαγράφει το antivirus: προσθέστε τον φάκελο του ZenTimings στις εξαιρέσεις του και επαναφέρετε το αρχείο.</value>
+  </data>
+  <data name="IODriver.FixDriverBlocked" xml:space="preserve">
+    <value>Για να επιτρέψετε τον οδηγό, απενεργοποιήστε την ακεραιότητα μνήμης (Ασφάλεια των Windows &gt; Ασφάλεια συσκευής &gt; Απομόνωση πυρήνα) και/ή τη λίστα αποκλεισμού ευάλωτων οδηγών της Microsoft και μετά επανεκκινήστε τον υπολογιστή. Λάβετε υπόψη ότι αυτές οι προστασίες απενεργοποιούνται για ολόκληρο το σύστημα, όχι μόνο για το ZenTimings.</value>
+  </data>
+  <data name="IODriver.FixDriverFileDeleted" xml:space="preserve">
+    <value>Επαναφέρετε το αρχείο από την καραντίνα του antivirus ή επανεκκινήστε το ZenTimings ώστε ο οδηγός να αποσυμπιεστεί ξανά, και προσθέστε τον φάκελο του ZenTimings στις εξαιρέσεις του antivirus.</value>
+  </data>
+  <data name="IODriver.FixDriverFileNotFound" xml:space="preserve">
+    <value>Επανεκκινήστε το ZenTimings ώστε ο οδηγός να αποσυμπιεστεί ξανά. Αν το αρχείο εξαφανιστεί, πιθανότατα το διαγράφει ένα antivirus.</value>
+  </data>
+  <data name="IODriver.FixDriverSignatureRejected" xml:space="preserve">
+    <value>Κατεβάστε ξανά το ZenTimings για να πάρετε αναλλοίωτο οδηγό. Αν το πρόβλημα παραμένει, ίσως τον αποκλείει το Smart App Control ή η ακεραιότητα μνήμης (δείτε λεπτομέρειες).</value>
+  </data>
+  <data name="IODriver.FixDriverStartFailed" xml:space="preserve">
+    <value>Επανεκκινήστε τον υπολογιστή και ξεκινήστε το ZenTimings ως διαχειριστής.</value>
+  </data>
+  <data name="IODriver.FixNotDetermined" xml:space="preserve">
+    <value>Κλείστε άλλα εργαλεία που χρησιμοποιούν τον οδηγό InpOut ή WinIo (HWiNFO, OpenHardwareMonitor, anti-cheat παιχνιδιών), επανεκκινήστε τον υπολογιστή και εκτελέστε το ZenTimings ως διαχειριστής.</value>
+  </data>
+  <data name="IODriver.FixRecovered" xml:space="preserve">
+    <value>Επανεκκινήστε το ZenTimings για να τον χρησιμοποιήσετε.</value>
+  </data>
+  <data name="IODriver.FixRunAsAdministrator" xml:space="preserve">
+    <value>Κλείστε το ZenTimings και ξεκινήστε το ξανά με "Εκτέλεση ως διαχειριστής".</value>
+  </data>
+  <data name="IODriver.FixRunningButNotAvailableAtStart" xml:space="preserve">
+    <value>Επανεκκινήστε το ZenTimings. Αν αυτό επαναλαμβάνεται, ελέγξτε τον τύπο εκκίνησης της υπηρεσίας (δείτε λεπτομέρειες) και τι άλλο ξεκινά ή σταματά τον οδηγό.</value>
+  </data>
+  <data name="IODriver.FixRunningButNotResponding" xml:space="preserve">
+    <value>Άλλη εφαρμογή μπορεί να κρατά τον οδηγό σε αποκλειστική κατάσταση ή να είναι σημειωμένος για διαγραφή. Κλείστε άλλα εργαλεία παρακολούθησης υλικού· η επανεκκίνηση του υπολογιστή επίσης το διορθώνει, αλλά δεν απαιτείται.</value>
+  </data>
+  <data name="IODriver.FixServiceAccessDenied" xml:space="preserve">
+    <value>Κλείστε άλλο λογισμικό ασφαλείας ή anti-cheat και επανεκκινήστε τον υπολογιστή.</value>
+  </data>
+  <data name="IODriver.FixServiceConfigChanged" xml:space="preserve">
+    <value>Επαναφέρετέ το με "sc config inpoutx64 start= demand" σε γραμμή εντολών διαχειριστή και μετά ξεκινήστε ξανά το ZenTimings. Αν αυτό απορριφθεί, εκτελέστε ως διαχειριστής το uninstall_inpoutx64_driver.bat από τον φάκελο του ZenTimings για να αφαιρέσετε την υπηρεσία του οδηγού.</value>
+  </data>
+  <data name="IODriver.FixServiceConfigChangedManaged" xml:space="preserve">
+    <value>Επαναφέρετέ το με "sc config inpoutx64 start= demand" σε γραμμή εντολών διαχειριστή και μετά ξεκινήστε ξανά το ZenTimings. Αν αυτό απορριφθεί, επικοινωνήστε με τον διαχειριστή IT (αυτός ο υπολογιστής φαίνεται να διαχειρίζεται από οργανισμό) αντί να αφαιρέσετε την υπηρεσία μόνοι σας.</value>
+  </data>
+  <data name="IODriver.FixServiceDisabled" xml:space="preserve">
+    <value>Αν δεν την απενεργοποιήσατε εσείς, πιθανότατα το έκανε μια ενημέρωση των Windows ή ένα εργαλείο ασφαλείας λόγω γνωστών προβλημάτων ασφαλείας αυτού του οδηγού. Το ZenTimings λειτουργεί χωρίς αυτόν, αλλά {0}. Για να τον χρησιμοποιήσετε ούτως ή άλλως, με δική σας ευθύνη, εκτελέστε "sc config inpoutx64 start= demand" σε γραμμή εντολών διαχειριστή και επανεκκινήστε τον υπολογιστή.</value>
+  </data>
+  <data name="IODriver.FixServiceDisabledManaged" xml:space="preserve">
+    <value>Επικοινωνήστε με τον διαχειριστή IT πριν την αλλάξετε: πιθανότατα απενεργοποιήθηκε σκόπιμα, και η επανενεργοποίηση ή αφαίρεσή της θα παρέκαμπτε τις ρυθμίσεις του οργανισμού σας. Το ZenTimings λειτουργεί χωρίς αυτόν, αλλά {0}.</value>
+  </data>
+  <data name="IODriver.FixServiceNotCreated" xml:space="preserve">
+    <value>Επανεκκινήστε τον υπολογιστή και ξεκινήστε το ZenTimings ως διαχειριστής. Αν εξακολουθεί να αποτυγχάνει, ελέγξτε ότι η ακεραιότητα μνήμης και η λίστα αποκλεισμού ευάλωτων οδηγών της Microsoft δεν αποκλείουν τον οδηγό (δείτε λεπτομέρειες).</value>
+  </data>
+  <data name="IODriver.FixServiceStartDenied" xml:space="preserve">
+    <value>Κλείστε το λογισμικό ασφαλείας ή anti-cheat και ξεκινήστε ξανά το ZenTimings.</value>
+  </data>
+  <data name="IODriver.FixWaitForDriverUser" xml:space="preserve">
+    <value>Κλείστε το {0}: έχει ανοιχτό τον οδηγό. Η υπηρεσία ανακάμπτει μόνη της μόλις κλείσουν όλα τα προγράμματα που τη χρησιμοποιούν· μετά ξεκινήστε ξανά το ZenTimings. Η επανεκκίνηση του υπολογιστή επίσης το διορθώνει, αλλά δεν απαιτείται. Αν μείνει κολλημένη αφού κλείσουν, εκτελέστε ως διαχειριστής το uninstall_inpoutx64_driver.bat από τον φάκελο του ZenTimings για να αφαιρέσετε την υπηρεσία του οδηγού.</value>
+  </data>
+  <data name="IODriver.FixWaitForDriverUserManaged" xml:space="preserve">
+    <value>Κλείστε το {0}: έχει ανοιχτό τον οδηγό. Η υπηρεσία ανακάμπτει μόνη της μόλις κλείσουν όλα τα προγράμματα που τη χρησιμοποιούν· μετά ξεκινήστε ξανά το ZenTimings. Η επανεκκίνηση του υπολογιστή επίσης το διορθώνει, αλλά δεν απαιτείται. Αν μείνει κολλημένη αφού κλείσουν, επικοινωνήστε με τον διαχειριστή IT (αυτός ο υπολογιστής φαίνεται να διαχειρίζεται από οργανισμό) αντί να αφαιρέσετε την υπηρεσία μόνοι σας.</value>
+  </data>
+  <data name="IODriver.FixWaitForDriverUsers" xml:space="preserve">
+    <value>Κλείστε τα προγράμματα που χρησιμοποιούν οδηγούς I/O (HWiNFO, άλλα εργαλεία παρακολούθησης υλικού, άλλα παράθυρα ZenTimings, anti-cheat παιχνιδιών). Η υπηρεσία ανακάμπτει μόνη της μόλις κλείσουν· μετά ξεκινήστε ξανά το ZenTimings. Η επανεκκίνηση του υπολογιστή επίσης το διορθώνει, αλλά δεν απαιτείται. Αν μείνει κολλημένη αφού κλείσουν, εκτελέστε ως διαχειριστής το uninstall_inpoutx64_driver.bat από τον φάκελο του ZenTimings για να αφαιρέσετε την υπηρεσία του οδηγού.</value>
+  </data>
+  <data name="IODriver.FixWaitForDriverUsersManaged" xml:space="preserve">
+    <value>Κλείστε τα προγράμματα που χρησιμοποιούν οδηγούς I/O (HWiNFO, άλλα εργαλεία παρακολούθησης υλικού, άλλα παράθυρα ZenTimings, anti-cheat παιχνιδιών). Η υπηρεσία ανακάμπτει μόνη της μόλις κλείσουν· μετά ξεκινήστε ξανά το ZenTimings. Η επανεκκίνηση του υπολογιστή επίσης το διορθώνει, αλλά δεν απαιτείται. Αν μείνει κολλημένη αφού κλείσουν, επικοινωνήστε με τον διαχειριστή IT (αυτός ο υπολογιστής φαίνεται να διαχειρίζεται από οργανισμό) αντί να αφαιρέσετε την υπηρεσία μόνοι σας.</value>
+  </data>
+  <data name="IODriver.NotAdministrator" xml:space="preserve">
+    <value>Το ZenTimings δεν εκτελείται ως διαχειριστής, οπότε ο οδηγός I/O δεν μπορεί να εγκατασταθεί ή να ανοιχτεί.</value>
+  </data>
+  <data name="IODriver.NotDetermined" xml:space="preserve">
+    <value>Ο οδηγός I/O δεν έχει φορτωθεί και η ακριβής αιτία δεν ήταν δυνατό να προσδιοριστεί.</value>
+  </data>
+  <data name="IODriver.Recovered" xml:space="preserve">
+    <value>Η υπηρεσία του οδηγού InpOut ήταν σταματημένη. Μπορεί να ξεκινήσει τώρα.</value>
+  </data>
+  <data name="IODriver.RunningButNotAvailableAtStart" xml:space="preserve">
+    <value>Ο οδηγός InpOut εκτελείται και μπορεί να ανοιχτεί τώρα, αλλά δεν ήταν διαθέσιμος όταν ξεκίνησε το ZenTimings. Πιθανότατα ήταν σταματημένος ή αποκλεισμένος εκείνη τη στιγμή και ξεκίνησε αργότερα.</value>
+  </data>
+  <data name="IODriver.RunningButNotResponding" xml:space="preserve">
+    <value>Η υπηρεσία του οδηγού InpOut εκτελείται, αλλά το ZenTimings δεν μπόρεσε να επικοινωνήσει μαζί της.</value>
+  </data>
+  <data name="IODriver.ServiceAccessDenied" xml:space="preserve">
+    <value>Η πρόσβαση στην υπηρεσία του οδηγού InpOut απορρίφθηκε, παρόλο που το ZenTimings εκτελείται ως διαχειριστής. Πιθανότατα την προστατεύει προϊόν ασφαλείας ή anti-cheat.</value>
+  </data>
+  <data name="IODriver.ServiceConfigChanged" xml:space="preserve">
+    <value>Η υπηρεσία του οδηγού InpOut είναι σταματημένη και δεν μπορεί να ξεκινήσει: ο τύπος εκκίνησής της είναι "{0}", αλλά ο οδηγός είναι εγκατεστημένος για εκκίνηση κατ' απαίτηση. Άλλο πρόγραμμα ή tweak άλλαξε τις ρυθμίσεις της υπηρεσίας.</value>
+  </data>
+  <data name="IODriver.ServiceDisabled" xml:space="preserve">
+    <value>Η υπηρεσία του οδηγού InpOut είναι απενεργοποιημένη (ο τύπος εκκίνησης έχει οριστεί σε 4), οπότε τα Windows δεν θα τη φορτώσουν. Αυτό είναι πιθανότατα σκόπιμο: ένα μέτρο ασφαλείας των Windows ή της Microsoft για αυτόν τον οδηγό, ένα εργαλείο ασφαλείας ή ένας διαχειριστής μπορούν να απενεργοποιούν οδηγούς με αυτόν τον τρόπο.</value>
+  </data>
+  <data name="IODriver.ServiceMarkedForDeletion" xml:space="preserve">
+    <value>Η υπηρεσία του οδηγού InpOut είναι σημειωμένη για διαγραφή, οπότε δεν μπορεί να ξεκινήσει. Άλλη εφαρμογή την αφαίρεσε ενώ ένα πρόγραμμα είχε ακόμη ανοιχτό τον οδηγό.</value>
+  </data>
+  <data name="IODriver.ServiceNotCreated" xml:space="preserve">
+    <value>Η υπηρεσία του οδηγού InpOut δεν δημιουργήθηκε. Ίσως την αφαίρεσε άλλη εφαρμογή, ή τα Windows ή ένα προϊόν ασφαλείας αρνήθηκαν να εγκαταστήσουν τον οδηγό.</value>
+  </data>
+  <data name="IODriver.ServiceStartDenied" xml:space="preserve">
+    <value>Τα Windows αρνήθηκαν την εκκίνηση της υπηρεσίας του οδηγού InpOut. Πιθανότατα λογισμικό ασφαλείας ή anti-cheat προστατεύει τη διαχείριση ελέγχου υπηρεσιών.</value>
+  </data>
+  <data name="IODriver.ServiceStopPending" xml:space="preserve">
+    <value>Η υπηρεσία του οδηγού InpOut βρίσκεται σε κατάσταση "διακοπή σε εξέλιξη", οπότε δεν μπορεί να χρησιμοποιηθεί αυτή τη στιγμή. Τα Windows δεν μπορούν να ολοκληρώσουν τη διακοπή ενώ ένα πρόγραμμα έχει ακόμη ανοιχτό τον οδηγό, για παράδειγμα αφού άλλη εφαρμογή προσπάθησε να τον αφαιρέσει.</value>
+  </data>
+  <data name="IODriverDetailLine" xml:space="preserve">
+    <value>- {0}</value>
+  </data>
+  <data name="IODriverFeature.BclkDetection" xml:space="preserve">
+    <value>η ανίχνευση BCLK δεν είναι διαθέσιμη</value>
+  </data>
+  <data name="IODriverFeature.MemoryImpedance" xml:space="preserve">
+    <value>οι τιμές σύνθετης αντίστασης μνήμης (ProcODT, RTT, ισχύς οδήγησης) δεν είναι διαθέσιμες</value>
+  </data>
+  <data name="IODriverFeature.MemoryImpedanceBclkDetection" xml:space="preserve">
+    <value>οι τιμές σύνθετης αντίστασης μνήμης (ProcODT, RTT, ισχύς οδήγησης) και η ανίχνευση BCLK δεν είναι διαθέσιμες</value>
+  </data>
+  <data name="IODriverHeadlineAndFix" xml:space="preserve">
+    <value>{0}
+
+{1}</value>
+  </data>
+  <data name="IODriverStartType.Automatic" xml:space="preserve">
+    <value>αυτόματη</value>
+  </data>
+  <data name="IODriverStartType.Boot" xml:space="preserve">
+    <value>εκκίνηση συστήματος</value>
+  </data>
+  <data name="IODriverStartType.Disabled" xml:space="preserve">
+    <value>ΑΠΕΝΕΡΓΟΠΟΙΗΜΕΝΗ</value>
+  </data>
+  <data name="IODriverStartType.Manual" xml:space="preserve">
+    <value>χειροκίνητη</value>
+  </data>
+  <data name="IODriverStartType.System" xml:space="preserve">
+    <value>σύστημα</value>
+  </data>
+  <data name="IODriverStartType.Unknown" xml:space="preserve">
+    <value>άγνωστος ({0})</value>
+  </data>
+  <data name="IODriverTextAndDetails" xml:space="preserve">
+    <value>{0}
+
+Λεπτομέρειες:
+{1}</value>
+  </data>
+  <data name="JedecBase" xml:space="preserve">
+    <value>Βάση JEDEC</value>
+  </data>
+  <data name="JsonFileFilter" xml:space="preserve">
+    <value>Αρχεία JSON (*.json)|*.json|Όλα τα αρχεία (*.*)|*.*</value>
+  </data>
+  <data name="KnownTokens" xml:space="preserve">
+    <value>{0} γνωστά tokens (AM5 / Phoenix / Strix CBS και AOD)</value>
+  </data>
+  <data name="Language" xml:space="preserve">
+    <value>Γλώσσα</value>
+  </data>
+  <data name="LanguageName" xml:space="preserve">
+    <value>Ελληνικά</value>
+  </data>
+  <data name="LanguageRestartHint" xml:space="preserve">
+    <value>Επανεκκινήστε το ZenTimings για να εφαρμοστεί η αλλαγή γλώσσας.</value>
+  </data>
+  <data name="LastMemoryTraining" xml:space="preserve">
+    <value>Τελευταία εκπαίδευση μνήμης</value>
+  </data>
+  <data name="Later" xml:space="preserve">
+    <value>Αργότερα</value>
+  </data>
+  <data name="LayoutProfile" xml:space="preserve">
+    <value>Προφίλ διάταξης</value>
+  </data>
+  <data name="LeaveServiceAsIs" xml:space="preserve">
+    <value>Να μείνει ως έχει</value>
+  </data>
+  <data name="LegacyDriver" xml:space="preserve">
+    <value>Παλαιός</value>
+  </data>
+  <data name="LiveSnapshot" xml:space="preserve">
+    <value>Ζωντανό στιγμιότυπο</value>
+  </data>
+  <data name="LiveSnapshotActiveHint" xml:space="preserve">
+    <value>Το ζωντανό στιγμιότυπο είναι ενεργό, κάντε κλικ για αλλαγή
+{0}
+Γράφεται με την αυτόματη ανανέωση, το πολύ κάθε {1:0.#} δευτ.</value>
+  </data>
+  <data name="LiveSnapshotDescription" xml:space="preserve">
+    <value>Ανενεργό από προεπιλογή. Όσο είναι ενεργό, το αρχείο ξαναγράφεται μαζί με την ανανέωση του κύριου παραθύρου (αυτόματη ανανέωση σε λειτουργία για προχωρημένους), χωρίς επιπλέον αναγνώσεις υλικού. Απενεργοποιήστε το εδώ και πατήστε OK για να σταματήσει η εγγραφή και να αφαιρεθεί το αρχείο.</value>
+  </data>
+  <data name="LiveSnapshotFile" xml:space="preserve">
+    <value>Αρχείο ζωντανού στιγμιότυπου</value>
+  </data>
+  <data name="LiveSnapshotFileCollision" xml:space="preserve">
+    <value>Το {0} υπάρχει ήδη και δεν είναι στιγμιότυπο ZenTimings, επιλέξτε άλλο όνομα αρχείου.</value>
+  </data>
+  <data name="LiveSnapshotFolder" xml:space="preserve">
+    <value>Φάκελος για το αρχείο ζωντανού στιγμιότυπου</value>
+  </data>
+  <data name="LiveSnapshotInterval" xml:space="preserve">
+    <value>Εγγραφή το πολύ κάθε</value>
+  </data>
+  <data name="LiveSnapshotIntervalRange" xml:space="preserve">
+    <value>Το διάστημα πρέπει να είναι μεταξύ {0} και {1} δευτερολέπτων.</value>
+  </data>
+  <data name="LiveSnapshotInvalidName" xml:space="preserve">
+    <value>Αυτό το όνομα αρχείου δεν μπορεί να χρησιμοποιηθεί, δοκιμάστε "{0}".</value>
+  </data>
+  <data name="LiveSnapshotLinkedFolder" xml:space="preserve">
+    <value>Το {0} είναι σύνδεσμος, δεν γίνεται εγγραφή σε αυτό.</value>
+  </data>
+  <data name="LiveSnapshotMenu" xml:space="preserve">
+    <value>Αρχείο ζωντανού στιγμιότυπου...</value>
+  </data>
+  <data name="LiveSnapshotPrivacyHint" xml:space="preserve">
+    <value>Οι σειριακοί αριθμοί δεν γράφονται ποτέ στο αρχείο. Όποιος μπορεί να γράψει στον επιλεγμένο φάκελο μπορεί να αντικαταστήσει το αρχείο· κρατήστε το σε έμπιστο φάκελο αν βασίζονται σε αυτό άλλα προγράμματα.</value>
+  </data>
+  <data name="LiveSnapshotUseAppFolder" xml:space="preserve">
+    <value>Εγγραφή του αρχείου δίπλα στο ZenTimings</value>
+  </data>
+  <data name="LiveSnapshotWriteFailed" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η εγγραφή του αρχείου ζωντανού στιγμιότυπου.
+{0}</value>
+  </data>
+  <data name="LoadAdvancedTimingsError" xml:space="preserve">
+    <value>Αποτυχία φόρτωσης προχωρημένων timings:
+{0}</value>
+  </data>
+  <data name="LoadAdvancedTimingsFailed" xml:space="preserve">
+    <value>Αποτυχία φόρτωσης προχωρημένων timings.</value>
+  </data>
+  <data name="Loading" xml:space="preserve">
+    <value>Φόρτωση...</value>
+  </data>
+  <data name="LoadModuleDataFailed" xml:space="preserve">
+    <value>Σφάλμα φόρτωσης δεδομένων μονάδας:
+{0}</value>
+  </data>
+  <data name="LoadModulesFailed" xml:space="preserve">
+    <value>Σφάλμα φόρτωσης μονάδων: {0}</value>
+  </data>
+  <data name="Location" xml:space="preserve">
+    <value>Θέση</value>
+  </data>
+  <data name="Logical" xml:space="preserve">
+    <value>Λογικά</value>
+  </data>
+  <data name="LogicalCore" xml:space="preserve">
+    <value>Λογικός πυρήνας</value>
+  </data>
+  <data name="MainWindowContents" xml:space="preserve">
+    <value>Τι εμφανίζει το κύριο παράθυρο</value>
+  </data>
+  <data name="ManageSensors" xml:space="preserve">
+    <value>Διαχείριση αισθητήρων</value>
+  </data>
+  <data name="Manufactured" xml:space="preserve">
+    <value>Κατασκευή</value>
+  </data>
+  <data name="Manufacturer" xml:space="preserve">
+    <value>Κατασκευαστής</value>
+  </data>
+  <data name="Max" xml:space="preserve">
+    <value>Μέγ.</value>
+  </data>
+  <data name="Maximize" xml:space="preserve">
+    <value>Μεγιστοποίηση</value>
+  </data>
+  <data name="MbistResult" xml:space="preserve">
+    <value>Αποτέλεσμα MBIST</value>
+  </data>
+  <data name="MemoryBoost" xml:space="preserve">
+    <value>Memory boost</value>
+  </data>
+  <data name="MemoryConfiguration" xml:space="preserve">
+    <value>Διαμόρφωση μνήμης</value>
+  </data>
+  <data name="MemoryController" xml:space="preserve">
+    <value>Ελεγκτής μνήμης</value>
+  </data>
+  <data name="MemoryControllerReadFailed" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η ανάγνωση της διαμόρφωσης του ελεγκτή μνήμης.</value>
+  </data>
+  <data name="MemoryMap" xml:space="preserve">
+    <value>Χάρτης μνήμης</value>
+  </data>
+  <data name="MemoryModule" xml:space="preserve">
+    <value>Μονάδα</value>
+  </data>
+  <data name="MemoryModules" xml:space="preserve">
+    <value>Μονάδες μνήμης</value>
+  </data>
+  <data name="MemoryProfileExpo" xml:space="preserve">
+    <value>Προφίλ μνήμης (EXPO)</value>
+  </data>
+  <data name="MemoryPstateHint" xml:space="preserve">
+    <value>Το P-state μνήμης στο οποίο λειτουργεί ο ελεγκτής μνήμης (P0 = πλήρης ταχύτητα)· τα APU μεταβαίνουν σε χαμηλότερα σε αδράνεια</value>
+  </data>
+  <data name="MemorySettings" xml:space="preserve">
+    <value>Ρυθμίσεις μνήμης</value>
+  </data>
+  <data name="MemorySpeed" xml:space="preserve">
+    <value>Ταχύτητα</value>
+  </data>
+  <data name="MemoryTimings" xml:space="preserve">
+    <value>Timings μνήμης</value>
+  </data>
+  <data name="MemoryType" xml:space="preserve">
+    <value>Τύπος μνήμης</value>
+  </data>
+  <data name="MemoryTypeEccCapable" xml:space="preserve">
+    <value>{0}, με υποστήριξη ECC</value>
+  </data>
+  <data name="Min" xml:space="preserve">
+    <value>Ελάχ.</value>
+  </data>
+  <data name="Minimize" xml:space="preserve">
+    <value>Ελαχιστοποίηση</value>
+  </data>
+  <data name="MinimizeToTray" xml:space="preserve">
+    <value>Ελαχιστοποίηση στην περιοχή ειδοποιήσεων</value>
+  </data>
+  <data name="Missing" xml:space="preserve">
+    <value>λείπει</value>
+  </data>
+  <data name="Mode" xml:space="preserve">
+    <value>Λειτουργία</value>
+  </data>
+  <data name="ModuleManufacturer" xml:space="preserve">
+    <value>Κατασκευαστής μονάδας</value>
+  </data>
+  <data name="Modules" xml:space="preserve">
+    <value>Μονάδες</value>
+  </data>
+  <data name="ModulesAndThermalSensorsLoaded" xml:space="preserve">
+    <value>Φορτώθηκαν {0} μονάδες - {1} αισθητήρες θερμοκρασίας</value>
+  </data>
+  <data name="ModulesLoaded" xml:space="preserve">
+    <value>Φορτώθηκαν {0} μονάδες</value>
+  </data>
+  <data name="ModulesLoadedLimitedInfo" xml:space="preserve">
+    <value>Φορτώθηκαν {0} μονάδες - Περιορισμένες πληροφορίες (χωρίς δεδομένα SPD/PMIC)</value>
+  </data>
+  <data name="ModuleType" xml:space="preserve">
+    <value>Τύπος μονάδας</value>
+  </data>
+  <data name="MotherboardSensors" xml:space="preserve">
+    <value>Αισθητήρες μητρικής</value>
+  </data>
+  <data name="MotherboardUnavailable" xml:space="preserve">
+    <value>Μητρική: Μ/Δ</value>
+  </data>
+  <data name="Name" xml:space="preserve">
+    <value>Όνομα</value>
+  </data>
+  <data name="Names" xml:space="preserve">
+    <value>Ονόματα</value>
+  </data>
+  <data name="NewVersionAvailable" xml:space="preserve">
+    <value>Είναι διαθέσιμη η νέα έκδοση {0}.
+Χρησιμοποιείτε την έκδοση {1}.</value>
+  </data>
+  <data name="No" xml:space="preserve">
+    <value>Όχι</value>
+  </data>
+  <data name="NoApcbOptions" xml:space="preserve">
+    <value>Το APCB σε χρήση δεν περιέχει tokens επιλογών (όλες οι επιλογές είναι σε Auto).</value>
+  </data>
+  <data name="NoBackupApcb" xml:space="preserve">
+    <value>χωρίς εφεδρικό APCB</value>
+  </data>
+  <data name="NoData" xml:space="preserve">
+    <value>Χωρίς δεδομένα</value>
+  </data>
+  <data name="NoDimmSlotSelected" xml:space="preserve">
+    <value>Δεν έχει επιλεγεί υποδοχή DIMM.</value>
+  </data>
+  <data name="NoEvents" xml:space="preserve">
+    <value>Χωρίς συμβάντα</value>
+  </data>
+  <data name="NoMemoryTimings" xml:space="preserve">
+    <value>Δεν υπάρχουν διαθέσιμα timings μνήμης.</value>
+  </data>
+  <data name="NoModulesDetected" xml:space="preserve">
+    <value>Δεν εντοπίστηκαν μονάδες μνήμης</value>
+  </data>
+  <data name="NoModuleTelemetry" xml:space="preserve">
+    <value>Δεν υπάρχουν δεδομένα τηλεμετρίας για αυτή τη μονάδα</value>
+  </data>
+  <data name="None" xml:space="preserve">
+    <value>Κανένα</value>
+  </data>
+  <data name="NonZeroByteCount" xml:space="preserve">
+    <value>{0} μη μηδενικά byte</value>
+  </data>
+  <data name="NoRadius" xml:space="preserve">
+    <value>Χωρίς στρογγύλεμα</value>
+  </data>
+  <data name="NoSectionsSelected" xml:space="preserve">
+    <value>Δεν έχει επιλεγεί τίποτα.</value>
+  </data>
+  <data name="NoSensorsAvailable" xml:space="preserve">
+    <value>Δεν υπάρχουν διαθέσιμοι αισθητήρες σε αυτό το σύστημα</value>
+  </data>
+  <data name="NoSpdData" xml:space="preserve">
+    <value>Δεν υπάρχουν διαθέσιμα δεδομένα SPD.</value>
+  </data>
+  <data name="NotAvailable" xml:space="preserve">
+    <value>Μη διαθέσιμο</value>
+  </data>
+  <data name="NotAvailableShort" xml:space="preserve">
+    <value>Μ/Δ</value>
+  </data>
+  <data name="NoTimingProfiles" xml:space="preserve">
+    <value>Δεν υπάρχουν διαθέσιμα προφίλ timings.</value>
+  </data>
+  <data name="NotInApob" xml:space="preserve">
+    <value>δεν υπάρχει στο APOB</value>
+  </data>
+  <data name="NotNow" xml:space="preserve">
+    <value>Όχι τώρα</value>
+  </data>
+  <data name="NotSet" xml:space="preserve">
+    <value>Δεν έχει οριστεί</value>
+  </data>
+  <data name="NoUpdateData" xml:space="preserve">
+    <value>Δεν λήφθηκαν δεδομένα.</value>
+  </data>
+  <data name="OdtDriveStrength" xml:space="preserve">
+    <value>ODT και ισχύς οδήγησης</value>
+  </data>
+  <data name="OdtDriveStrengthByBlock" xml:space="preserve">
+    <value>ODT και ισχύς οδήγησης ανά μπλοκ timings</value>
+  </data>
+  <data name="Off" xml:space="preserve">
+    <value>Ανενεργό</value>
+  </data>
+  <data name="OfferCrashReport" xml:space="preserve">
+    <value>Το ZenTimings έκλεισε απροσδόκητα στις {0}.
+
+Θέλετε να στείλετε αναφορά εντοπισμού σφαλμάτων στον προγραμματιστή;</value>
+  </data>
+  <data name="OfferErrorReport" xml:space="preserve">
+    <value>{0}
+
+Μπορείτε να στείλετε αναφορά εντοπισμού σφαλμάτων στον προγραμματιστή για να βοηθήσετε στη διόρθωση.</value>
+  </data>
+  <data name="Offset" xml:space="preserve">
+    <value>Μετατόπιση</value>
+  </data>
+  <data name="OK" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="OpenApcbFailed" xml:space="preserve">
+    <value>Σφάλμα ανοίγματος APCB:
+{0}</value>
+  </data>
+  <data name="OpenApobFailed" xml:space="preserve">
+    <value>Σφάλμα ανοίγματος APOB:
+{0}</value>
+  </data>
+  <data name="OpenChangelogFailed" xml:space="preserve">
+    <value>Αποτυχία ανοίγματος αρχείου αλλαγών: {0}</value>
+  </data>
+  <data name="OpenDebugReport" xml:space="preserve">
+    <value>Άνοιγμα αναφοράς εντοπισμού σφαλμάτων ZenTimings</value>
+  </data>
+  <data name="OpenDebugReportFailed" xml:space="preserve">
+    <value>Σφάλμα ανοίγματος αναφοράς εντοπισμού σφαλμάτων:
+{0}</value>
+  </data>
+  <data name="OpenDebugReportMenu" xml:space="preserve">
+    <value>Ά_νοιγμα αναφοράς εντοπισμού σφαλμάτων (beta)...</value>
+  </data>
+  <data name="OpenFolder" xml:space="preserve">
+    <value>Άνοιγμα φακέλου</value>
+  </data>
+  <data name="OpenGitHub" xml:space="preserve">
+    <value>Άνοιγμα σελίδας GitHub</value>
+  </data>
+  <data name="OpenLinkFailed" xml:space="preserve">
+    <value>Δεν ήταν δυνατό το άνοιγμα: {0} {1}</value>
+  </data>
+  <data name="OpenSensorsFailed" xml:space="preserve">
+    <value>Σφάλμα ανοίγματος του παραθύρου αισθητήρων:
+{0}</value>
+  </data>
+  <data name="OpenSpdFailed" xml:space="preserve">
+    <value>Σφάλμα ανοίγματος πληροφοριών SPD:
+{0}</value>
+  </data>
+  <data name="Option" xml:space="preserve">
+    <value>Επιλογή</value>
+  </data>
+  <data name="OptionalEmail" xml:space="preserve">
+    <value>Email (προαιρετικό)</value>
+  </data>
+  <data name="Options" xml:space="preserve">
+    <value>Επιλογές</value>
+  </data>
+  <data name="OptionsMenu" xml:space="preserve">
+    <value>_Επιλογές</value>
+  </data>
+  <data name="Overview" xml:space="preserve">
+    <value>Επισκόπηση</value>
+  </data>
+  <data name="Package" xml:space="preserve">
+    <value>Περίβλημα</value>
+  </data>
+  <data name="PartNumber" xml:space="preserve">
+    <value>Κωδικός προϊόντος</value>
+  </data>
+  <data name="PawnIoInstallerExitCode" xml:space="preserve">
+    <value>Το πρόγραμμα εγκατάστασης του PawnIO τερμάτισε με κωδικό {0}.</value>
+  </data>
+  <data name="PawnIoInstallerStartFailed" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η εκκίνηση του προγράμματος εγκατάστασης του PawnIO.</value>
+  </data>
+  <data name="PawnIoInstallFailed" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η εγκατάσταση του PawnIO.
+{0}</value>
+  </data>
+  <data name="PawnIoInstallPrompt" xml:space="preserve">
+    <value>Το ZenTimings διαβάζει τα timings μνήμης και τους αισθητήρες μέσω του οδηγού PawnIO, ο οποίος δεν είναι εγκατεστημένος σε αυτό το σύστημα.
+
+Εγκατάσταση του ενσωματωμένου PawnIO{0} τώρα; Θα ανοίξει το πρόγραμμα εγκατάστασης του PawnIO, και το ZenTimings θα επανεκκινηθεί όταν ολοκληρωθεί.
+
+Χωρίς τον οδηγό το ZenTimings δεν μπορεί να λειτουργήσει και θα τερματιστεί.
+
+Το PawnIO είναι ανοιχτού κώδικα: {1}</value>
+  </data>
+  <data name="PawnIoRequired" xml:space="preserve">
+    <value>Απαιτείται ο οδηγός PawnIO</value>
+  </data>
+  <data name="Physical" xml:space="preserve">
+    <value>Φυσικά</value>
+  </data>
+  <data name="Plugins" xml:space="preserve">
+    <value>Πρόσθετα</value>
+  </data>
+  <data name="PmicHighTemperature" xml:space="preserve">
+    <value>Μέγ. θερμ. PMIC</value>
+  </data>
+  <data name="PmicTemperature" xml:space="preserve">
+    <value>Θερμ. PMIC</value>
+  </data>
+  <data name="PmicVendorRevision" xml:space="preserve">
+    <value>{0} rev {1}</value>
+  </data>
+  <data name="PmuTrainingFailure" xml:space="preserve">
+    <value>Αποτυχία εκπαίδευσης PMU</value>
+  </data>
+  <data name="PngFileFilter" xml:space="preserve">
+    <value>αρχεία png (*.png)|*.png|Όλα τα αρχεία (*.*)|*.*</value>
+  </data>
+  <data name="PowerTableError" xml:space="preserve">
+    <value>Σφάλμα πίνακα ισχύος!</value>
+  </data>
+  <data name="PowerTableInitFailed" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η αρχικοποίηση του πίνακα ισχύος.
+
+Κλείστε την εφαρμογή και δοκιμάστε ξανά. Αν το πρόβλημα παραμένει, δοκιμάστε επανεκκίνηση του συστήματος.</value>
+  </data>
+  <data name="PowerTableSkipped" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η λήψη του πίνακα ισχύος.
+Παράλειψη.</value>
+  </data>
+  <data name="PreparingUpdate" xml:space="preserve">
+    <value>Προετοιμασία ενημέρωσης...</value>
+  </data>
+  <data name="PrintSerialNumbers" xml:space="preserve">
+    <value>Εμφάνιση σειριακών αριθμών</value>
+  </data>
+  <data name="ProcessorOdtPullDownHint" xml:space="preserve">
+    <value>Σύνθετη αντίσταση ODT επεξεργαστή, pull-down</value>
+  </data>
+  <data name="ProcessorOdtPullUpHint" xml:space="preserve">
+    <value>Σύνθετη αντίσταση ODT επεξεργαστή, pull-up</value>
+  </data>
+  <data name="Profiles" xml:space="preserve">
+    <value>Προφίλ</value>
+  </data>
+  <data name="Rank" xml:space="preserve">
+    <value>Rank</value>
+  </data>
+  <data name="RawCard" xml:space="preserve">
+    <value>Raw card</value>
+  </data>
+  <data name="ReadingApcb" xml:space="preserve">
+    <value>Ανάγνωση του APCB από την SPI flash...</value>
+  </data>
+  <data name="ReadingPowerTable" xml:space="preserve">
+    <value>Ανάγνωση πίνακα ισχύος</value>
+  </data>
+  <data name="ReadingPowerTableElapsed" xml:space="preserve">
+    <value>Ανάγνωση πίνακα ισχύος ({0} δευτ.)</value>
+  </data>
+  <data name="ReadingSpd" xml:space="preserve">
+    <value>Ανάγνωση δεδομένων SPD…</value>
+  </data>
+  <data name="ReadSpdFailed" xml:space="preserve">
+    <value>Σφάλμα ανάγνωσης SPD: {0}</value>
+  </data>
+  <data name="ReadSpdWarning" xml:space="preserve">
+    <value>Προειδοποίηση: Δεν ήταν δυνατή η ανάγνωση δεδομένων SPD - {0}</value>
+  </data>
+  <data name="Ready" xml:space="preserve">
+    <value>Έτοιμο</value>
+  </data>
+  <data name="ReferenceId" xml:space="preserve">
+    <value>Αναγνωριστικό αναφοράς</value>
+  </data>
+  <data name="ReferenceIdHint" xml:space="preserve">
+    <value>Αναφέρετε αυτό το αναγνωριστικό αν επικοινωνήσετε για το πρόβλημα στο GitHub ή στα φόρουμ.</value>
+  </data>
+  <data name="RefreshingPartialSpd" xml:space="preserve">
+    <value>Εντοπίστηκε μερικό SPD, ανανέωση…</value>
+  </data>
+  <data name="RefreshMode" xml:space="preserve">
+    <value>Refresh</value>
+  </data>
+  <data name="RefreshSensorsFailed" xml:space="preserve">
+    <value>Σφάλμα ανανέωσης αισθητήρων: {0}</value>
+  </data>
+  <data name="RefreshTelemetryFailed" xml:space="preserve">
+    <value>Σφάλμα ανανέωσης τηλεμετρίας: {0}</value>
+  </data>
+  <data name="Register" xml:space="preserve">
+    <value>Καταχωρητής</value>
+  </data>
+  <data name="ReleaseChannel" xml:space="preserve">
+    <value>Κανάλι εκδόσεων</value>
+  </data>
+  <data name="RemoveService" xml:space="preserve">
+    <value>Αφαίρεση της υπηρεσίας</value>
+  </data>
+  <data name="ReportAdvancedModeOff" xml:space="preserve">
+    <value>Η λειτουργία για προχωρημένους είναι ανενεργή, οπότε ο πίνακας ισχύος, το APOB, το AOD και τα δεδομένα AGESA δεν περιλαμβάνονται στην αναφορά.</value>
+  </data>
+  <data name="ReportCopyFailed" xml:space="preserve">
+    <value>Η αναφορά στάλθηκε, αλλά δεν ήταν δυνατή η αποθήκευση αντιγράφου</value>
+  </data>
+  <data name="ReportCopySaved" xml:space="preserve">
+    <value>Αποθηκεύτηκε αντίγραφο της αναφοράς</value>
+  </data>
+  <data name="ReportCopySaveFailed" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η αποθήκευση της αναφοράς που στάλθηκε: {0}</value>
+  </data>
+  <data name="ReportErrorDetailsHint" xml:space="preserve">
+    <value>Το μήνυμα σφάλματος και οι αντίστοιχες γραμμές του αρχείου καταγραφής σφαλμάτων, προστιθέμενα στο τέλος της αναφοράς.</value>
+  </data>
+  <data name="ReportFileFilter" xml:space="preserve">
+    <value>Αρχεία κειμένου (*.txt;*.log)|*.txt;*.log|Όλα τα αρχεία (*.*)|*.*</value>
+  </data>
+  <data name="ReportIntro" xml:space="preserve">
+    <value>Η αναφορά πηγαίνει απευθείας στον προγραμματιστή του ZenTimings και βοηθά στον εντοπισμό του προβλήματός σας.</value>
+  </data>
+  <data name="ReportPrivacyHint" xml:space="preserve">
+    <value>Αποστέλλεται μόνο ό,τι εμφανίζεται παραπάνω. Οι σειριακοί αριθμοί περιλαμβάνονται μόνο αν η επιλογή 'Εμφάνιση σειριακών αριθμών' ήταν ενεργή όταν δημιουργήθηκε η αναφορά.</value>
+  </data>
+  <data name="ReportProblem" xml:space="preserve">
+    <value>Αναφορά προβλήματος...</value>
+  </data>
+  <data name="ReportProblemMenu" xml:space="preserve">
+    <value>_Αναφορά προβλήματος...</value>
+  </data>
+  <data name="ReportRateLimit" xml:space="preserve">
+    <value>Στάλθηκαν πάρα πολλές αναφορές από τη σύνδεσή σας. Δοκιμάστε ξανά αργότερα.</value>
+  </data>
+  <data name="ReportScreenshotFailed" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η καταγραφή του κύριου παραθύρου.</value>
+  </data>
+  <data name="ReportScreenshotHint" xml:space="preserve">
+    <value>Μια εικόνα του κύριου παραθύρου, ώστε ο προγραμματιστής να βλέπει ό,τι βλέπετε.</value>
+  </data>
+  <data name="ReportSendFailed" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η αποστολή της αναφοράς: {0}</value>
+  </data>
+  <data name="ReportSent" xml:space="preserve">
+    <value>Η αναφορά στάλθηκε</value>
+  </data>
+  <data name="ReportServerError" xml:space="preserve">
+    <value>Ο διακομιστής επέστρεψε σφάλμα ({0}).</value>
+  </data>
+  <data name="ReportServerTimeout" xml:space="preserve">
+    <value>Ο διακομιστής δεν απάντησε εγκαίρως. Δοκιμάστε ξανά αργότερα.</value>
+  </data>
+  <data name="ReportServerUnavailable" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η σύνδεση με τον διακομιστή. Ελέγξτε τη σύνδεσή σας στο διαδίκτυο και δοκιμάστε ξανά.</value>
+  </data>
+  <data name="ReportTextSize" xml:space="preserve">
+    <value>{0} κειμένου</value>
+  </data>
+  <data name="ReportThankYou" xml:space="preserve">
+    <value>Ευχαριστούμε! Ο προγραμματιστής θα το εξετάσει.</value>
+  </data>
+  <data name="ReportThankYouWithEmail" xml:space="preserve">
+    <value>Ευχαριστούμε! Ο προγραμματιστής θα το εξετάσει και ίσως επικοινωνήσει μαζί σας μέσω email.</value>
+  </data>
+  <data name="ReportUnexpectedResponse" xml:space="preserve">
+    <value>Ο διακομιστής έστειλε μη αναμενόμενη απάντηση.</value>
+  </data>
+  <data name="RequiresWindows11" xml:space="preserve">
+    <value>Απαιτεί Windows 11</value>
+  </data>
+  <data name="ResetSettings" xml:space="preserve">
+    <value>Επαναφορά</value>
+  </data>
+  <data name="ResetStats" xml:space="preserve">
+    <value>Μηδενισμός στατιστικών</value>
+  </data>
+  <data name="ResizeWindowHint" xml:space="preserve">
+    <value>Διπλό κλικ για αυτόματη προσαρμογή, σύρετε για αλλαγή μεγέθους</value>
+  </data>
+  <data name="Resources" xml:space="preserve">
+    <value>Πόροι</value>
+  </data>
+  <data name="Restart" xml:space="preserve">
+    <value>Επανεκκίνηση</value>
+  </data>
+  <data name="RestartFailed" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η επανεκκίνηση του {0}.
+{1}</value>
+  </data>
+  <data name="RestoreWindow" xml:space="preserve">
+    <value>Επαναφορά</value>
+  </data>
+  <data name="RowColumnAddressBits" xml:space="preserve">
+    <value>{0} bit γραμμών / {1} bit στηλών</value>
+  </data>
+  <data name="Save" xml:space="preserve">
+    <value>Αποθήκευση</value>
+  </data>
+  <data name="SaveAs" xml:space="preserve">
+    <value>Αποθήκευση ως</value>
+  </data>
+  <data name="SaveAsMenu" xml:space="preserve">
+    <value>Αποθήκευση ως...</value>
+  </data>
+  <data name="SaveEllipsis" xml:space="preserve">
+    <value>Αποθήκευση...</value>
+  </data>
+  <data name="SaveFailed" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η αποθήκευση: {0}</value>
+  </data>
+  <data name="SaveScreenshotFailed" xml:space="preserve">
+    <value>Αποτυχία αποθήκευσης στιγμιότυπου οθόνης: {0}</value>
+  </data>
+  <data name="SaveSettingsFailed" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η αποθήκευση των ρυθμίσεων σε αρχείο!</value>
+  </data>
+  <data name="SaveWindowPosition" xml:space="preserve">
+    <value>Αποθήκευση θέσης κατά το κλείσιμο</value>
+  </data>
+  <data name="Screenshot" xml:space="preserve">
+    <value>Στιγμιότυπο οθόνης</value>
+  </data>
+  <data name="ScreenshotCopied" xml:space="preserve">
+    <value>Το στιγμιότυπο οθόνης αντιγράφηκε στο πρόχειρο.</value>
+  </data>
+  <data name="ScreenshotTitle" xml:space="preserve">
+    <value>Στιγμιότυπο οθόνης ZenTimings</value>
+  </data>
+  <data name="SdramWidth" xml:space="preserve">
+    <value>Πλάτος SDRAM</value>
+  </data>
+  <data name="SearchTimings" xml:space="preserve">
+    <value>Αναζήτηση timings...</value>
+  </data>
+  <data name="Second" xml:space="preserve">
+    <value>δευτ.</value>
+  </data>
+  <data name="Seconds" xml:space="preserve">
+    <value>δευτερόλεπτα</value>
+  </data>
+  <data name="SelectScreenshotFolder" xml:space="preserve">
+    <value>Επιλέξτε φάκελο για την αποθήκευση στιγμιότυπων οθόνης</value>
+  </data>
+  <data name="Send" xml:space="preserve">
+    <value>Αποστολή</value>
+  </data>
+  <data name="SendDebugReport" xml:space="preserve">
+    <value>Αποστολή αναφοράς εντοπισμού σφαλμάτων</value>
+  </data>
+  <data name="SendEllipsis" xml:space="preserve">
+    <value>Αποστολή...</value>
+  </data>
+  <data name="Sending" xml:space="preserve">
+    <value>Αποστολή...</value>
+  </data>
+  <data name="SendReportEllipsis" xml:space="preserve">
+    <value>Αποστολή αναφοράς...</value>
+  </data>
+  <data name="SendToDeveloper" xml:space="preserve">
+    <value>Αποστολή στον προγραμματιστή</value>
+  </data>
+  <data name="Sensor" xml:space="preserve">
+    <value>Αισθητήρας</value>
+  </data>
+  <data name="Sensors" xml:space="preserve">
+    <value>Αισθητήρες</value>
+  </data>
+  <data name="SensorsMenu" xml:space="preserve">
+    <value>_Αισθητήρες</value>
+  </data>
+  <data name="SensorSources" xml:space="preserve">
+    <value>Πηγές αισθητήρων</value>
+  </data>
+  <data name="SensorsRunningTime" xml:space="preserve">
+    <value>Χρόνος λειτουργίας: {0}</value>
+  </data>
+  <data name="SerialNumber" xml:space="preserve">
+    <value>Σειριακός αριθμός</value>
+  </data>
+  <data name="SerialNumberShort" xml:space="preserve">
+    <value>Σειριακός</value>
+  </data>
+  <data name="Setting" xml:space="preserve">
+    <value>Ρύθμιση</value>
+  </data>
+  <data name="SettingsApplyOnRestart" xml:space="preserve">
+    <value>Ορισμένες ρυθμίσεις θα εφαρμοστούν στην επόμενη εκκίνηση.</value>
+  </data>
+  <data name="SettingsSaved" xml:space="preserve">
+    <value>Οι ρυθμίσεις αποθηκεύτηκαν.</value>
+  </data>
+  <data name="SettingStatus" xml:space="preserve">
+    <value>{0} (κατάσταση 0x{1:X4})</value>
+  </data>
+  <data name="Show" xml:space="preserve">
+    <value>Εμφάνιση</value>
+  </data>
+  <data name="ShowDriverError" xml:space="preserve">
+    <value>Εμφάνιση σφάλματος όταν ο οδηγός δεν έχει φορτωθεί</value>
+  </data>
+  <data name="ShowingSpd" xml:space="preserve">
+    <value>SPD για {0}</value>
+  </data>
+  <data name="SignatureDownloadFailed" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η λήψη του αρχείου υπογραφής.
+Η ενημέρωση ακυρώθηκε για λόγους ασφαλείας.</value>
+  </data>
+  <data name="SingleInstance" xml:space="preserve">
+    <value>Μία παρουσία</value>
+  </data>
+  <data name="Size" xml:space="preserve">
+    <value>Μέγεθος</value>
+  </data>
+  <data name="Skip" xml:space="preserve">
+    <value>Παράλειψη</value>
+  </data>
+  <data name="SkipAppUpdateVersion" xml:space="preserve">
+    <value>Να μην ερωτηθώ ξανά για αυτή την ενημέρωση</value>
+  </data>
+  <data name="SkipDriverUpdateVersion" xml:space="preserve">
+    <value>Να μη γίνει ξανά υπενθύμιση για αυτή την έκδοση</value>
+  </data>
+  <data name="Slot" xml:space="preserve">
+    <value>Υποδοχή</value>
+  </data>
+  <data name="SmallRadius" xml:space="preserve">
+    <value>Μικρό στρογγύλεμα</value>
+  </data>
+  <data name="SmbiosHandle" xml:space="preserve">
+    <value>Λαβή SMBIOS</value>
+  </data>
+  <data name="SmuDriverMissing" xml:space="preserve">
+    <value>Η μονάδα Ryzen SMU δεν έχει φορτωθεί.
+Βεβαιωθείτε ότι ο οδηγός PawnIO είναι σωστά εγκατεστημένος.</value>
+  </data>
+  <data name="SnapWindows" xml:space="preserve">
+    <value>Προσκόλληση παραθύρων μεταξύ τους</value>
+  </data>
+  <data name="SocOdtHint" xml:space="preserve">
+    <value>SoC ODT που γνωστοποιείται στη DRAM (MR17)</value>
+  </data>
+  <data name="Source" xml:space="preserve">
+    <value>Πηγή</value>
+  </data>
+  <data name="SpdBankGroups.one" xml:space="preserve">
+    <value>{0} ομάδα x {1} = {2} banks</value>
+  </data>
+  <data name="SpdBankGroups.other" xml:space="preserve">
+    <value>{0} ομάδες x {1} = {2} banks</value>
+  </data>
+  <data name="SpdBusWidth" xml:space="preserve">
+    <value>{0}-bit</value>
+  </data>
+  <data name="SpdBusWidthEcc" xml:space="preserve">
+    <value>{0}-bit + {1}-bit ECC</value>
+  </data>
+  <data name="SpdBusWidthEccPerSubChannel" xml:space="preserve">
+    <value>{0}-bit + {1}-bit ECC ανά υποκανάλι</value>
+  </data>
+  <data name="SpdBusWidthSubChannels" xml:space="preserve">
+    <value>{0}-bit ({1}x υποκανάλια {2}-bit)</value>
+  </data>
+  <data name="SpdBusWidthSubChannelsEcc" xml:space="preserve">
+    <value>{0}-bit ({1}x υποκανάλια {2}-bit) + {3}-bit ECC ανά υποκανάλι</value>
+  </data>
+  <data name="SpdDataUnavailable" xml:space="preserve">
+    <value>Μ/Δ (χωρίς δεδομένα SPD)</value>
+  </data>
+  <data name="SpdDieDensityDies" xml:space="preserve">
+    <value>{0}, {1} die ανά περίβλημα</value>
+  </data>
+  <data name="SpdDieDensityDiesOddRanks" xml:space="preserve">
+    <value>{0}, {1} die ανά περίβλημα (περιττά ranks {2})</value>
+  </data>
+  <data name="SpdDieDensityOddRanks" xml:space="preserve">
+    <value>{0} (περιττά ranks {1})</value>
+  </data>
+  <data name="SpdDumpError" xml:space="preserve">
+    <value>Αποτυχία dump SPD: {0}</value>
+  </data>
+  <data name="SpdDumpFailed" xml:space="preserve">
+    <value>Το dump απέτυχε.</value>
+  </data>
+  <data name="SpdDumpReturnedFalse" xml:space="preserve">
+    <value>Αποτυχία dump SPD. Η λειτουργία επέστρεψε false.</value>
+  </data>
+  <data name="SpdDumpSaved" xml:space="preserve">
+    <value>Το SPD αποθηκεύτηκε στο {0}</value>
+  </data>
+  <data name="SpdFileFilter" xml:space="preserve">
+    <value>Αρχεία SPD (*.spd)|*.spd|Δυαδικά αρχεία (*.bin)|*.bin|Όλα τα αρχεία (*.*)|*.*</value>
+  </data>
+  <data name="SpdHub" xml:space="preserve">
+    <value>SPD hub</value>
+  </data>
+  <data name="SpdHubTemperature" xml:space="preserve">
+    <value>Θερμ. SPD Hub</value>
+  </data>
+  <data name="SpdInformation" xml:space="preserve">
+    <value>Πληροφορίες SPD</value>
+  </data>
+  <data name="SpdModulesLoaded" xml:space="preserve">
+    <value>Φορτώθηκαν {0} μονάδες SPD</value>
+  </data>
+  <data name="SpdNoProfiles" xml:space="preserve">
+    <value>κανένα</value>
+  </data>
+  <data name="SpdNotDetected" xml:space="preserve">
+    <value>Δεν εντοπίστηκαν δεδομένα SPD</value>
+  </data>
+  <data name="SpdProfileList.one" xml:space="preserve">
+    <value>προφίλ {1}</value>
+  </data>
+  <data name="SpdProfileList.other" xml:space="preserve">
+    <value>προφίλ {1}</value>
+  </data>
+  <data name="SpdRanks.one" xml:space="preserve">
+    <value>{0} rank</value>
+  </data>
+  <data name="SpdRanks.other" xml:space="preserve">
+    <value>{0} ranks</value>
+  </data>
+  <data name="SpdRanksLogical.one" xml:space="preserve">
+    <value>{0} rank, {1} λογικά</value>
+  </data>
+  <data name="SpdRanksLogical.other" xml:space="preserve">
+    <value>{0} ranks, {1} λογικά</value>
+  </data>
+  <data name="SpdRegisterRevision" xml:space="preserve">
+    <value>{0} (rev 0x{1:X2})</value>
+  </data>
+  <data name="SpdRevision" xml:space="preserve">
+    <value>Αναθεώρηση SPD</value>
+  </data>
+  <data name="SpdTimingMinimum" xml:space="preserve">
+    <value>{0} ps, ελάχ. {1} nCK</value>
+  </data>
+  <data name="Speed" xml:space="preserve">
+    <value>Ταχύτητα</value>
+  </data>
+  <data name="Stable" xml:space="preserve">
+    <value>Σταθερή</value>
+  </data>
+  <data name="StableOnly" xml:space="preserve">
+    <value>Μόνο σταθερές εκδόσεις</value>
+  </data>
+  <data name="StableUpdateAvailable" xml:space="preserve">
+    <value>Διαθέσιμη σταθερή ενημέρωση</value>
+  </data>
+  <data name="StartMinimized" xml:space="preserve">
+    <value>Εκκίνηση ελαχιστοποιημένο</value>
+  </data>
+  <data name="StartupAndWindow" xml:space="preserve">
+    <value>Εκκίνηση και παράθυρο</value>
+  </data>
+  <data name="StartupTask" xml:space="preserve">
+    <value>Εργασία εκκίνησης</value>
+  </data>
+  <data name="SupportedCl" xml:space="preserve">
+    <value>Υποστηριζόμενα CL</value>
+  </data>
+  <data name="Svi2Plugin" xml:space="preserve">
+    <value>Πρόσθετο SVI2</value>
+  </data>
+  <data name="System" xml:space="preserve">
+    <value>Σύστημα</value>
+  </data>
+  <data name="SystemDefaultLanguage" xml:space="preserve">
+    <value>Προεπιλογή συστήματος</value>
+  </data>
+  <data name="SystemInfo" xml:space="preserve">
+    <value>Πληροφορίες συστήματος</value>
+  </data>
+  <data name="SystemInfoWindowTitle" xml:space="preserve">
+    <value>Πληροφορίες συστήματος</value>
+  </data>
+  <data name="TableSize" xml:space="preserve">
+    <value>Μέγεθος πίνακα</value>
+  </data>
+  <data name="Temperature" xml:space="preserve">
+    <value>Θερμοκρασία</value>
+  </data>
+  <data name="TextExportFormat" xml:space="preserve">
+    <value>Κείμενο (διαδρομή = τιμή)</value>
+  </data>
+  <data name="TextFileFilter" xml:space="preserve">
+    <value>Αρχεία κειμένου (*.txt)|*.txt|Όλα τα αρχεία (*.*)|*.*</value>
+  </data>
+  <data name="TextFileFilterLower" xml:space="preserve">
+    <value>αρχεία κειμένου (*.txt)|*.txt|Όλα τα αρχεία (*.*)|*.*</value>
+  </data>
+  <data name="Theme" xml:space="preserve">
+    <value>Θέμα</value>
+  </data>
+  <data name="ThemeBlack" xml:space="preserve">
+    <value>Black</value>
+  </data>
+  <data name="ThemeBurntOrange" xml:space="preserve">
+    <value>Burnt Orange</value>
+  </data>
+  <data name="ThemeDark" xml:space="preserve">
+    <value>Dark</value>
+  </data>
+  <data name="ThemeDarkMint" xml:space="preserve">
+    <value>Dark Mint</value>
+  </data>
+  <data name="ThemeDarkMintGradient" xml:space="preserve">
+    <value>Dark Mint Gradient</value>
+  </data>
+  <data name="ThemeLight" xml:space="preserve">
+    <value>Light</value>
+  </data>
+  <data name="ThemeRetroWave" xml:space="preserve">
+    <value>Retro Wave</value>
+  </data>
+  <data name="ThermalSensor" xml:space="preserve">
+    <value>Αισθητήρας θερμοκρασίας</value>
+  </data>
+  <data name="ThermalSensors" xml:space="preserve">
+    <value>Αισθητήρες θερμοκρασίας</value>
+  </data>
+  <data name="Thickness" xml:space="preserve">
+    <value>Πάχος</value>
+  </data>
+  <data name="Threads" xml:space="preserve">
+    <value>Νήματα</value>
+  </data>
+  <data name="Timing" xml:space="preserve">
+    <value>Timing</value>
+  </data>
+  <data name="TimingBlockCount" xml:space="preserve">
+    <value>{0} μπλοκ timings</value>
+  </data>
+  <data name="Timings" xml:space="preserve">
+    <value>Timings</value>
+  </data>
+  <data name="TimingsPanelUnavailable" xml:space="preserve">
+    <value>Δεν υπάρχει πίνακας timings για αυτόν τον τύπο μνήμης.</value>
+  </data>
+  <data name="TimingsShown" xml:space="preserve">
+    <value>{0} timings σε {1} κανάλια.</value>
+  </data>
+  <data name="ToggleModuleInfo" xml:space="preserve">
+    <value>Εμφάνιση/απόκρυψη πληροφοριών μονάδας</value>
+  </data>
+  <data name="ToggleSection" xml:space="preserve">
+    <value>Σύμπτυξη / ανάπτυξη ενότητας</value>
+  </data>
+  <data name="Token" xml:space="preserve">
+    <value>Token</value>
+  </data>
+  <data name="TokensAndStatus" xml:space="preserve">
+    <value>Tokens / κατάσταση</value>
+  </data>
+  <data name="ToolsMenu" xml:space="preserve">
+    <value>Ε_ργαλεία</value>
+  </data>
+  <data name="TopOfSystemMemory" xml:space="preserve">
+    <value>Ανώτατο όριο μνήμης</value>
+  </data>
+  <data name="TotalPower" xml:space="preserve">
+    <value>Συνολική ισχύς</value>
+  </data>
+  <data name="TrademarkNotice" xml:space="preserve">
+    <value>Τα λογότυπα ASUS, G.Skill, MSI, Colorful, OriginCode, Biwin και άλλα εμπορικά σήματα ανήκουν στους αντίστοιχους κατόχους τους.</value>
+  </data>
+  <data name="TrainedApob" xml:space="preserve">
+    <value>Εκπαιδευμένο (APOB)</value>
+  </data>
+  <data name="Type" xml:space="preserve">
+    <value>Τύπος</value>
+  </data>
+  <data name="UclkRatio" xml:space="preserve">
+    <value>Λόγος UCLK</value>
+  </data>
+  <data name="UnexpectedError" xml:space="preserve">
+    <value>Παρουσιάστηκε μη αναμενόμενο σφάλμα: {0}</value>
+  </data>
+  <data name="UnexpectedErrorWithLog" xml:space="preserve">
+    <value>Παρουσιάστηκε μη αναμενόμενο σφάλμα: {0}
+
+Οι λεπτομέρειες γράφτηκαν στο {1}</value>
+  </data>
+  <data name="UninstallInpOutOnExit" xml:space="preserve">
+    <value>Απεγκατάσταση του οδηγού inpoutx64 κατά το κλείσιμο</value>
+  </data>
+  <data name="UninstallNotifications" xml:space="preserve">
+    <value>Ειδοποιήσεις απεγκατάστασης</value>
+  </data>
+  <data name="Unknown" xml:space="preserve">
+    <value>Άγνωστο</value>
+  </data>
+  <data name="UnknownCpu" xml:space="preserve">
+    <value>Άγνωστη CPU</value>
+  </data>
+  <data name="UnknownDieStepping" xml:space="preserve">
+    <value>(Άγνωστο 0x{0:X2})</value>
+  </data>
+  <data name="UnknownError" xml:space="preserve">
+    <value>άγνωστο σφάλμα</value>
+  </data>
+  <data name="UnknownToken" xml:space="preserve">
+    <value>Άγνωστο token</value>
+  </data>
+  <data name="UnreadableSettings" xml:space="preserve">
+    <value>Μη έγκυρο ή παρωχημένο αρχείο ρυθμίσεων!
+Οι ρυθμίσεις θα επανέλθουν στις προεπιλογές και όλες οι προσαρμοσμένες ρυθμίσεις θα χαθούν.</value>
+  </data>
+  <data name="UnreadableSettingsBackup" xml:space="preserve">
+    <value>Μη έγκυρο ή παρωχημένο αρχείο ρυθμίσεων!
+Οι ρυθμίσεις θα επανέλθουν στις προεπιλογές και όλες οι προσαρμοσμένες ρυθμίσεις θα χαθούν.
+
+Το παλιό αρχείο διατηρήθηκε ως {0}</value>
+  </data>
+  <data name="Unsupported" xml:space="preserve">
+    <value>Δεν υποστηρίζεται</value>
+  </data>
+  <data name="UnsupportedCpu" xml:space="preserve">
+    <value>Μη υποστηριζόμενη CPU</value>
+  </data>
+  <data name="UnsupportedCpuFamily" xml:space="preserve">
+    <value>Η οικογένεια CPU δεν υποστηρίζεται.</value>
+  </data>
+  <data name="UnsupportedCpuModel" xml:space="preserve">
+    <value>Το μοντέλο CPU δεν υποστηρίζεται.</value>
+  </data>
+  <data name="UnsupportedCpuModelTitle" xml:space="preserve">
+    <value>Μη υποστηριζόμενο μοντέλο CPU</value>
+  </data>
+  <data name="UnsupportedSpd" xml:space="preserve">
+    <value>Μη έγκυρο ή μη υποστηριζόμενο SPD (τύπος συσκευής 0x{0:X2})</value>
+  </data>
+  <data name="Update" xml:space="preserve">
+    <value>Ενημέρωση</value>
+  </data>
+  <data name="UpdateAvailable" xml:space="preserve">
+    <value>Διαθέσιμη ενημέρωση</value>
+  </data>
+  <data name="UpdateCheckError" xml:space="preserve">
+    <value>Παρουσιάστηκε σφάλμα κατά τον έλεγχο για ενημερώσεις:
+{0}</value>
+  </data>
+  <data name="UpdateCheckFailed" xml:space="preserve">
+    <value>Ο έλεγχος για ενημερώσεις απέτυχε</value>
+  </data>
+  <data name="UpdateCheckFailedWithHint" xml:space="preserve">
+    <value>{0}
+
+Ο έλεγχος κατά την εκκίνηση μπορεί να απενεργοποιηθεί εδώ και να ενεργοποιηθεί ξανά από τις Επιλογές.</value>
+  </data>
+  <data name="UpdateChecksumMismatch" xml:space="preserve">
+    <value>Η επαλήθευση της ενημέρωσης απέτυχε. Το άθροισμα ελέγχου του αρχείου που λήφθηκε δεν ταιριάζει με την αναμενόμενη τιμή.
+Η ενημέρωση ακυρώθηκε για λόγους ασφαλείας.</value>
+  </data>
+  <data name="UpdateDownloadFailed" xml:space="preserve">
+    <value>Αποτυχία λήψης της ενημέρωσης:
+{0}</value>
+  </data>
+  <data name="UpdateExeMissing" xml:space="preserve">
+    <value>Η ενημέρωση που λήφθηκε δεν περιέχει το ZenTimings.exe.
+Η ενημέρωση ακυρώθηκε.</value>
+  </data>
+  <data name="UpdateFailed" xml:space="preserve">
+    <value>Η ενημέρωση απέτυχε</value>
+  </data>
+  <data name="UpdateMetadataSignatureInvalid" xml:space="preserve">
+    <value>Η επαλήθευση υπογραφής των μεταδεδομένων ενημέρωσης απέτυχε. Το XML της ενημέρωσης ίσως έχει αλλοιωθεί. Η ενημέρωση ακυρώθηκε για λόγους ασφαλείας.</value>
+  </data>
+  <data name="UpdateNotNewer" xml:space="preserve">
+    <value>Η έκδοση που λήφθηκε ({0}) δεν είναι νεότερη από την εγκατεστημένη ({1}).
+Η ενημέρωση ακυρώθηκε για λόγους ασφαλείας.</value>
+  </data>
+  <data name="UpdateNow" xml:space="preserve">
+    <value>Ενημέρωση τώρα</value>
+  </data>
+  <data name="UpdateServerUnavailable" xml:space="preserve">
+    <value>Υπάρχει πρόβλημα σύνδεσης με τον διακομιστή ενημερώσεων. Ελέγξτε τη σύνδεσή σας στο διαδίκτυο και δοκιμάστε ξανά αργότερα.</value>
+  </data>
+  <data name="UpdateSignatureInvalid" xml:space="preserve">
+    <value>Η επαλήθευση υπογραφής της ενημέρωσης απέτυχε. Το αρχείο που λήφθηκε ίσως έχει αλλοιωθεί.
+Η ενημέρωση ακυρώθηκε για λόγους ασφαλείας.</value>
+  </data>
+  <data name="UpdateStartupTaskFailed" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η ενημέρωση της εργασίας εκκίνησης των Windows.</value>
+  </data>
+  <data name="UpdateTitle" xml:space="preserve">
+    <value>Ενημέρωση ZenTimings</value>
+  </data>
+  <data name="Value" xml:space="preserve">
+    <value>Τιμή</value>
+  </data>
+  <data name="VerifyingChecksum" xml:space="preserve">
+    <value>Επαλήθευση αθροίσματος ελέγχου...</value>
+  </data>
+  <data name="VerifyingSignature" xml:space="preserve">
+    <value>Επαλήθευση ψηφιακής υπογραφής...</value>
+  </data>
+  <data name="VerifyingUpdate" xml:space="preserve">
+    <value>Επαλήθευση ενημέρωσης...</value>
+  </data>
+  <data name="Version" xml:space="preserve">
+    <value>Έκδοση</value>
+  </data>
+  <data name="VersionNumber" xml:space="preserve">
+    <value>Έκδοση {0}</value>
+  </data>
+  <data name="ViewFullScreenshot" xml:space="preserve">
+    <value>Προβολή ολόκληρου του στιγμιότυπου οθόνης</value>
+  </data>
+  <data name="VisitMotherboardPage" xml:space="preserve">
+    <value>Κάντε κλικ για να επισκεφθείτε τη σελίδα {0}</value>
+  </data>
+  <data name="Voltage" xml:space="preserve">
+    <value>Τάση</value>
+  </data>
+  <data name="Voltages" xml:space="preserve">
+    <value>Τάσεις</value>
+  </data>
+  <data name="WaitingForDriverCleanup" xml:space="preserve">
+    <value>Αναμονή για τον καθαρισμό του οδηγού...</value>
+  </data>
+  <data name="Warning" xml:space="preserve">
+    <value>Προειδοποίηση</value>
+  </data>
+  <data name="WckCkRatioHint" xml:space="preserve">
+    <value>Λόγος WCK προς CK, τα δεδομένα κινούνται στο WCK</value>
+  </data>
+  <data name="WhatHappened" xml:space="preserve">
+    <value>Τι συνέβη;</value>
+  </data>
+  <data name="WhatsNew" xml:space="preserve">
+    <value>Τι νέο υπάρχει</value>
+  </data>
+  <data name="WheaErrorsSinceBoot" xml:space="preserve">
+    <value>Σφάλματα από την εκκίνηση</value>
+  </data>
+  <data name="Win32ErrorDescription" xml:space="preserve">
+    <value>{0} (σφάλμα {1})</value>
+  </data>
+  <data name="Yes" xml:space="preserve">
+    <value>Ναι</value>
+  </data>
+</root>

@@ -33,15 +33,53 @@ when none is chosen. English is built in. Other languages are added as text file
 - **Placeholders that don't fit:** if a translated text's `{n}` placeholders don't fit the arguments, `Format` and
   `Plural` fall back to the English text instead of failing.
 
+## Translation status
+
+English (`Strings.resx`) is the source. Every other file was machine translated and has not been reviewed by a native
+speaker yet; the comment at the top of each file says the same. The plural forms are the ones each plural key has in
+that file (see Plural rules below). The tests check that this table lists exactly the files in `WPF/Localization`.
+
+| Culture | File | Language | Status | Plural forms |
+|---|---|---|---|---|
+| bg | `Strings.bg.resx` | Български | Machine translation, owner review pending | one, other |
+| cs | `Strings.cs.resx` | Čeština | Machine translation, unreviewed | one, few, other |
+| da | `Strings.da.resx` | Dansk | Machine translation, unreviewed | one, other |
+| de | `Strings.de.resx` | Deutsch | Machine translation, unreviewed | one, other |
+| el | `Strings.el.resx` | Ελληνικά | Machine translation, unreviewed | one, other |
+| es | `Strings.es.resx` | Español | Machine translation, unreviewed | one, other |
+| fi | `Strings.fi.resx` | Suomi | Machine translation, unreviewed | one, other |
+| fr | `Strings.fr.resx` | Français | Machine translation, unreviewed | one, other |
+| hu | `Strings.hu.resx` | Magyar | Machine translation, unreviewed | one, other |
+| it | `Strings.it.resx` | Italiano | Machine translation, unreviewed | one, other |
+| ja | `Strings.ja.resx` | 日本語 | Machine translation, unreviewed | other |
+| ko | `Strings.ko.resx` | 한국어 | Machine translation, unreviewed | other |
+| lv | `Strings.lv.resx` | Latviešu | Machine translation, unreviewed | zero, one, other |
+| nb | `Strings.nb.resx` | Norsk bokmål | Machine translation, unreviewed | one, other |
+| nl | `Strings.nl.resx` | Nederlands | Machine translation, unreviewed | one, other |
+| pl | `Strings.pl.resx` | Polski | Machine translation, unreviewed | one, few, many, other |
+| pt | `Strings.pt.resx` | Português | Machine translation, unreviewed | one, other |
+| ru | `Strings.ru.resx` | Русский | Machine translation, unreviewed | one, few, many, other |
+| sk | `Strings.sk.resx` | Slovenčina | Machine translation, unreviewed | one, few, other |
+| sv | `Strings.sv.resx` | Svenska | Machine translation, unreviewed | one, other |
+| tr | `Strings.tr.resx` | Türkçe | Machine translation, unreviewed | one, other |
+| uk | `Strings.uk.resx` | Українська | Machine translation, unreviewed | one, few, many, other |
+| vi | `Strings.vi.resx` | Tiếng Việt | Machine translation, unreviewed | other |
+| zh-Hans | `Strings.zh-Hans.resx` | 简体中文 | Machine translation, unreviewed | other |
+
+When a native speaker has reviewed a file, change its status here (for example "Reviewed by <name>, <date>") and
+update the comment at the top of the file.
+
 ## Adding a language
 
 1. Copy `WPF/Localization/Strings.resx` to `WPF/Localization/Strings.<culture>.resx`, for example `Strings.de.resx`.
    A neutral culture (`de`) also covers its regions (`de-AT`, `de-CH`); a regional file overrides only the keys it has.
 2. Set `LanguageName` to the name of the language in that language.
 3. Translate the values. Keep the keys and every `{0}`, `{1}`... placeholder, including format strings such as `{0:X2}`.
-   You can leave out keys: they fall back to English.
-4. Plurals: translate both `Key.one` and `Key.other`. A language with more plural forms can add `Key.zero`, `Key.two`,
-   `Key.few` or `Key.many` for any `Key.other` in `Strings.resx`. It also needs a plural rule (see Conventions).
+   At run time a missing key falls back to English, but the tests expect a shipped file to have every key; a value
+   that stays English (an acronym, a theme name) is simply copied.
+4. Plurals: each plural key (`Key.other` in `Strings.resx`) needs exactly the forms of the language's plural rule, for
+   example `Key.one`, `Key.few`, `Key.many` and `Key.other` in Russian. A language whose rule is not in `UiText` yet
+   needs one (see Plural rules below). Add the file to the Translation status table.
 5. Add the file to `WPF/ZenTimings.csproj`. It is a classic project with an explicit file list:
 
    ```xml
@@ -53,8 +91,9 @@ when none is chosen. English is built in. Other languages are added as text file
 
    `WithCulture` false keeps it in the main assembly instead of a satellite assembly. `LogicalName` is the name
    `LanguageCatalog` looks for.
-6. Run the localization tests (see below). They check the new file: no keys that `Strings.resx` lacks (plural forms
-   aside), the same placeholders as English, and a `LanguageName`.
+6. Run the localization tests (see below). They check the new file: every key of `Strings.resx` and no other (plural
+   forms aside), the same placeholders as English, the plural forms of its rule, a `LanguageName` that is not the
+   English one, its entry in `ZenTimings.csproj` and its row in the Translation status table.
 
 ## Conventions
 
@@ -75,10 +114,26 @@ when none is chosen. English is built in. Other languages are added as text file
   `WPF/Localization/CoreText.cs` maps them. Core error texts (`Core.*`, `IODriver.*`, `IODriverFeature.*`) are shown
   only when a translation has them. In English the core's own text is shown unchanged; the English values in
   `Strings.resx` are the source for translators.
-- **Plural rules:** `UiText` keeps a table of plural rules per language. English (`one` for 1, `other` for everything
-  else) is the default for every language without an entry. Register a rule for a language whose plurals differ with
-  `UiText.RegisterPluralRule("ru", count => ...)`. The rule returns `zero`, `one`, `two`, `few`, `many` or `other`.
-  A missing form falls back to `.other`.
+- **Plural rules:** `UiText.cs` keeps two tables side by side, keyed by language (two-letter name, or a full culture
+  name): `pluralRules`, the CLDR rule for whole numbers, and `pluralCategories`, the forms each plural key has in that
+  language's file (the categories the rule returns, plus `other`). English (`one` for 1, `other` for everything else)
+  is the default for every language without an entry; that covers bg, da, de, el, es, fi, hu, it, nb, nl, sv and tr.
+  The others:
+
+  | Languages | Rule | Forms in the file |
+  |---|---|---|
+  | fr, pt | `one` for 0 and 1 | one, other |
+  | cs, sk | `one` 1, `few` 2-4 | one, few, other |
+  | pl | `one` 1, `few` 2-4, 22-24... (not 12-14), `many` the rest | one, few, many, other |
+  | ru, uk | `one` 1, 21, 31... (not 11), `few` 2-4, 22-24... (not 12-14), `many` the rest | one, few, many, other |
+  | lv | `zero` 0, 10-20, 30..., `one` 1, 21... (not 11), `other` the rest | zero, one, other |
+  | ja, ko, vi, zh | always `other` | other (a `.one` equal to `.other` is allowed) |
+
+  Portuguese has one file (`pt`) and one rule for every `pt-*` culture. It is the CLDR rule of `pt` (Brazil); CLDR's
+  `pt-PT` counts only 1 as `one`, so in Portugal "0" takes the singular form. That small difference is accepted.
+
+  A new language with other plurals adds its rule and its forms to both tables. `UiText.RegisterPluralRule` changes a
+  rule at run time (the tests use it). A missing form falls back to `.other`.
 - **N/A:** `"N/A"` stays the internal placeholder for a value that is not there, because the core and the timing panels
   compare against it. It is shown as `NotAvailableShort`: `TimingRow` and the N/A converters translate it, and the
   greyed-out value style recognizes both forms (`WPF/Converters/NotAvailableConverters.cs`).
@@ -100,6 +155,13 @@ The following stay English by design:
   look the same in every language.
 - **UI culture:** `CurrentUICulture` follows the language only when ZenTimings has texts for it. Otherwise it stays
   en-US, so .NET's own messages in logs stay English.
+- **Which file a culture uses:** the culture's own file, else the first file up its parent chain, else English. So
+  `de-AT` and `de-CH` use `de`, `es-MX` uses `es`, `fr-CA` uses `fr`, every `pt-*` culture (`pt-BR`, `pt-PT`,
+  `pt-AO`...) uses `pt`, and `zh-CN` and `zh-SG` use `zh-Hans`. `zh-TW`, `zh-HK` and `zh-MO` (parent `zh-Hant`) have
+  no file and get English. A small alias table in `LanguageCatalog.cs` covers cultures whose parent chain does not
+  reach the file: `no`, `nn` and `nn-NO` use `nb`.
+- **Portuguese:** `Strings.pt.resx` aims at wording that works in Brazil and Portugal. Where there is no neutral term
+  it keeps the Brazilian one (for example `arquivo`, `salvar`, `tela`, `configurações`).
 - **When the language is chosen:** in the `App` constructor, before `App.xaml`'s resources load, because their styles
   hold texts too.
 - **Driver cleanup:** the cleanup process (`ZenTimings.exe /driver-cleanup`, started on exit to remove the inpoutx64
@@ -118,7 +180,11 @@ checks:
 - each `Format` / `Plural` call passes exactly the arguments its text uses;
 - XAML texts have no placeholders, except in a `StringFormat`;
 - `Strings.resx` has no unused keys;
-- language files have no extra keys and the same placeholders as English;
+- language files have every key and no extra ones, the same placeholders as English, a `LanguageName` of their own and
+  exactly the plural forms of their language; the neutral file has only `one` and `other`;
+- every language file is embedded by `WPF/ZenTimings.csproj` and listed in the Translation status table, with its
+  language name and plural forms;
+- the plural rules return only the forms their files have, and the culture mapping (parent chain and aliases);
 - at run time: the fallback chain, plurals, placeholders that don't fit, and the `CoreText` mappings, including that
   English output is the core's own text.
 
