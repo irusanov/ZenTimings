@@ -1499,7 +1499,7 @@ namespace ZenTimings
                         string user;
                         return InpOutUsage.IsUsedByOtherProcess(0, out user) ? user : null;
                     };
-                    reason = ZenStates.Core.Drivers.IODriverDiagnostics.Diagnose().ToMessage();
+                    reason = CoreText.For(ZenStates.Core.Drivers.IODriverDiagnostics.Diagnose());
                 }
                 catch (Exception ex)
                 {
@@ -1508,7 +1508,8 @@ namespace ZenTimings
                 }
 
                 MessageBoxButtonModel pressed = ProblemReport.ShowErrorWithButtons(
-                    UiText.Format("InpOutDriverUnavailable", reason, ZenStates.Core.Drivers.IODriverDiagnostics.FeatureLossText),
+                    UiText.Format("InpOutDriverUnavailable", reason, CoreText.ForLostFeatures(
+                        ZenStates.Core.Drivers.IODriverDiagnostics.LostFeatures, ZenStates.Core.Drivers.IODriverDiagnostics.FeatureLossText)),
                     UiText.Get("Error"),
                     null,
                     this,

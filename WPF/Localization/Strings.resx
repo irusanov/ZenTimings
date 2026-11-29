@@ -1325,6 +1325,225 @@ Without the driver, {1}. The rest of ZenTimings works as usual. You can turn thi
   <data name="IoDriver" xml:space="preserve">
     <value>IO Driver</value>
   </data>
+  <data name="IODriver.AntiCheatActive" xml:space="preserve">
+    <value>An anti-cheat driver is running and is probably blocking the I/O driver: {0}.</value>
+  </data>
+  <data name="IODriver.DeviceAccessDenied" xml:space="preserve">
+    <value>Access to the InpOut device is denied, although ZenTimings runs as administrator. Another application or an anti-cheat has restricted the device.</value>
+  </data>
+  <data name="IODriver.DllBadImage" xml:space="preserve">
+    <value>{0} is damaged or is not built for this version of Windows.</value>
+  </data>
+  <data name="IODriver.DllBlockedByAntivirus" xml:space="preserve">
+    <value>Your antivirus blocked {0}.</value>
+  </data>
+  <data name="IODriver.DllBlockedByPolicy" xml:space="preserve">
+    <value>Windows blocked {0} by policy (Smart App Control, AppLocker or a Group Policy).</value>
+  </data>
+  <data name="IODriver.DllDependencyMissing" xml:space="preserve">
+    <value>{0} could not be loaded because a library it needs is missing.</value>
+  </data>
+  <data name="IODriver.DllLoadFailed" xml:space="preserve">
+    <value>{0} could not be loaded: {1}.</value>
+  </data>
+  <data name="IODriver.DllMissing" xml:space="preserve">
+    <value>{0} was not found in the ZenTimings folder.</value>
+  </data>
+  <data name="IODriver.DriverBlockedByBlocklist" xml:space="preserve">
+    <value>Windows blocked the InpOut driver from loading. The driver is probably on the Microsoft Vulnerable Driver Blocklist, which is on.</value>
+  </data>
+  <data name="IODriver.DriverBlockedByHvci" xml:space="preserve">
+    <value>Windows blocked the InpOut driver from loading. Memory Integrity (HVCI) is on and does not allow drivers that are not compatible with it.</value>
+  </data>
+  <data name="IODriver.DriverBlockedByPolicy" xml:space="preserve">
+    <value>Windows blocked the InpOut driver from loading. Memory Integrity, the Vulnerable Driver Blocklist or a code integrity policy may be the cause.</value>
+  </data>
+  <data name="IODriver.DriverFileDeleted" xml:space="preserve">
+    <value>The InpOut driver file is missing: it was deleted, probably by an antivirus.</value>
+  </data>
+  <data name="IODriver.DriverFileNotFound" xml:space="preserve">
+    <value>The InpOut driver file the service points to was not found.</value>
+  </data>
+  <data name="IODriver.DriverSignatureRejected" xml:space="preserve">
+    <value>Windows rejected the signature of the InpOut driver file (it is unsigned, tampered with, or its signing certificate is no longer accepted).</value>
+  </data>
+  <data name="IODriver.DriverStartFailed" xml:space="preserve">
+    <value>The InpOut driver service could not be started: {0}.</value>
+  </data>
+  <data name="IODriver.FixAntiCheatActive" xml:space="preserve">
+    <value>Close the game and its anti-cheat (or stop its service), then restart ZenTimings. Some anti-cheats stay active until the computer is restarted.</value>
+  </data>
+  <data name="IODriver.FixDeviceAccessDenied" xml:space="preserve">
+    <value>Close other hardware monitoring tools and anti-cheat software, then restart the computer.</value>
+  </data>
+  <data name="IODriver.FixDllBadImage" xml:space="preserve">
+    <value>Re-download ZenTimings and replace the whole folder.</value>
+  </data>
+  <data name="IODriver.FixDllBlockedByAntivirus" xml:space="preserve">
+    <value>Add the ZenTimings folder to the antivirus exclusions, restore the file from quarantine and start ZenTimings again.</value>
+  </data>
+  <data name="IODriver.FixDllBlockedByPolicy" xml:space="preserve">
+    <value>Turn off Smart App Control (Windows Security &gt; App &amp; browser control) or allow ZenTimings in the policy, then start it again.</value>
+  </data>
+  <data name="IODriver.FixDllDependencyMissing" xml:space="preserve">
+    <value>Install the latest Microsoft Visual C++ Redistributable (x64) and make sure the ZenTimings folder was extracted completely.</value>
+  </data>
+  <data name="IODriver.FixDllLoadFailed" xml:space="preserve">
+    <value>Re-download ZenTimings, extract it to a folder of its own and start it as administrator.</value>
+  </data>
+  <data name="IODriver.FixDllMissing" xml:space="preserve">
+    <value>Reinstall or re-extract ZenTimings. If the file keeps disappearing, your antivirus is probably deleting it: add the ZenTimings folder to its exclusions and restore the file.</value>
+  </data>
+  <data name="IODriver.FixDriverBlocked" xml:space="preserve">
+    <value>To allow the driver, turn off Memory Integrity (Windows Security &gt; Device security &gt; Core isolation) and/or the Microsoft Vulnerable Driver Blocklist, then restart the computer. Be aware that these protections are turned off for the whole system, not just for ZenTimings.</value>
+  </data>
+  <data name="IODriver.FixDriverFileDeleted" xml:space="preserve">
+    <value>Restore the file from the antivirus quarantine or restart ZenTimings so the driver is extracted again, and add the ZenTimings folder to the antivirus exclusions.</value>
+  </data>
+  <data name="IODriver.FixDriverFileNotFound" xml:space="preserve">
+    <value>Restart ZenTimings so the driver is extracted again. If the file vanishes, an antivirus is probably deleting it.</value>
+  </data>
+  <data name="IODriver.FixDriverSignatureRejected" xml:space="preserve">
+    <value>Re-download ZenTimings to get an unmodified driver. If the problem persists, Smart App Control or Memory Integrity may be blocking it (see details).</value>
+  </data>
+  <data name="IODriver.FixDriverStartFailed" xml:space="preserve">
+    <value>Restart the computer and start ZenTimings as administrator.</value>
+  </data>
+  <data name="IODriver.FixNotDetermined" xml:space="preserve">
+    <value>Close other tools that use the InpOut or WinIo driver (HWiNFO, OpenHardwareMonitor, game anti-cheat), restart the computer and run ZenTimings as administrator.</value>
+  </data>
+  <data name="IODriver.FixRecovered" xml:space="preserve">
+    <value>Restart ZenTimings to use it.</value>
+  </data>
+  <data name="IODriver.FixRunAsAdministrator" xml:space="preserve">
+    <value>Close ZenTimings and start it again with "Run as administrator".</value>
+  </data>
+  <data name="IODriver.FixRunningButNotAvailableAtStart" xml:space="preserve">
+    <value>Restart ZenTimings. If this keeps happening, check the service start type (see details) and what else starts or stops the driver.</value>
+  </data>
+  <data name="IODriver.FixRunningButNotResponding" xml:space="preserve">
+    <value>Another application may hold the driver in an exclusive state, or it may be marked for deletion. Close other hardware monitoring tools; restarting the computer also clears it, but is not required.</value>
+  </data>
+  <data name="IODriver.FixServiceAccessDenied" xml:space="preserve">
+    <value>Close other security or anti-cheat software and restart the computer.</value>
+  </data>
+  <data name="IODriver.FixServiceConfigChanged" xml:space="preserve">
+    <value>Set it back with "sc config inpoutx64 start= demand" in an administrator command prompt, then start ZenTimings again. If that is refused, run uninstall_inpoutx64_driver.bat from the ZenTimings folder as administrator to remove the driver service.</value>
+  </data>
+  <data name="IODriver.FixServiceConfigChangedManaged" xml:space="preserve">
+    <value>Set it back with "sc config inpoutx64 start= demand" in an administrator command prompt, then start ZenTimings again. If that is refused, contact your IT administrator (this PC looks managed by an organization) instead of removing the service yourself.</value>
+  </data>
+  <data name="IODriver.FixServiceDisabled" xml:space="preserve">
+    <value>If you did not disable it yourself, a Windows update or a security tool probably did, because of known security problems with this driver. ZenTimings runs without it, but {0}. To use it anyway, at your own risk, run "sc config inpoutx64 start= demand" in an administrator command prompt and restart the computer.</value>
+  </data>
+  <data name="IODriver.FixServiceDisabledManaged" xml:space="preserve">
+    <value>Contact your IT administrator before changing it: it was most likely disabled on purpose, and re-enabling or removing it would go around your organization's settings. ZenTimings runs without it, but {0}.</value>
+  </data>
+  <data name="IODriver.FixServiceNotCreated" xml:space="preserve">
+    <value>Restart the computer and start ZenTimings as administrator. If it still fails, check that Memory Integrity and the Microsoft Vulnerable Driver Blocklist are not blocking the driver (see details).</value>
+  </data>
+  <data name="IODriver.FixServiceStartDenied" xml:space="preserve">
+    <value>Close security or anti-cheat software and start ZenTimings again.</value>
+  </data>
+  <data name="IODriver.FixWaitForDriverUser" xml:space="preserve">
+    <value>Close {0}: it has the driver open. The service recovers on its own once every program using it has closed; then start ZenTimings again. Restarting the computer also clears it, but it is not required. If it stays stuck after they have closed, run uninstall_inpoutx64_driver.bat from the ZenTimings folder as administrator to remove the driver service.</value>
+  </data>
+  <data name="IODriver.FixWaitForDriverUserManaged" xml:space="preserve">
+    <value>Close {0}: it has the driver open. The service recovers on its own once every program using it has closed; then start ZenTimings again. Restarting the computer also clears it, but it is not required. If it stays stuck after they have closed, contact your IT administrator (this PC looks managed by an organization) instead of removing the service yourself.</value>
+  </data>
+  <data name="IODriver.FixWaitForDriverUsers" xml:space="preserve">
+    <value>Close the programs that use I/O drivers (HWiNFO, other hardware monitors, other ZenTimings windows, game anti-cheat). The service recovers on its own once they have closed; then start ZenTimings again. Restarting the computer also clears it, but it is not required. If it stays stuck after they have closed, run uninstall_inpoutx64_driver.bat from the ZenTimings folder as administrator to remove the driver service.</value>
+  </data>
+  <data name="IODriver.FixWaitForDriverUsersManaged" xml:space="preserve">
+    <value>Close the programs that use I/O drivers (HWiNFO, other hardware monitors, other ZenTimings windows, game anti-cheat). The service recovers on its own once they have closed; then start ZenTimings again. Restarting the computer also clears it, but it is not required. If it stays stuck after they have closed, contact your IT administrator (this PC looks managed by an organization) instead of removing the service yourself.</value>
+  </data>
+  <data name="IODriver.NotAdministrator" xml:space="preserve">
+    <value>ZenTimings is not running as administrator, so the I/O driver can't be installed or opened.</value>
+  </data>
+  <data name="IODriver.NotDetermined" xml:space="preserve">
+    <value>The I/O driver is not loaded, and the exact reason could not be determined.</value>
+  </data>
+  <data name="IODriver.Recovered" xml:space="preserve">
+    <value>The InpOut driver service was stopped. It could be started now.</value>
+  </data>
+  <data name="IODriver.RunningButNotAvailableAtStart" xml:space="preserve">
+    <value>The InpOut driver is running and can be opened now, but it was not available when ZenTimings started. It was most likely stopped or blocked at that moment and started afterwards.</value>
+  </data>
+  <data name="IODriver.RunningButNotResponding" xml:space="preserve">
+    <value>The InpOut driver service is running but ZenTimings could not talk to it.</value>
+  </data>
+  <data name="IODriver.ServiceAccessDenied" xml:space="preserve">
+    <value>Access to the InpOut driver service was denied, although ZenTimings runs as administrator. A security product or anti-cheat is probably protecting it.</value>
+  </data>
+  <data name="IODriver.ServiceConfigChanged" xml:space="preserve">
+    <value>The InpOut driver service is stopped and can't be started: its start type is "{0}", but the driver is installed as on-demand. Another program or a tweak changed the service settings.</value>
+  </data>
+  <data name="IODriver.ServiceDisabled" xml:space="preserve">
+    <value>The InpOut driver service is disabled (its start type is set to 4), so Windows will not load it. This is probably deliberate: a Windows or Microsoft security mitigation for this driver, a security tool or an administrator can switch drivers off this way.</value>
+  </data>
+  <data name="IODriver.ServiceMarkedForDeletion" xml:space="preserve">
+    <value>The InpOut driver service is marked for deletion, so it can't be started. Another application removed it while a program still had the driver open.</value>
+  </data>
+  <data name="IODriver.ServiceNotCreated" xml:space="preserve">
+    <value>The InpOut driver service was not created. Another application may have removed it, or Windows or a security product refused to install the driver.</value>
+  </data>
+  <data name="IODriver.ServiceStartDenied" xml:space="preserve">
+    <value>Windows denied starting the InpOut driver service. Security software or an anti-cheat is probably protecting the service control manager.</value>
+  </data>
+  <data name="IODriver.ServiceStopPending" xml:space="preserve">
+    <value>The InpOut driver service is in the "stopping" state, so it can't be used right now. Windows can't finish stopping it while a program still has the driver open, for example after another application tried to remove it.</value>
+  </data>
+  <data name="IODriverDetailLine" xml:space="preserve">
+    <value>- {0}</value>
+    <comment>One line of the technical details (English) of the I/O driver diagnosis.</comment>
+  </data>
+  <data name="IODriverFeature.BclkDetection" xml:space="preserve">
+    <value>BCLK detection is not available</value>
+    <comment>A clause, shown inside other sentences: it completes "Without the driver, ..." and "ZenTimings runs without it, but ...".</comment>
+  </data>
+  <data name="IODriverFeature.MemoryImpedance" xml:space="preserve">
+    <value>the memory impedance values (ProcODT, RTT, drive strengths) are not available</value>
+    <comment>A clause, shown inside other sentences: it completes "Without the driver, ..." and "ZenTimings runs without it, but ...".</comment>
+  </data>
+  <data name="IODriverFeature.MemoryImpedanceBclkDetection" xml:space="preserve">
+    <value>the memory impedance values (ProcODT, RTT, drive strengths) and BCLK detection are not available</value>
+    <comment>A clause, shown inside other sentences: it completes "Without the driver, ..." and "ZenTimings runs without it, but ...".</comment>
+  </data>
+  <data name="IODriverHeadlineAndFix" xml:space="preserve">
+    <value>{0}
+
+{1}</value>
+  </data>
+  <data name="IODriverStartType.Automatic" xml:space="preserve">
+    <value>automatic</value>
+    <comment>Windows service start type, shown inside IODriver.ServiceConfigChanged.</comment>
+  </data>
+  <data name="IODriverStartType.Boot" xml:space="preserve">
+    <value>boot</value>
+    <comment>Windows service start type, shown inside IODriver.ServiceConfigChanged.</comment>
+  </data>
+  <data name="IODriverStartType.Disabled" xml:space="preserve">
+    <value>DISABLED</value>
+    <comment>Windows service start type, shown inside IODriver.ServiceConfigChanged.</comment>
+  </data>
+  <data name="IODriverStartType.Manual" xml:space="preserve">
+    <value>manual</value>
+    <comment>Windows service start type, shown inside IODriver.ServiceConfigChanged.</comment>
+  </data>
+  <data name="IODriverStartType.System" xml:space="preserve">
+    <value>system</value>
+    <comment>Windows service start type, shown inside IODriver.ServiceConfigChanged.</comment>
+  </data>
+  <data name="IODriverStartType.Unknown" xml:space="preserve">
+    <value>unknown ({0})</value>
+    <comment>Windows service start type that is not known; {0} = its number.</comment>
+  </data>
+  <data name="IODriverTextAndDetails" xml:space="preserve">
+    <value>{0}
+
+Details:
+{1}</value>
+  </data>
   <data name="JedecBase" xml:space="preserve">
     <value>JEDEC Base</value>
   </data>
@@ -2316,6 +2535,9 @@ Details were written to {1}</value>
   <data name="UnknownDieStepping" xml:space="preserve">
     <value>(Unknown 0x{0:X2})</value>
   </data>
+  <data name="UnknownError" xml:space="preserve">
+    <value>unknown error</value>
+  </data>
   <data name="UnknownToken" xml:space="preserve">
     <value>Token not known</value>
   </data>
@@ -2450,6 +2672,10 @@ The update has been cancelled for security reasons.</value>
   </data>
   <data name="WheaErrorsSinceBoot" xml:space="preserve">
     <value>Errors since boot</value>
+  </data>
+  <data name="Win32ErrorDescription" xml:space="preserve">
+    <value>{0} (error {1})</value>
+    <comment>{0} = the Windows description of the error, {1} = its number.</comment>
   </data>
   <data name="Yes" xml:space="preserve">
     <value>Yes</value>

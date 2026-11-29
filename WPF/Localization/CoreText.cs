@@ -3,6 +3,7 @@ using System.Diagnostics;
 using System.Globalization;
 using ZenStates.Core;
 using ZenStates.Core.Hardware;
+using ZenStates.Core.Drivers;
 using ZenStates.Core.Hardware.Apob;
 
 namespace ZenTimings.Localization
@@ -83,6 +84,127 @@ namespace ZenTimings.Localization
         internal static string For(BclkStatus status)
         {
             return UiText.Get(BclkKeyPrefix + status);
+        }
+
+        internal const string IODriverKeyPrefix = "IODriver.";
+        internal const string IODriverFeatureKeyPrefix = "IODriverFeature.";
+        internal const string IODriverStartTypeKeyPrefix = "IODriverStartType.";
+
+        /// <summary>
+        /// The I/O driver diagnosis as one text: headline, suggested fix and the details (which stay English, they are
+        /// technical). When neither the headline nor the fix has a translation it is the core's own English text,
+        /// <see cref="IODriverDiagnosis.ToMessage"/>, unchanged.
+        /// </summary>
+        internal static string For(IODriverDiagnosis diagnosis, bool includeDetails = true)
+        {
+            if (diagnosis == null)
+                return string.Empty;
+
+            string headline = TranslateIODriver(diagnosis.HeadlineCode, diagnosis.HeadlineArgs);
+            string fix = string.IsNullOrEmpty(diagnosis.Fix) ? null : TranslateIODriver(diagnosis.FixCode, diagnosis.FixArgs);
+            if (headline == null && fix == null)
+                return diagnosis.ToMessage(includeDetails);
+
+            headline = headline ?? diagnosis.Headline ?? string.Empty;
+            fix = fix ?? diagnosis.Fix;
+
+            string text = string.IsNullOrEmpty(fix)
+                ? headline
+                : UiText.Format("IODriverHeadlineAndFix", headline, fix);
+
+            if (includeDetails && diagnosis.Details.Count > 0)
+            {
+                var lines = new System.Text.StringBuilder();
+                foreach (string line in diagnosis.Details)
+                {
+                    if (lines.Length > 0)
+                        lines.Append('\n');
+                    lines.Append(UiText.Format("IODriverDetailLine", line));
+                }
+
+                text = UiText.Format("IODriverTextAndDetails", text, lines.ToString());
+            }
+
+            return text;
+        }
+
+        /// <summary>
+        /// What is lost without the I/O driver, as the clause that completes "Without the driver, ...";
+        /// <paramref name="englishFallback"/> (the core's English clause) when it has no translation.
+        /// </summary>
+        internal static string ForLostFeatures(IODriverFeature features, string englishFallback)
+        {
+            return UiText.TryGetTranslation(FeatureKey(features)) ?? englishFallback;
+        }
+
+        /// <summary>The key of a set of lost features: IODriverFeature. and the names of its flags in bit order.</summary>
+        internal static string FeatureKey(IODriverFeature features)
+        {
+            var name = new System.Text.StringBuilder(IODriverFeatureKeyPrefix);
+            foreach (IODriverFeature flag in Enum.GetValues(typeof(IODriverFeature)))
+            {
+                if (flag != IODriverFeature.None && (features & flag) == flag)
+                    name.Append(flag);
+            }
+
+            return name.ToString();
+        }
+
+        // The translated text of a diagnosis code, null when there is none (or it does not fit its arguments)
+        private static string TranslateIODriver(IODriverMessage code, object[] args)
+        {
+            if (code == IODriverMessage.None)
+                return null;
+
+            string format = UiText.TryGetTranslation(IODriverKeyPrefix + code);
+            if (format == null)
+                return null;
+
+            object[] values = new object[args?.Length ?? 0];
+            for (int i = 0; i < values.Length; i++)
+                values[i] = IODriverArgument(args[i]);
+
+            try
+            {
+                return string.Format(CultureInfo.CurrentCulture, format, values);
+            }
+            catch (FormatException ex)
+            {
+                Debug.WriteLine($"Localization: text '{IODriverKeyPrefix}{code}' does not fit its arguments: {ex.Message}");
+                return null;
+            }
+        }
+
+        // Arguments of the diagnosis codes as text: a start type or lost features by their keys, a Win32 error with
+        // the system's description of it; names (strings) as they are.
+        private static object IODriverArgument(object value)
+        {
+            if (value is IODriverFeature features)
+                return UiText.TryGet(FeatureKey(features)) ?? features.ToString();
+
+            if (value is IODriverStartType startType)
+            {
+                return Enum.IsDefined(typeof(IODriverStartType), startType)
+                    ? UiText.Get(IODriverStartTypeKeyPrefix + startType)
+                    : UiText.Format(IODriverStartTypeKeyPrefix + "Unknown", (int)startType);
+            }
+
+            if (value is int win32Error)
+            {
+                string description;
+                try
+                {
+                    description = new System.ComponentModel.Win32Exception(win32Error).Message;
+                }
+                catch
+                {
+                    description = UiText.Get("UnknownError");
+                }
+
+                return UiText.Format("Win32ErrorDescription", description, win32Error);
+            }
+
+            return value;
         }
     }
 }

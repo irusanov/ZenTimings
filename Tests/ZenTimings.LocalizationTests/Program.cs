@@ -7,6 +7,7 @@ using System.Text.RegularExpressions;
 using System.Threading;
 using System.Xml.Linq;
 using ZenStates.Core;
+using ZenStates.Core.Drivers;
 using ZenStates.Core.Hardware;
 using ZenTimings.Localization;
 
@@ -56,6 +57,53 @@ internal static class Program
         {
             foreach (string name in Enum.GetNames(typeof(BclkStatus)))
                 HasKey("BclkStatus." + name);
+        });
+
+        Run("Every I/O driver code, start type and lost feature set has an English text", () =>
+        {
+            foreach (IODriverMessage code in Enum.GetValues(typeof(IODriverMessage)))
+            {
+                if (code != IODriverMessage.None)
+                    HasKey(CoreText.IODriverKeyPrefix + code);
+            }
+
+            foreach (string name in Enum.GetNames(typeof(IODriverStartType)))
+                HasKey(CoreText.IODriverStartTypeKeyPrefix + name);
+            HasKey(CoreText.IODriverStartTypeKeyPrefix + "Unknown");
+
+            foreach (IODriverFeature feature in Enum.GetValues(typeof(IODriverFeature)))
+            {
+                if (feature != IODriverFeature.None)
+                    HasKey(CoreText.FeatureKey(feature));
+            }
+
+            HasKey(CoreText.FeatureKey(IODriverDiagnostics.LostFeatures));
+            string clause;
+            if (neutral.TryGetValue(CoreText.FeatureKey(IODriverDiagnostics.LostFeatures), out clause))
+                Equal(IODriverDiagnostics.FeatureLossText, clause);
+        });
+
+        Run("I/O driver texts use the arguments the core passes", () =>
+        {
+            // The codes with arguments (see IODriverMessage); all others have none
+            var argumentCounts = new Dictionary<IODriverMessage, int>
+            {
+                { IODriverMessage.DllMissing, 1 }, { IODriverMessage.DllBlockedByAntivirus, 1 }, { IODriverMessage.DllBlockedByPolicy, 1 },
+                { IODriverMessage.DllBadImage, 1 }, { IODriverMessage.DllDependencyMissing, 1 }, { IODriverMessage.DllLoadFailed, 2 },
+                { IODriverMessage.AntiCheatActive, 1 }, { IODriverMessage.ServiceConfigChanged, 1 }, { IODriverMessage.DriverStartFailed, 1 },
+                { IODriverMessage.FixWaitForDriverUser, 1 }, { IODriverMessage.FixWaitForDriverUserManaged, 1 },
+                { IODriverMessage.FixServiceDisabled, 1 }, { IODriverMessage.FixServiceDisabledManaged, 1 },
+            };
+
+            foreach (IODriverMessage code in Enum.GetValues(typeof(IODriverMessage)))
+            {
+                if (code == IODriverMessage.None)
+                    continue;
+
+                int count;
+                argumentCounts.TryGetValue(code, out count);
+                CheckPlaceholders(CoreText.IODriverKeyPrefix + code, count, "IODriverMessage");
+            }
         });
 
         Run("Every UiText key used in C# exists", () =>
@@ -162,7 +210,9 @@ internal static class Program
             {
                 // Built from enum names (CoreText), or read by LanguageCatalog
                 if (key.StartsWith("Core.", StringComparison.Ordinal) || key.StartsWith("CoreStage.", StringComparison.Ordinal) ||
-                    key.StartsWith("BclkStatus.", StringComparison.Ordinal) || key == "LanguageName")
+                    key.StartsWith("BclkStatus.", StringComparison.Ordinal) || key.StartsWith("IODriver.", StringComparison.Ordinal) ||
+                    key.StartsWith("IODriverFeature.", StringComparison.Ordinal) ||
+                    key.StartsWith("IODriverStartType.", StringComparison.Ordinal) || key == "LanguageName")
                     continue;
 
                 // A plural form is used through its base key
@@ -301,6 +351,47 @@ internal static class Program
             Equal("core english", CoreText.For(CoreStatus.None, null, "core english"));
         });
 
+        Run("I/O driver diagnosis: English is the core's text as is", () =>
+        {
+            UiText.SetLanguage("en");
+            IODriverDiagnosis d = Diagnosis(IODriverMessage.DllMissing, "inpoutx64.dll was not found in the ZenTimings folder.",
+                new object[] { "inpoutx64.dll" }, IODriverMessage.FixDllMissing, "Reinstall.", new object[0], @"Expected at: C:\x");
+            Equal(d.ToMessage(), CoreText.For(d));
+            Equal(d.ToMessage(false), CoreText.For(d, false));
+            Equal(IODriverDiagnostics.FeatureLossText,
+                CoreText.ForLostFeatures(IODriverDiagnostics.LostFeatures, IODriverDiagnostics.FeatureLossText));
+        });
+
+        Run("I/O driver diagnosis: translated pieces, English where there is none", () =>
+        {
+            UiText.SetLanguage("de");
+            IODriverDiagnosis d = Diagnosis(IODriverMessage.DllMissing, "inpoutx64.dll was not found in the ZenTimings folder.",
+                new object[] { "inpoutx64.dll" }, IODriverMessage.FixDllMissing, "Reinstall.", new object[0], @"Expected at: C:\x");
+            Equal("inpoutx64.dll fehlt im ZenTimings-Ordner.\n\nReinstall.\n\nDetails:\n- Expected at: C:\\x", CoreText.For(d));
+
+            d = Diagnosis(IODriverMessage.ServiceConfigChanged, "english", new object[] { IODriverStartType.Manual },
+                IODriverMessage.None, null, new object[0], null);
+            Equal("Starttyp \"manuell\".", CoreText.For(d));
+
+            d = Diagnosis(IODriverMessage.ServiceConfigChanged, "english", new object[] { (IODriverStartType)9 },
+                IODriverMessage.None, null, new object[0], null);
+            Equal("Starttyp \"unknown (9)\".", CoreText.For(d));
+
+            d = Diagnosis(IODriverMessage.DriverStartFailed, "english", new object[] { 5 }, IODriverMessage.None, null, new object[0], null);
+            string started = CoreText.For(d);
+            Equal(true, started.StartsWith("Start fehlgeschlagen: ", StringComparison.Ordinal) &&
+                        started.EndsWith(" (error 5).", StringComparison.Ordinal));
+
+            // A translation that does not fit its arguments: the English headline
+            d = Diagnosis(IODriverMessage.DllMissing, "english", new object[0], IODriverMessage.None, null, new object[0], null);
+            Equal("english", CoreText.For(d));
+
+            Equal(IODriverDiagnostics.FeatureLossText,
+                CoreText.ForLostFeatures(IODriverDiagnostics.LostFeatures, IODriverDiagnostics.FeatureLossText));
+            Equal("IODriverFeature.MemoryImpedanceBclkDetection", CoreText.FeatureKey(IODriverDiagnostics.LostFeatures));
+            Equal("IODriverFeature.BclkDetection", CoreText.FeatureKey(IODriverFeature.BclkDetection));
+        });
+
         Run("CoreException keeps status, arguments and timeout kind", () =>
         {
             var ex = new CoreException(CoreStatus.SmbusTimeout, "Timed out", 250);
@@ -318,6 +409,23 @@ internal static class Program
         Console.WriteLine();
         Console.WriteLine("{0} checks, {1} failures", checks, failures);
         return failures == 0 ? 0 : 1;
+    }
+
+    // A diagnosis as the core builds it; its setters are internal to the core
+    private static IODriverDiagnosis Diagnosis(IODriverMessage headlineCode, string headline, object[] headlineArgs,
+        IODriverMessage fixCode, string fix, object[] fixArgs, string detail)
+    {
+        var d = new IODriverDiagnosis();
+        Type type = typeof(IODriverDiagnosis);
+        type.GetProperty("HeadlineCode").SetValue(d, headlineCode, null);
+        type.GetProperty("Headline").SetValue(d, headline, null);
+        type.GetProperty("HeadlineArgs").SetValue(d, headlineArgs, null);
+        type.GetProperty("FixCode").SetValue(d, fixCode, null);
+        type.GetProperty("Fix").SetValue(d, fix, null);
+        type.GetProperty("FixArgs").SetValue(d, fixArgs, null);
+        if (detail != null)
+            d.Details.Add(detail);
+        return d;
     }
 
     private static void CheckLanguageFile(string file)
