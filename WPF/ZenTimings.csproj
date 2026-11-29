@@ -153,6 +153,7 @@
     <Compile Include="Converters\FloatToBoolConverter.cs" />
     <Compile Include="Converters\FloatToNAConverter.cs" />
     <Compile Include="Converters\FloatToVoltageConverter.cs" />
+    <Compile Include="Converters\NotAvailableConverters.cs" />
     <Compile Include="Converters\DDR5ToVisConverter.cs" />
     <Compile Include="Converters\PhoenixToVisConverter.cs" />
     <Compile Include="Plugin\IPlugin.cs" />
@@ -533,6 +534,15 @@
     <EmbeddedResource Include="Properties\Resources.resx">
       <Generator>ResXFileCodeGenerator</Generator>
       <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <Compile Include="Localization\CoreText.cs" />
+    <Compile Include="Localization\LanguageCatalog.cs" />
+    <Compile Include="Localization\TextExtension.cs" />
+    <Compile Include="Localization\UiText.cs" />
+    <!-- Neutral English texts. A language is added as Localization\Strings.<culture>.resx with WithCulture false and
+         LogicalName ZenTimings.Localization.Strings.<culture>.resources, so it ships inside ZenTimings.exe. -->
+    <EmbeddedResource Include="Localization\Strings.resx">
+      <LogicalName>ZenTimings.Localization.Strings.resources</LogicalName>
     </EmbeddedResource>
     <None Include="app.config" />
     <None Include="app.manifest" />

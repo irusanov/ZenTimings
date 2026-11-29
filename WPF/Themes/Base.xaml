@@ -1,6 +1,9 @@
 <ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
                     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-                    xmlns:theming="clr-namespace:ZenTimings.Theming;assembly=ZenTimings">
+                    xmlns:theming="clr-namespace:ZenTimings.Theming;assembly=ZenTimings"
+                    xmlns:converters="clr-namespace:ZenTimings.Converters;assembly=ZenTimings">
+
+    <converters:IsNotAvailableConverter x:Key="IsNotAvailableConverter" />
 
     <Style x:Key="WindowStyles" TargetType="{x:Type Window}">
         <Setter Property="BorderThickness" Value="1" />
@@ -71,9 +74,9 @@
         <Setter Property="Foreground" Value="{DynamicResource AccentTextColor}" />
         <Setter Property="MinWidth" Value="55" />
         <Style.Triggers>
-            <Trigger Property="Text" Value="N/A">
+            <DataTrigger Binding="{Binding Text, RelativeSource={RelativeSource Self}, Converter={StaticResource IsNotAvailableConverter}}" Value="True">
                 <Setter Property="Foreground" Value="{DynamicResource DisabledColor}" />
-            </Trigger>
+            </DataTrigger>
             <Trigger Property="IsEnabled" Value="False">
                 <Setter Property="Foreground" Value="{DynamicResource DisabledColor}" />
             </Trigger>

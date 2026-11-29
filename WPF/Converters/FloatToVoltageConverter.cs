@@ -9,7 +9,7 @@ namespace ZenTimings.Converters
         public object Convert(object value, Type targetType, object parameter, CultureInfo culture)
         {
             if (value != null && (float)value == 0)
-                return "N/A";
+                return NotAvailable.Text;
             return $"{value:F4}V";
         }
 

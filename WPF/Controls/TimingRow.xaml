@@ -1,7 +1,12 @@
 ﻿<UserControl x:Class="ZenTimings.Controls.TimingRow"
              xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
              xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-             xmlns:local="clr-namespace:ZenTimings.Controls">
+             xmlns:local="clr-namespace:ZenTimings.Controls"
+             xmlns:converters="clr-namespace:ZenTimings.Converters">
+
+    <UserControl.Resources>
+        <converters:NotAvailableTextConverter x:Key="NotAvailableText" />
+    </UserControl.Resources>
 
     <Grid>
         <Grid.ColumnDefinitions>
@@ -18,7 +23,7 @@
         <TextBlock x:Name="ValueBlock"
                    Grid.Column="1"
                    Style="{DynamicResource ValueStyles}"
-                   Text="{Binding Value, RelativeSource={RelativeSource AncestorType={x:Type local:TimingRow}}}"
+                   Text="{Binding Value, RelativeSource={RelativeSource AncestorType={x:Type local:TimingRow}}, Converter={StaticResource NotAvailableText}}"
                    ToolTip="{Binding ValueToolTip, RelativeSource={RelativeSource AncestorType={x:Type local:TimingRow}}}" />
     </Grid>
 </UserControl>

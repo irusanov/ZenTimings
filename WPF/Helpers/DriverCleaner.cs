@@ -4,6 +4,7 @@ using System;
 using System.ComponentModel;
 using System.IO;
 using System.Runtime.InteropServices;
+using ZenTimings.Localization;
 
 namespace ZenTimings.Helpers
 {
@@ -142,7 +143,7 @@ namespace ZenTimings.Helpers
                 {
                     int error = Marshal.GetLastWin32Error();
                     if (notificationLevel > NotificationLevel.None)
-                        DriverCleanerNotification.Show("ZenTimings", "Could not open the Service Control Manager. Error: " + error, true);
+                        DriverCleanerNotification.Show("ZenTimings", UiText.Format("DriverCleanupScmOpenFailed", error), true);
 
                     return;
                 }
@@ -172,19 +173,19 @@ namespace ZenTimings.Helpers
                         if (TryDeleteDriverFile())
                         {
                             if (notificationLevel > NotificationLevel.Error)
-                                DriverCleanerNotification.Show("ZenTimings", "The inpoutx64 driver was successfully removed.");
+                                DriverCleanerNotification.Show("ZenTimings", UiText.Get("DriverCleanupRemoved"));
                         }
                         else
                         {
                             if (notificationLevel > NotificationLevel.None)
-                                DriverCleanerNotification.Show("ZenTimings", "The service was removed, but the driver file could not be deleted.", true);
+                                DriverCleanerNotification.Show("ZenTimings", UiText.Get("DriverCleanupFileKept"), true);
                         }
 
                         return;
                     }
 
                     if (notificationLevel > NotificationLevel.None)
-                        DriverCleanerNotification.Show("ZenTimings", "Could not open the inpoutx64 service. Error: " + error, true);
+                        DriverCleanerNotification.Show("ZenTimings", UiText.Format("DriverCleanupServiceOpenFailed", error), true);
 
                     return;
                 }
@@ -198,7 +199,7 @@ namespace ZenTimings.Helpers
                 {
                     int error = Marshal.GetLastWin32Error();
                     if (notificationLevel > NotificationLevel.None)
-                        DriverCleanerNotification.Show("ZenTimings", "Could not query the inpoutx64 service. Error: " + error, true);
+                        DriverCleanerNotification.Show("ZenTimings", UiText.Format("DriverCleanupServiceQueryFailed", error), true);
 
                     return;
                 }
@@ -219,7 +220,7 @@ namespace ZenTimings.Helpers
                 if (status.dwCurrentState == SERVICE_STOP_PENDING)
                 {
                     if (notificationLevel > NotificationLevel.None)
-                        DriverCleanerNotification.Show("ZenTimings", "The inpoutx64 driver is already being stopped or is currently in use. Cleanup was aborted.", true);
+                        DriverCleanerNotification.Show("ZenTimings", UiText.Get("DriverCleanupBusy"), true);
 
                     return;
                 }
@@ -242,13 +243,13 @@ namespace ZenTimings.Helpers
                     if (!TryDeleteDriverFile())
                     {
                         if (notificationLevel > NotificationLevel.None)
-                            DriverCleanerNotification.Show("ZenTimings", "The inpoutx64 service was removed, but the driver file could not be deleted.", true);
+                            DriverCleanerNotification.Show("ZenTimings", UiText.Get("DriverCleanupServiceRemovedFileKept"), true);
 
                         return;
                     }
 
                     if (notificationLevel > NotificationLevel.Error)
-                        DriverCleanerNotification.Show("ZenTimings", "The inpoutx64 driver was successfully removed.");
+                        DriverCleanerNotification.Show("ZenTimings", UiText.Get("DriverCleanupRemoved"));
 
                     return;
                 }
@@ -269,7 +270,7 @@ namespace ZenTimings.Helpers
                         int error = Marshal.GetLastWin32Error();
 
                         if (notificationLevel > NotificationLevel.None)
-                            DriverCleanerNotification.Show("ZenTimings", "Could not query the inpoutx64 service. Error: " + error, true);
+                            DriverCleanerNotification.Show("ZenTimings", UiText.Format("DriverCleanupServiceQueryFailed", error), true);
 
                         return;
                     }
@@ -280,7 +281,7 @@ namespace ZenTimings.Helpers
                     if (status.dwCurrentState == SERVICE_STOP_PENDING)
                     {
                         if (notificationLevel > NotificationLevel.None)
-                            DriverCleanerNotification.Show("ZenTimings", "The inpoutx64 driver is already being stopped or is currently in use. Cleanup was aborted.", true);
+                            DriverCleanerNotification.Show("ZenTimings", UiText.Get("DriverCleanupBusy"), true);
 
                         return;
                     }
@@ -300,12 +301,12 @@ namespace ZenTimings.Helpers
                         if (TryDeleteDriverFile())
                         {
                             if (notificationLevel > NotificationLevel.Error)
-                                DriverCleanerNotification.Show("ZenTimings", "The inpoutx64 driver was successfully removed.");
+                                DriverCleanerNotification.Show("ZenTimings", UiText.Get("DriverCleanupRemoved"));
                         }
                         else
                         {
                             if (notificationLevel > NotificationLevel.None)
-                                DriverCleanerNotification.Show("ZenTimings", "The inpoutx64 service was removed, but the driver file could not be deleted.", true);
+                                DriverCleanerNotification.Show("ZenTimings", UiText.Get("DriverCleanupServiceRemovedFileKept"), true);
                         }
 
                         return;
@@ -347,7 +348,7 @@ namespace ZenTimings.Helpers
                         else
                         {
                             if (notificationLevel > NotificationLevel.None)
-                                DriverCleanerNotification.Show("ZenTimings", "Could not stop the inpoutx64 driver. Error: " + error, true);
+                                DriverCleanerNotification.Show("ZenTimings", UiText.Format("DriverCleanupStopFailed", error), true);
 
                             return;
                         }
@@ -362,7 +363,7 @@ namespace ZenTimings.Helpers
                 if (!WaitUntilStopped(service, stopDeadline))
                 {
                     if (notificationLevel > NotificationLevel.None)
-                        DriverCleanerNotification.Show("ZenTimings", "The inpoutx64 driver could not be stopped. It may be in use by another application. Cleanup was aborted.", true);
+                        DriverCleanerNotification.Show("ZenTimings", UiText.Get("DriverCleanupStopTimeout"), true);
 
                     return;
                 }
@@ -373,7 +374,7 @@ namespace ZenTimings.Helpers
                 if (!DeleteServiceNoThrow(service))
                 {
                     if (notificationLevel > NotificationLevel.None)
-                        DriverCleanerNotification.Show("ZenTimings", "The inpoutx64 driver stopped, but the service could not be deleted.", true);
+                        DriverCleanerNotification.Show("ZenTimings", UiText.Get("DriverCleanupServiceDeleteFailed"), true);
 
                     return;
                 }
@@ -402,13 +403,13 @@ namespace ZenTimings.Helpers
             if (!TryDeleteDriverFile())
             {
                 if (notificationLevel > NotificationLevel.None)
-                    DriverCleanerNotification.Show("ZenTimings", "The inpoutx64 service was removed, but the driver file could not be deleted.", true);
+                    DriverCleanerNotification.Show("ZenTimings", UiText.Get("DriverCleanupServiceRemovedFileKept"), true);
 
                 return;
             }
 
             if (notificationLevel > NotificationLevel.Error)
-                DriverCleanerNotification.Show("ZenTimings", "The inpoutx64 driver was successfully removed.");
+                DriverCleanerNotification.Show("ZenTimings", UiText.Get("DriverCleanupRemoved"));
         }
 
         private const uint SERVICE_DISABLED = 4;
@@ -432,12 +433,6 @@ namespace ZenTimings.Helpers
                 Marshal.FreeHGlobal(buffer);
             }
         }
-
-        private const string DisabledServiceText =
-            "The inpoutx64 driver service is disabled.\n\n" +
-            "It was probably disabled on purpose, by a Windows security mitigation for this driver or by an administrator. " +
-            "Removing it undoes that, and ZenTimings installs the driver again the next time it starts.\n\n" +
-            "Remove the service anyway?";
 
         // Runs in the hidden cleanup process (see App.StartCleanupProcess), on its UI thread, after the main window
         // has gone. The prompt is the themed message box, shown as a window of its own with a taskbar button.
@@ -464,10 +459,10 @@ namespace ZenTimings.Helpers
 
                     ZenTimings.Theming.MessageBoxModel model = new ZenTimings.Theming.MessageBoxModel
                     {
-                        Text = DisabledServiceText,
+                        Text = UiText.Get("DriverCleanupDisabledService"),
                         Caption = "ZenTimings",
                         Icon = ZenTimings.Theming.MessageBoxImage.Warning,
-                        Buttons = ZenTimings.Theming.MessageBoxButtons.YesNo("Remove the service", "Leave it as is"),
+                        Buttons = ZenTimings.Theming.MessageBoxButtons.YesNo(UiText.Get("RemoveService"), UiText.Get("LeaveServiceAsIs")),
                         ShowInTaskbar = true,
                     };
 
@@ -498,7 +493,7 @@ namespace ZenTimings.Helpers
             try
             {
                 return MessageBox(IntPtr.Zero,
-                    DisabledServiceText + "\n\nYes: remove the driver and its service.\nNo: leave it as it is.",
+                    UiText.Get("DriverCleanupDisabledServiceYesNo"),
                     "ZenTimings",
                     MB_YESNO | MB_ICONQUESTION | MB_DEFBUTTON2 | MB_SETFOREGROUND | MB_TOPMOST) == IDYES;
             }
@@ -517,7 +512,7 @@ namespace ZenTimings.Helpers
                 return false;
 
             if (notificationLevel > NotificationLevel.None)
-                DriverCleanerNotification.Show("ZenTimings", "The inpoutx64 driver was left installed because " + user + " is using it.", true);
+                DriverCleanerNotification.Show("ZenTimings", UiText.Format("DriverCleanupInUse", user), true);
 
             return true;
         }

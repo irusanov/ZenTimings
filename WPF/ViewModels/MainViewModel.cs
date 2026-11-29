@@ -14,6 +14,7 @@ using ZenTimings.Plugin;
 using ZenTimings.Settings;
 using ZenTimings.Utils;
 using static ZenTimings.Settings.AppSettings;
+using ZenTimings.Localization;
 
 namespace ZenTimings.ViewModels
 {
@@ -370,8 +371,8 @@ namespace ZenTimings.ViewModels
             {
                 // Debug-report-driven ("mock") window: everything comes from the parsed report,
                 // never from the live machine's CpuSingleton.
-                CpuName = mockData.CpuName ?? "Unknown CPU";
-                SmuVersion = mockData.SmuVersion ?? "Unknown";
+                CpuName = mockData.CpuName ?? UiText.Get("UnknownCpu");
+                SmuVersion = mockData.SmuVersion ?? UiText.Get("Unknown");
                 TotalCapacity = mockData.TotalCapacity;
                 CodeName = mockData.CpuInfo.codeName;
                 CpuFamily = mockData.CpuInfo.family;
@@ -381,7 +382,7 @@ namespace ZenTimings.ViewModels
             else
             {
                 CpuName = VendorUtils.GetCpuNameString(CpuSingleton.Instance.systemInfo);
-                SmuVersion = CpuSingleton.Instance?.systemInfo?.SmuVersion.ToString() ?? "Unknown";
+                SmuVersion = CpuSingleton.Instance?.systemInfo?.SmuVersion.ToString() ?? UiText.Get("Unknown");
                 TotalCapacity = CpuSingleton.Instance.GetMemoryConfig()?.TotalCapacity;
                 CodeName = CpuSingleton.Instance.info.codeName;
                 CpuFamily = CpuSingleton.Instance.info.family;
@@ -411,7 +412,7 @@ namespace ZenTimings.ViewModels
 
             IsMotherboardLogoVisible = motherboardLogoName != null;
             MotherboardLogoTooltip = motherboardLogoName != null
-                ? $"Click to visit {(mockData != null ? mockData.MbName : CpuSingleton.Instance.systemInfo?.MbName)} page"
+                ? UiText.Format("VisitMotherboardPage", (mockData != null ? mockData.MbName : CpuSingleton.Instance.systemInfo?.MbName))
                 : string.Empty;
 
             if (memoryType == MemType.DDR5 || memoryType == MemType.LPDDR5)
