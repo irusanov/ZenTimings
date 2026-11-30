@@ -2680,4 +2680,10 @@ The update has been cancelled for security reasons.</value>
   <data name="Yes" xml:space="preserve">
     <value>Yes</value>
   </data>
+  <data name="Copyright" xml:space="preserve">
+    <value>Copyright {0}</value>
+  </data>
+  <data name="Author" xml:space="preserve">
+    <value>Author: {0}</value>
+  </data>
 </root>

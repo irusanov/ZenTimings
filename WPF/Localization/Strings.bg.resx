@@ -236,10 +236,10 @@
     <value>Автоматично опресняване</value>
   </data>
   <data name="AutoRefreshOff" xml:space="preserve">
-    <value>Автоматичното опресняване е изключено</value>
+    <value>Опресняването е изключено</value>
   </data>
   <data name="AutostartOnLogon" xml:space="preserve">
-    <value>Автоматично стартиране при вписване</value>
+    <value>Автоматично стартиране</value>
   </data>
   <data name="AutostartWritablePathWarning" xml:space="preserve">
     <value>Задачата за стартиране пуска ZenTimings с администраторски права при всяко вписване, а {0} може да бъде променена и без тях. Програма, работеща с вашия потребител, може да подмени ZenTimings и да получи администраторски права при следващото вписване.
@@ -1042,7 +1042,7 @@
     <value>Включено (1)</value>
   </data>
   <data name="EnableLiveSnapshot" xml:space="preserve">
-    <value>Включване на файла с моментна снимка на живо</value>
+    <value>Включване на файла с живи данни</value>
   </data>
   <data name="EndAddress" xml:space="preserve">
     <value>Край</value>
@@ -1506,21 +1506,21 @@
     <value>Моментна снимка на живо</value>
   </data>
   <data name="LiveSnapshotActiveHint" xml:space="preserve">
-    <value>Моментната снимка на живо е включена, щракнете, за да я промените
+    <value>Живите данни са включени, щракнете, за да промените настройките
 {0}
-Записва се с автоматичното опресняване, най-често веднъж на {1:0.#} s</value>
+Записва се с автоматичното опресняване, най-често веднъж на {1:0.#} сек</value>
   </data>
   <data name="LiveSnapshotDescription" xml:space="preserve">
     <value>Изключено по подразбиране. Докато е включено, файлът се презаписва заедно с опресняването на главния прозорец (автоматично опресняване в разширен режим), без допълнителни четения от хардуера. Изключете го тук и натиснете OK, за да спрете записа и да премахнете файла.</value>
   </data>
   <data name="LiveSnapshotFile" xml:space="preserve">
-    <value>Файл с моментна снимка на живо</value>
+    <value>Файл с живи данни</value>
   </data>
   <data name="LiveSnapshotFileCollision" xml:space="preserve">
-    <value>{0} вече съществува и не е моментна снимка на ZenTimings; изберете друго име на файл.</value>
+    <value>{0} вече съществува и не е файл с живи данни на ZenTimings; изберете друго име на файл.</value>
   </data>
   <data name="LiveSnapshotFolder" xml:space="preserve">
-    <value>Папка за файла с моментна снимка на живо</value>
+    <value>Папка за файла с живи данни</value>
   </data>
   <data name="LiveSnapshotInterval" xml:space="preserve">
     <value>Запис най-често на всеки</value>
@@ -1535,7 +1535,7 @@
     <value>{0} е връзка; записът в нея е отказан.</value>
   </data>
   <data name="LiveSnapshotMenu" xml:space="preserve">
-    <value>Файл с моментна снимка на живо...</value>
+    <value>Файл с живи данни...</value>
   </data>
   <data name="LiveSnapshotPrivacyHint" xml:space="preserve">
     <value>Серийните номера никога не се записват във файла. Всеки, който може да записва в избраната папка, може да подмени файла; дръжте го в папка, на която имате доверие, ако други програми разчитат на него.</value>
@@ -1942,7 +1942,7 @@ PawnIO е с отворен код: {1}</value>
     <value>Открит е непълен SPD, опреснява се…</value>
   </data>
   <data name="RefreshMode" xml:space="preserve">
-    <value>Опресняване</value>
+    <value>Режим</value>
   </data>
   <data name="RefreshSensorsFailed" xml:space="preserve">
     <value>Грешка при опресняване на сензорите: {0}</value>
@@ -2032,7 +2032,7 @@ PawnIO е с отворен код: {1}</value>
     <value>Нулиране</value>
   </data>
   <data name="ResetStats" xml:space="preserve">
-    <value>Нулирай статистиката</value>
+    <value>Нулирай</value>
   </data>
   <data name="ResizeWindowHint" xml:space="preserve">
     <value>Двойно щракване за автоматичен размер, плъзгане за преоразмеряване</value>
@@ -2060,7 +2060,7 @@ PawnIO е с отворен код: {1}</value>
     <value>Запиши като</value>
   </data>
   <data name="SaveAsMenu" xml:space="preserve">
-    <value>Запиши като...</value>
+    <value>Запиши...</value>
   </data>
   <data name="SaveEllipsis" xml:space="preserve">
     <value>Запиши...</value>
@@ -2093,7 +2093,7 @@ PawnIO е с отворен код: {1}</value>
     <value>Търсене на тайминги...</value>
   </data>
   <data name="Second" xml:space="preserve">
-    <value>s</value>
+    <value>сек</value>
   </data>
   <data name="Seconds" xml:space="preserve">
     <value>секунди</value>
@@ -2563,6 +2563,12 @@ PawnIO е с отворен код: {1}</value>
   </data>
   <data name="VersionNumber" xml:space="preserve">
     <value>Версия {0}</value>
+  </data>
+  <data name="Copyright" xml:space="preserve">
+    <value>Авторски права {0}</value>
+  </data>
+  <data name="Author" xml:space="preserve">
+    <value>Автор: {0}</value>
   </data>
   <data name="ViewFullScreenshot" xml:space="preserve">
     <value>Преглед на цялата екранна снимка</value>

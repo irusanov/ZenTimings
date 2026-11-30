@@ -101,7 +101,7 @@
             <Button
                 x:Name="buttonSettingsRestart"
                 Grid.Column="1"
-                Width="70"
+                MinWidth="70"
                 Margin="6,6,0,6"
                 Click="ButtonSettingsRestart_Click"
                 Content="{loc:Text Restart}"
@@ -119,7 +119,7 @@
             <Button
                 x:Name="buttonSettingsApply"
                 Grid.Column="3"
-                Width="70"
+                MinWidth="70"
                 Margin="6,6,0,6"
                 Click="ButtonSettingsApply_Click"
                 Content="{loc:Text Apply}"
@@ -128,7 +128,7 @@
             <Button
                 x:Name="buttonSettingsCancel"
                 Grid.Column="4"
-                Width="70"
+                MinWidth="70"
                 Margin="6"
                 Click="ButtonSettingsCancel_Click"
                 Content="{loc:Text Close}"

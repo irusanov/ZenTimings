@@ -51,14 +51,14 @@ namespace ZenTimings.Windows
             //this.Title = string.Format("About {0}", AssemblyTitle);
             this.labelProductName.Content = AssemblyProduct;
             this.labelVersion.Text = UiText.Format("VersionNumber", AssemblyInformationalVersion);
-            this.labelCopyright.Text = AssemblyCopyright;
-            this.labelCompanyName.Text = AssemblyDescription;
+            this.labelCopyright.Text = UiText.Format("Copyright", AssemblyCopyright);
+            this.labelCompanyName.Text = UiText.Format("Author", AssemblyDescription);
 
             // List of all modules, there might be more DLL files in the directory
             string[] files =
             {
                 "inpoutx64.dll",
-                "WinIo32.dll",
+                //"WinIo32.dll",
                 "ZenStates-Core.dll",
             };
             var appModules = new List<KeyValuePair<string, string>>();
