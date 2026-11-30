@@ -33,14 +33,15 @@ using ZenTimings.Settings;
 using ZenTimings.Utils;
 using ZenTimings.ViewModels;
 using ZenTimings.Windows;
+using static System.Windows.Forms.VisualStyles.VisualStyleElement.TextBox;
 using static ZenTimings.Helpers.DriverCleaner;
 using Forms = System.Windows.Forms;
 using MessageBox = ZenTimings.Theming.MessageBox;
-using MessageBoxButtons = ZenTimings.Theming.MessageBoxButtons;
-using MessageBoxModel = ZenTimings.Theming.MessageBoxModel;
-using MessageBoxButtonModel = ZenTimings.Theming.MessageBoxButtonModel;
 using MessageBoxButton = ZenTimings.Theming.MessageBoxButton;
+using MessageBoxButtonModel = ZenTimings.Theming.MessageBoxButtonModel;
+using MessageBoxButtons = ZenTimings.Theming.MessageBoxButtons;
 using MessageBoxImage = ZenTimings.Theming.MessageBoxImage;
+using MessageBoxModel = ZenTimings.Theming.MessageBoxModel;
 using MessageBoxResult = ZenTimings.Theming.MessageBoxResult;
 //using OpenHardwareMonitor.Hardware;
 
@@ -1867,9 +1868,15 @@ namespace ZenTimings
 
         private void OptionsToolStripMenuItem_Click(object sender, RoutedEventArgs e)
         {
-            if (optionsWnd == null || !optionsWnd.IsLoaded)
+            Window parent = Application.Current.MainWindow;
+            if ((optionsWnd == null || !optionsWnd.IsLoaded) && parent != null)
             {
-                optionsWnd = new OptionsDialog(PowerCfgTimer, mainViewModel);
+                optionsWnd = new OptionsDialog(PowerCfgTimer, mainViewModel)
+                {
+                    Owner = parent,
+                    //Width = parent.Width,
+                    Height = parent.Height,
+                };
                 optionsWnd.Show();
             }
             else
