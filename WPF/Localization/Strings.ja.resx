@@ -2600,4 +2600,10 @@ PawnIO ドライバーが正しくインストールされていることを確�
   <data name="Yes" xml:space="preserve">
     <value>はい</value>
   </data>
+  <data name="Copyright" xml:space="preserve">
+    <value>Copyright {0}</value>
+  </data>
+  <data name="Author" xml:space="preserve">
+    <value>作者: {0}</value>
+  </data>
 </root>

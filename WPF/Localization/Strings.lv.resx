@@ -2624,4 +2624,10 @@ Atjauninājums ir atcelts drošības apsvērumu dēļ.</value>
   <data name="Yes" xml:space="preserve">
     <value>Jā</value>
   </data>
+  <data name="Copyright" xml:space="preserve">
+    <value>Autortiesības {0}</value>
+  </data>
+  <data name="Author" xml:space="preserve">
+    <value>Autors: {0}</value>
+  </data>
 </root>

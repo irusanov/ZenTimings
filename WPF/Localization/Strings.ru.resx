@@ -2648,4 +2648,10 @@ PawnIO — программа с открытым исходным кодом: {
   <data name="Yes" xml:space="preserve">
     <value>Да</value>
   </data>
+  <data name="Copyright" xml:space="preserve">
+    <value>Авторские права {0}</value>
+  </data>
+  <data name="Author" xml:space="preserve">
+    <value>Автор: {0}</value>
+  </data>
 </root>

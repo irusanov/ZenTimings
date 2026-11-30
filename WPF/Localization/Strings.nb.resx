@@ -2600,4 +2600,10 @@ Oppdateringen er avbrutt av sikkerhetshensyn.</value>
   <data name="Yes" xml:space="preserve">
     <value>Ja</value>
   </data>
+  <data name="Copyright" xml:space="preserve">
+    <value>Opphavsrett {0}</value>
+  </data>
+  <data name="Author" xml:space="preserve">
+    <value>Forfatter: {0}</value>
+  </data>
 </root>

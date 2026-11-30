@@ -2600,4 +2600,10 @@
   <data name="Yes" xml:space="preserve">
     <value>Ναι</value>
   </data>
+  <data name="Copyright" xml:space="preserve">
+    <value>Πνευματικά δικαιώματα {0}</value>
+  </data>
+  <data name="Author" xml:space="preserve">
+    <value>Δημιουργός: {0}</value>
+  </data>
 </root>

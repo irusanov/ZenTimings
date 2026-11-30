@@ -2600,4 +2600,10 @@ La actualización se canceló por motivos de seguridad.</value>
   <data name="Yes" xml:space="preserve">
     <value>Sí</value>
   </data>
+  <data name="Copyright" xml:space="preserve">
+    <value>Copyright {0}</value>
+  </data>
+  <data name="Author" xml:space="preserve">
+    <value>Autor: {0}</value>
+  </data>
 </root>
