@@ -1,0 +1,7 @@
+# v143.764 beta Nov 30, 2026
+ - Interfejs przetłumaczony na 24 języki, z nową opcją Język
+ - Błędy sterownika I/O przy uruchomieniu wyjaśniają teraz przyczynę i sposób naprawy
+ - Automatyczne usuwanie pyta przed usunięciem wyłączonej usługi sterownika
+ - Raport debugowania wyjaśnia, dlaczego sterownik I/O jest niedostępny, zamiast kończyć się błędem
+ - Szybsze uruchamianie, ponieważ pomiary BCLK działają teraz w tle
+ - Okno Opcje przeorganizowane, aby zmieściły się dłuższe tłumaczenia

@@ -642,6 +642,9 @@
     </EmbeddedResource>
     <None Include="app.config" />
     <None Include="app.manifest" />
+    <None Include="Changelog\*.txt">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
     <Compile Include="Controls\NumericTextBox.cs" />
     <None Include="packages.config" />
   </ItemGroup>

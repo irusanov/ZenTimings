@@ -1,0 +1,7 @@
+# v143.764 beta Nov 30, 2026
+ - Brugerfladen er oversat til 24 sprog, med en ny Sprog-indstilling
+ - I/O-driverfejl ved start forklarer nu årsagen og hvordan den rettes
+ - Automatisk fjernelse spørger, før en deaktiveret drivertjeneste slettes
+ - Fejlfindingsrapporten forklarer, hvorfor I/O-driveren ikke er tilgængelig, i stedet for at fejle
+ - Starten er hurtigere, fordi BCLK-målingerne nu kører i baggrunden
+ - Dialogen Indstillinger er omarrangeret, så der er plads til længere oversættelser

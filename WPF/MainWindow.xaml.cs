@@ -2631,8 +2631,7 @@ namespace ZenTimings
         {
             try
             {
-                var exeDir = Path.GetDirectoryName(Assembly.GetExecutingAssembly().Location) ?? string.Empty;
-                var changelogPath = Path.Combine(exeDir, "Changelog.txt");
+                var changelogPath = Changelog.FilePath;
 
                 if (File.Exists(changelogPath))
                 {

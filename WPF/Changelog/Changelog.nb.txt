@@ -1,0 +1,7 @@
+# v143.764 beta Nov 30, 2026
+ - Grensesnittet er oversatt til 24 språk, med et nytt Språk-valg
+ - I/O-driverfeil ved oppstart forklarer nå årsaken og hvordan den rettes
+ - Automatisk fjerning spør før en deaktivert drivertjeneste slettes
+ - Feilsøkingsrapporten forklarer hvorfor I/O-driveren ikke er tilgjengelig i stedet for å feile
+ - Raskere oppstart fordi BCLK-målingene nå kjører i bakgrunnen
+ - Innstillinger-dialogen er omorganisert for å få plass til lengre oversettelser

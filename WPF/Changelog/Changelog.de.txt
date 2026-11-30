@@ -1,0 +1,7 @@
+# v143.764 beta Nov 30, 2026
+ - Oberfläche in 24 Sprachen übersetzt, mit neuer Option „Sprache“
+ - I/O-Treiberfehler beim Start erklären jetzt die Ursache und die Behebung
+ - Das automatische Entfernen fragt nach, bevor ein deaktivierter Treiberdienst gelöscht wird
+ - Der Debug-Bericht erklärt, warum der I/O-Treiber nicht verfügbar ist, statt mit einem Fehler abzubrechen
+ - Schnellerer Start, da die BCLK-Messungen jetzt im Hintergrund laufen
+ - Optionen-Dialog neu angeordnet, damit längere Übersetzungen hineinpassen

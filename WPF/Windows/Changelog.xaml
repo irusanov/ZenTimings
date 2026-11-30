@@ -70,69 +70,14 @@
                         Style="{DynamicResource ValueStyles}"
                         Text="{Binding Version, Mode=OneWay}" />
 
-                    <TextBlock
-                        Height="auto"
-                        Margin="0,6,0,2"
-                        HorizontalAlignment="Left"
-                        FontWeight="SemiBold"
-                        Style="{DynamicResource ValueStyles}"
-                        Text="{loc:Text Application}" />
-                    <controls:ChangelogItem Text="{loc:Text ChangelogSendDebugReport}" />
-                    <controls:ChangelogItem Text="{loc:Text ChangelogDebugUi}" />
-                    <controls:ChangelogItem Text="{loc:Text ChangelogModulesDropdown}" />
-                    <controls:ChangelogItem Text="{loc:Text ChangelogBackgroundSpd}" />
-                    <controls:ChangelogItem Text="{loc:Text ChangelogSpdVendors}" />
-                    <controls:ChangelogItem Text="{loc:Text ChangelogRefreshHighlight}" />
-                    <controls:ChangelogItem Text="{loc:Text ChangelogReleaseChannel}" />
-                    <controls:ChangelogItem Text="{loc:Text ChangelogAntivirus}" />
-                    <controls:ChangelogItem Text="{loc:Text ChangelogSettingsBackup}" />
-                    <controls:ChangelogItem Text="{loc:Text ChangelogUpdater}" />
-                    <controls:ChangelogItem Text="{loc:Text ChangelogStartupWarning}" />
-                    <controls:ChangelogItem Text="{loc:Text ChangelogPowerTableResume}" />
-                    <controls:ChangelogItem Text="{loc:Text ChangelogExit}" />
-                    <controls:ChangelogItem Text="{loc:Text ChangelogApcbWindow}" />
-                    <controls:ChangelogItem Text="{loc:Text ChangelogKeepDriverInUse}" />
-                    <controls:ChangelogItem Text="{loc:Text ChangelogPawnIoPrompt}" />
-                    <controls:ChangelogItem Text="{loc:Text ChangelogWmiSensors}" />
-                    <controls:ChangelogItem Text="{loc:Text ChangelogReportWmi}" />
-                    <controls:ChangelogItem Text="{loc:Text ChangelogHideDriverError}" />
-                    <controls:ChangelogItem Text="{loc:Text ChangelogIODriverErrorStartup}" />
-                    <controls:ChangelogItem Text="{loc:Text ChangelogAutoRemoveAsksBeforeDeleting}" />
-                    <controls:ChangelogItem Text="{loc:Text ChangelogDebugReportMMIOSectionSays}" />
-                    <controls:ChangelogItem Text="{loc:Text ChangelogBclkSensors}" />
-                    <controls:ChangelogItem Text="{loc:Text ChangelogSensorColumns}" />
-                    <controls:ChangelogItem Text="{loc:Text ChangelogWheaCounter}" />
-
-                    <TextBlock
-                        Height="auto"
-                        Margin="0,10,0,2"
-                        HorizontalAlignment="Left"
-                        FontWeight="SemiBold"
-                        Style="{DynamicResource ValueStyles}"
-                        Text="{loc:Text Core}" />
-                    <controls:ChangelogItem Text="{loc:Text ChangelogRfcDimm}" />
-                    <controls:ChangelogItem Text="{loc:Text ChangelogApuPstate}" />
-                    <controls:ChangelogItem Text="{loc:Text ChangelogRefreshDetection}" />
-                    <controls:ChangelogItem Text="{loc:Text ChangelogDdr5TimingDetection}" />
-                    <controls:ChangelogItem Text="{loc:Text ChangelogApobTimingBlock}" />
-                    <controls:ChangelogItem Text="{loc:Text ChangelogPowerTableRefresh}" />
-                    <controls:ChangelogItem Text="{loc:Text ChangelogAgesa}" />
-                    <controls:ChangelogItem Text="{loc:Text ChangelogApobDfPstate}" />
-                    <controls:ChangelogItem Text="{loc:Text ChangelogPerformance}" />
-                    <controls:ChangelogItem Text="{loc:Text ChangelogSuperIoBoards}" />
-                    <controls:ChangelogItem Text="{loc:Text ChangelogApcbDebugReport}" />
-                    <controls:ChangelogItem Text="{loc:Text ChangelogApobTraining}" />
-                    <controls:ChangelogItem Text="{loc:Text ChangelogApobAddress}" />
-                    <controls:ChangelogItem Text="{loc:Text ChangelogApobDdr4}" />
-                    <controls:ChangelogItem Text="{loc:Text ChangelogWmiSensorGroup}" />
-                    <controls:ChangelogItem Text="{loc:Text ChangelogApobDriver}" />
-                    <controls:ChangelogItem Text="{loc:Text ChangelogBclkMemory}" />
-                    <controls:ChangelogItem Text="{loc:Text ChangelogBclkMode}" />
-                    <controls:ChangelogItem Text="{loc:Text ChangelogBclkValues}" />
-                    <controls:ChangelogItem Text="{loc:Text ChangelogBclkClass}" />
-                    <controls:ChangelogItem Text="{loc:Text ChangelogBCLKBothInitialMeasurementsRun}" />
-                    <controls:ChangelogItem Text="{loc:Text ChangelogSuperIoX570E}" />
-                    <controls:ChangelogItem Text="{loc:Text ChangelogSuperIoVdimm}" />
+                    <!--  Items come from the newest section of Changelog.txt in the app folder  -->
+                    <ItemsControl Margin="0,6,0,0" ItemsSource="{Binding Items, Mode=OneWay}">
+                        <ItemsControl.ItemTemplate>
+                            <DataTemplate>
+                                <controls:ChangelogItem Text="{Binding Mode=OneWay}" />
+                            </DataTemplate>
+                        </ItemsControl.ItemTemplate>
+                    </ItemsControl>
                 </StackPanel>
             </Grid>
         </ScrollViewer>

@@ -1,0 +1,7 @@
+# v143.764 beta Nov 30, 2026
+ - Interface traduite en 24 langues, avec une nouvelle option Langue
+ - Les erreurs du pilote d'E/S au démarrage expliquent désormais la cause et comment y remédier
+ - La suppression automatique demande confirmation avant de supprimer un service de pilote désactivé
+ - Le rapport de débogage explique pourquoi le pilote d'E/S n'est pas disponible au lieu d'échouer
+ - Démarrage plus rapide, car les mesures du BCLK s'exécutent désormais en arrière-plan
+ - Boîte de dialogue Options réorganisée pour accueillir des traductions plus longues
