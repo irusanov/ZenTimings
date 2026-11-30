@@ -59,10 +59,10 @@
     <value>所有通道并排显示</value>
   </data>
   <data name="AllDimmsSnapshot" xml:space="preserve">
-    <value>所有 DIMM（快照）</value>
+    <value>所有内存条（快照）</value>
   </data>
   <data name="AllDimmsTitle" xml:space="preserve">
-    <value>{0} - 所有 DIMM</value>
+    <value>{0} - 所有内存条</value>
   </data>
   <data name="Am5BiosList" xml:space="preserve">
     <value>AM5 AGESA/UEFI/BIOS 列表（Reous）</value>
@@ -99,28 +99,28 @@
     <value>APCB 映像（SPI 闪存）</value>
   </data>
   <data name="ApcbImageTokensChecksumBad.one" xml:space="preserve">
-    <value>{0} 个令牌，校验和错误</value>
+    <value>{0} 个标识，校验和错误</value>
   </data>
   <data name="ApcbImageTokensChecksumBad.other" xml:space="preserve">
-    <value>{0} 个令牌，校验和错误</value>
+    <value>{0} 个标识，校验和错误</value>
   </data>
   <data name="ApcbImageTokensChecksumBadBooted.one" xml:space="preserve">
-    <value>{0} 个令牌，校验和错误，已启动</value>
+    <value>{0} 个标识，校验和错误，已启动</value>
   </data>
   <data name="ApcbImageTokensChecksumBadBooted.other" xml:space="preserve">
-    <value>{0} 个令牌，校验和错误，已启动</value>
+    <value>{0} 个标识，校验和错误，已启动</value>
   </data>
   <data name="ApcbImageTokensChecksumOk.one" xml:space="preserve">
-    <value>{0} 个令牌，校验和 OK</value>
+    <value>{0} 个标识，校验和 OK</value>
   </data>
   <data name="ApcbImageTokensChecksumOk.other" xml:space="preserve">
-    <value>{0} 个令牌，校验和 OK</value>
+    <value>{0} 个标识，校验和 OK</value>
   </data>
   <data name="ApcbImageTokensChecksumOkBooted.one" xml:space="preserve">
-    <value>{0} 个令牌，校验和 OK，已启动</value>
+    <value>{0} 个标识，校验和 OK，已启动</value>
   </data>
   <data name="ApcbImageTokensChecksumOkBooted.other" xml:space="preserve">
-    <value>{0} 个令牌，校验和 OK，已启动</value>
+    <value>{0} 个标识，校验和 OK，已启动</value>
   </data>
   <data name="ApcbInfo" xml:space="preserve">
     <value>APCB 信息</value>
@@ -129,7 +129,7 @@
     <value>APCB 仅从运行中的系统读取（不从调试报告或转储读取）。</value>
   </data>
   <data name="ApcbNamedOptionsCount" xml:space="preserve">
-    <value>{0}（已命名 {1}）</value>
+    <value>{0} 项（{1} 项有名称）</value>
   </data>
   <data name="ApcbNeedsApob" xml:space="preserve">
     <value>此系统上无法使用 APOB 表，因此无法定位 APCB。</value>
@@ -147,7 +147,7 @@
     <value>已设置的选项</value>
   </data>
   <data name="ApcbTokenDescription" xml:space="preserve">
-    <value>令牌 0x{0:X8}，{1}，实例 {2}，优先级 0x{3:X2}</value>
+    <value>标识 0x{0:X8}，{1}，实例 {2}，优先级 0x{3:X2}</value>
   </data>
   <data name="ApobBiosCopy" xml:space="preserve">
     <value>APOB（BIOS 副本）</value>
@@ -345,7 +345,7 @@
     <value>移除未使用的代码，使最新病毒库（希望）不再误报此版本</value>
   </data>
   <data name="ChangelogApcbDebugReport" xml:space="preserve">
-    <value>APCB：按需从 SPI 闪存读取 BIOS 选项令牌并添加到调试报告</value>
+    <value>APCB：按需从 SPI 闪存读取 BIOS 选项标识并添加到调试报告</value>
   </data>
   <data name="ChangelogApcbWindow" xml:space="preserve">
     <value>新的 APCB 窗口（高级模式）：显示已启动 APCB 中带名称和默认值的 BIOS 选项，以及与训练值并列的 DFE / 2D 训练设置</value>
@@ -375,7 +375,7 @@
     <value>自动移除在删除已禁用的 I/O 驱动程序服务（启动类型 4）前会先询问，因为 Windows 或管理员很可能是有意禁用的</value>
   </data>
   <data name="ChangelogBackgroundSpd" xml:space="preserve">
-    <value>启动更快：SPD 和 DIMM 遥测在后台加载</value>
+    <value>启动更快：SPD 和内存条遥测在后台加载</value>
   </data>
   <data name="ChangelogBCLKBothInitialMeasurementsRun" xml:space="preserve">
     <value>BCLK：两次初始测量都在后台运行，启动时不再等待；测得数值后立即校正时钟和以 ns 为单位的时序</value>
@@ -417,7 +417,7 @@
     <value>当其他应用程序正在使用 inpoutx64 驱动程序时，退出时保留安装</value>
   </data>
   <data name="ChangelogModulesDropdown" xml:space="preserve">
-    <value>模块下拉列表使用可用宽度</value>
+    <value>内存条下拉列表使用可用宽度</value>
   </data>
   <data name="ChangelogNotFound" xml:space="preserve">
     <value>未找到更新日志：{0}</value>
@@ -429,10 +429,10 @@
     <value>性能改进和更多空值检查</value>
   </data>
   <data name="ChangelogPowerTableRefresh" xml:space="preserve">
-    <value>改进电源表刷新和状态跟踪</value>
+    <value>改进功耗表刷新和状态跟踪</value>
   </data>
   <data name="ChangelogPowerTableResume" xml:space="preserve">
-    <value>从睡眠恢复时电源表读数失效</value>
+    <value>从睡眠恢复时功耗表读数失效</value>
   </data>
   <data name="ChangelogRefreshDetection" xml:space="preserve">
     <value>DDR5：修复刷新模式（Normal、FGR、Mixed、Per-Bank Only）和 tRFC (ns) 的检测</value>
@@ -447,7 +447,7 @@
     <value>从调试报告打开的窗口会显示其中保存的 ASUS WMI 传感器（新旧报告均可）</value>
   </data>
   <data name="ChangelogRfcDimm" xml:space="preserve">
-    <value>tRFC 从已安装的 DIMM 读取（修复通道仅在第二个插槽装有一根 DIMM 时 tRFC2 / tRFC4 值错误的问题）</value>
+    <value>tRFC 从已安装的内存条读取（修复通道仅在第二个插槽装有一根内存条时 tRFC2 / tRFC4 值错误的问题）</value>
   </data>
   <data name="ChangelogSendDebugReport" xml:space="preserve">
     <value>直接从 Debug 窗口发送调试报告</value>
@@ -459,7 +459,7 @@
     <value>设置以原子方式保存，无法读取的设置文件在替换前会先备份</value>
   </data>
   <data name="ChangelogSpdVendors" xml:space="preserve">
-    <value>扩展 SPD 解码（tCCD 组）并为内存模块提供简短的厂商名称</value>
+    <value>扩展 SPD 解码（tCCD 组）并为内存条提供简短的厂商名称</value>
   </data>
   <data name="ChangelogStartupWarning" xml:space="preserve">
     <value>从非管理员也可写入的文件夹启用自动启动时发出警告</value>
@@ -550,7 +550,7 @@
     <value>组件</value>
   </data>
   <data name="ConfiguredSpeed" xml:space="preserve">
-    <value>配置速度</value>
+    <value>配置速率</value>
   </data>
   <data name="ConfiguredVoltage" xml:space="preserve">
     <value>配置电压</value>
@@ -580,7 +580,7 @@
     <value>复制失败：{0}</value>
   </data>
   <data name="CopyReferenceId" xml:space="preserve">
-    <value>复制参考 ID</value>
+    <value>复制报告编号</value>
   </data>
   <data name="CopyScreenshotFailed" xml:space="preserve">
     <value>无法将截图复制到剪贴板：{0}</value>
@@ -682,7 +682,7 @@
     <value>等待 ISA 总线锁 {0} ms 后超时。</value>
   </data>
   <data name="Core.NoDdr5Modules" xml:space="preserve">
-    <value>未找到 DDR5 模块。</value>
+    <value>未找到 DDR5 内存条。</value>
   </data>
   <data name="Core.None" xml:space="preserve">
     <value>无错误。</value>
@@ -724,10 +724,10 @@
     <value>等待 SMBus 锁 {0} ms 后超时。</value>
   </data>
   <data name="Core.SpdReadFailed" xml:space="preserve">
-    <value>无法读取 0x{0:X2} 处 DIMM 的 SPD。</value>
+    <value>无法读取 0x{0:X2} 处内存条的 SPD。</value>
   </data>
   <data name="Core.SpdReadIncomplete" xml:space="preserve">
-    <value>无法完整读取 0x{0:X2} 处 DIMM 的 SPD。</value>
+    <value>无法完整读取 0x{0:X2} 处内存条的 SPD。</value>
   </data>
   <data name="Core.WmiConnectFailed" xml:space="preserve">
     <value>无法连接到 {0}</value>
@@ -766,7 +766,7 @@
     <value>PawnIO 模块</value>
   </data>
   <data name="CoreStage.PowerTable" xml:space="preserve">
-    <value>电源表</value>
+    <value>功耗表</value>
   </data>
   <data name="CoreStage.Smu" xml:space="preserve">
     <value>SMU</value>
@@ -849,7 +849,7 @@
     <value>默认圆角</value>
   </data>
   <data name="DefaultTokens" xml:space="preserve">
-    <value>默认令牌</value>
+    <value>默认标识</value>
   </data>
   <data name="DeleteLiveFileOnExit" xml:space="preserve">
     <value>ZenTimings 关闭时删除文件</value>
@@ -873,22 +873,22 @@
     <value>RX/TX DFE 和 RX2D/TX2D 设置：BIOS 选项（已启动的 APCB）与 APOB 显示的训练情况并列</value>
   </data>
   <data name="DieDensity" xml:space="preserve">
-    <value>颗粒密度</value>
+    <value>单颗粒容量</value>
   </data>
   <data name="DifferencesOnly" xml:space="preserve">
     <value>仅显示差异</value>
   </data>
   <data name="Dimms" xml:space="preserve">
-    <value>DIMM</value>
+    <value>内存条</value>
   </data>
   <data name="DimmSlot" xml:space="preserve">
-    <value>DIMM 插槽</value>
+    <value>内存插槽</value>
   </data>
   <data name="DimmsPerChannel" xml:space="preserve">
-    <value>DIMM/通道</value>
+    <value>每通道内存条数</value>
   </data>
   <data name="DimmTemperature" xml:space="preserve">
-    <value>DIMM 温度</value>
+    <value>内存条温度</value>
   </data>
   <data name="DisabledZero" xml:space="preserve">
     <value>禁用 (0)</value>
@@ -1105,7 +1105,7 @@
     <value>BIOS 内存控制器 (DDR4 / LPDDR4)</value>
   </data>
   <data name="ExportDimmReadings" xml:space="preserve">
-    <value>DIMM 电压和温度 (DDR5 / LPDDR5)</value>
+    <value>内存条电压和温度 (DDR5 / LPDDR5)</value>
   </data>
   <data name="ExportMemoryRegisters" xml:space="preserve">
     <value>内存控制器寄存器（底层，DDR5 / LPDDR5）</value>
@@ -1114,7 +1114,7 @@
     <value>导出...</value>
   </data>
   <data name="ExportPowerTable" xml:space="preserve">
-    <value>电源表（时钟、SoC 电压）</value>
+    <value>功耗表（时钟、SoC 电压）</value>
   </data>
   <data name="ExportSaved" xml:space="preserve">
     <value>已保存为 {0}</value>
@@ -1220,7 +1220,7 @@
     <value>包含截图</value>
   </data>
   <data name="IncludeSerialNumbers" xml:space="preserve">
-    <value>包含内存模块序列号</value>
+    <value>包含内存条序列号</value>
   </data>
   <data name="Increase" xml:space="preserve">
     <value>增加</value>
@@ -1476,7 +1476,7 @@
     <value>JSON 文件 (*.json)|*.json|所有文件 (*.*)|*.*</value>
   </data>
   <data name="KnownTokens" xml:space="preserve">
-    <value>{0} 个已知令牌（AM5 / Phoenix / Strix CBS 和 AOD）</value>
+    <value>{0} 个已知标识（AM5 / Phoenix / Strix CBS 和 AOD）</value>
   </data>
   <data name="Language" xml:space="preserve">
     <value>语言</value>
@@ -1558,11 +1558,11 @@
     <value>正在加载...</value>
   </data>
   <data name="LoadModuleDataFailed" xml:space="preserve">
-    <value>加载模块数据时出错：
+    <value>加载内存条数据时出错：
 {0}</value>
   </data>
   <data name="LoadModulesFailed" xml:space="preserve">
-    <value>加载模块时出错：{0}</value>
+    <value>加载内存条时出错：{0}</value>
   </data>
   <data name="Location" xml:space="preserve">
     <value>位置</value>
@@ -1610,10 +1610,10 @@
     <value>内存映射</value>
   </data>
   <data name="MemoryModule" xml:space="preserve">
-    <value>模块</value>
+    <value>内存条</value>
   </data>
   <data name="MemoryModules" xml:space="preserve">
-    <value>内存模块</value>
+    <value>内存条</value>
   </data>
   <data name="MemoryProfileExpo" xml:space="preserve">
     <value>内存配置文件 (EXPO)</value>
@@ -1625,7 +1625,7 @@
     <value>内存设置</value>
   </data>
   <data name="MemorySpeed" xml:space="preserve">
-    <value>速度</value>
+    <value>速率</value>
   </data>
   <data name="MemoryTimings" xml:space="preserve">
     <value>内存时序</value>
@@ -1652,28 +1652,28 @@
     <value>模式</value>
   </data>
   <data name="ModuleManufacturer" xml:space="preserve">
-    <value>模块制造商</value>
+    <value>内存条制造商</value>
   </data>
   <data name="Modules" xml:space="preserve">
-    <value>模块</value>
+    <value>内存条</value>
   </data>
   <data name="ModulesAndThermalSensorsLoaded" xml:space="preserve">
-    <value>已加载 {0} 个模块 - {1} 个温度传感器</value>
+    <value>已加载 {0} 根内存条 - {1} 个温度传感器</value>
   </data>
   <data name="ModulesLoaded" xml:space="preserve">
-    <value>已加载 {0} 个模块</value>
+    <value>已加载 {0} 根内存条</value>
   </data>
   <data name="ModulesLoadedLimitedInfo" xml:space="preserve">
-    <value>已加载 {0} 个模块 - 信息有限（无 SPD/PMIC 数据）</value>
+    <value>已加载 {0} 根内存条 - 信息有限（无 SPD/PMIC 数据）</value>
   </data>
   <data name="ModuleType" xml:space="preserve">
-    <value>模块类型</value>
+    <value>内存条类型</value>
   </data>
   <data name="MotherboardSensors" xml:space="preserve">
     <value>主板传感器</value>
   </data>
   <data name="MotherboardUnavailable" xml:space="preserve">
-    <value>主板：N/A</value>
+    <value>主板：不可用</value>
   </data>
   <data name="Name" xml:space="preserve">
     <value>名称</value>
@@ -1689,7 +1689,7 @@
     <value>否</value>
   </data>
   <data name="NoApcbOptions" xml:space="preserve">
-    <value>已启动的 APCB 不包含选项令牌（所有选项均为 Auto）。</value>
+    <value>已启动的 APCB 不包含选项标识（所有选项均为 Auto）。</value>
   </data>
   <data name="NoBackupApcb" xml:space="preserve">
     <value>无备份 APCB</value>
@@ -1698,7 +1698,7 @@
     <value>无数据</value>
   </data>
   <data name="NoDimmSlotSelected" xml:space="preserve">
-    <value>未选择 DIMM 插槽。</value>
+    <value>未选择内存插槽。</value>
   </data>
   <data name="NoEvents" xml:space="preserve">
     <value>无事件</value>
@@ -1707,10 +1707,10 @@
     <value>没有可用的内存时序。</value>
   </data>
   <data name="NoModulesDetected" xml:space="preserve">
-    <value>未检测到内存模块</value>
+    <value>未检测到内存条</value>
   </data>
   <data name="NoModuleTelemetry" xml:space="preserve">
-    <value>此模块没有可用的遥测数据</value>
+    <value>此内存条没有可用的遥测数据</value>
   </data>
   <data name="None" xml:space="preserve">
     <value>无</value>
@@ -1719,7 +1719,7 @@
     <value>{0} 个非零字节</value>
   </data>
   <data name="NoRadius" xml:space="preserve">
-    <value>无圆角</value>
+    <value>直角</value>
   </data>
   <data name="NoSectionsSelected" xml:space="preserve">
     <value>未选择任何内容。</value>
@@ -1879,15 +1879,15 @@ PawnIO 是开源软件：{1}</value>
     <value>png 文件 (*.png)|*.png|所有文件 (*.*)|*.*</value>
   </data>
   <data name="PowerTableError" xml:space="preserve">
-    <value>电源表错误！</value>
+    <value>功耗表错误！</value>
   </data>
   <data name="PowerTableInitFailed" xml:space="preserve">
-    <value>无法初始化电源表。
+    <value>无法初始化功耗表。
 
 请关闭应用程序后重试。如果问题仍然存在，可以尝试重启系统。</value>
   </data>
   <data name="PowerTableSkipped" xml:space="preserve">
-    <value>无法获取电源表。
+    <value>无法获取功耗表。
 已跳过。</value>
   </data>
   <data name="PreparingUpdate" xml:space="preserve">
@@ -1915,10 +1915,10 @@ PawnIO 是开源软件：{1}</value>
     <value>正在从 SPI 闪存读取 APCB...</value>
   </data>
   <data name="ReadingPowerTable" xml:space="preserve">
-    <value>正在读取电源表</value>
+    <value>正在读取功耗表</value>
   </data>
   <data name="ReadingPowerTableElapsed" xml:space="preserve">
-    <value>正在读取电源表（{0} 秒）</value>
+    <value>正在读取功耗表（{0} 秒）</value>
   </data>
   <data name="ReadingSpd" xml:space="preserve">
     <value>正在读取 SPD 数据…</value>
@@ -1933,16 +1933,16 @@ PawnIO 是开源软件：{1}</value>
     <value>就绪</value>
   </data>
   <data name="ReferenceId" xml:space="preserve">
-    <value>参考 ID</value>
+    <value>报告编号</value>
   </data>
   <data name="ReferenceIdHint" xml:space="preserve">
-    <value>如果在 GitHub 或论坛上就此问题联系，请提供此 ID。</value>
+    <value>如果在 GitHub 或论坛上就此问题联系，请提供此报告编号。</value>
   </data>
   <data name="RefreshingPartialSpd" xml:space="preserve">
     <value>检测到不完整的 SPD，正在刷新…</value>
   </data>
   <data name="RefreshMode" xml:space="preserve">
-    <value>刷新</value>
+    <value>刷新模式</value>
   </data>
   <data name="RefreshSensorsFailed" xml:space="preserve">
     <value>刷新传感器时出错：{0}</value>
@@ -1960,7 +1960,7 @@ PawnIO 是开源软件：{1}</value>
     <value>删除服务</value>
   </data>
   <data name="ReportAdvancedModeOff" xml:space="preserve">
-    <value>高级模式已关闭，因此报告中不包含电源表、APOB、AOD 和 AGESA 数据。</value>
+    <value>高级模式已关闭，因此报告中不包含功耗表、APOB、AOD 和 AGESA 数据。</value>
   </data>
   <data name="ReportCopyFailed" xml:space="preserve">
     <value>报告已发送，但无法保存副本</value>
@@ -2014,7 +2014,7 @@ PawnIO 是开源软件：{1}</value>
     <value>无法连接到服务器。请检查网络连接后重试。</value>
   </data>
   <data name="ReportTextSize" xml:space="preserve">
-    <value>{0} 文本</value>
+    <value>报告文本大小：{0}</value>
   </data>
   <data name="ReportThankYou" xml:space="preserve">
     <value>谢谢！开发者会进行查看。</value>
@@ -2224,7 +2224,7 @@ PawnIO 是开源软件：{1}</value>
     <value>{0} 位（{1}x {2} 位子通道）+ 每子通道 {3} 位 ECC</value>
   </data>
   <data name="SpdDataUnavailable" xml:space="preserve">
-    <value>N/A（无 SPD 数据）</value>
+    <value>不可用（无 SPD 数据）</value>
   </data>
   <data name="SpdDieDensityDies" xml:space="preserve">
     <value>{0}，每封装 {1} 颗颗粒</value>
@@ -2260,7 +2260,7 @@ PawnIO 是开源软件：{1}</value>
     <value>SPD 信息</value>
   </data>
   <data name="SpdModulesLoaded" xml:space="preserve">
-    <value>已加载 {0} 个 SPD 模块</value>
+    <value>已读取 {0} 根内存条的 SPD</value>
   </data>
   <data name="SpdNoProfiles" xml:space="preserve">
     <value>无</value>
@@ -2296,7 +2296,7 @@ PawnIO 是开源软件：{1}</value>
     <value>{0} ps，最小 {1} nCK</value>
   </data>
   <data name="Speed" xml:space="preserve">
-    <value>速度</value>
+    <value>速率</value>
   </data>
   <data name="Stable" xml:space="preserve">
     <value>稳定版</value>
@@ -2401,22 +2401,22 @@ PawnIO 是开源软件：{1}</value>
     <value>在 {1} 个通道中显示 {0} 个时序。</value>
   </data>
   <data name="ToggleModuleInfo" xml:space="preserve">
-    <value>显示/隐藏模块信息</value>
+    <value>显示/隐藏内存条信息</value>
   </data>
   <data name="ToggleSection" xml:space="preserve">
     <value>折叠 / 展开部分</value>
   </data>
   <data name="Token" xml:space="preserve">
-    <value>令牌</value>
+    <value>标识</value>
   </data>
   <data name="TokensAndStatus" xml:space="preserve">
-    <value>令牌 / 状态</value>
+    <value>标识 / 状态</value>
   </data>
   <data name="ToolsMenu" xml:space="preserve">
     <value>工具(_T)</value>
   </data>
   <data name="TopOfSystemMemory" xml:space="preserve">
-    <value>内存顶部</value>
+    <value>系统内存上界</value>
   </data>
   <data name="TotalPower" xml:space="preserve">
     <value>总功率</value>
@@ -2431,7 +2431,7 @@ PawnIO 是开源软件：{1}</value>
     <value>类型</value>
   </data>
   <data name="UclkRatio" xml:space="preserve">
-    <value>UCLK 比率</value>
+    <value>UCLK 分频比</value>
   </data>
   <data name="UnexpectedError" xml:space="preserve">
     <value>发生意外错误：{0}</value>
@@ -2460,7 +2460,7 @@ PawnIO 是开源软件：{1}</value>
     <value>未知错误</value>
   </data>
   <data name="UnknownToken" xml:space="preserve">
-    <value>未知令牌</value>
+    <value>未知标识</value>
   </data>
   <data name="UnreadableSettings" xml:space="preserve">
     <value>设置文件无效或已过期！
@@ -2592,12 +2592,18 @@ PawnIO 是开源软件：{1}</value>
     <value>新功能</value>
   </data>
   <data name="WheaErrorsSinceBoot" xml:space="preserve">
-    <value>启动以来的错误</value>
+    <value>自开机以来的错误数</value>
   </data>
   <data name="Win32ErrorDescription" xml:space="preserve">
     <value>{0}（错误 {1}）</value>
   </data>
   <data name="Yes" xml:space="preserve">
     <value>是</value>
+  </data>
+  <data name="Copyright" xml:space="preserve">
+    <value>版权所有 {0}</value>
+  </data>
+  <data name="Author" xml:space="preserve">
+    <value>作者：{0}</value>
   </data>
 </root>
