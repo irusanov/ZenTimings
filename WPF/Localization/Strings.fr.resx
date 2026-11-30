@@ -1942,7 +1942,7 @@ Ignorée.</value>
     <value>SPD partiel détecté, actualisation…</value>
   </data>
   <data name="RefreshMode" xml:space="preserve">
-    <value>Rafraîchissement</value>
+    <value>Mode</value>
   </data>
   <data name="RefreshSensorsFailed" xml:space="preserve">
     <value>Erreur lors de l'actualisation des capteurs : {0}</value>

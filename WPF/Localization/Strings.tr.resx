@@ -1942,7 +1942,7 @@ Atlanıyor.</value>
     <value>Kısmi SPD algılandı, yenileniyor…</value>
   </data>
   <data name="RefreshMode" xml:space="preserve">
-    <value>Yenileme</value>
+    <value>Mod</value>
   </data>
   <data name="RefreshSensorsFailed" xml:space="preserve">
     <value>Sensörler yenilenirken hata: {0}</value>

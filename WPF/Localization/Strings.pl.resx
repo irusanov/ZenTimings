@@ -1966,7 +1966,7 @@ Pomijanie.</value>
     <value>Wykryto częściowe SPD, odświeżanie…</value>
   </data>
   <data name="RefreshMode" xml:space="preserve">
-    <value>Odświeżanie</value>
+    <value>Tryb</value>
   </data>
   <data name="RefreshSensorsFailed" xml:space="preserve">
     <value>Błąd odświeżania czujników: {0}</value>

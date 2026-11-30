@@ -1942,7 +1942,7 @@ PawnIO 是开源软件：{1}</value>
     <value>检测到不完整的 SPD，正在刷新…</value>
   </data>
   <data name="RefreshMode" xml:space="preserve">
-    <value>刷新模式</value>
+    <value>模式</value>
   </data>
   <data name="RefreshSensorsFailed" xml:space="preserve">
     <value>刷新传感器时出错：{0}</value>

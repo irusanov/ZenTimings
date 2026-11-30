@@ -1954,7 +1954,7 @@ Přeskakuje se.</value>
     <value>Zjištěno částečné SPD, obnovování…</value>
   </data>
   <data name="RefreshMode" xml:space="preserve">
-    <value>Obnova</value>
+    <value>Režim</value>
   </data>
   <data name="RefreshSensorsFailed" xml:space="preserve">
     <value>Chyba při obnovování senzorů: {0}</value>

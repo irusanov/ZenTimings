@@ -1954,7 +1954,7 @@ Izlaiž.</value>
     <value>Konstatēts daļējs SPD, atsvaidzina…</value>
   </data>
   <data name="RefreshMode" xml:space="preserve">
-    <value>Atsvaide</value>
+    <value>Režīms</value>
   </data>
   <data name="RefreshSensorsFailed" xml:space="preserve">
     <value>Kļūda, atsvaidzinot sensorus: {0}</value>

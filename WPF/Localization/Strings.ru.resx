@@ -1966,7 +1966,7 @@ PawnIO — программа с открытым исходным кодом: {
     <value>Обнаружен неполный SPD, обновление…</value>
   </data>
   <data name="RefreshMode" xml:space="preserve">
-    <value>Регенерация</value>
+    <value>Режим</value>
   </data>
   <data name="RefreshSensorsFailed" xml:space="preserve">
     <value>Ошибка обновления датчиков: {0}</value>

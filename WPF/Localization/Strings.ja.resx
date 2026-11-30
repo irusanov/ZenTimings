@@ -1942,7 +1942,7 @@ PawnIO はオープンソースです: {1}</value>
     <value>不完全な SPD を検出しました。更新しています…</value>
   </data>
   <data name="RefreshMode" xml:space="preserve">
-    <value>リフレッシュ</value>
+    <value>モード</value>
   </data>
   <data name="RefreshSensorsFailed" xml:space="preserve">
     <value>センサーの更新エラー: {0}</value>

@@ -1942,7 +1942,7 @@ Kihagyva.</value>
     <value>Részleges SPD észlelve, frissítés…</value>
   </data>
   <data name="RefreshMode" xml:space="preserve">
-    <value>Frissítés</value>
+    <value>Mód</value>
   </data>
   <data name="RefreshSensorsFailed" xml:space="preserve">
     <value>Hiba a szenzorok frissítésekor: {0}</value>

@@ -1942,7 +1942,7 @@ PawnIO는 오픈 소스입니다: {1}</value>
     <value>불완전한 SPD 감지, 새로 고치는 중…</value>
   </data>
   <data name="RefreshMode" xml:space="preserve">
-    <value>리프레시</value>
+    <value>모드</value>
   </data>
   <data name="RefreshSensorsFailed" xml:space="preserve">
     <value>센서 새로 고침 오류: {0}</value>
