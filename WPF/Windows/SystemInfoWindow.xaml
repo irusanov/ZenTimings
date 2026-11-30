@@ -1,43 +1,51 @@
 <local:ThemedWindow
-    xmlns:local="clr-namespace:ZenTimings"
-    xmlns:theming="clr-namespace:ZenTimings.Theming"
     x:Class="ZenTimings.Windows.SystemInfoWindow"
     xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-    xmlns:loc="clr-namespace:ZenTimings.Localization"
-    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
-    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
     xmlns:controls="clr-namespace:ZenTimings.Controls"
-    mc:Ignorable="d"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:loc="clr-namespace:ZenTimings.Localization"
+    xmlns:local="clr-namespace:ZenTimings"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    xmlns:theming="clr-namespace:ZenTimings.Theming"
     Title="{loc:Text SystemInfo}"
-    SnapIdentifier="SystemInfoWindow"
-    Height="450"
     Width="800"
-    WindowStartupLocation="CenterOwner"
-    BorderThickness="1"
-    UseLayoutRounding="True"
-    Style="{DynamicResource WindowStyles}"
+    Height="450"
     Activated="Window_Activated"
+    BorderThickness="1"
+    Closing="Window_Closing"
     Icon="/ZenTimings;component/Resources/new-icon/16.png"
-    Closing="Window_Closing">
+    SnapIdentifier="SystemInfoWindow"
+    Style="{DynamicResource WindowStyles}"
+    UseLayoutRounding="True"
+    WindowStartupLocation="CenterOwner"
+    mc:Ignorable="d">
 
     <Window.Resources>
-        <!-- Section header with a button that copies the grid the section names in its Tag -->
+        <!--  Section header with a button that copies the grid the section names in its Tag  -->
         <DataTemplate x:Key="CopyHeaderTemplate">
             <DockPanel>
-                <TextBlock Text="{Binding}" Style="{StaticResource SectionHeaderTextStyle}" />
-                <Button Style="{DynamicResource IconButtonStyle}"
-                        Margin="4,0,0,0"
-                        ToolTip="{loc:Text CopyToClipboard}"
-                        Click="CopySection_Click"
-                        DockPanel.Dock="Right"
-                        HorizontalAlignment="Right">
-                    <controls:AppIcon Kind="IconCopy" IconWidth="11" IconHeight="11" Fill="{DynamicResource TextColor}" />
+                <TextBlock Style="{StaticResource SectionHeaderTextStyle}" Text="{Binding}" />
+                <Button
+                    Margin="4,0,0,0"
+                    HorizontalAlignment="Right"
+                    Click="CopySection_Click"
+                    DockPanel.Dock="Right"
+                    Style="{DynamicResource IconButtonStyle}"
+                    ToolTip="{loc:Text CopyToClipboard}">
+                    <controls:AppIcon
+                        Fill="{DynamicResource TextColor}"
+                        IconHeight="11"
+                        IconWidth="11"
+                        Kind="IconCopy" />
                 </Button>
             </DockPanel>
         </DataTemplate>
 
-        <Style x:Key="TimingRowStyle" TargetType="{x:Type DataGridRow}" BasedOn="{StaticResource SectionRowStyle}">
+        <Style
+            x:Key="TimingRowStyle"
+            BasedOn="{StaticResource SectionRowStyle}"
+            TargetType="{x:Type DataGridRow}">
             <Style.Triggers>
                 <DataTrigger Binding="{Binding IsMismatch}" Value="True">
                     <Setter Property="Background" Value="{StaticResource TimingMismatchBackgroundBrush}" />
@@ -45,7 +53,10 @@
             </Style.Triggers>
         </Style>
 
-        <Style x:Key="TimingNameTextStyle" TargetType="{x:Type TextBlock}" BasedOn="{StaticResource SectionNameTextStyle}">
+        <Style
+            x:Key="TimingNameTextStyle"
+            BasedOn="{StaticResource SectionNameTextStyle}"
+            TargetType="{x:Type TextBlock}">
             <Style.Triggers>
                 <DataTrigger Binding="{Binding IsMismatch}" Value="True">
                     <Setter Property="Foreground" Value="{StaticResource TimingMismatchBrush}" />
@@ -54,7 +65,10 @@
             </Style.Triggers>
         </Style>
 
-        <Style x:Key="TimingValueTextStyle" TargetType="{x:Type TextBlock}" BasedOn="{StaticResource SectionValueTextStyle}">
+        <Style
+            x:Key="TimingValueTextStyle"
+            BasedOn="{StaticResource SectionValueTextStyle}"
+            TargetType="{x:Type TextBlock}">
             <Style.Triggers>
                 <DataTrigger Binding="{Binding IsMismatch}" Value="True">
                     <Setter Property="Foreground" Value="{StaticResource TimingMismatchBrush}" />
@@ -64,31 +78,40 @@
         </Style>
     </Window.Resources>
 
-    <ScrollViewer Padding="0" Margin="0" HorizontalScrollBarVisibility="Disabled">
+    <ScrollViewer
+        Margin="0"
+        Padding="0"
+        HorizontalScrollBarVisibility="Disabled">
         <StackPanel CanVerticallyScroll="False">
             <GroupBox
                 Header="{loc:Text SystemInfoWindowTitle}"
-                Style="{StaticResource CollapsibleSectionStyle}" HeaderTemplate="{StaticResource CopyHeaderTemplate}"
+                HeaderTemplate="{StaticResource CopyHeaderTemplate}"
+                Style="{StaticResource CollapsibleSectionStyle}"
                 Tag="{x:Reference TestGrid}">
-                <DataGrid
-                    Name="TestGrid"
-                    Style="{StaticResource SectionDataGridStyle}">
+                <DataGrid Name="TestGrid" Style="{StaticResource SectionDataGridStyle}">
                     <DataGrid.Columns>
-                        <DataGridTextColumn Width="150" Binding="{Binding Name}" ElementStyle="{StaticResource SectionNameTextStyle}" />
-                        <DataGridTextColumn Width="auto" Binding="{Binding Value, UpdateSourceTrigger=PropertyChanged}" ElementStyle="{StaticResource SectionValueTextStyle}" />
+                        <DataGridTextColumn
+                            Width="150"
+                            Binding="{Binding Name}"
+                            ElementStyle="{StaticResource SectionNameTextStyle}" />
+                        <DataGridTextColumn
+                            Width="auto"
+                            Binding="{Binding Value, UpdateSourceTrigger=PropertyChanged}"
+                            ElementStyle="{StaticResource SectionValueTextStyle}" />
                     </DataGrid.Columns>
                 </DataGrid>
             </GroupBox>
 
             <GroupBox
                 Header="{loc:Text MemoryTimings}"
-                Style="{StaticResource CollapsibleSectionStyle}" HeaderTemplate="{StaticResource CopyHeaderTemplate}"
+                HeaderTemplate="{StaticResource CopyHeaderTemplate}"
+                Style="{StaticResource CollapsibleSectionStyle}"
                 Tag="{x:Reference MemCfgGrid}">
                 <DataGrid
                     Name="MemCfgGrid"
-                    Style="{StaticResource SectionDataGridStyle}"
                     HeadersVisibility="Column"
-                    RowStyle="{StaticResource TimingRowStyle}">
+                    RowStyle="{StaticResource TimingRowStyle}"
+                    Style="{StaticResource SectionDataGridStyle}">
                     <!--DataGrid.Columns>
                         <DataGridTextColumn Width="150" Binding="{Binding Name}" ElementStyle="{StaticResource SectionNameTextStyle}" />
                         <DataGridTextColumn Width="auto" Binding="{Binding Value}" ElementStyle="{StaticResource SectionValueTextStyle}" />
@@ -98,28 +121,38 @@
 
             <GroupBox
                 Header="{loc:Text AodTable}"
-                Style="{StaticResource CollapsibleSectionStyle}" HeaderTemplate="{StaticResource CopyHeaderTemplate}"
+                HeaderTemplate="{StaticResource CopyHeaderTemplate}"
+                Style="{StaticResource CollapsibleSectionStyle}"
                 Tag="{x:Reference MemControllerGrid}">
-                <DataGrid
-                    Name="MemControllerGrid"
-                    Style="{StaticResource SectionDataGridStyle}">
+                <DataGrid Name="MemControllerGrid" Style="{StaticResource SectionDataGridStyle}">
                     <DataGrid.Columns>
-                        <DataGridTextColumn Width="150" Binding="{Binding Name}" ElementStyle="{StaticResource SectionNameTextStyle}" />
-                        <DataGridTextColumn Width="auto" Binding="{Binding Value}" ElementStyle="{StaticResource SectionValueTextStyle}" />
+                        <DataGridTextColumn
+                            Width="150"
+                            Binding="{Binding Name}"
+                            ElementStyle="{StaticResource SectionNameTextStyle}" />
+                        <DataGridTextColumn
+                            Width="auto"
+                            Binding="{Binding Value}"
+                            ElementStyle="{StaticResource SectionValueTextStyle}" />
                     </DataGrid.Columns>
                 </DataGrid>
             </GroupBox>
 
             <GroupBox
                 Header="{loc:Text ApobTable}"
-                Style="{StaticResource CollapsibleSectionStyle}" HeaderTemplate="{StaticResource CopyHeaderTemplate}"
+                HeaderTemplate="{StaticResource CopyHeaderTemplate}"
+                Style="{StaticResource CollapsibleSectionStyle}"
                 Tag="{x:Reference ApobTableGrid}">
-                <DataGrid
-                    Name="ApobTableGrid"
-                    Style="{StaticResource SectionDataGridStyle}">
+                <DataGrid Name="ApobTableGrid" Style="{StaticResource SectionDataGridStyle}">
                     <DataGrid.Columns>
-                        <DataGridTextColumn Width="150" Binding="{Binding Name}" ElementStyle="{StaticResource SectionNameTextStyle}" />
-                        <DataGridTextColumn Width="auto" Binding="{Binding Value}" ElementStyle="{StaticResource SectionValueTextStyle}" />
+                        <DataGridTextColumn
+                            Width="150"
+                            Binding="{Binding Name}"
+                            ElementStyle="{StaticResource SectionNameTextStyle}" />
+                        <DataGridTextColumn
+                            Width="auto"
+                            Binding="{Binding Value}"
+                            ElementStyle="{StaticResource SectionValueTextStyle}" />
                     </DataGrid.Columns>
                 </DataGrid>
             </GroupBox>
@@ -141,16 +174,23 @@
 
                 <GroupBox
                     Header="Asus WMI"
-                    Style="{StaticResource CollapsibleSectionStyle}" HeaderTemplate="{StaticResource CopyHeaderTemplate}"
+                    HeaderTemplate="{StaticResource CopyHeaderTemplate}"
+                    Style="{StaticResource CollapsibleSectionStyle}"
                     Tag="{x:Reference AsusWmiGrid}">
 
                     <DataGrid
                         Name="AsusWmiGrid"
-                        Style="{StaticResource SectionDataGridStyle}"
-                        ItemsSource="{Binding asusSensors}">
+                        ItemsSource="{Binding asusSensors}"
+                        Style="{StaticResource SectionDataGridStyle}">
                         <DataGrid.Columns>
-                            <DataGridTextColumn Width="150" Binding="{Binding Name}" ElementStyle="{StaticResource SectionNameTextStyle}" />
-                            <DataGridTextColumn Width="auto" Binding="{Binding Value}" ElementStyle="{StaticResource SectionValueTextStyle}" />
+                            <DataGridTextColumn
+                                Width="150"
+                                Binding="{Binding Name}"
+                                ElementStyle="{StaticResource SectionNameTextStyle}" />
+                            <DataGridTextColumn
+                                Width="auto"
+                                Binding="{Binding Value}"
+                                ElementStyle="{StaticResource SectionValueTextStyle}" />
                         </DataGrid.Columns>
                     </DataGrid>
                 </GroupBox>

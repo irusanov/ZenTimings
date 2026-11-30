@@ -11,10 +11,10 @@ using System.Windows.Media;
 using System.Windows.Threading;
 using ZenStates.Core.Hardware.DRAM;
 using ZenTimings.Common;
+using ZenTimings.Converters;
+using ZenTimings.Localization;
 using ZenTimings.Settings;
 using ZenTimings.Utils;
-using ZenTimings.Localization;
-using ZenTimings.Converters;
 
 namespace ZenTimings.Windows
 {

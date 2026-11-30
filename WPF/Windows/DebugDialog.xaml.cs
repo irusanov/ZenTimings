@@ -5,10 +5,10 @@ using System.Windows;
 using ZenStates.Core;
 using ZenTimings.Common;
 using ZenTimings.Helpers;
+using ZenTimings.Localization;
 using ZenTimings.Utils;
 using MessageBox = ZenTimings.Theming.MessageBox;
 using SaveFileDialog = Microsoft.Win32.SaveFileDialog;
-using ZenTimings.Localization;
 
 namespace ZenTimings.Windows
 {

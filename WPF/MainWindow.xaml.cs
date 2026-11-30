@@ -33,7 +33,6 @@ using ZenTimings.Settings;
 using ZenTimings.Utils;
 using ZenTimings.ViewModels;
 using ZenTimings.Windows;
-using static System.Windows.Forms.VisualStyles.VisualStyleElement.TextBox;
 using static ZenTimings.Helpers.DriverCleaner;
 using Forms = System.Windows.Forms;
 using MessageBox = ZenTimings.Theming.MessageBox;

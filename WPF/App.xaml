@@ -1,13 +1,14 @@
-﻿<Application x:Class="ZenTimings.App"
-             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
-             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-             StartupUri="MainWindow.xaml">
+﻿<Application
+    x:Class="ZenTimings.App"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    StartupUri="MainWindow.xaml">
     <Application.Resources>
         <ResourceDictionary>
             <ResourceDictionary.MergedDictionaries>
                 <ResourceDictionary Source="pack://application:,,,/Themes/Base.xaml" />
                 <ResourceDictionary Source="pack://application:,,,/Themes/AppIcons.xaml" />
-                <!-- Base colors until the selected theme is applied (the theme is merged on top at startup) -->
+                <!--  Base colors until the selected theme is applied (the theme is merged on top at startup)  -->
                 <ResourceDictionary Source="pack://application:,,,/Theming/ColorSchemes/Dark.xaml" />
                 <ResourceDictionary Source="pack://application:,,,/Theming/Controls.xaml" />
             </ResourceDictionary.MergedDictionaries>

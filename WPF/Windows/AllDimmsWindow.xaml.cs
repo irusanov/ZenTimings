@@ -8,8 +8,8 @@ using System.Windows.Media;
 using System.Windows.Shapes;
 using ZenStates.Core.Hardware.DRAM;
 using ZenTimings.Controls;
-using ZenTimings.ViewModels;
 using ZenTimings.Localization;
+using ZenTimings.ViewModels;
 
 namespace ZenTimings.Windows
 {

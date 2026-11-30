@@ -1,47 +1,50 @@
 ﻿<local:ThemedWindow
-    xmlns:local="clr-namespace:ZenTimings"
     x:Class="ZenTimings.Windows.AboutDialog"
     xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-    xmlns:loc="clr-namespace:ZenTimings.Localization"
     xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:loc="clr-namespace:ZenTimings.Localization"
+    xmlns:local="clr-namespace:ZenTimings"
     xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
-    mc:Ignorable="d"
     Title="{loc:Text About}"
-    Height="250"
     Width="360"
-    ResizeMode="NoResize"
-    SizeToContent="Height"
-    ShowInTaskbar="False"
-    WindowStartupLocation="CenterOwner"
-    Icon="/ZenTimings;component/Resources/new-icon/16.png"
+    Height="250"
     BorderThickness="1"
+    Icon="/ZenTimings;component/Resources/new-icon/16.png"
+    ResizeMode="NoResize"
+    ShowInTaskbar="False"
+    SizeToContent="Height"
+    Style="{DynamicResource WindowStyles}"
     UseLayoutRounding="True"
-    Style="{DynamicResource WindowStyles}">
+    WindowStartupLocation="CenterOwner"
+    mc:Ignorable="d">
 
     <StackPanel x:Name="AboutWindowContent">
         <Popup
             x:Name="aboutWindowPopup"
-            Panel.ZIndex="100"
-            PlacementTarget="{Binding ElementName=AboutWindowContent}"
-            VerticalAlignment="Center"
-            Placement="Relative"
             HorizontalAlignment="Center"
-            VerticalOffset="0"
+            VerticalAlignment="Center"
+            Panel.ZIndex="100"
             AllowsTransparency="True"
-            Opacity="0.8"
-            PopupAnimation="Fade"
             ClipToBounds="True"
+            MouseDown="AboutWindowPopup_MouseDown"
+            Opacity="0.8"
+            Placement="Relative"
+            PlacementTarget="{Binding ElementName=AboutWindowContent}"
+            PopupAnimation="Fade"
+            ScrollViewer.VerticalScrollBarVisibility="Disabled"
             StaysOpen="False"
-            ScrollViewer.VerticalScrollBarVisibility="Disabled" MouseDown="AboutWindowPopup_MouseDown">
+            VerticalOffset="0">
             <TextBlock
                 Name="optionsPopupText"
+                Padding="10"
                 Background="{DynamicResource SuccessBackground}"
-                Padding="10" Opacity="0.95" Text="{loc:Text AppUpToDate}" />
+                Opacity="0.95"
+                Text="{loc:Text AppUpToDate}" />
         </Popup>
         <Grid>
             <Grid.ColumnDefinitions>
-                <ColumnDefinition  Width="auto"/>
+                <ColumnDefinition Width="auto" />
                 <ColumnDefinition />
                 <ColumnDefinition Width="auto" />
             </Grid.ColumnDefinitions>
@@ -52,27 +55,27 @@
             </Grid.RowDefinitions>
 
             <TabControl
-                HorizontalAlignment="Left"
-                VerticalAlignment="Top"
+                Grid.Row="0"
                 Grid.Column="0"
                 Grid.ColumnSpan="3"
-                Padding="0"
-                Background="{DynamicResource PanelBackground}"
-                Grid.Row="0"
-                BorderThickness="0,1"
-                ClipToBounds="True"
-                SnapsToDevicePixels="True"
                 MinWidth="360"
                 MinHeight="160"
-                ScrollViewer.CanContentScroll="True"
+                Padding="0"
+                HorizontalAlignment="Left"
+                VerticalAlignment="Top"
+                Background="{DynamicResource PanelBackground}"
                 BorderBrush="{DynamicResource SeparatorColor}"
+                BorderThickness="0,1"
+                ClipToBounds="True"
+                ScrollViewer.CanContentScroll="True"
+                SnapsToDevicePixels="True"
                 Template="{DynamicResource TabControlControlTemplate}">
                 <TabItem
-                    Header="{loc:Text General}"
                     Background="{DynamicResource PanelBackground}"
+                    BorderBrush="{DynamicResource SeparatorColor}"
                     BorderThickness="0,1,1,1"
-                    BorderBrush="{DynamicResource SeparatorColor}">
-                    <Grid Margin="6 12 12 12">
+                    Header="{loc:Text General}">
+                    <Grid Margin="6,12,12,12">
                         <Grid.ColumnDefinitions>
                             <ColumnDefinition Width="auto" />
                             <ColumnDefinition />
@@ -84,70 +87,100 @@
                         </Grid.RowDefinitions>
 
                         <Border Grid.Column="0" Padding="10">
-                            <Image Source="/ZenTimings;component/Resources/new-icon/64.png" Width="48" Height="48" VerticalAlignment="Top" />
+                            <Image
+                                Width="48"
+                                Height="48"
+                                VerticalAlignment="Top"
+                                Source="/ZenTimings;component/Resources/new-icon/64.png" />
                         </Border>
 
-                        <Border Grid.Column="1" Padding="10" Grid.ColumnSpan="2">
+                        <Border
+                            Grid.Column="1"
+                            Grid.ColumnSpan="2"
+                            Padding="10">
                             <StackPanel>
-                                <Label x:Name="labelProductName" Content="ZenTimings" Padding="0 0 5 10" FontSize="15" />
-                                <TextBlock x:Name="labelVersion" Text="" Padding="0 2 5 2" />
-                                <TextBlock x:Name="labelCopyright" Text="" Padding="0 2 5 2" />
-                                <TextBlock x:Name="labelCompanyName" Text="" Padding="0 2 5 2" />
-                                <TextBlock x:Name="labelContributors"
-                                           Text="{loc:Text CodeContributors}"
-                                           TextWrapping="Wrap"
-                                           Padding="0 2 5 2"
-                                           Margin="0 10 0 0"/>
-                                <TextBlock Padding="0 2 5 2" Margin="0 20 0 0">
-                                    <Hyperlink NavigateUri="https://zentimings.com"
-                                               RequestNavigate="Hyperlink_RequestNavigate">
+                                <Label
+                                    x:Name="labelProductName"
+                                    Padding="0,0,5,10"
+                                    Content="ZenTimings"
+                                    FontSize="15" />
+                                <TextBlock
+                                    x:Name="labelVersion"
+                                    Padding="0,2,5,2"
+                                    Text="" />
+                                <TextBlock
+                                    x:Name="labelCopyright"
+                                    Padding="0,2,5,2"
+                                    Text="" />
+                                <TextBlock
+                                    x:Name="labelCompanyName"
+                                    Padding="0,2,5,2"
+                                    Text="" />
+                                <TextBlock
+                                    x:Name="labelContributors"
+                                    Margin="0,10,0,0"
+                                    Padding="0,2,5,2"
+                                    Text="{loc:Text CodeContributors}"
+                                    TextWrapping="Wrap" />
+                                <TextBlock Margin="0,20,0,0" Padding="0,2,5,2">
+                                    <Hyperlink NavigateUri="https://zentimings.com" RequestNavigate="Hyperlink_RequestNavigate">
                                         <Run Text="https://zentimings.com" />
                                     </Hyperlink>
                                 </TextBlock>
-                                <TextBlock TextWrapping="Wrap" Padding="0 10 0 0" FontSize="11" Foreground="{DynamicResource DisabledColor}" Text="{loc:Text TrademarkNotice}" />
+                                <TextBlock
+                                    Padding="0,10,0,0"
+                                    FontSize="11"
+                                    Foreground="{DynamicResource DisabledColor}"
+                                    Text="{loc:Text TrademarkNotice}"
+                                    TextWrapping="Wrap" />
                             </StackPanel>
                         </Border>
                     </Grid>
                 </TabItem>
-                 <TabItem Header="{loc:Text Modules}" Background="{DynamicResource PanelBackground}" BorderThickness="1"
-                          Margin="-1,0,0,0" BorderBrush="{DynamicResource SeparatorColor}">
+                <TabItem
+                    Margin="-1,0,0,0"
+                    Background="{DynamicResource PanelBackground}"
+                    BorderBrush="{DynamicResource SeparatorColor}"
+                    BorderThickness="1"
+                    Header="{loc:Text Modules}">
                     <DataGrid
-                    	x:Name="Modules"
-                    	AutoGenerateColumns="True"
-                    	Margin="10"
-                    	HeadersVisibility="None"
-                        ColumnWidth="Auto"
-                        GridLinesVisibility="None"
+                        x:Name="Modules"
+                        Margin="10"
+                        AutoGenerateColumns="True"
                         CanUserDeleteRows="False"
-                        CanUserResizeRows="False"
                         CanUserReorderColumns="False"
                         CanUserResizeColumns="False"
+                        CanUserResizeRows="False"
                         CanUserSortColumns="False"
-                        Focusable="False" />
+                        ColumnWidth="Auto"
+                        Focusable="False"
+                        GridLinesVisibility="None"
+                        HeadersVisibility="None" />
                 </TabItem>
             </TabControl>
 
             <Button
                 x:Name="CheckUpdateBtn"
-                Grid.Column="1"
                 Grid.Row="1"
-                Content="{loc:Text CheckForUpdate}"
-                IsCancel="False"
-                VerticalAlignment="Bottom"
-                HorizontalAlignment="Right"
+                Grid.Column="1"
                 Width="Auto"
-                Margin="10 10 0 10"
-                Click="CheckUpdateBtn_Click" />
+                Margin="10,10,0,10"
+                HorizontalAlignment="Right"
+                VerticalAlignment="Bottom"
+                Click="CheckUpdateBtn_Click"
+                Content="{loc:Text CheckForUpdate}"
+                IsCancel="False" />
 
             <Button
-                Grid.Column="2"
                 Grid.Row="1"
-                Content="{loc:Text OK}"
-                IsCancel="True"
-                VerticalAlignment="Bottom"
-                HorizontalAlignment="Right"
+                Grid.Column="2"
                 Width="60"
-                Margin="10" Click="Button_Click" />
+                Margin="10"
+                HorizontalAlignment="Right"
+                VerticalAlignment="Bottom"
+                Click="Button_Click"
+                Content="{loc:Text OK}"
+                IsCancel="True" />
 
         </Grid>
     </StackPanel>

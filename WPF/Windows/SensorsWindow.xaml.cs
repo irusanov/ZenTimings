@@ -15,12 +15,12 @@ using ZenStates.Core.Hardware.DRAM.DDR5.Pmic;
 using ZenStates.Core.Hardware.DRAM.DDR5.Spd;
 using ZenStates.Core.Hardware.DRAM.DDR5.Thermal;
 using ZenTimings.Common;
+using ZenTimings.Converters;
 using ZenTimings.Helpers;
+using ZenTimings.Localization;
 using ZenTimings.Settings;
 using ZenTimings.Utils;
 using ZenTimings.ViewModels;
-using ZenTimings.Localization;
-using ZenTimings.Converters;
 
 namespace ZenTimings.Windows
 {

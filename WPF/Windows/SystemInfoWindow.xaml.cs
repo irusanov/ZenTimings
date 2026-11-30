@@ -11,10 +11,10 @@ using ZenStates.Core.Hardware.Aod;
 using ZenStates.Core.Hardware.DRAM;
 using ZenStates.Core.OHWM;
 using ZenTimings.Common;
+using ZenTimings.Localization;
 using ZenTimings.Settings;
 using ZenTimings.Utils;
 using static ZenTimings.Common.BiosMemController;
-using ZenTimings.Localization;
 
 namespace ZenTimings.Windows
 {

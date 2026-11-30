@@ -9,9 +9,9 @@ using System.Windows.Data;
 using System.Windows.Media;
 using ZenStates.Core.Hardware.Apob;
 using ZenStates.Core.OHWM;
-using ZenTimings.Utils;
-using ZenTimings.Localization;
 using ZenTimings.Converters;
+using ZenTimings.Localization;
+using ZenTimings.Utils;
 
 namespace ZenTimings.Windows
 {

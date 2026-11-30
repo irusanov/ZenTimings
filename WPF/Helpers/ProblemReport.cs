@@ -4,13 +4,13 @@ using System.Text;
 using System.Windows;
 using System.Windows.Media.Imaging;
 using ZenTimings.Common;
+using ZenTimings.Localization;
 using ZenTimings.Settings;
 using ZenTimings.Theming;
 using ZenTimings.Utils;
 using ZenTimings.Windows;
 using MessageBox = ZenTimings.Theming.MessageBox;
 using MessageBoxImage = ZenTimings.Theming.MessageBoxImage;
-using ZenTimings.Localization;
 
 namespace ZenTimings.Helpers
 {

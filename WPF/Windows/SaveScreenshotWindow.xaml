@@ -1,24 +1,24 @@
 ﻿<local:ThemedWindow
-    xmlns:local="clr-namespace:ZenTimings"
     x:Class="ZenTimings.Windows.SaveWindow"
     xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
-    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
     xmlns:loc="clr-namespace:ZenTimings.Localization"
+    xmlns:local="clr-namespace:ZenTimings"
     xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
-    mc:Ignorable="d"
     x:Name="SaveScreenshotWindow"
     Title="{loc:Text ScreenshotTitle}"
-    Height="80"
     Width="260"
-    SizeToContent="WidthAndHeight"
-    ResizeMode="NoResize"
-    WindowStartupLocation="CenterOwner"
-    Icon="/ZenTimings;component/Resources/new-icon/16.png"
+    Height="80"
     BorderThickness="1"
-    UseLayoutRounding="True"
+    Icon="/ZenTimings;component/Resources/new-icon/16.png"
+    ResizeMode="NoResize"
+    ShowInTaskbar="False"
+    SizeToContent="WidthAndHeight"
     Style="{DynamicResource WindowStyles}"
-    ShowInTaskbar="False">
+    UseLayoutRounding="True"
+    WindowStartupLocation="CenterOwner"
+    mc:Ignorable="d">
     <Grid Margin="8">
         <Grid.ColumnDefinitions>
             <ColumnDefinition />
@@ -31,16 +31,42 @@
             <RowDefinition Height="auto" />
         </Grid.RowDefinitions>
 
-        <Button x:Name="buttonCopyToClipboard" Grid.Column="0" Content="{loc:Text Copy}" VerticalAlignment="Top" Width="70"
-                Margin="3" Click="ButtonCopyToClipboard_Click" />
-        <Button x:Name="buttonSave" Grid.Row="0" Grid.Column="1" Content="{loc:Text Save}" VerticalAlignment="Top" Width="70"
-                Margin="3" Click="ButtonSave_Click" />
-        <Button x:Name="buttonSaveAs" Grid.Row="0" Grid.Column="2" Content="{loc:Text SaveAsMenu}" VerticalAlignment="Top"
-                Width="70" Margin="3" Click="ButtonSaveAs_Click" />
+        <Button
+            x:Name="buttonCopyToClipboard"
+            Grid.Column="0"
+            Width="70"
+            Margin="3"
+            VerticalAlignment="Top"
+            Click="ButtonCopyToClipboard_Click"
+            Content="{loc:Text Copy}" />
+        <Button
+            x:Name="buttonSave"
+            Grid.Row="0"
+            Grid.Column="1"
+            Width="70"
+            Margin="3"
+            VerticalAlignment="Top"
+            Click="ButtonSave_Click"
+            Content="{loc:Text Save}" />
+        <Button
+            x:Name="buttonSaveAs"
+            Grid.Row="0"
+            Grid.Column="2"
+            Width="70"
+            Margin="3"
+            VerticalAlignment="Top"
+            Click="ButtonSaveAs_Click"
+            Content="{loc:Text SaveAsMenu}" />
 
-        <StatusBar x:Name="statusStrip1" Grid.Row="1" Grid.ColumnSpan="3" Grid.Column="0" Visibility="Collapsed"
-                   Padding="0 8 0 0" Background="{x:Null}">
-            <StatusBarItem Content="{loc:Text ScreenshotCopied}" BorderThickness="0" />
+        <StatusBar
+            x:Name="statusStrip1"
+            Grid.Row="1"
+            Grid.Column="0"
+            Grid.ColumnSpan="3"
+            Padding="0,8,0,0"
+            Background="{x:Null}"
+            Visibility="Collapsed">
+            <StatusBarItem BorderThickness="0" Content="{loc:Text ScreenshotCopied}" />
         </StatusBar>
     </Grid>
 </local:ThemedWindow>

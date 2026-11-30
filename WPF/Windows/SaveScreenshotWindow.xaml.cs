@@ -4,13 +4,13 @@ using System.Drawing.Imaging;
 using System.Globalization;
 using System.IO;
 using System.Windows;
+using ZenTimings.Localization;
 using ZenTimings.Settings;
 using Clipboard = System.Windows.Clipboard;
 using MessageBox = ZenTimings.Theming.MessageBox;
 using MessageBoxButton = ZenTimings.Theming.MessageBoxButton;
 using MessageBoxImage = ZenTimings.Theming.MessageBoxImage;
 using SaveFileDialog = Microsoft.Win32.SaveFileDialog;
-using ZenTimings.Localization;
 
 namespace ZenTimings.Windows
 {

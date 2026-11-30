@@ -15,8 +15,8 @@ using System.Windows.Media.Imaging;
 using System.Windows.Threading;
 using ZenStates.Core.Common;
 using ZenTimings.Helpers;
-using ZenTimings.Settings;
 using ZenTimings.Localization;
+using ZenTimings.Settings;
 
 namespace ZenTimings.Windows
 {

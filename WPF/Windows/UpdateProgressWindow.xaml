@@ -1,44 +1,48 @@
 <local:ThemedWindow
-    xmlns:local="clr-namespace:ZenTimings"
     x:Class="ZenTimings.Windows.UpdateProgressWindow"
     xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-    xmlns:loc="clr-namespace:ZenTimings.Localization"
     xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:loc="clr-namespace:ZenTimings.Localization"
+    xmlns:local="clr-namespace:ZenTimings"
     xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
-    mc:Ignorable="d"
     Title="{loc:Text UpdateTitle}"
     Width="400"
-    SizeToContent="Height"
-    WindowStartupLocation="CenterScreen"
-    ResizeMode="NoResize"
     BorderThickness="1"
+    ResizeMode="NoResize"
+    SizeToContent="Height"
+    Style="{DynamicResource WindowStyles}"
     UseLayoutRounding="True"
-    Style="{DynamicResource WindowStyles}">
+    WindowStartupLocation="CenterScreen"
+    mc:Ignorable="d">
     <StackPanel Margin="20">
-        <TextBlock Name="StatusText"
-                   Text="{loc:Text PreparingUpdate}"
-                   TextWrapping="Wrap"
-                   Margin="0,0,0,12"
-                   FontSize="13" />
+        <TextBlock
+            Name="StatusText"
+            Margin="0,0,0,12"
+            FontSize="13"
+            Text="{loc:Text PreparingUpdate}"
+            TextWrapping="Wrap" />
 
-        <ProgressBar Name="ProgressBar"
-                     Height="20"
-                     Minimum="0"
-                     Maximum="100"
-                     Value="0"
-                     Margin="0,0,0,8" />
+        <ProgressBar
+            Name="ProgressBar"
+            Height="20"
+            Margin="0,0,0,8"
+            Maximum="100"
+            Minimum="0"
+            Value="0" />
 
-        <TextBlock Name="ProgressDetail"
-                   Text=""
-                   Foreground="Gray"
-                   FontSize="11"
-                   Margin="0,0,0,12" />
+        <TextBlock
+            Name="ProgressDetail"
+            Margin="0,0,0,12"
+            FontSize="11"
+            Foreground="Gray"
+            Text="" />
 
-        <Button Name="CancelButton"
-                Content="{loc:Text Cancel}"
-                HorizontalAlignment="Right"
-                MinWidth="80"
-                Click="CancelButton_Click" />
+        <Button
+            Name="CancelButton"
+            MinWidth="80"
+            HorizontalAlignment="Right"
+            Click="CancelButton_Click"
+            Content="{loc:Text Cancel}" />
     </StackPanel>
 </local:ThemedWindow>

@@ -10,11 +10,11 @@ using ZenStates.Core.Hardware.DRAM;
 using ZenStates.Core.Hardware.DRAM.DDR5.Pmic;
 using ZenStates.Core.Hardware.Mock;
 using ZenTimings.Common;
+using ZenTimings.Localization;
 using ZenTimings.Plugin;
 using ZenTimings.Settings;
 using ZenTimings.Utils;
 using static ZenTimings.Settings.AppSettings;
-using ZenTimings.Localization;
 
 namespace ZenTimings.ViewModels
 {

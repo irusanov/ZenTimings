@@ -6,7 +6,6 @@ using System.Reflection;
 using System.Runtime.ExceptionServices;
 using System.Security.Cryptography;
 using System.Text;
-using System.Threading;
 using System.Threading.Tasks;
 using System.Windows;
 using System.Windows.Threading;
@@ -14,6 +13,7 @@ using System.Xml.Serialization;
 using ZenTimings.Common;
 using ZenTimings.Encryption;
 using ZenTimings.Helpers;
+using ZenTimings.Localization;
 using ZenTimings.Settings;
 using ZenTimings.Windows;
 using MessageBox = ZenTimings.Theming.MessageBox;
@@ -21,8 +21,6 @@ using MessageBoxButton = ZenTimings.Theming.MessageBoxButton;
 using MessageBoxButtons = ZenTimings.Theming.MessageBoxButtons;
 using MessageBoxImage = ZenTimings.Theming.MessageBoxImage;
 using MessageBoxModel = ZenTimings.Theming.MessageBoxModel;
-using MessageBoxResult = ZenTimings.Theming.MessageBoxResult;
-using ZenTimings.Localization;
 
 namespace ZenTimings
 {

@@ -1,4 +1,3 @@
-using System;
 using ZenStates.Core;
 
 namespace ZenTimings.Common

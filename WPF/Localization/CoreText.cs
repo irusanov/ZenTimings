@@ -2,8 +2,8 @@ using System;
 using System.Diagnostics;
 using System.Globalization;
 using ZenStates.Core;
-using ZenStates.Core.Hardware;
 using ZenStates.Core.Drivers;
+using ZenStates.Core.Hardware;
 using ZenStates.Core.Hardware.Apob;
 
 namespace ZenTimings.Localization

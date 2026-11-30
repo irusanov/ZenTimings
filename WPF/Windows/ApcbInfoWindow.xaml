@@ -1,50 +1,58 @@
 <local:ThemedWindow
-    xmlns:local="clr-namespace:ZenTimings"
-    xmlns:theming="clr-namespace:ZenTimings.Theming"
     x:Class="ZenTimings.Windows.ApcbInfoWindow"
     xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-    xmlns:loc="clr-namespace:ZenTimings.Localization"
-    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
-    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
     xmlns:controls="clr-namespace:ZenTimings.Controls"
-    mc:Ignorable="d"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:loc="clr-namespace:ZenTimings.Localization"
+    xmlns:local="clr-namespace:ZenTimings"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    xmlns:theming="clr-namespace:ZenTimings.Theming"
     Title="{loc:Text ApcbInfo}"
-    SnapIdentifier="ApcbInfoWindow"
-    Height="640"
     Width="760"
-    MinHeight="300"
+    Height="640"
     MinWidth="480"
-    WindowStartupLocation="CenterOwner"
-    BorderThickness="1"
-    UseLayoutRounding="True"
-    Style="{DynamicResource WindowStyles}"
-    Loaded="Window_Loaded"
+    MinHeight="300"
     Activated="Window_Activated"
-    Icon="/ZenTimings;component/Resources/new-icon/16.png">
+    BorderThickness="1"
+    Icon="/ZenTimings;component/Resources/new-icon/16.png"
+    Loaded="Window_Loaded"
+    SnapIdentifier="ApcbInfoWindow"
+    Style="{DynamicResource WindowStyles}"
+    UseLayoutRounding="True"
+    WindowStartupLocation="CenterOwner"
+    mc:Ignorable="d">
 
     <Window.Resources>
-        <!-- Section header with a button that copies the grid the section names in its Tag -->
+        <!--  Section header with a button that copies the grid the section names in its Tag  -->
         <DataTemplate x:Key="CopyHeaderTemplate">
             <DockPanel>
-                <TextBlock Text="{Binding}" Style="{StaticResource SectionHeaderTextStyle}" />
-                <Button Style="{DynamicResource IconButtonStyle}"
-                        Margin="4,0,0,0"
-                        ToolTip="{loc:Text CopyToClipboard}"
-                        Click="CopySection_Click"
-                        DockPanel.Dock="Right"
-                        HorizontalAlignment="Right">
-                    <controls:AppIcon Kind="IconCopy" IconWidth="11" IconHeight="11" Fill="{DynamicResource TextColor}" />
+                <TextBlock Style="{StaticResource SectionHeaderTextStyle}" Text="{Binding}" />
+                <Button
+                    Margin="4,0,0,0"
+                    HorizontalAlignment="Right"
+                    Click="CopySection_Click"
+                    DockPanel.Dock="Right"
+                    Style="{DynamicResource IconButtonStyle}"
+                    ToolTip="{loc:Text CopyToClipboard}">
+                    <controls:AppIcon
+                        Fill="{DynamicResource TextColor}"
+                        IconHeight="11"
+                        IconWidth="11"
+                        Kind="IconCopy" />
                 </Button>
             </DockPanel>
         </DataTemplate>
 
-        <SolidColorBrush x:Key="ChangedBrush" Color="{DynamicResource {x:Static theming:ThemeColors.WarningColor}}"/>
+        <SolidColorBrush x:Key="ChangedBrush" Color="{DynamicResource {x:Static theming:ThemeColors.WarningColor}}" />
 
-        <!-- Tokens without a known name are shown in italics -->
-        <Style x:Key="ApcbNameTextStyle" TargetType="{x:Type TextBlock}" BasedOn="{StaticResource SectionNameTextStyle}">
-            <Setter Property="TextTrimming" Value="CharacterEllipsis"/>
-            <Setter Property="ToolTip" Value="{Binding Tooltip}"/>
+        <!--  Tokens without a known name are shown in italics  -->
+        <Style
+            x:Key="ApcbNameTextStyle"
+            BasedOn="{StaticResource SectionNameTextStyle}"
+            TargetType="{x:Type TextBlock}">
+            <Setter Property="TextTrimming" Value="CharacterEllipsis" />
+            <Setter Property="ToolTip" Value="{Binding Tooltip}" />
             <Style.Triggers>
                 <DataTrigger Binding="{Binding IsUnknown}" Value="True">
                     <Setter Property="FontStyle" Value="Italic" />
@@ -53,8 +61,11 @@
             </Style.Triggers>
         </Style>
 
-        <!-- Values that differ from the backup (default) APCB -->
-        <Style x:Key="ApcbValueTextStyle" TargetType="{x:Type TextBlock}" BasedOn="{StaticResource SectionValueTextStyle}">
+        <!--  Values that differ from the backup (default) APCB  -->
+        <Style
+            x:Key="ApcbValueTextStyle"
+            BasedOn="{StaticResource SectionValueTextStyle}"
+            TargetType="{x:Type TextBlock}">
             <Style.Triggers>
                 <DataTrigger Binding="{Binding IsChanged}" Value="True">
                     <Setter Property="Foreground" Value="{StaticResource ChangedBrush}" />
@@ -63,40 +74,52 @@
             </Style.Triggers>
         </Style>
 
-        <Style x:Key="ApcbDimTextStyle" TargetType="{x:Type TextBlock}" BasedOn="{StaticResource SectionNameTextStyle}">
-            <Setter Property="Opacity" Value="0.6"/>
-            <Setter Property="TextTrimming" Value="CharacterEllipsis"/>
+        <Style
+            x:Key="ApcbDimTextStyle"
+            BasedOn="{StaticResource SectionNameTextStyle}"
+            TargetType="{x:Type TextBlock}">
+            <Setter Property="Opacity" Value="0.6" />
+            <Setter Property="TextTrimming" Value="CharacterEllipsis" />
         </Style>
 
         <Style x:Key="LabelStyle" TargetType="{x:Type TextBlock}">
-            <Setter Property="Foreground" Value="{DynamicResource {x:Static theming:ThemeBrushes.ForegroundBrush}}"/>
-            <Setter Property="Opacity" Value="0.75"/>
-            <Setter Property="FontSize" Value="11"/>
-            <Setter Property="VerticalAlignment" Value="Center"/>
-            <Setter Property="Padding" Value="2,0"/>
+            <Setter Property="Foreground" Value="{DynamicResource {x:Static theming:ThemeBrushes.ForegroundBrush}}" />
+            <Setter Property="Opacity" Value="0.75" />
+            <Setter Property="FontSize" Value="11" />
+            <Setter Property="VerticalAlignment" Value="Center" />
+            <Setter Property="Padding" Value="2,0" />
         </Style>
     </Window.Resources>
 
     <Grid>
         <Grid.RowDefinitions>
-            <RowDefinition Height="*"/>
-            <RowDefinition Height="Auto"/>
-            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
         </Grid.RowDefinitions>
 
-        <ScrollViewer Grid.Row="0" Padding="0" Margin="0" HorizontalScrollBarVisibility="Auto">
+        <ScrollViewer
+            Grid.Row="0"
+            Margin="0"
+            Padding="0"
+            HorizontalScrollBarVisibility="Auto">
             <StackPanel CanVerticallyScroll="False">
                 <GroupBox
                     x:Name="OverviewSection"
                     Header="{loc:Text Overview}"
-                    Style="{StaticResource CollapsibleSectionStyle}" HeaderTemplate="{StaticResource CopyHeaderTemplate}"
+                    HeaderTemplate="{StaticResource CopyHeaderTemplate}"
+                    Style="{StaticResource CollapsibleSectionStyle}"
                     Tag="{x:Reference OverviewGrid}">
-                    <DataGrid
-                        Name="OverviewGrid"
-                        Style="{StaticResource SectionDataGridStyle}">
+                    <DataGrid Name="OverviewGrid" Style="{StaticResource SectionDataGridStyle}">
                         <DataGrid.Columns>
-                            <DataGridTextColumn Width="170" Binding="{Binding Option}" ElementStyle="{StaticResource SectionNameTextStyle}" />
-                            <DataGridTextColumn Width="auto" Binding="{Binding Value}" ElementStyle="{StaticResource SectionValueTextStyle}" />
+                            <DataGridTextColumn
+                                Width="170"
+                                Binding="{Binding Option}"
+                                ElementStyle="{StaticResource SectionNameTextStyle}" />
+                            <DataGridTextColumn
+                                Width="auto"
+                                Binding="{Binding Value}"
+                                ElementStyle="{StaticResource SectionValueTextStyle}" />
                         </DataGrid.Columns>
                     </DataGrid>
                 </GroupBox>
@@ -104,19 +127,43 @@
                 <GroupBox
                     x:Name="TrainingSection"
                     Header="{loc:Text DfeTraining}"
-                    ToolTip="{loc:Text DfeTrainingDescription}"
-                    Style="{StaticResource CollapsibleSectionStyle}" HeaderTemplate="{StaticResource CopyHeaderTemplate}"
-                    Tag="{x:Reference TrainingGrid}">
+                    HeaderTemplate="{StaticResource CopyHeaderTemplate}"
+                    Style="{StaticResource CollapsibleSectionStyle}"
+                    Tag="{x:Reference TrainingGrid}"
+                    ToolTip="{loc:Text DfeTrainingDescription}">
                     <DataGrid
                         Name="TrainingGrid"
-                        Style="{StaticResource SectionDataGridStyle}"
-                        HeadersVisibility="Column">
+                        HeadersVisibility="Column"
+                        Style="{StaticResource SectionDataGridStyle}">
                         <DataGrid.Columns>
-                            <DataGridTextColumn Header="{loc:Text Group}" Width="auto" MinWidth="55" Binding="{Binding Group}" ElementStyle="{StaticResource SectionNameTextStyle}" />
-                            <DataGridTextColumn Header="{loc:Text Option}" Width="230" Binding="{Binding Option}" ElementStyle="{StaticResource ApcbNameTextStyle}" />
-                            <DataGridTextColumn Header="{loc:Text BiosApcb}" Width="auto" MinWidth="90" Binding="{Binding Value}" ElementStyle="{StaticResource ApcbValueTextStyle}" />
-                            <DataGridTextColumn Header="{loc:Text TrainedApob}" Width="auto" MinWidth="90" Binding="{Binding Apob}" ElementStyle="{StaticResource SectionValueTextStyle}" />
-                            <DataGridTextColumn Header="{loc:Text Token}" Width="auto" Binding="{Binding Token}" ElementStyle="{StaticResource ApcbDimTextStyle}" />
+                            <DataGridTextColumn
+                                Width="auto"
+                                MinWidth="55"
+                                Binding="{Binding Group}"
+                                ElementStyle="{StaticResource SectionNameTextStyle}"
+                                Header="{loc:Text Group}" />
+                            <DataGridTextColumn
+                                Width="230"
+                                Binding="{Binding Option}"
+                                ElementStyle="{StaticResource ApcbNameTextStyle}"
+                                Header="{loc:Text Option}" />
+                            <DataGridTextColumn
+                                Width="auto"
+                                MinWidth="90"
+                                Binding="{Binding Value}"
+                                ElementStyle="{StaticResource ApcbValueTextStyle}"
+                                Header="{loc:Text BiosApcb}" />
+                            <DataGridTextColumn
+                                Width="auto"
+                                MinWidth="90"
+                                Binding="{Binding Apob}"
+                                ElementStyle="{StaticResource SectionValueTextStyle}"
+                                Header="{loc:Text TrainedApob}" />
+                            <DataGridTextColumn
+                                Width="auto"
+                                Binding="{Binding Token}"
+                                ElementStyle="{StaticResource ApcbDimTextStyle}"
+                                Header="{loc:Text Token}" />
                         </DataGrid.Columns>
                     </DataGrid>
                 </GroupBox>
@@ -124,18 +171,42 @@
                 <GroupBox
                     x:Name="OptionsSection"
                     Header="{loc:Text BiosOptions}"
-                    Style="{StaticResource CollapsibleSectionStyle}" HeaderTemplate="{StaticResource CopyHeaderTemplate}"
+                    HeaderTemplate="{StaticResource CopyHeaderTemplate}"
+                    Style="{StaticResource CollapsibleSectionStyle}"
                     Tag="{x:Reference OptionsGrid}">
                     <DataGrid
                         Name="OptionsGrid"
-                        Style="{StaticResource SectionDataGridStyle}"
-                        HeadersVisibility="Column">
+                        HeadersVisibility="Column"
+                        Style="{StaticResource SectionDataGridStyle}">
                         <DataGrid.Columns>
-                            <DataGridTextColumn Header="{loc:Text Option}" Width="230" Binding="{Binding Option}" ElementStyle="{StaticResource ApcbNameTextStyle}" />
-                            <DataGridTextColumn Header="{loc:Text Value}" Width="auto" MinWidth="90" Binding="{Binding Value}" ElementStyle="{StaticResource ApcbValueTextStyle}" />
-                            <DataGridTextColumn Header="{loc:Text Default}" Width="auto" MinWidth="70" Binding="{Binding Default}" ElementStyle="{StaticResource SectionNameTextStyle}" />
-                            <DataGridTextColumn Header="{loc:Text Name}" Width="auto" MinWidth="80" Binding="{Binding Name}" ElementStyle="{StaticResource ApcbDimTextStyle}" />
-                            <DataGridTextColumn Header="{loc:Text Token}" Width="auto" Binding="{Binding Token}" ElementStyle="{StaticResource ApcbDimTextStyle}" />
+                            <DataGridTextColumn
+                                Width="230"
+                                Binding="{Binding Option}"
+                                ElementStyle="{StaticResource ApcbNameTextStyle}"
+                                Header="{loc:Text Option}" />
+                            <DataGridTextColumn
+                                Width="auto"
+                                MinWidth="90"
+                                Binding="{Binding Value}"
+                                ElementStyle="{StaticResource ApcbValueTextStyle}"
+                                Header="{loc:Text Value}" />
+                            <DataGridTextColumn
+                                Width="auto"
+                                MinWidth="70"
+                                Binding="{Binding Default}"
+                                ElementStyle="{StaticResource SectionNameTextStyle}"
+                                Header="{loc:Text Default}" />
+                            <DataGridTextColumn
+                                Width="auto"
+                                MinWidth="80"
+                                Binding="{Binding Name}"
+                                ElementStyle="{StaticResource ApcbDimTextStyle}"
+                                Header="{loc:Text Name}" />
+                            <DataGridTextColumn
+                                Width="auto"
+                                Binding="{Binding Token}"
+                                ElementStyle="{StaticResource ApcbDimTextStyle}"
+                                Header="{loc:Text Token}" />
                         </DataGrid.Columns>
                     </DataGrid>
                 </GroupBox>
@@ -143,17 +214,36 @@
                 <GroupBox
                     x:Name="DefaultsSection"
                     Header="{loc:Text BackupApcbDefaults}"
-                    Style="{StaticResource CollapsibleSectionStyle}" HeaderTemplate="{StaticResource CopyHeaderTemplate}"
+                    HeaderTemplate="{StaticResource CopyHeaderTemplate}"
+                    Style="{StaticResource CollapsibleSectionStyle}"
                     Tag="{x:Reference DefaultsGrid}">
                     <DataGrid
                         Name="DefaultsGrid"
-                        Style="{StaticResource SectionDataGridStyle}"
-                        HeadersVisibility="Column">
+                        HeadersVisibility="Column"
+                        Style="{StaticResource SectionDataGridStyle}">
                         <DataGrid.Columns>
-                            <DataGridTextColumn Header="{loc:Text Option}" Width="230" Binding="{Binding Option}" ElementStyle="{StaticResource ApcbNameTextStyle}" />
-                            <DataGridTextColumn Header="{loc:Text Value}" Width="auto" MinWidth="90" Binding="{Binding Value}" ElementStyle="{StaticResource SectionValueTextStyle}" />
-                            <DataGridTextColumn Header="{loc:Text Name}" Width="auto" MinWidth="80" Binding="{Binding Name}" ElementStyle="{StaticResource ApcbDimTextStyle}" />
-                            <DataGridTextColumn Header="{loc:Text Token}" Width="auto" Binding="{Binding Token}" ElementStyle="{StaticResource ApcbDimTextStyle}" />
+                            <DataGridTextColumn
+                                Width="230"
+                                Binding="{Binding Option}"
+                                ElementStyle="{StaticResource ApcbNameTextStyle}"
+                                Header="{loc:Text Option}" />
+                            <DataGridTextColumn
+                                Width="auto"
+                                MinWidth="90"
+                                Binding="{Binding Value}"
+                                ElementStyle="{StaticResource SectionValueTextStyle}"
+                                Header="{loc:Text Value}" />
+                            <DataGridTextColumn
+                                Width="auto"
+                                MinWidth="80"
+                                Binding="{Binding Name}"
+                                ElementStyle="{StaticResource ApcbDimTextStyle}"
+                                Header="{loc:Text Name}" />
+                            <DataGridTextColumn
+                                Width="auto"
+                                Binding="{Binding Token}"
+                                ElementStyle="{StaticResource ApcbDimTextStyle}"
+                                Header="{loc:Text Token}" />
                         </DataGrid.Columns>
                     </DataGrid>
                 </GroupBox>
@@ -161,32 +251,58 @@
                 <GroupBox
                     x:Name="ImagesSection"
                     Header="{loc:Text ApcbImages}"
-                    Style="{StaticResource CollapsibleSectionStyle}" HeaderTemplate="{StaticResource CopyHeaderTemplate}"
+                    HeaderTemplate="{StaticResource CopyHeaderTemplate}"
+                    Style="{StaticResource CollapsibleSectionStyle}"
                     Tag="{x:Reference ImagesGrid}">
                     <DataGrid
                         Name="ImagesGrid"
-                        Style="{StaticResource SectionDataGridStyle}"
-                        HeadersVisibility="Column">
+                        HeadersVisibility="Column"
+                        Style="{StaticResource SectionDataGridStyle}">
                         <DataGrid.Columns>
-                            <DataGridTextColumn Header="{loc:Text Type}" Width="auto" MinWidth="60" Binding="{Binding Option}" ElementStyle="{StaticResource SectionNameTextStyle}" />
-                            <DataGridTextColumn Header="{loc:Text Address}" Width="auto" MinWidth="90" Binding="{Binding Value}" ElementStyle="{StaticResource SectionValueTextStyle}" />
-                            <DataGridTextColumn Header="{loc:Text Size}" Width="auto" MinWidth="60" Binding="{Binding Default}" ElementStyle="{StaticResource SectionNameTextStyle}" />
-                            <DataGridTextColumn Header="{loc:Text Instance}" Width="auto" MinWidth="60" Binding="{Binding Name}" ElementStyle="{StaticResource SectionNameTextStyle}" />
-                            <DataGridTextColumn Header="{loc:Text TokensAndStatus}" Width="auto" Binding="{Binding Token}" ElementStyle="{StaticResource SectionNameTextStyle}" />
+                            <DataGridTextColumn
+                                Width="auto"
+                                MinWidth="60"
+                                Binding="{Binding Option}"
+                                ElementStyle="{StaticResource SectionNameTextStyle}"
+                                Header="{loc:Text Type}" />
+                            <DataGridTextColumn
+                                Width="auto"
+                                MinWidth="90"
+                                Binding="{Binding Value}"
+                                ElementStyle="{StaticResource SectionValueTextStyle}"
+                                Header="{loc:Text Address}" />
+                            <DataGridTextColumn
+                                Width="auto"
+                                MinWidth="60"
+                                Binding="{Binding Default}"
+                                ElementStyle="{StaticResource SectionNameTextStyle}"
+                                Header="{loc:Text Size}" />
+                            <DataGridTextColumn
+                                Width="auto"
+                                MinWidth="60"
+                                Binding="{Binding Name}"
+                                ElementStyle="{StaticResource SectionNameTextStyle}"
+                                Header="{loc:Text Instance}" />
+                            <DataGridTextColumn
+                                Width="auto"
+                                Binding="{Binding Token}"
+                                ElementStyle="{StaticResource SectionNameTextStyle}"
+                                Header="{loc:Text TokensAndStatus}" />
                         </DataGrid.Columns>
                     </DataGrid>
                 </GroupBox>
             </StackPanel>
         </ScrollViewer>
 
-        <Border Grid.Row="1" Style="{DynamicResource Separator}"/>
+        <Border Grid.Row="1" Style="{DynamicResource Separator}" />
 
-        <!-- Status bar -->
+        <!--  Status bar  -->
         <Border Grid.Row="2" Style="{DynamicResource BottomPanelStyles}">
-            <TextBlock x:Name="StatusText"
-                       Text="{loc:Text ReadingApcb}"
-                       Style="{StaticResource LabelStyle}"
-                       TextTrimming="CharacterEllipsis"/>
+            <TextBlock
+                x:Name="StatusText"
+                Style="{StaticResource LabelStyle}"
+                Text="{loc:Text ReadingApcb}"
+                TextTrimming="CharacterEllipsis" />
         </Border>
     </Grid>
 </local:ThemedWindow>

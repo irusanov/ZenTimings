@@ -7,8 +7,8 @@ using ZenStates.Core.Hardware.DRAM.DDR4.Profiles;
 using ZenStates.Core.Hardware.DRAM.DDR4.Spd;
 using ZenStates.Core.Hardware.DRAM.DDR5.Profiles;
 using ZenStates.Core.Hardware.DRAM.DDR5.Spd;
-using ZenTimings.Utils;
 using ZenTimings.Localization;
+using ZenTimings.Utils;
 
 namespace ZenTimings.Windows
 {

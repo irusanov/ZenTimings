@@ -8,9 +8,9 @@ using System.Linq;
 using System.Text;
 using System.Windows;
 using ZenTimings.Export;
+using ZenTimings.Localization;
 using ZenTimings.Settings;
 using SaveFileDialog = Microsoft.Win32.SaveFileDialog;
-using ZenTimings.Localization;
 
 namespace ZenTimings.Windows
 {

@@ -6,9 +6,9 @@ using System.IO;
 using System.Linq;
 using System.Windows;
 using ZenTimings.Helpers;
+using ZenTimings.Localization;
 using ZenTimings.Utils;
 using static ZenTimings.Helpers.DriverCleaner;
-using ZenTimings.Localization;
 
 namespace ZenTimings.Settings
 {
