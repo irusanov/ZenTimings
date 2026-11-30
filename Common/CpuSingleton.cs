@@ -1,4 +1,3 @@
-using System;
 using ZenStates.Core;
 
 namespace ZenTimings.Common
@@ -7,7 +6,7 @@ namespace ZenTimings.Common
     {
         private static Cpu instance = null;
         private CpuSingleton() { }
-        public static Action<string> InitProgress { get; set; }
+        public static InitProgressHandler InitProgress { get; set; }
 
         /// <summary>
         /// Passed to <see cref="CoreOptions.VerboseProgress"/>: whether the core reports each of its initialization stages

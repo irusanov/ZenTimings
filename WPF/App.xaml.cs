@@ -8,6 +8,7 @@ using System.Windows;
 using System.Windows.Markup;
 using ZenStates.Core.OHWM;
 using ZenTimings.Helpers;
+using ZenTimings.Localization;
 using ZenTimings.Settings;
 using ZenTimings.Windows;
 using static ZenTimings.Helpers.DriverCleaner;
@@ -41,6 +42,12 @@ namespace ZenTimings
             // resources (themes, control styles) are loaded and before any static settings are read, and
             // in driver-cleanup mode too, so failures there are logged as well.
             RegisterUnhandledExceptionHandlers();
+
+            // Before App.xaml's resources load, as their styles hold texts too. The driver cleanup process takes the
+            // language of the app that started it (see StartDriverCleanup) and does not read the settings.
+            string[] args = Environment.GetCommandLineArgs();
+            bool cleanup = args.Any(a => string.Equals(a, "/driver-cleanup", StringComparison.OrdinalIgnoreCase));
+            UiText.SetLanguage(cleanup ? GetArgument(args, "/language:") : AppSettings.Instance.Language);
         }
 
         protected override void OnStartup(StartupEventArgs e)
@@ -54,11 +61,15 @@ namespace ZenTimings
                 return;
             }
 
+            // Before the first window: the splash shown while waiting for driver cleanup is one
+            ApplyCultures();
+
             WaitForDriverCleanup();
 
             instanceMutex = new Mutex(true, mutexName, out createdNew);
+            AppSettings settings = AppSettings.Instance;
 
-            if (!createdNew && AppSettings.Instance.SingleInstance)
+            if (!createdNew && settings.SingleInstance)
             {
                 // App is already running! Exit the application and
                 // show the other window.
@@ -72,23 +83,30 @@ namespace ZenTimings
                 Environment.Exit(0);
             }
 
-            Thread.CurrentThread.CurrentCulture = new CultureInfo("en-US");
-            Thread.CurrentThread.CurrentUICulture = new CultureInfo("en-US");
-
-            FrameworkElement.LanguageProperty.OverrideMetadata(
-                typeof(FrameworkElement),
-                new FrameworkPropertyMetadata(
-                    XmlLanguage.GetLanguage(CultureInfo.CurrentCulture.IetfLanguageTag)));
-
             updater = new Updater();
 
             bool startedFromScheduledTask = Array.Exists(e.Args, arg => arg.Equals(StartupHelper.AutostartArgument, StringComparison.OrdinalIgnoreCase));
 
             GC.KeepAlive(instanceMutex);
 
-            SplashWindow.Start(startedFromScheduledTask && AppSettings.Instance.AutostartWithWindows);
+            SplashWindow.Start(startedFromScheduledTask && settings.AutostartWithWindows);
 
             base.OnStartup(e);
+        }
+
+        /// <summary>
+        /// Numbers and dates are always formatted as en-US (as are the bindings, through FrameworkElement.Language); the
+        /// UI culture follows the language of the texts (UiText, selected in the constructor).
+        /// </summary>
+        private static void ApplyCultures()
+        {
+            Thread.CurrentThread.CurrentCulture = new CultureInfo("en-US");
+            Thread.CurrentThread.CurrentUICulture = UiText.CurrentCulture;
+
+            FrameworkElement.LanguageProperty.OverrideMetadata(
+                typeof(FrameworkElement),
+                new FrameworkPropertyMetadata(
+                    XmlLanguage.GetLanguage(CultureInfo.CurrentCulture.IetfLanguageTag)));
         }
 
         // Every unexpected exception is written to crash.log (see CrashLog). An exception on the UI
@@ -127,8 +145,9 @@ namespace ZenTimings
                 }
 
                 showingError = true;
-                string logHint = CrashLog.LastPath != null ? $"\n\nDetails were written to {CrashLog.LastPath}" : "";
-                string message = $"An unexpected error occurred: {args.Exception.Message}{logHint}";
+                string message = CrashLog.LastPath != null
+                    ? UiText.Format("UnexpectedErrorWithLog", args.Exception.Message, CrashLog.LastPath)
+                    : UiText.Format("UnexpectedError", args.Exception.Message);
                 try
                 {
                     // Offers to send a report with the exception attached
@@ -203,9 +222,14 @@ namespace ZenTimings
             return int.TryParse(value, out int parentId) ? parentId : 0;
         }
 
+        private static string GetArgument(string[] args, string prefix)
+        {
+            return args.FirstOrDefault(a => a.StartsWith(prefix, StringComparison.OrdinalIgnoreCase))?.Substring(prefix.Length);
+        }
+
         private static NotificationLevel GetNotificationLevel(string[] args)
         {
-            string value = args.FirstOrDefault(a => a.StartsWith("/notifications:", StringComparison.OrdinalIgnoreCase))?.Substring("/notifications:".Length);
+            string value = GetArgument(args, "/notifications:");
 
             if (Enum.TryParse(value, true, out NotificationLevel level))
                 return level;
@@ -226,7 +250,7 @@ namespace ZenTimings
                 // Defer the update check here; it is performed by the regular
                 // SplashWindow.Start() call in OnStartup once cleanup has finished.
                 SplashWindow.Start(true);
-                SplashWindow.Loading("Waiting for driver cleanup...");
+                SplashWindow.Loading(UiText.Get("WaitingForDriverCleanup"));
 
                 AcquireMutex(cleanupMutex);
                 cleanupMutex.ReleaseMutex();
@@ -331,6 +355,10 @@ namespace ZenTimings
 
                 using (Process current = Process.GetCurrentProcess())
                     arguments += " /parent:" + current.Id;
+
+                // A culture name has no spaces or quotes; empty means the system language there too
+                if (!string.IsNullOrEmpty(UiText.ConfiguredLanguage))
+                    arguments += " /language:" + UiText.ConfiguredLanguage;
 
                 Process.Start(new ProcessStartInfo
                 {

@@ -1,8 +1,6 @@
 ﻿using Microsoft.VisualBasic.Devices;
 using System;
 using System.Collections.Generic;
-using System.Globalization;
-using System.IO;
 using System.Management;
 using System.Text;
 using System.Threading.Tasks;
@@ -13,7 +11,6 @@ using ZenStates.Core.Hardware.DRAM.DDR5.Spd;
 using ZenTimings.Common;
 using ZenTimings.Export;
 using ZenTimings.Settings;
-using ZenTimings.Utils;
 using DRAM = ZenStates.Core.Hardware.DRAM;
 
 namespace ZenTimings.Helpers

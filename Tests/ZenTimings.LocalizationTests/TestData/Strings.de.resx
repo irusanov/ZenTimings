@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Test data only, not shipped: a partial German file with plural forms and one broken placeholder. -->
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="LanguageName" xml:space="preserve">
+    <value>Deutsch</value>
+  </data>
+  <data name="Language" xml:space="preserve">
+    <value>Sprache</value>
+  </data>
+  <data name="SystemDefaultLanguage" xml:space="preserve">
+    <value>Systemstandard</value>
+  </data>
+  <data name="CoreStage.Smu" xml:space="preserve">
+    <value>SMU (de)</value>
+  </data>
+  <data name="Core.SpdReadFailed" xml:space="preserve">
+    <value>SPD von DIMM 0x{0:X2} nicht lesbar.</value>
+  </data>
+  <data name="Core.DllLoadFailed" xml:space="preserve">
+    <value>DLL {1} fehlt</value>
+  </data>
+  <data name="Test.Items.one" xml:space="preserve">
+    <value>{0} Eintrag</value>
+  </data>
+  <data name="Test.Items.other" xml:space="preserve">
+    <value>{0} Eintraege in {1}</value>
+  </data>
+  <data name="Test.Files.few" xml:space="preserve">
+    <value>{0} Dateien (few)</value>
+  </data>
+  <data name="Test.Files.other" xml:space="preserve">
+    <value>{0} Dateien</value>
+  </data>
+  <data name="IODriver.DllMissing" xml:space="preserve">
+    <value>{0} fehlt im ZenTimings-Ordner.</value>
+  </data>
+  <data name="IODriver.ServiceConfigChanged" xml:space="preserve">
+    <value>Starttyp "{0}".</value>
+  </data>
+  <data name="IODriver.DriverStartFailed" xml:space="preserve">
+    <value>Start fehlgeschlagen: {0}.</value>
+  </data>
+  <data name="IODriverStartType.Manual" xml:space="preserve">
+    <value>manuell</value>
+  </data>
+</root>

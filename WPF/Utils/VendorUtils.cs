@@ -4,6 +4,7 @@ using System.Text;
 using System.Text.RegularExpressions;
 using ZenStates.Core.Hardware;
 using ZenStates.Core.Hardware.DRAM;
+using ZenTimings.Localization;
 
 namespace ZenTimings.Utils
 {
@@ -203,13 +204,13 @@ namespace ZenTimings.Utils
                     return $"{(char)('A' + dieIndex - 1)}-Die";
             }
 
-            return $"(Unknown 0x{stepping:X2})";
+            return UiText.Format("UnknownDieStepping", stepping);
         }
 
         internal static string GetCpuNameString(SystemInfo info)
         {
             if (info == null)
-                return "Error getting CPU name";
+                return UiText.Get("CpuNameError");
 
             try
             {
@@ -225,7 +226,7 @@ namespace ZenTimings.Utils
             }
             catch
             {
-                return "Error getting CPU name";
+                return UiText.Get("CpuNameError");
             }
         }
 

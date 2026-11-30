@@ -4,6 +4,7 @@ using System.Diagnostics;
 using System.IO;
 using System.Runtime.InteropServices;
 using System.Threading;
+using ZenTimings.Localization;
 
 namespace ZenTimings.Helpers
 {
@@ -504,7 +505,7 @@ namespace ZenTimings.Helpers
             }
             catch
             {
-                return "another program";
+                return UiText.Get("AnotherProgram");
             }
         }
     }

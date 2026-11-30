@@ -1,0 +1,7 @@
+# v143.764 beta Nov 30, 2026
+ - Interface vertaald in 24 talen, met een nieuwe optie Taal
+ - I/O-driverfouten bij het opstarten leggen nu de oorzaak uit en hoe u die oplost
+ - Automatisch verwijderen vraagt eerst bevestiging voordat een uitgeschakelde driverservice wordt verwijderd
+ - Het foutopsporingsrapport legt uit waarom de I/O-driver niet beschikbaar is in plaats van te mislukken
+ - Sneller opstarten doordat de BCLK-metingen nu op de achtergrond draaien
+ - Optiesvenster opnieuw ingedeeld voor langere vertalingen

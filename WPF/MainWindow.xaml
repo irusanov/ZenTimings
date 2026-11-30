@@ -1,36 +1,37 @@
 <local:ThemedWindow
-    xmlns:local="clr-namespace:ZenTimings"
     x:Class="ZenTimings.MainWindow"
     xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
-    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:controls="clr-namespace:ZenTimings.Controls"
+    xmlns:converters="clr-namespace:ZenTimings.Converters"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:export="clr-namespace:ZenTimings.Export"
+    xmlns:loc="clr-namespace:ZenTimings.Localization"
+    xmlns:local="clr-namespace:ZenTimings"
     xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
     xmlns:theming="clr-namespace:ZenTimings.Theming"
-    xmlns:converters="clr-namespace:ZenTimings.Converters"
-    xmlns:controls="clr-namespace:ZenTimings.Controls"
-    xmlns:export="clr-namespace:ZenTimings.Export"
-    mc:Ignorable="d"
     Title="ZenTimings"
-    CanSnapToOtherWindows="False"
-    SnapIdentifier="MainWindow"
     Width="386"
-    WindowStartupLocation="CenterScreen"
-    ResizeMode="CanMinimize"
-    FontSize="11"
-    StateChanged="Window_StateChanged"
-    SizeChanged="Window_SizeChanged"
-    Activated="Window_Activated"
-    Loaded="Window_Loaded"
-    UseLayoutRounding="True"
-    Style="{DynamicResource WindowStyles}"
-    Closing="Window_Closing"
     Height="538"
+    Activated="Window_Activated"
+    CanSnapToOtherWindows="False"
+    Closing="Window_Closing"
+    FontSize="11"
+    Language="en-US"
+    Loaded="Window_Loaded"
+    ResizeMode="CanMinimize"
+    SizeChanged="Window_SizeChanged"
     SizeToContent="WidthAndHeight"
-    Language="en-US">
+    SnapIdentifier="MainWindow"
+    StateChanged="Window_StateChanged"
+    Style="{DynamicResource WindowStyles}"
+    UseLayoutRounding="True"
+    WindowStartupLocation="CenterScreen"
+    mc:Ignorable="d">
 
     <!--Window.Style>
         <Style TargetType="Window" BasedOn="{StaticResource {x:Type Window}}"/>
-    </Window.Style -->
+    </Window.Style-->
 
     <Window.Resources>
         <BooleanToVisibilityConverter x:Key="BoolToVis" />
@@ -46,109 +47,117 @@
                         <ColumnDefinition Width="20" />
                         <ColumnDefinition Width="3" />
                     </Grid.ColumnDefinitions>
-                    <Menu x:Name="MainMenu" Grid.Column="0" Style="{DynamicResource MenuStyles}">
-                        <MenuItem Header="_File">
-                            <MenuItem Header="Export..." Click="ExportSnapshotMenuItem_Click" />
-                            <MenuItem x:Name="menuItemLiveSnapshot" Header="Live snapshot file..." Click="LiveSnapshotMenuItem_Click" />
+                    <Menu
+                        x:Name="MainMenu"
+                        Grid.Column="0"
+                        Style="{DynamicResource MenuStyles}">
+                        <MenuItem Header="{loc:Text FileMenu}">
+                            <MenuItem Click="ExportSnapshotMenuItem_Click" Header="{loc:Text ExportMenu}" />
+                            <MenuItem
+                                x:Name="menuItemLiveSnapshot"
+                                Click="LiveSnapshotMenuItem_Click"
+                                Header="{loc:Text LiveSnapshotMenu}" />
                             <Separator Foreground="{DynamicResource PanelBackground}" />
-                            <MenuItem Header="E_xit" Click="ExitToolStripMenuItem_Click" />
+                            <MenuItem Click="ExitToolStripMenuItem_Click" Header="{loc:Text ExitMenu}" />
                         </MenuItem>
-                        <MenuItem Header="_Tools">
-                            <MenuItem Header="_Options" Click="OptionsToolStripMenuItem_Click" />
+                        <MenuItem Header="{loc:Text ToolsMenu}">
+                            <MenuItem Click="OptionsToolStripMenuItem_Click" Header="{loc:Text OptionsMenu}" />
                             <Separator Foreground="{DynamicResource PanelBackground}" />
                             <MenuItem
-                                Header="_Sensors"
                                 Click="TelemetryMonitorToolstripMenuItem_Click"
+                                Header="{loc:Text SensorsMenu}"
                                 Visibility="{Binding Settings.AdvancedMode, Mode=OneWay, Converter={StaticResource BoolToVis}}" />
                             <MenuItem
-                                Header="UCLK ratio"
+                                Click="UclkRatioMenuItem_Click"
+                                Header="{loc:Text UclkRatio}"
                                 IsCheckable="True"
                                 IsChecked="{Binding Settings.ShowUclkRatio, Mode=TwoWay}"
-                                Click="UclkRatioMenuItem_Click"
                                 Visibility="{Binding Settings.AdvancedMode, Mode=OneWay, Converter={StaticResource BoolToVis}}" />
-                            <MenuItem Header="Advanced Info">
+                            <MenuItem Header="{loc:Text AdvancedInfo}">
                                 <MenuItem
-                                    Header="System"
                                     Click="SystemInfoToolstripMenuItem_Click"
+                                    Header="{loc:Text System}"
                                     Visibility="{Binding Settings.AdvancedMode, Mode=OneWay, Converter={StaticResource BoolToVis}}" />
                                 <MenuItem
-                                    Header="Timings"
                                     Click="AdvancedTimingsToolstripMenuItem_Click"
+                                    Header="{loc:Text Timings}"
                                     Visibility="{Binding Settings.AdvancedMode, Mode=OneWay, Converter={StaticResource BoolToVis}}" />
                                 <MenuItem
-                                    Header="SPD"
                                     Click="SpdInfoToolstripMenuItem_Click"
+                                    Header="SPD"
                                     Visibility="{Binding IsSpdInfoAvailable, Mode=OneTime, Converter={StaticResource BoolToVis}}" />
                                 <MenuItem
-                                    Header="APOB"
                                     Click="ApobInfoToolstripMenuItem_Click"
+                                    Header="APOB"
                                     Visibility="{Binding Settings.AdvancedMode, Mode=OneWay, Converter={StaticResource BoolToVis}}" />
                                 <MenuItem
-                                    Header="APCB"
                                     Click="ApcbInfoToolstripMenuItem_Click"
+                                    Header="APCB"
                                     Visibility="{Binding Settings.AdvancedMode, Mode=OneWay, Converter={StaticResource BoolToVis}}" />
                             </MenuItem>
                             <Separator Foreground="{DynamicResource PanelBackground}" />
-                            <MenuItem Header="_Debug">
-                                <MenuItem Header="_Create, save or send a debug report..." Click="DebugToolstripItem_Click" />
-                                <MenuItem Header="_Open a debug report (beta)..." Click="OpenDebugLogAsMockWindow_Click" />
+                            <MenuItem Header="{loc:Text DebugMenu}">
+                                <MenuItem Click="DebugToolstripItem_Click" Header="{loc:Text CreateDebugReportMenu}" />
+                                <MenuItem Click="OpenDebugLogAsMockWindow_Click" Header="{loc:Text OpenDebugReportMenu}" />
                                 <Separator Foreground="{DynamicResource PanelBackground}" />
-                                <MenuItem Header="Dump _APOB table" Click="DumpApobTable_Click" />
+                                <MenuItem Click="DumpApobTable_Click" Header="{loc:Text DumpApobMenu}" />
                             </MenuItem>
                         </MenuItem>
-                        <MenuItem Header="_Help">
-                            <MenuItem Header="_About" Click="AboutToolStripMenuItem_Click" />
-                            <MenuItem Header="Changelog" Click="MenuItem_Click_5" />
-                            <MenuItem Header="_Report a problem..." Click="ReportProblemMenuItem_Click" />
+                        <MenuItem Header="{loc:Text HelpMenu}">
+                            <MenuItem Click="AboutToolStripMenuItem_Click" Header="{loc:Text AboutMenu}" />
+                            <MenuItem Click="MenuItem_Click_5" Header="{loc:Text Changelog}" />
+                            <MenuItem Click="ReportProblemMenuItem_Click" Header="{loc:Text ReportProblemMenu}" />
                             <Separator Foreground="{DynamicResource PanelBackground}" />
-                            <MenuItem Header="Discord" Click="MenuItem_Click_2" />
-                            <MenuItem Header="GitHub" Click="MenuItem_Click_3" />
-                            <MenuItem Header="Google Drive" Click="MenuItem_Click_6" />
+                            <MenuItem Click="MenuItem_Click_2" Header="Discord" />
+                            <MenuItem Click="MenuItem_Click_3" Header="GitHub" />
+                            <MenuItem Click="MenuItem_Click_6" Header="Google Drive" />
                             <Separator Foreground="{DynamicResource PanelBackground}" />
-                            <MenuItem Header="Donate with _PayPal" Click="MenuItem_Click" />
-                            <MenuItem Header="Donate with _Revolut" Click="MenuItem_Click_1" />
+                            <MenuItem Click="MenuItem_Click" Header="{loc:Text DonatePayPal}" />
+                            <MenuItem Click="MenuItem_Click_1" Header="{loc:Text DonateRevolut}" />
                             <Separator Foreground="{DynamicResource PanelBackground}" />
-                            <MenuItem Header="AM5 AGESA/UEFI/BIOS List by Reous" Click="MenuItem_Click_4" />
+                            <MenuItem Click="MenuItem_Click_4" Header="{loc:Text Am5BiosList}" />
                         </MenuItem>
                     </Menu>
-                    <!-- Shown while the live snapshot file is being written, so that it is not left on and forgotten -->
-                    <Button x:Name="buttonLiveSnapshot"
-                            Grid.Column="1"
-                            Style="{DynamicResource IconButtonStyle}"
-                            Opacity="1"
-                            Margin="0,2,4,0"
-                            Visibility="Collapsed"
-                            Click="LiveSnapshotMenuItem_Click">
+                    <!--  Shown while the live snapshot file is being written, so that it is not left on and forgotten  -->
+                    <Button
+                        x:Name="buttonLiveSnapshot"
+                        Grid.Column="1"
+                        Margin="0,2,4,0"
+                        Click="LiveSnapshotMenuItem_Click"
+                        Opacity="1"
+                        Style="{DynamicResource IconButtonStyle}"
+                        Visibility="Collapsed">
                         <controls:AppIcon
-                            Kind="IconRecord"
-                            IconWidth="12"
+                            Fill="{DynamicResource LiveSnapshotBrush}"
                             IconHeight="12"
-                            Fill="{DynamicResource LiveSnapshotBrush}" />
+                            IconWidth="12"
+                            Kind="IconRecord" />
                     </Button>
-                    <Button x:Name="buttonScreenshot"
-                            Grid.Column="2"
-                            Width="20"
+                    <Button
+                        x:Name="buttonScreenshot"
+                        Grid.Column="2"
+                        Width="20"
+                        Height="16"
+                        Padding="0"
+                        BorderThickness="0"
+                        Click="ButtonScreenshot_Click"
+                        Cursor="Hand"
+                        ForceCursor="True"
+                        Style="{DynamicResource CameraButtonStyle}">
+                        <Image
+                            Width="16"
                             Height="16"
-                            BorderThickness="0"
-                            Padding="0"
-                            Style="{DynamicResource CameraButtonStyle}"
-                            Click="ButtonScreenshot_Click"
-                            ForceCursor="True"
-                            Cursor="Hand">
-                        <Image Source="{DynamicResource CameraImage}"
-                               Height="16"
-                               Width="16"
-                               VerticalAlignment="Center"
-                               HorizontalAlignment="Center" />
+                            HorizontalAlignment="Center"
+                            VerticalAlignment="Center"
+                            Source="{DynamicResource CameraImage}" />
                     </Button>
                 </Grid>
             </Border>
 
             <Border Style="{DynamicResource Separator}" />
 
-            <!-- System Info Panel -->
-            <Border Style="{DynamicResource PanelStyles}"
-                    Visibility="{Binding Settings.AdvancedMode, Mode=OneWay, Converter={StaticResource BoolToVis}}">
+            <!--  System Info Panel  -->
+            <Border Style="{DynamicResource PanelStyles}" Visibility="{Binding Settings.AdvancedMode, Mode=OneWay, Converter={StaticResource BoolToVis}}">
                 <Grid>
                     <Grid.ColumnDefinitions>
                         <ColumnDefinition Width="*" />
@@ -157,47 +166,48 @@
                     <StackPanel Orientation="Vertical">
                         <TextBlock
                             x:Name="labelCPU"
-                            Text="{Binding CpuNameShortWithCores, Mode=OneTime, FallbackValue='CPU: N/A'}"
-                            Padding="12 5 5 0"
-                        />
+                            Padding="12,5,5,0"
+                            Text="{Binding CpuNameShortWithCores, Mode=OneTime, FallbackValue='CPU: N/A'}" />
                         <TextBlock
                             x:Name="labelMB"
-                            Text="{Binding MotherboardInfo, Mode=OneWay, FallbackValue='Motherboard: N/A'}"
-                            Padding="12 0 5 5"
-                        />
+                            Padding="12,0,5,5"
+                            Text="{Binding MotherboardInfo, Mode=OneWay, FallbackValue={loc:Text MotherboardUnavailable}}" />
                         <TextBlock
                             x:Name="labelAgesaVersion"
+                            Margin="0,-5,0,0"
+                            Padding="12,0,5,5"
                             Text="{Binding AgesaVersion, Mode=Default, FallbackValue='AGESA: N/A'}"
-                            Visibility="{Binding IsAgesaVersionVisible, Mode=OneWay, Converter={StaticResource BoolToVis}}"
-                            Padding="12 0 5 5"
-                            Margin="0 -5 0 0"
-                        />
+                            Visibility="{Binding IsAgesaVersionVisible, Mode=OneWay, Converter={StaticResource BoolToVis}}" />
                     </StackPanel>
-                    <Border Padding="0 0 5 0" Grid.Column="2"
-                            Visibility="{Binding IsMotherboardLogoVisible, Mode=OneTime, Converter={StaticResource BoolToVis}}">
+                    <Border
+                        Grid.Column="2"
+                        Padding="0,0,5,0"
+                        Visibility="{Binding IsMotherboardLogoVisible, Mode=OneTime, Converter={StaticResource BoolToVis}}">
 
                         <Button
-                            BorderThickness="0"
                             Padding="0"
-                            Style="{DynamicResource CameraButtonStyle}"
-                            ForceCursor="True"
-                            Cursor="Hand"
+                            BorderThickness="0"
                             Click="MotherboardLinkButton_Click"
+                            Cursor="Hand"
+                            ForceCursor="True"
+                            Style="{DynamicResource CameraButtonStyle}"
                             ToolTip="{Binding MotherboardLogoTooltip, Mode=OneTime}">
                             <Image
-                               x:Name="motherboardLogoImage"
-                               Height="40"
-                               VerticalAlignment="Center"
-                               HorizontalAlignment="Right"/>
+                                x:Name="motherboardLogoImage"
+                                Height="40"
+                                HorizontalAlignment="Right"
+                                VerticalAlignment="Center" />
                         </Button>
                     </Border>
                 </Grid>
             </Border>
 
-            <Border Style="{DynamicResource Separator}"
-                    Visibility="{Binding Settings.AdvancedMode, Mode=OneWay, Converter={StaticResource BoolToVis}}" />
+            <Border Style="{DynamicResource Separator}" Visibility="{Binding Settings.AdvancedMode, Mode=OneWay, Converter={StaticResource BoolToVis}}" />
 
-            <StackPanel x:Name="timingsPanelSlot" Margin="0" Orientation="Vertical" />
+            <StackPanel
+                x:Name="timingsPanelSlot"
+                Margin="0"
+                Orientation="Vertical" />
 
             <Border Style="{DynamicResource Separator}" />
 
@@ -209,34 +219,38 @@
                     </Grid.ColumnDefinitions>
 
                     <DockPanel Grid.Column="0">
-                        <Button 
+                        <Button
                             x:Name="buttonAllDimms"
+                            Margin="4,0,0,0"
+                            Click="ButtonAllDimms_Click"
+                            Content="{loc:Text All}"
                             DockPanel.Dock="Right"
-                            Content="All"
-                            Margin="4 0 0 0"
-                            ToolTip="All channels side by side"
-                            Visibility="Collapsed"
-                            Click="ButtonAllDimms_Click" />
-                        <ComboBox x:Name="comboBoxPartNumber" IsReadOnly="True" IsEnabled="False" />
+                            ToolTip="{loc:Text AllChannelsSideBySide}"
+                            Visibility="Collapsed" />
+                        <ComboBox
+                            x:Name="comboBoxPartNumber"
+                            IsEnabled="False"
+                            IsReadOnly="True" />
                     </DockPanel>
 
-                    <StackPanel 
+                    <StackPanel
                         Grid.Column="1"
-                        Orientation="Horizontal"
                         HorizontalAlignment="Right"
+                        Orientation="Horizontal"
                         Visibility="{Binding Settings.AdvancedMode, Mode=OneWay, Converter={StaticResource BoolToVis}}">
-                        <!-- Opens the all-channels view. Enabled from code when there is more than one module;
-                        the label takes the button's state, so it shows the accent colour only while clickable. -->
+                        <!--
+                            Opens the all-channels view. Enabled from code when there is more than one module;
+                            the label takes the button's state, so it shows the accent colour only while clickable.
+                        -->
                         <TextBlock
-                            Text="ECC"
-                            Style="{DynamicResource ValueStyles}"
-                            TextAlignment="Right"
-                            Margin="0,0,5,0"
                             MinWidth="35"
-                            Visibility="{Binding ECC, Mode=OneWay, Converter={StaticResource BoolToVis}}"
+                            Margin="0,0,5,0"
                             IsEnabled="True"
-                            ToolTip="Error-Correcting Code memory detected"
-                        />
+                            Style="{DynamicResource ValueStyles}"
+                            Text="ECC"
+                            TextAlignment="Right"
+                            ToolTip="{loc:Text EccDetected}"
+                            Visibility="{Binding ECC, Mode=OneWay, Converter={StaticResource BoolToVis}}" />
                     </StackPanel>
 
                     <!-- Button Grid.Column="1"

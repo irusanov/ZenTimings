@@ -1,0 +1,2486 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Machine translation, not reviewed by a native speaker.
+  User interface texts in Slovenčina (sk). See LOCALIZATION.md: same keys and {0}, {1}... placeholders as Strings.resx.
+-->
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="About" xml:space="preserve">
+    <value>O aplikácii</value>
+  </data>
+  <data name="AboutMenu" xml:space="preserve">
+    <value>_O aplikácii</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>Aktívny</value>
+  </data>
+  <data name="ActiveApcbInstance" xml:space="preserve">
+    <value>Aktívna inštancia APCB</value>
+  </data>
+  <data name="ActiveMemoryClock" xml:space="preserve">
+    <value>Aktívny MemClk</value>
+  </data>
+  <data name="Address" xml:space="preserve">
+    <value>Adresa</value>
+  </data>
+  <data name="Addressing" xml:space="preserve">
+    <value>Adresovanie</value>
+  </data>
+  <data name="AddressRange" xml:space="preserve">
+    <value>Rozsah adries</value>
+  </data>
+  <data name="AddressUnavailableFromFile" xml:space="preserve">
+    <value>nie je k dispozícii (načítané zo súboru)</value>
+  </data>
+  <data name="AdvancedInfo" xml:space="preserve">
+    <value>Rozšírené informácie</value>
+  </data>
+  <data name="AdvancedMode" xml:space="preserve">
+    <value>Rozšírený režim</value>
+  </data>
+  <data name="AdvancedTimings" xml:space="preserve">
+    <value>Rozšírené časovanie</value>
+  </data>
+  <data name="All" xml:space="preserve">
+    <value>Všetko</value>
+  </data>
+  <data name="AllChannelsSideBySide" xml:space="preserve">
+    <value>Všetky kanály vedľa seba</value>
+  </data>
+  <data name="AllDimmsSnapshot" xml:space="preserve">
+    <value>Všetky moduly DIMM (snímka)</value>
+  </data>
+  <data name="AllDimmsTitle" xml:space="preserve">
+    <value>{0} - Všetky moduly DIMM</value>
+  </data>
+  <data name="Am5BiosList" xml:space="preserve">
+    <value>Zoznam AGESA/UEFI/BIOS pre AM5 (Reous)</value>
+  </data>
+  <data name="AnotherProgram" xml:space="preserve">
+    <value>iný program</value>
+  </data>
+  <data name="AnyReleaseChannel" xml:space="preserve">
+    <value>Akýkoľvek</value>
+  </data>
+  <data name="AnyReleaseChannelHint" xml:space="preserve">
+    <value>Stabilné aj beta verzie, podľa toho, ktorá je novšia</value>
+  </data>
+  <data name="AodTable" xml:space="preserve">
+    <value>Tabuľka AOD</value>
+  </data>
+  <data name="ApcbAutoValueTooltip" xml:space="preserve">
+    <value>{0}
+Neuložené v APCB (Auto)</value>
+  </data>
+  <data name="ApcbDisplayFailed" xml:space="preserve">
+    <value>APCB nemožno zobraziť: {0}</value>
+  </data>
+  <data name="ApcbEntryBackup" xml:space="preserve">
+    <value>0x{0:X2} záloha</value>
+  </data>
+  <data name="ApcbEntryWritable" xml:space="preserve">
+    <value>0x{0:X2} zapisovateľný</value>
+  </data>
+  <data name="ApcbImageError" xml:space="preserve">
+    <value>chyba: {0}</value>
+  </data>
+  <data name="ApcbImages" xml:space="preserve">
+    <value>Obrazy APCB (SPI flash)</value>
+  </data>
+  <data name="ApcbImageTokensChecksumBad.one" xml:space="preserve">
+    <value>{0} token, kontrolný súčet CHYBNÝ</value>
+  </data>
+  <data name="ApcbImageTokensChecksumBad.few" xml:space="preserve">
+    <value>{0} tokeny, kontrolný súčet CHYBNÝ</value>
+  </data>
+  <data name="ApcbImageTokensChecksumBad.other" xml:space="preserve">
+    <value>{0} tokenov, kontrolný súčet CHYBNÝ</value>
+  </data>
+  <data name="ApcbImageTokensChecksumBadBooted.one" xml:space="preserve">
+    <value>{0} token, kontrolný súčet CHYBNÝ, spustené</value>
+  </data>
+  <data name="ApcbImageTokensChecksumBadBooted.few" xml:space="preserve">
+    <value>{0} tokeny, kontrolný súčet CHYBNÝ, spustené</value>
+  </data>
+  <data name="ApcbImageTokensChecksumBadBooted.other" xml:space="preserve">
+    <value>{0} tokenov, kontrolný súčet CHYBNÝ, spustené</value>
+  </data>
+  <data name="ApcbImageTokensChecksumOk.one" xml:space="preserve">
+    <value>{0} token, kontrolný súčet OK</value>
+  </data>
+  <data name="ApcbImageTokensChecksumOk.few" xml:space="preserve">
+    <value>{0} tokeny, kontrolný súčet OK</value>
+  </data>
+  <data name="ApcbImageTokensChecksumOk.other" xml:space="preserve">
+    <value>{0} tokenov, kontrolný súčet OK</value>
+  </data>
+  <data name="ApcbImageTokensChecksumOkBooted.one" xml:space="preserve">
+    <value>{0} token, kontrolný súčet OK, spustené</value>
+  </data>
+  <data name="ApcbImageTokensChecksumOkBooted.few" xml:space="preserve">
+    <value>{0} tokeny, kontrolný súčet OK, spustené</value>
+  </data>
+  <data name="ApcbImageTokensChecksumOkBooted.other" xml:space="preserve">
+    <value>{0} tokenov, kontrolný súčet OK, spustené</value>
+  </data>
+  <data name="ApcbInfo" xml:space="preserve">
+    <value>Informácie o APCB</value>
+  </data>
+  <data name="ApcbLiveSystemOnly" xml:space="preserve">
+    <value>APCB sa číta len z bežiaceho systému (nie z ladiacej správy ani výpisu).</value>
+  </data>
+  <data name="ApcbNamedOptionsCount" xml:space="preserve">
+    <value>{0} (pomenovaných: {1})</value>
+  </data>
+  <data name="ApcbNeedsApob" xml:space="preserve">
+    <value>Tabuľka APOB nie je v tomto systéme k dispozícii, takže APCB nemožno nájsť.</value>
+  </data>
+  <data name="ApcbNotFound" xml:space="preserve">
+    <value>V adresároch BIOSu sa nenašlo žiadne APCB.</value>
+  </data>
+  <data name="ApcbOptionsHint" xml:space="preserve">
+    <value>Možnosti ponechané na Auto sa do APCB neukladajú, takže zoznam obsahuje len hodnoty nastavené v BIOSe (alebo predvolenými hodnotami dosky).</value>
+  </data>
+  <data name="ApcbReadFailed" xml:space="preserve">
+    <value>APCB nemožno prečítať: {0}</value>
+  </data>
+  <data name="ApcbSetOptions" xml:space="preserve">
+    <value>Nastavené možnosti</value>
+  </data>
+  <data name="ApcbTokenDescription" xml:space="preserve">
+    <value>Token 0x{0:X8}, {1}, inštancia {2}, priorita 0x{3:X2}</value>
+  </data>
+  <data name="ApobBiosCopy" xml:space="preserve">
+    <value>APOB (kópia BIOSu)</value>
+  </data>
+  <data name="ApobDump" xml:space="preserve">
+    <value>Výpis APOB</value>
+  </data>
+  <data name="ApobDumpError" xml:space="preserve">
+    <value>Chyba výpisu APOB</value>
+  </data>
+  <data name="ApobDumpFailed" xml:space="preserve">
+    <value>Chyba pri výpise APOB:
+{0}</value>
+  </data>
+  <data name="ApobDumpSaved" xml:space="preserve">
+    <value>Tabuľka APOB bola úspešne exportovaná do:
+{0}</value>
+  </data>
+  <data name="ApobEncryptedEntry" xml:space="preserve">
+    <value>{0} (šifrované)</value>
+  </data>
+  <data name="ApobEntries" xml:space="preserve">
+    <value>Záznamy APOB</value>
+  </data>
+  <data name="ApobEntriesCount" xml:space="preserve">
+    <value>{0} (šifrovaných: {1})</value>
+  </data>
+  <data name="ApobEntryCount" xml:space="preserve">
+    <value>Záznamy: {0}</value>
+  </data>
+  <data name="ApobFileFilter" xml:space="preserve">
+    <value>Binárne súbory (*.bin)|*.bin|Súbory APOB (*.apob)|*.apob|Všetky súbory (*.*)|*.*</value>
+  </data>
+  <data name="ApobInfo" xml:space="preserve">
+    <value>Informácie o APOB</value>
+  </data>
+  <data name="ApobTable" xml:space="preserve">
+    <value>Tabuľka APOB</value>
+  </data>
+  <data name="ApobTableUnavailable" xml:space="preserve">
+    <value>Tabuľka APOB nie je v tomto systéme k dispozícii.</value>
+  </data>
+  <data name="ApobUnavailable" xml:space="preserve">
+    <value>Tabuľka APOB nie je v tomto systéme k dispozícii.</value>
+  </data>
+  <data name="Appearance" xml:space="preserve">
+    <value>Vzhľad</value>
+  </data>
+  <data name="Apply" xml:space="preserve">
+    <value>Použiť</value>
+  </data>
+  <data name="ApplyingUpdate" xml:space="preserve">
+    <value>Inštalácia aktualizácie...</value>
+  </data>
+  <data name="AppUpToDate" xml:space="preserve">
+    <value>ZenTimings je aktuálny.</value>
+  </data>
+  <data name="AppWindow" xml:space="preserve">
+    <value>Okno aplikácie</value>
+  </data>
+  <data name="AsusWmiSensors" xml:space="preserve">
+    <value>Senzory ASUS WMI</value>
+  </data>
+  <data name="AtLeastTwoDfeTaps" xml:space="preserve">
+    <value>2 alebo viac (tap 2 trénovaný)</value>
+  </data>
+  <data name="AutoFit" xml:space="preserve">
+    <value>Automatické prispôsobenie</value>
+  </data>
+  <data name="AutoFitTimingsHint" xml:space="preserve">
+    <value>Zmení veľkosť okna tak, aby boli všetky zobrazené časovania viditeľné bez posúvania. Okno sa najprv zväčší na výšku až po výšku obrazovky a ďalšie stĺpce vedľa seba pridá až vtedy, keď sa všetko nezmestí do jedného stĺpca. Rešpektuje vyhľadávanie a filter "Len rozdiely".</value>
+  </data>
+  <data name="Automatic" xml:space="preserve">
+    <value>Auto</value>
+  </data>
+  <data name="AutomaticWithValue" xml:space="preserve">
+    <value>Auto ({0})</value>
+  </data>
+  <data name="AutoOpen" xml:space="preserve">
+    <value>Otvárať automaticky</value>
+  </data>
+  <data name="AutoRefresh" xml:space="preserve">
+    <value>Automatické obnovenie</value>
+  </data>
+  <data name="AutoRefreshOff" xml:space="preserve">
+    <value>Automatické obnovenie vypnuté</value>
+  </data>
+  <data name="AutostartOnLogon" xml:space="preserve">
+    <value>Spustiť automaticky po prihlásení</value>
+  </data>
+  <data name="AutostartWritablePathWarning" xml:space="preserve">
+    <value>Úloha automatického spustenia spúšťa ZenTimings s právami správcu pri každom prihlásení a {0} možno meniť bez týchto práv. Program bežiaci pod vaším účtom by mohol ZenTimings nahradiť a získať práva správcu pri ďalšom prihlásení.
+
+Aby ste tomu predišli, presuňte ZenTimings do priečinka, do ktorého môžu zapisovať len správcovia (napríklad Program Files).
+
+Napriek tomu zapnúť automatické spustenie?</value>
+  </data>
+  <data name="AvailableVersion" xml:space="preserve">
+    <value>Dostupná verzia:</value>
+  </data>
+  <data name="Average" xml:space="preserve">
+    <value>Priemer</value>
+  </data>
+  <data name="BackupApcbDefaults" xml:space="preserve">
+    <value>Predvolené (záložné APCB)</value>
+  </data>
+  <data name="Banks" xml:space="preserve">
+    <value>Banky</value>
+  </data>
+  <data name="BaseAddress" xml:space="preserve">
+    <value>Začiatok</value>
+  </data>
+  <data name="BclkStatus.Failed" xml:space="preserve">
+    <value>Zlyhalo</value>
+  </data>
+  <data name="BclkStatus.Ok" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="BclkStatus.Unavailable" xml:space="preserve">
+    <value>Nedostupné</value>
+  </data>
+  <data name="Beta" xml:space="preserve">
+    <value>Beta</value>
+  </data>
+  <data name="BetaBadge" xml:space="preserve">
+    <value>BETA</value>
+  </data>
+  <data name="BetaChannelSkipped" xml:space="preserve">
+    <value>Kanál beta preskočený, kontroluje sa len stabilný kanál.</value>
+  </data>
+  <data name="BetaOnly" xml:space="preserve">
+    <value>Len beta verzie</value>
+  </data>
+  <data name="BetaUpdateAvailable" xml:space="preserve">
+    <value>Dostupná BETA aktualizácia</value>
+  </data>
+  <data name="BetaUpdateCheckFailed" xml:space="preserve">
+    <value>Kontrola beta aktualizácií zlyhala</value>
+  </data>
+  <data name="BetaVersionNumber" xml:space="preserve">
+    <value>Verzia {0} - beta</value>
+  </data>
+  <data name="BiosApcb" xml:space="preserve">
+    <value>BIOS (APCB)</value>
+  </data>
+  <data name="BiosOptions" xml:space="preserve">
+    <value>Možnosti BIOSu (spustené APCB)</value>
+  </data>
+  <data name="BootedApcbInstance" xml:space="preserve">
+    <value>Spustená inštancia APCB</value>
+  </data>
+  <data name="BootedApcbNotFound" xml:space="preserve">
+    <value>0x{0:X} (nenájdené vo flash pamäti, sú uvedené všetky zapisovateľné APCB)</value>
+  </data>
+  <data name="BootedApcbUnknown" xml:space="preserve">
+    <value>neznáma (sú uvedené všetky zapisovateľné APCB)</value>
+  </data>
+  <data name="Browse" xml:space="preserve">
+    <value>Prehľadávať</value>
+  </data>
+  <data name="BrowseEllipsis" xml:space="preserve">
+    <value>Prehľadávať...</value>
+  </data>
+  <data name="BundledPawnIoMissing" xml:space="preserve">
+    <value>Chýba pribalený inštalátor PawnIO.</value>
+  </data>
+  <data name="Burst" xml:space="preserve">
+    <value>Burst</value>
+  </data>
+  <data name="BusWidth" xml:space="preserve">
+    <value>Šírka zbernice</value>
+  </data>
+  <data name="ByteCount" xml:space="preserve">
+    <value>Bajty: {0}</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Zrušiť</value>
+  </data>
+  <data name="Capacity" xml:space="preserve">
+    <value>Kapacita</value>
+  </data>
+  <data name="ChangedFromDefault" xml:space="preserve">
+    <value>Zmenené oproti predvolenému</value>
+  </data>
+  <data name="Changelog" xml:space="preserve">
+    <value>Zoznam zmien</value>
+  </data>
+  <data name="ChangelogNotFound" xml:space="preserve">
+    <value>Zoznam zmien sa nenašiel: {0}</value>
+  </data>
+  <data name="ChannelInterleave" xml:space="preserve">
+    <value>Prekladanie kanálov</value>
+  </data>
+  <data name="ChannelShort" xml:space="preserve">
+    <value>Kan. {0}</value>
+  </data>
+  <data name="ChannelShortPState" xml:space="preserve">
+    <value>Kan. {0} P{1}</value>
+  </data>
+  <data name="ChannelTimings" xml:space="preserve">
+    <value>Časovanie kanálov</value>
+  </data>
+  <data name="CheckForUpdate" xml:space="preserve">
+    <value>Skontrolovať aktualizáciu</value>
+  </data>
+  <data name="CheckForUpdates" xml:space="preserve">
+    <value>Skontrolovať aktualizácie</value>
+  </data>
+  <data name="Checking" xml:space="preserve">
+    <value>Kontrola...</value>
+  </data>
+  <data name="CheckingForUpdates" xml:space="preserve">
+    <value>Kontrola aktualizácií...</value>
+  </data>
+  <data name="Checksum" xml:space="preserve">
+    <value>Kontrolný súčet</value>
+  </data>
+  <data name="ChecksumBad" xml:space="preserve">
+    <value>Chybný</value>
+  </data>
+  <data name="ChecksumDownloadFailed" xml:space="preserve">
+    <value>Súbor s kontrolným súčtom nemožno stiahnuť.
+Aktualizácia bola z bezpečnostných dôvodov zrušená.</value>
+  </data>
+  <data name="ChecksumOk" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="ChooseExportSections" xml:space="preserve">
+    <value>Vyberte sekcie, ktoré chcete zahrnúť</value>
+  </data>
+  <data name="ChooseVisibleSensors" xml:space="preserve">
+    <value>Vyberte viditeľné senzory</value>
+  </data>
+  <data name="Class" xml:space="preserve">
+    <value>Trieda</value>
+  </data>
+  <data name="Clipboard" xml:space="preserve">
+    <value>Schránka</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>Zavrieť</value>
+  </data>
+  <data name="CodeContributors" xml:space="preserve">
+    <value>Prispievatelia kódu: mann1x, Erruar, tsg2k2, deadfellow34, b1zya</value>
+  </data>
+  <data name="Collecting" xml:space="preserve">
+    <value>Zhromažďovanie...</value>
+  </data>
+  <data name="CollectingSystemInfo" xml:space="preserve">
+    <value>Zhromažďovanie informácií o systéme...</value>
+  </data>
+  <data name="Components" xml:space="preserve">
+    <value>Súčasti</value>
+  </data>
+  <data name="ConfiguredSpeed" xml:space="preserve">
+    <value>Nastavená rýchlosť</value>
+  </data>
+  <data name="ConfiguredVoltage" xml:space="preserve">
+    <value>Nastavené napätie</value>
+  </data>
+  <data name="ConfirmAppUpdate" xml:space="preserve">
+    <value>Chcete teraz aktualizovať aplikáciu?</value>
+  </data>
+  <data name="ConfirmResetSettings" xml:space="preserve">
+    <value>Obnoviť všetky nastavenia aplikácie na predvolené hodnoty?</value>
+  </data>
+  <data name="ConfirmResetTitle" xml:space="preserve">
+    <value>Potvrdiť obnovenie</value>
+  </data>
+  <data name="Connecting" xml:space="preserve">
+    <value>Pripájanie...</value>
+  </data>
+  <data name="Continue" xml:space="preserve">
+    <value>Pokračovať</value>
+  </data>
+  <data name="CopiedCharacterCount" xml:space="preserve">
+    <value>Skopírované do schránky (znaky: {0}).</value>
+  </data>
+  <data name="Copy" xml:space="preserve">
+    <value>Kopírovať</value>
+  </data>
+  <data name="CopyFailed" xml:space="preserve">
+    <value>Kopírovanie zlyhalo: {0}</value>
+  </data>
+  <data name="CopyReferenceId" xml:space="preserve">
+    <value>Kopírovať referenčné ID</value>
+  </data>
+  <data name="CopyScreenshotFailed" xml:space="preserve">
+    <value>Snímku obrazovky nemožno skopírovať do schránky: {0}</value>
+  </data>
+  <data name="CopySelectedTab" xml:space="preserve">
+    <value>Kopírovať vybranú kartu do schránky</value>
+  </data>
+  <data name="CopyToClipboard" xml:space="preserve">
+    <value>Kopírovať do schránky</value>
+  </data>
+  <data name="CopyVisibleTimings" xml:space="preserve">
+    <value>Kopírovať zobrazené časovania do schránky</value>
+  </data>
+  <data name="Core" xml:space="preserve">
+    <value>Jadro</value>
+  </data>
+  <data name="Core.AcpiRsdpChecksumFailed" xml:space="preserve">
+    <value>ACPI: overenie kontrolného súčtu RSDP zlyhalo</value>
+  </data>
+  <data name="Core.AcpiRsdpNotFound" xml:space="preserve">
+    <value>ACPI: signatúra RSDP sa nenašla</value>
+  </data>
+  <data name="Core.AcpiRsdpReadFailed" xml:space="preserve">
+    <value>ACPI: oblasť RSDP nemožno prečítať</value>
+  </data>
+  <data name="Core.AcpiRsdpTruncated" xml:space="preserve">
+    <value>ACPI: RSDP je na konci oblasti orezaný</value>
+  </data>
+  <data name="Core.ApcbFlashReadFailed" xml:space="preserve">
+    <value>čítanie flash pamäte zlyhalo</value>
+  </data>
+  <data name="Core.ApcbGroupHeaderInvalid" xml:space="preserve">
+    <value>neplatná hlavička skupiny na +0x{0:X}</value>
+  </data>
+  <data name="Core.ApcbHeaderSizeInvalid" xml:space="preserve">
+    <value>neplatná veľkosť hlavičky</value>
+  </data>
+  <data name="Core.ApcbInvalidSignature" xml:space="preserve">
+    <value>nie je APCB</value>
+  </data>
+  <data name="Core.ApcbSizeMismatch" xml:space="preserve">
+    <value>veľkosť APCB 0x{0:X} sa nezmestí do slotu 0x{1:X}</value>
+  </data>
+  <data name="Core.ApcbTypeHeaderInvalid" xml:space="preserve">
+    <value>neplatná hlavička typu na +0x{0:X}</value>
+  </data>
+  <data name="Core.ApcbVersionUnsupported" xml:space="preserve">
+    <value>verzia APCB 0x{0:X} sa nedekóduje</value>
+  </data>
+  <data name="Core.ApobDriverUnavailable" xml:space="preserve">
+    <value>Ovládač APOB {0} nie je k dispozícii.</value>
+  </data>
+  <data name="Core.ApobHeaderInvalid" xml:space="preserve">
+    <value>Hlavičku APOB na adrese 0x{0:X8} nemožno spracovať.</value>
+  </data>
+  <data name="Core.ApobMainConfigMissing" xml:space="preserve">
+    <value>Hlavný konfiguračný blok APOB sa nenašiel alebo ho nemožno overiť.</value>
+  </data>
+  <data name="Core.ApobNoDriver" xml:space="preserve">
+    <value>Nie je k dispozícii žiadny ovládač APOB: modul PawnIO AMDAPOB ani ovládač I/O nemožno načítať.</value>
+  </data>
+  <data name="Core.ApobNoEntries" xml:space="preserve">
+    <value>V tabuľke APOB sa nenašli žiadne platné záznamy.</value>
+  </data>
+  <data name="Core.ApobNotFound" xml:space="preserve">
+    <value>Tabuľka APOB sa nenašla cez ovládač {0}.</value>
+  </data>
+  <data name="Core.ApobRawHeaderSizeInvalid" xml:space="preserve">
+    <value>Veľkosť hlavičky surovej tabuľky je neplatná.</value>
+  </data>
+  <data name="Core.ApobRawSignatureMissing" xml:space="preserve">
+    <value>Surová tabuľka nezačína signatúrou APOB.</value>
+  </data>
+  <data name="Core.ApobReadFailed" xml:space="preserve">
+    <value>Tabuľku APOB ({0} B) na adrese 0x{1:X8} nemožno prečítať cez ovládač {2}.</value>
+  </data>
+  <data name="Core.ApobReportBufferTooLarge" xml:space="preserve">
+    <value>Posuny a veľkosti dát APOB presahujú podporovanú dĺžku vyrovnávacej pamäte.</value>
+  </data>
+  <data name="Core.ApobReportOffsetsOutOfRange" xml:space="preserve">
+    <value>Posuny dát APOB presahujú podporovaný rozsah.</value>
+  </data>
+  <data name="Core.ApobReportRawDataMissing" xml:space="preserve">
+    <value>V zadanej ladiacej správe sa nenašla sekcia APOB 'Raw Data'.</value>
+  </data>
+  <data name="Core.ApobUnsupportedFamily" xml:space="preserve">
+    <value>Rodina CPU ({0}) nie je podporovaná spracovaním APOB; rozloženie posunov sa nebude odhadovať.</value>
+  </data>
+  <data name="Core.CpuInitFailed" xml:space="preserve">
+    <value>Inicializácia modulu CPU zlyhala.</value>
+  </data>
+  <data name="Core.DllLoadFailed" xml:space="preserve">
+    <value>Nemožno načítať {0}</value>
+  </data>
+  <data name="Core.IoModuleInitFailed" xml:space="preserve">
+    <value>Chyba pri inicializácii modulu IO.</value>
+  </data>
+  <data name="Core.IsaBusTimeout" xml:space="preserve">
+    <value>Uplynul časový limit čakania na zámok zbernice ISA po {0} ms.</value>
+  </data>
+  <data name="Core.NoDdr5Modules" xml:space="preserve">
+    <value>Nenašli sa žiadne moduly DDR5.</value>
+  </data>
+  <data name="Core.None" xml:space="preserve">
+    <value>Žiadna chyba.</value>
+  </data>
+  <data name="Core.NotAmdCpu" xml:space="preserve">
+    <value>Nie je procesor AMD</value>
+  </data>
+  <data name="Core.PawnIoAmdModuleInitFailed" xml:space="preserve">
+    <value>Chyba pri inicializácii modulu PawnIO AMD.</value>
+  </data>
+  <data name="Core.PawnIoModuleFileNotFound" xml:space="preserve">
+    <value>Modul PawnIO sa nenašiel: {0}</value>
+  </data>
+  <data name="Core.PawnIoNotInstalled" xml:space="preserve">
+    <value>PawnIO nie je nainštalovaný.</value>
+  </data>
+  <data name="Core.PawnIoResourceNotFound" xml:space="preserve">
+    <value>Vložený prostriedok '{0}' sa nenašiel.</value>
+  </data>
+  <data name="Core.PawnIoSmnModuleNotLoaded" xml:space="preserve">
+    <value>Modul PawnIO Ryzen SMN nemožno načítať. Overte, že ovládač PawnIO je nainštalovaný a spustený a že aplikácia beží ako správca.</value>
+  </data>
+  <data name="Core.PawnIoSmuModuleNotLoaded" xml:space="preserve">
+    <value>Modul PawnIO Ryzen SMU nemožno načítať. Overte, že ovládač PawnIO je nainštalovaný a spustený a že aplikácia beží ako správca.</value>
+  </data>
+  <data name="Core.PciBusTimeout" xml:space="preserve">
+    <value>Uplynul časový limit čakania na zámok zbernice PCI po {0} ms.</value>
+  </data>
+  <data name="Core.PmTableReadFailed" xml:space="preserve">
+    <value>Tabuľku PM nemožno prečítať (0x{0:X8}).</value>
+  </data>
+  <data name="Core.PmTableResolveFailed" xml:space="preserve">
+    <value>Tabuľku PM nemožno určiť (0x{0:X8}, vrátené hodnoty: {1}).</value>
+  </data>
+  <data name="Core.PowerTableInvalidSize" xml:space="preserve">
+    <value>Neplatná veľkosť tabuľky.</value>
+  </data>
+  <data name="Core.SmbusTimeout" xml:space="preserve">
+    <value>Uplynul časový limit čakania na zámok SMBus po {0} ms.</value>
+  </data>
+  <data name="Core.SpdReadFailed" xml:space="preserve">
+    <value>SPD modulu DIMM na adrese 0x{0:X2} nemožno prečítať.</value>
+  </data>
+  <data name="Core.SpdReadIncomplete" xml:space="preserve">
+    <value>Celé SPD modulu DIMM na adrese 0x{0:X2} nemožno prečítať.</value>
+  </data>
+  <data name="Core.WmiConnectFailed" xml:space="preserve">
+    <value>Nemožno sa pripojiť k {0}</value>
+  </data>
+  <data name="Core.WmiServiceNotRunning" xml:space="preserve">
+    <value>Služba Windows Management Instrumentation nebeží</value>
+  </data>
+  <data name="CoreLoading" xml:space="preserve">
+    <value>Jadro: {0}</value>
+  </data>
+  <data name="CoreMap" xml:space="preserve">
+    <value>Mapa jadier</value>
+  </data>
+  <data name="CoreStage.Aod" xml:space="preserve">
+    <value>AOD</value>
+  </data>
+  <data name="CoreStage.Apob" xml:space="preserve">
+    <value>APOB</value>
+  </data>
+  <data name="CoreStage.AsusWmi" xml:space="preserve">
+    <value>ASUS WMI</value>
+  </data>
+  <data name="CoreStage.Bclk" xml:space="preserve">
+    <value>BCLK</value>
+  </data>
+  <data name="CoreStage.Cpuid" xml:space="preserve">
+    <value>CPUID</value>
+  </data>
+  <data name="CoreStage.CpuTopology" xml:space="preserve">
+    <value>Topológia CPU</value>
+  </data>
+  <data name="CoreStage.MemoryConfiguration" xml:space="preserve">
+    <value>Konfigurácia pamäte</value>
+  </data>
+  <data name="CoreStage.PawnIoModules" xml:space="preserve">
+    <value>Moduly PawnIO</value>
+  </data>
+  <data name="CoreStage.PowerTable" xml:space="preserve">
+    <value>Tabuľka napájania</value>
+  </data>
+  <data name="CoreStage.Smu" xml:space="preserve">
+    <value>SMU</value>
+  </data>
+  <data name="CoreStage.SmuTest" xml:space="preserve">
+    <value>Test SMU</value>
+  </data>
+  <data name="CoreStage.SystemInfo" xml:space="preserve">
+    <value>Informácie o systéme</value>
+  </data>
+  <data name="CornerRadius" xml:space="preserve">
+    <value>Zaoblenie rohov (Win 11)</value>
+  </data>
+  <data name="CpuNameError" xml:space="preserve">
+    <value>Chyba pri zisťovaní názvu CPU</value>
+  </data>
+  <data name="CreateDebugReportMenu" xml:space="preserve">
+    <value>_Vytvoriť, uložiť alebo odoslať ladiacu správu...</value>
+  </data>
+  <data name="Current" xml:space="preserve">
+    <value>Aktuálny</value>
+  </data>
+  <data name="CurrentReadings" xml:space="preserve">
+    <value>Aktuálne hodnoty</value>
+  </data>
+  <data name="CurrentVersion" xml:space="preserve">
+    <value>Aktuálna verzia:</value>
+  </data>
+  <data name="Cycles" xml:space="preserve">
+    <value>Cykly</value>
+  </data>
+  <data name="DataA" xml:space="preserve">
+    <value>Dáta A</value>
+  </data>
+  <data name="DataB" xml:space="preserve">
+    <value>Dáta B</value>
+  </data>
+  <data name="DataRate" xml:space="preserve">
+    <value>Prenosová rýchlosť</value>
+  </data>
+  <data name="Debug" xml:space="preserve">
+    <value>Debug</value>
+  </data>
+  <data name="DebugMenu" xml:space="preserve">
+    <value>_Debug</value>
+  </data>
+  <data name="DebugReport" xml:space="preserve">
+    <value>Ladiaca správa</value>
+  </data>
+  <data name="DebugReportGenerationFailed" xml:space="preserve">
+    <value>Pri vytváraní ladiacej správy došlo k chybe:
+{0}</value>
+  </data>
+  <data name="DebugReportInstructions" xml:space="preserve">
+    <value>Kliknutím na tlačidlo Debug vytvoríte správu.</value>
+  </data>
+  <data name="DebugReportSaved" xml:space="preserve">
+    <value>Ladiaca správa uložená ako {0}</value>
+  </data>
+  <data name="DebugReportSaveFailed" xml:space="preserve">
+    <value>Ladiacu správu nemožno uložiť do {0}:
+{1}</value>
+  </data>
+  <data name="DebugReportTimedOut" xml:space="preserve">
+    <value>Ladiaca správa sa nedokončila včas; obsahuje dáta, ktoré sa podarilo zhromaždiť.</value>
+  </data>
+  <data name="DebugReportVersion" xml:space="preserve">
+    <value>Ladiaca správa v{0}</value>
+  </data>
+  <data name="DebugReportWindow" xml:space="preserve">
+    <value>Okno správy</value>
+  </data>
+  <data name="Decrease" xml:space="preserve">
+    <value>Znížiť</value>
+  </data>
+  <data name="Default" xml:space="preserve">
+    <value>Predvolené</value>
+  </data>
+  <data name="DefaultRadius" xml:space="preserve">
+    <value>Predvolené zaoblenie</value>
+  </data>
+  <data name="DefaultTokens" xml:space="preserve">
+    <value>Predvolené tokeny</value>
+  </data>
+  <data name="DeleteLiveFileOnExit" xml:space="preserve">
+    <value>Odstrániť súbor pri ukončení ZenTimings</value>
+  </data>
+  <data name="DeleteLiveSnapshot" xml:space="preserve">
+    <value>Živá snímka je teraz vypnutá.
+
+Odstrániť zapísaný súbor?
+{0}</value>
+  </data>
+  <data name="DerivedByAmdOverclocking" xml:space="preserve">
+    <value>Odvodené nástrojom AMD Overclocking z iných možností</value>
+  </data>
+  <data name="DescribeProblem" xml:space="preserve">
+    <value>Opíšte problém: čo ste robili, čo ste očakávali a čo sa stalo namiesto toho.</value>
+  </data>
+  <data name="DfeTraining" xml:space="preserve">
+    <value>Tréning DFE a 2D</value>
+  </data>
+  <data name="DfeTrainingDescription" xml:space="preserve">
+    <value>Nastavenia RX/TX DFE a RX2D/TX2D: možnosť BIOSu (spustené APCB) vedľa toho, čo o tréningu ukazuje APOB</value>
+  </data>
+  <data name="DieDensity" xml:space="preserve">
+    <value>Hustota čipu</value>
+  </data>
+  <data name="DifferencesOnly" xml:space="preserve">
+    <value>Len rozdiely</value>
+  </data>
+  <data name="Dimms" xml:space="preserve">
+    <value>Moduly DIMM</value>
+  </data>
+  <data name="DimmSlot" xml:space="preserve">
+    <value>Slot DIMM</value>
+  </data>
+  <data name="DimmsPerChannel" xml:space="preserve">
+    <value>DIMM/kanál</value>
+  </data>
+  <data name="DimmTemperature" xml:space="preserve">
+    <value>Tepl. DIMM</value>
+  </data>
+  <data name="DisabledZero" xml:space="preserve">
+    <value>Vypnuté (0)</value>
+  </data>
+  <data name="DismissScreenshot" xml:space="preserve">
+    <value>Zatvorte kliknutím alebo klávesom Esc</value>
+  </data>
+  <data name="DonatePayPal" xml:space="preserve">
+    <value>Prispieť cez _PayPal</value>
+  </data>
+  <data name="DonateRevolut" xml:space="preserve">
+    <value>Prispieť cez _Revolut</value>
+  </data>
+  <data name="Done" xml:space="preserve">
+    <value>Hotovo</value>
+  </data>
+  <data name="DontCheckOnStartup" xml:space="preserve">
+    <value>Nekontrolovať pri spustení</value>
+  </data>
+  <data name="DontShowAgain" xml:space="preserve">
+    <value>Už nezobrazovať</value>
+  </data>
+  <data name="DownloadingUpdate" xml:space="preserve">
+    <value>Sťahovanie aktualizácie...</value>
+  </data>
+  <data name="DownloadingVerificationFiles" xml:space="preserve">
+    <value>Sťahovanie overovacích súborov...</value>
+  </data>
+  <data name="DramCaOdtHint" xml:space="preserve">
+    <value>DRAM CA ODT (MR11)</value>
+  </data>
+  <data name="DramCkCsOdtHint" xml:space="preserve">
+    <value>DRAM CK / CS ODT zapnuté (MR17 ODTD-CK / ODTD-CS)</value>
+  </data>
+  <data name="DramDqOdtHint" xml:space="preserve">
+    <value>DRAM DQ ODT (MR11)</value>
+  </data>
+  <data name="DramMaker" xml:space="preserve">
+    <value>Výrobca DRAM</value>
+  </data>
+  <data name="DramManufacturer" xml:space="preserve">
+    <value>Výrobca DRAM</value>
+  </data>
+  <data name="DramNonTargetDqOdtHint" xml:space="preserve">
+    <value>DRAM non-target DQ ODT (MR11 / MR41)</value>
+  </data>
+  <data name="DramPullDownStrengthHint" xml:space="preserve">
+    <value>Budiaca sila pull-down DRAM (MR3)</value>
+  </data>
+  <data name="DramStepping" xml:space="preserve">
+    <value>Stepping DRAM</value>
+  </data>
+  <data name="DramVrefCaHint" xml:space="preserve">
+    <value>DRAM VrefCA, od ktorého tréning začína (MR12)</value>
+  </data>
+  <data name="DramVrefDqHint" xml:space="preserve">
+    <value>DRAM VrefDQ, od ktorého tréning začína (MR14 / MR15)</value>
+  </data>
+  <data name="DramWckOdtHint" xml:space="preserve">
+    <value>DRAM WCK ODT (MR18)</value>
+  </data>
+  <data name="Driver" xml:space="preserve">
+    <value>Ovládač</value>
+  </data>
+  <data name="DriverCleanupBusy" xml:space="preserve">
+    <value>Ovládač inpoutx64 sa už zastavuje alebo sa práve používa. Upratovanie bolo prerušené.</value>
+  </data>
+  <data name="DriverCleanupDisabledService" xml:space="preserve">
+    <value>Služba ovládača inpoutx64 je zakázaná.
+
+Pravdepodobne bola zakázaná zámerne, bezpečnostným opatrením Windows pre tento ovládač alebo správcom. Jej odstránenie to vráti späť a ZenTimings ovládač pri ďalšom spustení znova nainštaluje.
+
+Napriek tomu službu odstrániť?</value>
+  </data>
+  <data name="DriverCleanupDisabledServiceYesNo" xml:space="preserve">
+    <value>Služba ovládača inpoutx64 je zakázaná.
+
+Pravdepodobne bola zakázaná zámerne, bezpečnostným opatrením Windows pre tento ovládač alebo správcom. Jej odstránenie to vráti späť a ZenTimings ovládač pri ďalšom spustení znova nainštaluje.
+
+Napriek tomu službu odstrániť?
+
+Áno: odstrániť ovládač a jeho službu.
+Nie: ponechať bez zmeny.</value>
+  </data>
+  <data name="DriverCleanupFileKept" xml:space="preserve">
+    <value>Služba bola odstránená, ale súbor ovládača nemožno vymazať.</value>
+  </data>
+  <data name="DriverCleanupInUse" xml:space="preserve">
+    <value>Ovládač inpoutx64 zostal nainštalovaný, pretože ho používa {0}.</value>
+  </data>
+  <data name="DriverCleanupRemoved" xml:space="preserve">
+    <value>Ovládač inpoutx64 bol úspešne odstránený.</value>
+  </data>
+  <data name="DriverCleanupScmOpenFailed" xml:space="preserve">
+    <value>Nemožno otvoriť Správcu riadenia služieb. Chyba: {0}</value>
+  </data>
+  <data name="DriverCleanupServiceDeleteFailed" xml:space="preserve">
+    <value>Ovládač inpoutx64 sa zastavil, ale službu nemožno odstrániť.</value>
+  </data>
+  <data name="DriverCleanupServiceOpenFailed" xml:space="preserve">
+    <value>Službu inpoutx64 nemožno otvoriť. Chyba: {0}</value>
+  </data>
+  <data name="DriverCleanupServiceQueryFailed" xml:space="preserve">
+    <value>Službu inpoutx64 nemožno dotazovať. Chyba: {0}</value>
+  </data>
+  <data name="DriverCleanupServiceRemovedFileKept" xml:space="preserve">
+    <value>Služba inpoutx64 bola odstránená, ale súbor ovládača nemožno vymazať.</value>
+  </data>
+  <data name="DriverCleanupStopFailed" xml:space="preserve">
+    <value>Ovládač inpoutx64 nemožno zastaviť. Chyba: {0}</value>
+  </data>
+  <data name="DriverCleanupStopTimeout" xml:space="preserve">
+    <value>Ovládač inpoutx64 nemožno zastaviť. Môže ho používať iná aplikácia. Upratovanie bolo prerušené.</value>
+  </data>
+  <data name="DriverError" xml:space="preserve">
+    <value>Chyba ovládača</value>
+  </data>
+  <data name="DriverUpdateDescription" xml:space="preserve">
+    <value>K dispozícii je nová verzia ovládača PawnIO. Aktualizácia zaistí najlepší výkon, stabilitu a kompatibilitu.</value>
+  </data>
+  <data name="DriverUpdateRestartHint" xml:space="preserve">
+    <value>Aktualizácia môže vyžadovať reštart systému, ale môžete ho odložiť voľbou 'Reštartovať neskôr'. Aplikácia najprv odinštaluje predchádzajúci ovládač a potom nainštaluje novú verziu.</value>
+  </data>
+  <data name="DriverUpdateTitle" xml:space="preserve">
+    <value>K dispozícii je aktualizácia ovládača PawnIO</value>
+  </data>
+  <data name="DumpApobMenu" xml:space="preserve">
+    <value>Vypísať tabuľku _APOB</value>
+  </data>
+  <data name="DumpingSpd" xml:space="preserve">
+    <value>Vypisovanie SPD pre {0}…</value>
+  </data>
+  <data name="DumpSpd" xml:space="preserve">
+    <value>Vypísať SPD</value>
+  </data>
+  <data name="EccDetected" xml:space="preserve">
+    <value>Zistená pamäť s opravou chýb (ECC)</value>
+  </data>
+  <data name="EccEnabled" xml:space="preserve">
+    <value>ECC zapnuté</value>
+  </data>
+  <data name="EmailHint" xml:space="preserve">
+    <value>Potrebné len v prípade, že chcete odpoveď</value>
+  </data>
+  <data name="EnableAdvancedForDebug" xml:space="preserve">
+    <value>Ladiace funkcie vyžadujú rozšírený režim.
+
+Chcete ho teraz zapnúť (aplikácia sa automaticky reštartuje)?</value>
+  </data>
+  <data name="EnabledOne" xml:space="preserve">
+    <value>Zapnuté (1)</value>
+  </data>
+  <data name="EnableLiveSnapshot" xml:space="preserve">
+    <value>Zapnúť súbor živej snímky</value>
+  </data>
+  <data name="EndAddress" xml:space="preserve">
+    <value>Koniec</value>
+  </data>
+  <data name="Entries" xml:space="preserve">
+    <value>Záznamy</value>
+  </data>
+  <data name="Error" xml:space="preserve">
+    <value>Chyba</value>
+  </data>
+  <data name="ErrorsOnly" xml:space="preserve">
+    <value>Len chyby</value>
+  </data>
+  <data name="Event" xml:space="preserve">
+    <value>Udalosť</value>
+  </data>
+  <data name="EventCount" xml:space="preserve">
+    <value>Udalosti: {0}</value>
+  </data>
+  <data name="EventLog" xml:space="preserve">
+    <value>Denník udalostí</value>
+  </data>
+  <data name="EventLogSentence" xml:space="preserve">
+    <value>Denník udalostí</value>
+  </data>
+  <data name="Exit" xml:space="preserve">
+    <value>Ukončiť</value>
+  </data>
+  <data name="ExitMenu" xml:space="preserve">
+    <value>_Ukončiť</value>
+  </data>
+  <data name="ExpoBadChecksum" xml:space="preserve">
+    <value>{0} (chybný kontrolný súčet)</value>
+  </data>
+  <data name="ExpoProfileOneTaa" xml:space="preserve">
+    <value>Profil 1 tAA</value>
+  </data>
+  <data name="ExpoProfileOneTck" xml:space="preserve">
+    <value>Profil 1 tCK</value>
+  </data>
+  <data name="ExpoProfiles" xml:space="preserve">
+    <value>Profily EXPO</value>
+  </data>
+  <data name="ExpoRevision" xml:space="preserve">
+    <value>Revízia EXPO</value>
+  </data>
+  <data name="Export" xml:space="preserve">
+    <value>Exportovať</value>
+  </data>
+  <data name="ExportAllTimings" xml:space="preserve">
+    <value>Časovanie, všetky kanály</value>
+  </data>
+  <data name="ExportAod" xml:space="preserve">
+    <value>Tabuľka AOD (DDR5 / LPDDR5)</value>
+  </data>
+  <data name="ExportApob" xml:space="preserve">
+    <value>Tabuľka APOB (DDR5 / LPDDR5)</value>
+  </data>
+  <data name="ExportBiosMemoryController" xml:space="preserve">
+    <value>Pamäťový radič BIOSu (DDR4 / LPDDR4)</value>
+  </data>
+  <data name="ExportDimmReadings" xml:space="preserve">
+    <value>Napätia a teploty DIMM (DDR5 / LPDDR5)</value>
+  </data>
+  <data name="ExportMemoryRegisters" xml:space="preserve">
+    <value>Registre pamäťového radiča (nízka úroveň, DDR5 / LPDDR5)</value>
+  </data>
+  <data name="ExportMenu" xml:space="preserve">
+    <value>Exportovať...</value>
+  </data>
+  <data name="ExportPowerTable" xml:space="preserve">
+    <value>Tabuľka napájania (takty, napätia SoC)</value>
+  </data>
+  <data name="ExportSaved" xml:space="preserve">
+    <value>Uložené ako {0}</value>
+  </data>
+  <data name="ExportSpd" xml:space="preserve">
+    <value>SPD, profily XMP/EXPO, nastavenie PMIC (DDR5 / LPDDR5)</value>
+  </data>
+  <data name="ExportSystem" xml:space="preserve">
+    <value>Systém (CPU, doska, BIOS, SMU)</value>
+  </data>
+  <data name="ExpoVersion" xml:space="preserve">
+    <value>Verzia EXPO</value>
+  </data>
+  <data name="ExtendedDriver" xml:space="preserve">
+    <value>Rozšírený</value>
+  </data>
+  <data name="ExtractingUpdate" xml:space="preserve">
+    <value>Rozbaľovanie aktualizácie...</value>
+  </data>
+  <data name="FewerThanTwoDfeTaps" xml:space="preserve">
+    <value>1 alebo vyp. (tap 2 nepoužitý)</value>
+  </data>
+  <data name="FileMenu" xml:space="preserve">
+    <value>_Súbor</value>
+  </data>
+  <data name="FileName" xml:space="preserve">
+    <value>Názov súboru</value>
+  </data>
+  <data name="FileNotFound" xml:space="preserve">
+    <value>Súbor sa nenašiel</value>
+  </data>
+  <data name="FileWriteFailed" xml:space="preserve">
+    <value>Chyba zápisu súboru:
+{0}</value>
+  </data>
+  <data name="Format" xml:space="preserve">
+    <value>Formát:</value>
+  </data>
+  <data name="FromAmdCbs" xml:space="preserve">
+    <value>Nastavené v ponuke AMD CBS</value>
+  </data>
+  <data name="FromAmdOverclocking" xml:space="preserve">
+    <value>Nastavené v ponuke AMD Overclocking</value>
+  </data>
+  <data name="FromOxideApcb" xml:space="preserve">
+    <value>Názov z amd-apcb od Oxide</value>
+  </data>
+  <data name="FullDesktop" xml:space="preserve">
+    <value>Celá pracovná plocha</value>
+  </data>
+  <data name="General" xml:space="preserve">
+    <value>Všeobecné</value>
+  </data>
+  <data name="Group" xml:space="preserve">
+    <value>Skupina</value>
+  </data>
+  <data name="Hardware" xml:space="preserve">
+    <value>Hardvér</value>
+  </data>
+  <data name="Height" xml:space="preserve">
+    <value>Výška</value>
+  </data>
+  <data name="HeightWithHeatSpreader" xml:space="preserve">
+    <value>{0}, s chladičom</value>
+  </data>
+  <data name="HelpMenu" xml:space="preserve">
+    <value>_Pomocník</value>
+  </data>
+  <data name="HiddenValue" xml:space="preserve">
+    <value>(skryté)</value>
+  </data>
+  <data name="Hide" xml:space="preserve">
+    <value>Skryť</value>
+  </data>
+  <data name="HideAllFans" xml:space="preserve">
+    <value>Skryť všetky ventilátory</value>
+  </data>
+  <data name="HideAllTemperatures" xml:space="preserve">
+    <value>Skryť všetky teploty</value>
+  </data>
+  <data name="HideAllVoltages" xml:space="preserve">
+    <value>Skryť všetky napätia</value>
+  </data>
+  <data name="HideAllZeroSensors" xml:space="preserve">
+    <value>Skryť všetky senzory s nulovou hodnotou</value>
+  </data>
+  <data name="HideSelected" xml:space="preserve">
+    <value>Skryť vybrané</value>
+  </data>
+  <data name="HtmlFileFilter" xml:space="preserve">
+    <value>Súbory HTML (*.html)|*.html|Všetky súbory (*.*)|*.*</value>
+  </data>
+  <data name="ImpedanceTable" xml:space="preserve">
+    <value>Tabuľka impedancií</value>
+  </data>
+  <data name="IncludeErrorDetails" xml:space="preserve">
+    <value>Zahrnúť podrobnosti o chybe</value>
+  </data>
+  <data name="IncludeLegend" xml:space="preserve">
+    <value>Zahrnúť krátku legendu (pomáha AI asistentom čítať súbor)</value>
+  </data>
+  <data name="IncludeScreenshot" xml:space="preserve">
+    <value>Zahrnúť snímku obrazovky</value>
+  </data>
+  <data name="IncludeSerialNumbers" xml:space="preserve">
+    <value>Zahrnúť sériové čísla pamäťových modulov</value>
+  </data>
+  <data name="Increase" xml:space="preserve">
+    <value>Zvýšiť</value>
+  </data>
+  <data name="Info" xml:space="preserve">
+    <value>Informácie</value>
+  </data>
+  <data name="Initializing" xml:space="preserve">
+    <value>Inicializácia...</value>
+  </data>
+  <data name="InpOutDriverNotResponding" xml:space="preserve">
+    <value>Ovládač I/O nereaguje alebo nie je načítaný.</value>
+  </data>
+  <data name="InpOutDriverUnavailable" xml:space="preserve">
+    <value>{0}
+
+Bez ovládača {1}. Zvyšok ZenTimings funguje normálne. Túto správu môžete znova zapnúť v Možnostiach.</value>
+  </data>
+  <data name="InstallPawnIo" xml:space="preserve">
+    <value>Nainštalovať PawnIO</value>
+  </data>
+  <data name="Instance" xml:space="preserve">
+    <value>Inštancia</value>
+  </data>
+  <data name="Interleaved" xml:space="preserve">
+    <value>Prekladané</value>
+  </data>
+  <data name="InterleaveMode" xml:space="preserve">
+    <value>Režim prekladania</value>
+  </data>
+  <data name="InterleaveModeDetails" xml:space="preserve">
+    <value>0x{0:X} (schopnosť 0x{1:X}, veľkosť 0x{2:X})</value>
+  </data>
+  <data name="InvalidEmail" xml:space="preserve">
+    <value>Táto e-mailová adresa nevyzerá správne. Opravte ju alebo pole nechajte prázdne.</value>
+  </data>
+  <data name="IoDriver" xml:space="preserve">
+    <value>Ovládač IO</value>
+  </data>
+  <data name="IODriver.AntiCheatActive" xml:space="preserve">
+    <value>Beží ovládač anti-cheatu, ktorý pravdepodobne blokuje ovládač I/O: {0}.</value>
+  </data>
+  <data name="IODriver.DeviceAccessDenied" xml:space="preserve">
+    <value>Prístup k zariadeniu InpOut bol odmietnutý, hoci ZenTimings beží ako správca. Zariadenie obmedzila iná aplikácia alebo anti-cheat.</value>
+  </data>
+  <data name="IODriver.DllBadImage" xml:space="preserve">
+    <value>{0} je poškodený alebo nie je určený pre túto verziu Windows.</value>
+  </data>
+  <data name="IODriver.DllBlockedByAntivirus" xml:space="preserve">
+    <value>Antivírus zablokoval {0}.</value>
+  </data>
+  <data name="IODriver.DllBlockedByPolicy" xml:space="preserve">
+    <value>Windows zablokoval {0} podľa politiky (Smart App Control, AppLocker alebo skupinová politika).</value>
+  </data>
+  <data name="IODriver.DllDependencyMissing" xml:space="preserve">
+    <value>{0} nemožno načítať, pretože chýba knižnica, ktorú potrebuje.</value>
+  </data>
+  <data name="IODriver.DllLoadFailed" xml:space="preserve">
+    <value>{0} nemožno načítať: {1}.</value>
+  </data>
+  <data name="IODriver.DllMissing" xml:space="preserve">
+    <value>{0} sa nenašiel v priečinku ZenTimings.</value>
+  </data>
+  <data name="IODriver.DriverBlockedByBlocklist" xml:space="preserve">
+    <value>Windows zablokoval načítanie ovládača InpOut. Ovládač je pravdepodobne na zapnutom zozname blokovaných zraniteľných ovládačov Microsoftu.</value>
+  </data>
+  <data name="IODriver.DriverBlockedByHvci" xml:space="preserve">
+    <value>Windows zablokoval načítanie ovládača InpOut. Integrita pamäte (HVCI) je zapnutá a nepovoľuje ovládače, ktoré s ňou nie sú kompatibilné.</value>
+  </data>
+  <data name="IODriver.DriverBlockedByPolicy" xml:space="preserve">
+    <value>Windows zablokoval načítanie ovládača InpOut. Príčinou môže byť integrita pamäte, zoznam blokovaných zraniteľných ovládačov alebo politika integrity kódu.</value>
+  </data>
+  <data name="IODriver.DriverFileDeleted" xml:space="preserve">
+    <value>Súbor ovládača InpOut chýba: bol vymazaný, pravdepodobne antivírusom.</value>
+  </data>
+  <data name="IODriver.DriverFileNotFound" xml:space="preserve">
+    <value>Súbor ovládača InpOut, na ktorý služba odkazuje, sa nenašiel.</value>
+  </data>
+  <data name="IODriver.DriverSignatureRejected" xml:space="preserve">
+    <value>Windows odmietol podpis súboru ovládača InpOut (je nepodpísaný, upravený alebo jeho podpisový certifikát sa už neprijíma).</value>
+  </data>
+  <data name="IODriver.DriverStartFailed" xml:space="preserve">
+    <value>Službu ovládača InpOut nemožno spustiť: {0}.</value>
+  </data>
+  <data name="IODriver.FixAntiCheatActive" xml:space="preserve">
+    <value>Zatvorte hru a jej anti-cheat (alebo zastavte jeho službu) a potom ZenTimings reštartujte. Niektoré anti-cheaty zostávajú aktívne až do reštartu počítača.</value>
+  </data>
+  <data name="IODriver.FixDeviceAccessDenied" xml:space="preserve">
+    <value>Zatvorte ostatné nástroje na monitorovanie hardvéru a anti-cheat softvér a potom reštartujte počítač.</value>
+  </data>
+  <data name="IODriver.FixDllBadImage" xml:space="preserve">
+    <value>Znova stiahnite ZenTimings a nahraďte celý priečinok.</value>
+  </data>
+  <data name="IODriver.FixDllBlockedByAntivirus" xml:space="preserve">
+    <value>Pridajte priečinok ZenTimings do výnimiek antivírusu, obnovte súbor z karantény a ZenTimings spustite znova.</value>
+  </data>
+  <data name="IODriver.FixDllBlockedByPolicy" xml:space="preserve">
+    <value>Vypnite Smart App Control (Zabezpečenie Windows &gt; Ovládanie aplikácií a prehliadača) alebo povoľte ZenTimings v politike a potom ho spustite znova.</value>
+  </data>
+  <data name="IODriver.FixDllDependencyMissing" xml:space="preserve">
+    <value>Nainštalujte najnovší Microsoft Visual C++ Redistributable (x64) a overte, že priečinok ZenTimings bol rozbalený celý.</value>
+  </data>
+  <data name="IODriver.FixDllLoadFailed" xml:space="preserve">
+    <value>Znova stiahnite ZenTimings, rozbaľte ho do samostatného priečinka a spustite ako správca.</value>
+  </data>
+  <data name="IODriver.FixDllMissing" xml:space="preserve">
+    <value>Preinštalujte alebo znova rozbaľte ZenTimings. Ak súbor stále mizne, pravdepodobne ho maže antivírus: pridajte priečinok ZenTimings do jeho výnimiek a súbor obnovte.</value>
+  </data>
+  <data name="IODriver.FixDriverBlocked" xml:space="preserve">
+    <value>Ak chcete ovládač povoliť, vypnite integritu pamäte (Zabezpečenie Windows &gt; Zabezpečenie zariadenia &gt; Izolácia jadra) a/alebo zoznam blokovaných zraniteľných ovládačov Microsoftu a reštartujte počítač. Majte na pamäti, že tieto ochrany sa vypnú pre celý systém, nielen pre ZenTimings.</value>
+  </data>
+  <data name="IODriver.FixDriverFileDeleted" xml:space="preserve">
+    <value>Obnovte súbor z karantény antivírusu alebo reštartujte ZenTimings, aby sa ovládač znova rozbalil, a pridajte priečinok ZenTimings do výnimiek antivírusu.</value>
+  </data>
+  <data name="IODriver.FixDriverFileNotFound" xml:space="preserve">
+    <value>Reštartujte ZenTimings, aby sa ovládač znova rozbalil. Ak súbor mizne, pravdepodobne ho maže antivírus.</value>
+  </data>
+  <data name="IODriver.FixDriverSignatureRejected" xml:space="preserve">
+    <value>Znova stiahnite ZenTimings, aby ste získali neupravený ovládač. Ak problém pretrváva, môže ho blokovať Smart App Control alebo integrita pamäte (pozri podrobnosti).</value>
+  </data>
+  <data name="IODriver.FixDriverStartFailed" xml:space="preserve">
+    <value>Reštartujte počítač a spustite ZenTimings ako správca.</value>
+  </data>
+  <data name="IODriver.FixNotDetermined" xml:space="preserve">
+    <value>Zatvorte ostatné nástroje používajúce ovládač InpOut alebo WinIo (HWiNFO, OpenHardwareMonitor, herný anti-cheat), reštartujte počítač a spustite ZenTimings ako správca.</value>
+  </data>
+  <data name="IODriver.FixRecovered" xml:space="preserve">
+    <value>Reštartujte ZenTimings, aby ste ho mohli použiť.</value>
+  </data>
+  <data name="IODriver.FixRunAsAdministrator" xml:space="preserve">
+    <value>Zatvorte ZenTimings a spustite ho znova pomocou "Spustiť ako správca".</value>
+  </data>
+  <data name="IODriver.FixRunningButNotAvailableAtStart" xml:space="preserve">
+    <value>Reštartujte ZenTimings. Ak sa to opakuje, skontrolujte typ spustenia služby (pozri podrobnosti) a čo ďalšie ovládač spúšťa alebo zastavuje.</value>
+  </data>
+  <data name="IODriver.FixRunningButNotResponding" xml:space="preserve">
+    <value>Iná aplikácia môže držať ovládač vo výhradnom stave, alebo môže byť označený na odstránenie. Zatvorte ostatné nástroje na monitorovanie hardvéru; reštart počítača to tiež vyrieši, ale nie je nutný.</value>
+  </data>
+  <data name="IODriver.FixServiceAccessDenied" xml:space="preserve">
+    <value>Zatvorte ostatný bezpečnostný alebo anti-cheat softvér a reštartujte počítač.</value>
+  </data>
+  <data name="IODriver.FixServiceConfigChanged" xml:space="preserve">
+    <value>Nastavte ho späť príkazom "sc config inpoutx64 start= demand" v príkazovom riadku správcu a potom ZenTimings spustite znova. Ak je to odmietnuté, spustite ako správca uninstall_inpoutx64_driver.bat z priečinka ZenTimings a odstráňte službu ovládača.</value>
+  </data>
+  <data name="IODriver.FixServiceConfigChangedManaged" xml:space="preserve">
+    <value>Nastavte ho späť príkazom "sc config inpoutx64 start= demand" v príkazovom riadku správcu a potom ZenTimings spustite znova. Ak je to odmietnuté, obráťte sa na správcu IT (tento počítač vyzerá ako spravovaný organizáciou) namiesto toho, aby ste službu odstraňovali sami.</value>
+  </data>
+  <data name="IODriver.FixServiceDisabled" xml:space="preserve">
+    <value>Ak ste ju nezakázali sami, pravdepodobne to urobila aktualizácia Windows alebo bezpečnostný nástroj kvôli známym bezpečnostným problémom tohto ovládača. ZenTimings beží aj bez neho, ale {0}. Ak ho chcete napriek tomu používať, na vlastné riziko, spustite "sc config inpoutx64 start= demand" v príkazovom riadku správcu a reštartujte počítač.</value>
+  </data>
+  <data name="IODriver.FixServiceDisabledManaged" xml:space="preserve">
+    <value>Pred zmenou sa obráťte na správcu IT: najskôr bola zakázaná zámerne a jej opätovné zapnutie alebo odstránenie by obišlo nastavenia vašej organizácie. ZenTimings beží aj bez neho, ale {0}.</value>
+  </data>
+  <data name="IODriver.FixServiceNotCreated" xml:space="preserve">
+    <value>Reštartujte počítač a spustite ZenTimings ako správca. Ak to stále zlyháva, overte, že ovládač neblokuje integrita pamäte a zoznam blokovaných zraniteľných ovládačov Microsoftu (pozri podrobnosti).</value>
+  </data>
+  <data name="IODriver.FixServiceStartDenied" xml:space="preserve">
+    <value>Zatvorte bezpečnostný alebo anti-cheat softvér a ZenTimings spustite znova.</value>
+  </data>
+  <data name="IODriver.FixWaitForDriverUser" xml:space="preserve">
+    <value>Zatvorte {0}: má otvorený ovládač. Služba sa sama obnoví, keď sa zatvoria všetky programy, ktoré ju používajú; potom ZenTimings spustite znova. Reštart počítača to tiež vyrieši, ale nie je nutný. Ak zostane zaseknutá aj po ich zatvorení, spustite ako správca uninstall_inpoutx64_driver.bat z priečinka ZenTimings a odstráňte službu ovládača.</value>
+  </data>
+  <data name="IODriver.FixWaitForDriverUserManaged" xml:space="preserve">
+    <value>Zatvorte {0}: má otvorený ovládač. Služba sa sama obnoví, keď sa zatvoria všetky programy, ktoré ju používajú; potom ZenTimings spustite znova. Reštart počítača to tiež vyrieši, ale nie je nutný. Ak zostane zaseknutá aj po ich zatvorení, obráťte sa na správcu IT (tento počítač vyzerá ako spravovaný organizáciou) namiesto toho, aby ste službu odstraňovali sami.</value>
+  </data>
+  <data name="IODriver.FixWaitForDriverUsers" xml:space="preserve">
+    <value>Zatvorte programy používajúce ovládače I/O (HWiNFO, iné monitory hardvéru, ďalšie okná ZenTimings, herný anti-cheat). Služba sa sama obnoví, keď sa zatvoria; potom ZenTimings spustite znova. Reštart počítača to tiež vyrieši, ale nie je nutný. Ak zostane zaseknutá aj po ich zatvorení, spustite ako správca uninstall_inpoutx64_driver.bat z priečinka ZenTimings a odstráňte službu ovládača.</value>
+  </data>
+  <data name="IODriver.FixWaitForDriverUsersManaged" xml:space="preserve">
+    <value>Zatvorte programy používajúce ovládače I/O (HWiNFO, iné monitory hardvéru, ďalšie okná ZenTimings, herný anti-cheat). Služba sa sama obnoví, keď sa zatvoria; potom ZenTimings spustite znova. Reštart počítača to tiež vyrieši, ale nie je nutný. Ak zostane zaseknutá aj po ich zatvorení, obráťte sa na správcu IT (tento počítač vyzerá ako spravovaný organizáciou) namiesto toho, aby ste službu odstraňovali sami.</value>
+  </data>
+  <data name="IODriver.NotAdministrator" xml:space="preserve">
+    <value>ZenTimings nebeží ako správca, takže ovládač I/O nemožno nainštalovať ani otvoriť.</value>
+  </data>
+  <data name="IODriver.NotDetermined" xml:space="preserve">
+    <value>Ovládač I/O nie je načítaný a presnú príčinu sa nepodarilo zistiť.</value>
+  </data>
+  <data name="IODriver.Recovered" xml:space="preserve">
+    <value>Služba ovládača InpOut bola zastavená. Teraz ju možno spustiť.</value>
+  </data>
+  <data name="IODriver.RunningButNotAvailableAtStart" xml:space="preserve">
+    <value>Ovládač InpOut beží a teraz ho možno otvoriť, ale pri spustení ZenTimings nebol k dispozícii. Najskôr bol v tej chvíli zastavený alebo blokovaný a spustil sa neskôr.</value>
+  </data>
+  <data name="IODriver.RunningButNotResponding" xml:space="preserve">
+    <value>Služba ovládača InpOut beží, ale ZenTimings s ňou nemohol komunikovať.</value>
+  </data>
+  <data name="IODriver.ServiceAccessDenied" xml:space="preserve">
+    <value>Prístup k službe ovládača InpOut bol odmietnutý, hoci ZenTimings beží ako správca. Pravdepodobne ju chráni bezpečnostný produkt alebo anti-cheat.</value>
+  </data>
+  <data name="IODriver.ServiceConfigChanged" xml:space="preserve">
+    <value>Služba ovládača InpOut je zastavená a nemožno ju spustiť: jej typ spustenia je "{0}", ale ovládač je nainštalovaný ako spúšťaný na požiadanie. Nastavenia služby zmenil iný program alebo úprava systému.</value>
+  </data>
+  <data name="IODriver.ServiceDisabled" xml:space="preserve">
+    <value>Služba ovládača InpOut je zakázaná (typ spustenia je nastavený na 4), takže ju Windows nenačíta. Pravdepodobne je to zámerné: bezpečnostné opatrenie Windows alebo Microsoftu pre tento ovládač, bezpečnostný nástroj alebo správca môžu ovládače takto vypínať.</value>
+  </data>
+  <data name="IODriver.ServiceMarkedForDeletion" xml:space="preserve">
+    <value>Služba ovládača InpOut je označená na odstránenie, takže ju nemožno spustiť. Iná aplikácia ju odstránila, kým nejaký program mal ovládač ešte otvorený.</value>
+  </data>
+  <data name="IODriver.ServiceNotCreated" xml:space="preserve">
+    <value>Služba ovládača InpOut nebola vytvorená. Mohla ju odstrániť iná aplikácia, alebo Windows či bezpečnostný produkt odmietol ovládač nainštalovať.</value>
+  </data>
+  <data name="IODriver.ServiceStartDenied" xml:space="preserve">
+    <value>Windows odmietol spustiť službu ovládača InpOut. Bezpečnostný softvér alebo anti-cheat pravdepodobne chráni správcu riadenia služieb.</value>
+  </data>
+  <data name="IODriver.ServiceStopPending" xml:space="preserve">
+    <value>Služba ovládača InpOut je v stave "zastavuje sa", takže ju teraz nemožno použiť. Windows nemôže zastavenie dokončiť, kým má nejaký program ovládač otvorený, napríklad potom, čo sa ho iná aplikácia pokúsila odstrániť.</value>
+  </data>
+  <data name="IODriverDetailLine" xml:space="preserve">
+    <value>- {0}</value>
+  </data>
+  <data name="IODriverFeature.BclkDetection" xml:space="preserve">
+    <value>detekcia BCLK nie je k dispozícii</value>
+  </data>
+  <data name="IODriverFeature.MemoryImpedance" xml:space="preserve">
+    <value>hodnoty impedancie pamäte (ProcODT, RTT, budiace sily) nie sú k dispozícii</value>
+  </data>
+  <data name="IODriverFeature.MemoryImpedanceBclkDetection" xml:space="preserve">
+    <value>hodnoty impedancie pamäte (ProcODT, RTT, budiace sily) a detekcia BCLK nie sú k dispozícii</value>
+  </data>
+  <data name="IODriverHeadlineAndFix" xml:space="preserve">
+    <value>{0}
+
+{1}</value>
+  </data>
+  <data name="IODriverStartType.Automatic" xml:space="preserve">
+    <value>automaticky</value>
+  </data>
+  <data name="IODriverStartType.Boot" xml:space="preserve">
+    <value>pri zavádzaní</value>
+  </data>
+  <data name="IODriverStartType.Disabled" xml:space="preserve">
+    <value>ZAKÁZANÉ</value>
+  </data>
+  <data name="IODriverStartType.Manual" xml:space="preserve">
+    <value>manuálne</value>
+  </data>
+  <data name="IODriverStartType.System" xml:space="preserve">
+    <value>systém</value>
+  </data>
+  <data name="IODriverStartType.Unknown" xml:space="preserve">
+    <value>neznámy ({0})</value>
+  </data>
+  <data name="IODriverTextAndDetails" xml:space="preserve">
+    <value>{0}
+
+Podrobnosti:
+{1}</value>
+  </data>
+  <data name="JedecBase" xml:space="preserve">
+    <value>Základ JEDEC</value>
+  </data>
+  <data name="JsonFileFilter" xml:space="preserve">
+    <value>Súbory JSON (*.json)|*.json|Všetky súbory (*.*)|*.*</value>
+  </data>
+  <data name="KnownTokens" xml:space="preserve">
+    <value>Známe tokeny: {0} (AM5 / Phoenix / Strix CBS a AOD)</value>
+  </data>
+  <data name="Language" xml:space="preserve">
+    <value>Jazyk</value>
+  </data>
+  <data name="LanguageName" xml:space="preserve">
+    <value>Slovenčina</value>
+  </data>
+  <data name="LanguageRestartHint" xml:space="preserve">
+    <value>Na použitie zmeny jazyka reštartujte ZenTimings.</value>
+  </data>
+  <data name="LastMemoryTraining" xml:space="preserve">
+    <value>Posledný tréning pamäte</value>
+  </data>
+  <data name="Later" xml:space="preserve">
+    <value>Neskôr</value>
+  </data>
+  <data name="LayoutProfile" xml:space="preserve">
+    <value>Profil rozloženia</value>
+  </data>
+  <data name="LeaveServiceAsIs" xml:space="preserve">
+    <value>Ponechať bez zmeny</value>
+  </data>
+  <data name="LegacyDriver" xml:space="preserve">
+    <value>Starší</value>
+  </data>
+  <data name="LiveSnapshot" xml:space="preserve">
+    <value>Živá snímka</value>
+  </data>
+  <data name="LiveSnapshotActiveHint" xml:space="preserve">
+    <value>Živá snímka je zapnutá, kliknutím zmeníte
+{0}
+Zapisovaná s automatickým obnovením, najviac každých {1:0.#} s</value>
+  </data>
+  <data name="LiveSnapshotDescription" xml:space="preserve">
+    <value>Predvolene vypnuté. Keď je zapnuté, súbor sa prepisuje spolu s obnovením hlavného okna (automatické obnovenie v rozšírenom režime), bez ďalších čítaní hardvéru. Tu ho vypnite a stlačte OK na zastavenie zápisu a odstránenie súboru.</value>
+  </data>
+  <data name="LiveSnapshotFile" xml:space="preserve">
+    <value>Súbor živej snímky</value>
+  </data>
+  <data name="LiveSnapshotFileCollision" xml:space="preserve">
+    <value>{0} už existuje a nie je to snímka ZenTimings, zvoľte iný názov súboru.</value>
+  </data>
+  <data name="LiveSnapshotFolder" xml:space="preserve">
+    <value>Priečinok pre súbor živej snímky</value>
+  </data>
+  <data name="LiveSnapshotInterval" xml:space="preserve">
+    <value>Zapisovať najviac každých</value>
+  </data>
+  <data name="LiveSnapshotIntervalRange" xml:space="preserve">
+    <value>Interval musí byť medzi {0} a {1} sekundami.</value>
+  </data>
+  <data name="LiveSnapshotInvalidName" xml:space="preserve">
+    <value>Tento názov súboru nemožno použiť, skúste "{0}".</value>
+  </data>
+  <data name="LiveSnapshotLinkedFolder" xml:space="preserve">
+    <value>{0} je odkaz, zápis doň odmietnutý.</value>
+  </data>
+  <data name="LiveSnapshotMenu" xml:space="preserve">
+    <value>Súbor živej snímky...</value>
+  </data>
+  <data name="LiveSnapshotPrivacyHint" xml:space="preserve">
+    <value>Sériové čísla sa do súboru nikdy nezapisujú. Ktokoľvek, kto môže zapisovať do zvoleného priečinka, môže súbor nahradiť; ak na ňom závisia iné programy, uchovávajte ho v dôveryhodnom priečinku.</value>
+  </data>
+  <data name="LiveSnapshotUseAppFolder" xml:space="preserve">
+    <value>Zapisovať súbor vedľa ZenTimings</value>
+  </data>
+  <data name="LiveSnapshotWriteFailed" xml:space="preserve">
+    <value>Súbor živej snímky nemožno zapísať.
+{0}</value>
+  </data>
+  <data name="LoadAdvancedTimingsError" xml:space="preserve">
+    <value>Načítanie rozšíreného časovania zlyhalo:
+{0}</value>
+  </data>
+  <data name="LoadAdvancedTimingsFailed" xml:space="preserve">
+    <value>Načítanie rozšíreného časovania zlyhalo.</value>
+  </data>
+  <data name="Loading" xml:space="preserve">
+    <value>Načítava sa...</value>
+  </data>
+  <data name="LoadModuleDataFailed" xml:space="preserve">
+    <value>Chyba pri načítaní dát modulu:
+{0}</value>
+  </data>
+  <data name="LoadModulesFailed" xml:space="preserve">
+    <value>Chyba pri načítaní modulov: {0}</value>
+  </data>
+  <data name="Location" xml:space="preserve">
+    <value>Umiestnenie</value>
+  </data>
+  <data name="Logical" xml:space="preserve">
+    <value>Logické</value>
+  </data>
+  <data name="LogicalCore" xml:space="preserve">
+    <value>Logické jadro</value>
+  </data>
+  <data name="MainWindowContents" xml:space="preserve">
+    <value>Čo zobrazuje hlavné okno</value>
+  </data>
+  <data name="ManageSensors" xml:space="preserve">
+    <value>Spravovať senzory</value>
+  </data>
+  <data name="Manufactured" xml:space="preserve">
+    <value>Vyrobené</value>
+  </data>
+  <data name="Manufacturer" xml:space="preserve">
+    <value>Výrobca</value>
+  </data>
+  <data name="Max" xml:space="preserve">
+    <value>Max.</value>
+  </data>
+  <data name="Maximize" xml:space="preserve">
+    <value>Maximalizovať</value>
+  </data>
+  <data name="MbistResult" xml:space="preserve">
+    <value>Výsledok MBIST</value>
+  </data>
+  <data name="MemoryBoost" xml:space="preserve">
+    <value>Memory boost</value>
+  </data>
+  <data name="MemoryConfiguration" xml:space="preserve">
+    <value>Konfigurácia pamäte</value>
+  </data>
+  <data name="MemoryController" xml:space="preserve">
+    <value>Pamäťový radič</value>
+  </data>
+  <data name="MemoryControllerReadFailed" xml:space="preserve">
+    <value>Konfiguráciu pamäťového radiča nemožno prečítať.</value>
+  </data>
+  <data name="MemoryMap" xml:space="preserve">
+    <value>Mapa pamäte</value>
+  </data>
+  <data name="MemoryModule" xml:space="preserve">
+    <value>Modul</value>
+  </data>
+  <data name="MemoryModules" xml:space="preserve">
+    <value>Pamäťové moduly</value>
+  </data>
+  <data name="MemoryProfileExpo" xml:space="preserve">
+    <value>Pamäťový profil (EXPO)</value>
+  </data>
+  <data name="MemoryPstateHint" xml:space="preserve">
+    <value>P-state pamäte, v ktorom beží pamäťový radič (P0 = plná rýchlosť); APU v nečinnosti prepínajú na nižšie</value>
+  </data>
+  <data name="MemorySettings" xml:space="preserve">
+    <value>Nastavenia pamäte</value>
+  </data>
+  <data name="MemorySpeed" xml:space="preserve">
+    <value>Rýchlosť</value>
+  </data>
+  <data name="MemoryTimings" xml:space="preserve">
+    <value>Časovanie pamäte</value>
+  </data>
+  <data name="MemoryType" xml:space="preserve">
+    <value>Typ pamäte</value>
+  </data>
+  <data name="MemoryTypeEccCapable" xml:space="preserve">
+    <value>{0}, podpora ECC</value>
+  </data>
+  <data name="Min" xml:space="preserve">
+    <value>Min.</value>
+  </data>
+  <data name="Minimize" xml:space="preserve">
+    <value>Minimalizovať</value>
+  </data>
+  <data name="MinimizeToTray" xml:space="preserve">
+    <value>Minimalizovať do oblasti oznámení</value>
+  </data>
+  <data name="Missing" xml:space="preserve">
+    <value>chýba</value>
+  </data>
+  <data name="Mode" xml:space="preserve">
+    <value>Režim</value>
+  </data>
+  <data name="ModuleManufacturer" xml:space="preserve">
+    <value>Výrobca modulu</value>
+  </data>
+  <data name="Modules" xml:space="preserve">
+    <value>Moduly</value>
+  </data>
+  <data name="ModulesAndThermalSensorsLoaded" xml:space="preserve">
+    <value>Načítané moduly: {0} - teplotné senzory: {1}</value>
+  </data>
+  <data name="ModulesLoaded" xml:space="preserve">
+    <value>Načítané moduly: {0}</value>
+  </data>
+  <data name="ModulesLoadedLimitedInfo" xml:space="preserve">
+    <value>Načítané moduly: {0} - obmedzené informácie (žiadne dáta SPD/PMIC)</value>
+  </data>
+  <data name="ModuleType" xml:space="preserve">
+    <value>Typ modulu</value>
+  </data>
+  <data name="MotherboardSensors" xml:space="preserve">
+    <value>Senzory základnej dosky</value>
+  </data>
+  <data name="MotherboardUnavailable" xml:space="preserve">
+    <value>Základná doska: N/A</value>
+  </data>
+  <data name="Name" xml:space="preserve">
+    <value>Názov</value>
+  </data>
+  <data name="Names" xml:space="preserve">
+    <value>Názvy</value>
+  </data>
+  <data name="NewVersionAvailable" xml:space="preserve">
+    <value>K dispozícii je nová verzia {0}.
+Používate verziu {1}.</value>
+  </data>
+  <data name="No" xml:space="preserve">
+    <value>Nie</value>
+  </data>
+  <data name="NoApcbOptions" xml:space="preserve">
+    <value>Spustené APCB neobsahuje žiadne tokeny možností (všetky možnosti sú na Auto).</value>
+  </data>
+  <data name="NoBackupApcb" xml:space="preserve">
+    <value>žiadne záložné APCB</value>
+  </data>
+  <data name="NoData" xml:space="preserve">
+    <value>Žiadne dáta</value>
+  </data>
+  <data name="NoDimmSlotSelected" xml:space="preserve">
+    <value>Nie je vybraný žiadny slot DIMM.</value>
+  </data>
+  <data name="NoEvents" xml:space="preserve">
+    <value>Žiadne udalosti</value>
+  </data>
+  <data name="NoMemoryTimings" xml:space="preserve">
+    <value>Časovanie pamäte nie je k dispozícii.</value>
+  </data>
+  <data name="NoModulesDetected" xml:space="preserve">
+    <value>Nezistili sa žiadne pamäťové moduly</value>
+  </data>
+  <data name="NoModuleTelemetry" xml:space="preserve">
+    <value>Pre tento modul nie sú k dispozícii telemetrické dáta</value>
+  </data>
+  <data name="None" xml:space="preserve">
+    <value>Žiadne</value>
+  </data>
+  <data name="NonZeroByteCount" xml:space="preserve">
+    <value>Nenulové bajty: {0}</value>
+  </data>
+  <data name="NoRadius" xml:space="preserve">
+    <value>Bez zaoblenia</value>
+  </data>
+  <data name="NoSectionsSelected" xml:space="preserve">
+    <value>Nič nie je vybrané.</value>
+  </data>
+  <data name="NoSensorsAvailable" xml:space="preserve">
+    <value>V tomto systéme nie sú k dispozícii žiadne senzory</value>
+  </data>
+  <data name="NoSpdData" xml:space="preserve">
+    <value>Dáta SPD nie sú k dispozícii.</value>
+  </data>
+  <data name="NotAvailable" xml:space="preserve">
+    <value>Nie je k dispozícii</value>
+  </data>
+  <data name="NotAvailableShort" xml:space="preserve">
+    <value>N/A</value>
+  </data>
+  <data name="NoTimingProfiles" xml:space="preserve">
+    <value>Profily časovania nie sú k dispozícii.</value>
+  </data>
+  <data name="NotInApob" xml:space="preserve">
+    <value>nie je v APOB</value>
+  </data>
+  <data name="NotNow" xml:space="preserve">
+    <value>Teraz nie</value>
+  </data>
+  <data name="NotSet" xml:space="preserve">
+    <value>Nenastavené</value>
+  </data>
+  <data name="NoUpdateData" xml:space="preserve">
+    <value>Neboli prijaté žiadne dáta.</value>
+  </data>
+  <data name="OdtDriveStrength" xml:space="preserve">
+    <value>ODT a budiaca sila</value>
+  </data>
+  <data name="OdtDriveStrengthByBlock" xml:space="preserve">
+    <value>ODT a budiaca sila podľa bloku časovania</value>
+  </data>
+  <data name="Off" xml:space="preserve">
+    <value>Vyp.</value>
+  </data>
+  <data name="OfferCrashReport" xml:space="preserve">
+    <value>ZenTimings sa neočakávane ukončil {0}.
+
+Chcete vývojárovi odoslať ladiacu správu?</value>
+  </data>
+  <data name="OfferErrorReport" xml:space="preserve">
+    <value>{0}
+
+Môžete vývojárovi odoslať ladiacu správu a pomôcť tak s opravou.</value>
+  </data>
+  <data name="Offset" xml:space="preserve">
+    <value>Posun</value>
+  </data>
+  <data name="OK" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="OpenApcbFailed" xml:space="preserve">
+    <value>Chyba pri otváraní APCB:
+{0}</value>
+  </data>
+  <data name="OpenApobFailed" xml:space="preserve">
+    <value>Chyba pri otváraní APOB:
+{0}</value>
+  </data>
+  <data name="OpenChangelogFailed" xml:space="preserve">
+    <value>Zoznam zmien nemožno otvoriť: {0}</value>
+  </data>
+  <data name="OpenDebugReport" xml:space="preserve">
+    <value>Otvoriť ladiacu správu ZenTimings</value>
+  </data>
+  <data name="OpenDebugReportFailed" xml:space="preserve">
+    <value>Chyba pri otváraní ladiacej správy:
+{0}</value>
+  </data>
+  <data name="OpenDebugReportMenu" xml:space="preserve">
+    <value>_Otvoriť ladiacu správu (beta)...</value>
+  </data>
+  <data name="OpenFolder" xml:space="preserve">
+    <value>Otvoriť priečinok</value>
+  </data>
+  <data name="OpenGitHub" xml:space="preserve">
+    <value>Otvoriť stránku GitHub</value>
+  </data>
+  <data name="OpenLinkFailed" xml:space="preserve">
+    <value>Nemožno otvoriť {0} {1}</value>
+  </data>
+  <data name="OpenSensorsFailed" xml:space="preserve">
+    <value>Chyba pri otváraní okna Senzory:
+{0}</value>
+  </data>
+  <data name="OpenSpdFailed" xml:space="preserve">
+    <value>Chyba pri otváraní informácií SPD:
+{0}</value>
+  </data>
+  <data name="Option" xml:space="preserve">
+    <value>Možnosť</value>
+  </data>
+  <data name="OptionalEmail" xml:space="preserve">
+    <value>E-mail (voliteľný)</value>
+  </data>
+  <data name="Options" xml:space="preserve">
+    <value>Možnosti</value>
+  </data>
+  <data name="OptionsMenu" xml:space="preserve">
+    <value>_Možnosti</value>
+  </data>
+  <data name="Overview" xml:space="preserve">
+    <value>Prehľad</value>
+  </data>
+  <data name="Package" xml:space="preserve">
+    <value>Puzdro</value>
+  </data>
+  <data name="PartNumber" xml:space="preserve">
+    <value>Číslo dielu</value>
+  </data>
+  <data name="PawnIoInstallerExitCode" xml:space="preserve">
+    <value>Inštalátor PawnIO skončil s kódom {0}.</value>
+  </data>
+  <data name="PawnIoInstallerStartFailed" xml:space="preserve">
+    <value>Inštalátor PawnIO nemožno spustiť.</value>
+  </data>
+  <data name="PawnIoInstallFailed" xml:space="preserve">
+    <value>PawnIO nemožno nainštalovať.
+{0}</value>
+  </data>
+  <data name="PawnIoInstallPrompt" xml:space="preserve">
+    <value>ZenTimings číta časovanie pamäte a senzory cez ovládač PawnIO, ktorý v tomto systéme nie je nainštalovaný.
+
+Nainštalovať teraz pribalený PawnIO{0}? Otvorí sa inštalátor PawnIO a ZenTimings sa po jeho dokončení reštartuje.
+
+Bez ovládača ZenTimings nemôže bežať a ukončí sa.
+
+PawnIO je open source: {1}</value>
+  </data>
+  <data name="PawnIoRequired" xml:space="preserve">
+    <value>Vyžaduje sa ovládač PawnIO</value>
+  </data>
+  <data name="Physical" xml:space="preserve">
+    <value>Fyzické</value>
+  </data>
+  <data name="Plugins" xml:space="preserve">
+    <value>Doplnky</value>
+  </data>
+  <data name="PmicHighTemperature" xml:space="preserve">
+    <value>PMIC vysoká tepl.</value>
+  </data>
+  <data name="PmicTemperature" xml:space="preserve">
+    <value>Tepl. PMIC</value>
+  </data>
+  <data name="PmicVendorRevision" xml:space="preserve">
+    <value>{0} rev {1}</value>
+  </data>
+  <data name="PmuTrainingFailure" xml:space="preserve">
+    <value>Zlyhanie tréningu PMU</value>
+  </data>
+  <data name="PngFileFilter" xml:space="preserve">
+    <value>súbory png (*.png)|*.png|Všetky súbory (*.*)|*.*</value>
+  </data>
+  <data name="PowerTableError" xml:space="preserve">
+    <value>Chyba tabuľky napájania!</value>
+  </data>
+  <data name="PowerTableInitFailed" xml:space="preserve">
+    <value>Tabuľku napájania nemožno inicializovať.
+
+Zatvorte aplikáciu a skúste to znova. Ak problém pretrváva, skúste reštartovať systém.</value>
+  </data>
+  <data name="PowerTableSkipped" xml:space="preserve">
+    <value>Tabuľku napájania nemožno získať.
+Preskakuje sa.</value>
+  </data>
+  <data name="PreparingUpdate" xml:space="preserve">
+    <value>Príprava aktualizácie...</value>
+  </data>
+  <data name="PrintSerialNumbers" xml:space="preserve">
+    <value>Zobraziť sériové čísla</value>
+  </data>
+  <data name="ProcessorOdtPullDownHint" xml:space="preserve">
+    <value>Impedancia ODT procesora, pull-down</value>
+  </data>
+  <data name="ProcessorOdtPullUpHint" xml:space="preserve">
+    <value>Impedancia ODT procesora, pull-up</value>
+  </data>
+  <data name="Profiles" xml:space="preserve">
+    <value>Profily</value>
+  </data>
+  <data name="Rank" xml:space="preserve">
+    <value>Rank</value>
+  </data>
+  <data name="RawCard" xml:space="preserve">
+    <value>Raw card</value>
+  </data>
+  <data name="ReadingApcb" xml:space="preserve">
+    <value>Čítanie APCB zo SPI flash...</value>
+  </data>
+  <data name="ReadingPowerTable" xml:space="preserve">
+    <value>Čítanie tabuľky napájania</value>
+  </data>
+  <data name="ReadingPowerTableElapsed" xml:space="preserve">
+    <value>Čítanie tabuľky napájania ({0} s)</value>
+  </data>
+  <data name="ReadingSpd" xml:space="preserve">
+    <value>Čítanie dát SPD…</value>
+  </data>
+  <data name="ReadSpdFailed" xml:space="preserve">
+    <value>Chyba pri čítaní SPD: {0}</value>
+  </data>
+  <data name="ReadSpdWarning" xml:space="preserve">
+    <value>Upozornenie: dáta SPD nemožno prečítať - {0}</value>
+  </data>
+  <data name="Ready" xml:space="preserve">
+    <value>Pripravené</value>
+  </data>
+  <data name="ReferenceId" xml:space="preserve">
+    <value>Referenčné ID</value>
+  </data>
+  <data name="ReferenceIdHint" xml:space="preserve">
+    <value>Uveďte toto ID, ak sa o probléme ozvete na GitHube alebo vo fórach.</value>
+  </data>
+  <data name="RefreshingPartialSpd" xml:space="preserve">
+    <value>Zistené čiastočné SPD, obnovuje sa…</value>
+  </data>
+  <data name="RefreshMode" xml:space="preserve">
+    <value>Režim</value>
+  </data>
+  <data name="RefreshSensorsFailed" xml:space="preserve">
+    <value>Chyba pri obnovovaní senzorov: {0}</value>
+  </data>
+  <data name="RefreshTelemetryFailed" xml:space="preserve">
+    <value>Chyba pri obnovovaní telemetrie: {0}</value>
+  </data>
+  <data name="Register" xml:space="preserve">
+    <value>Register</value>
+  </data>
+  <data name="ReleaseChannel" xml:space="preserve">
+    <value>Kanál vydaní</value>
+  </data>
+  <data name="RemoveService" xml:space="preserve">
+    <value>Odstrániť službu</value>
+  </data>
+  <data name="ReportAdvancedModeOff" xml:space="preserve">
+    <value>Rozšírený režim je vypnutý, takže tabuľka napájania, APOB, AOD a dáta AGESA nie sú v správe.</value>
+  </data>
+  <data name="ReportCopyFailed" xml:space="preserve">
+    <value>Správa bola odoslaná, ale kópiu nemožno uložiť</value>
+  </data>
+  <data name="ReportCopySaved" xml:space="preserve">
+    <value>Kópia správy bola uložená</value>
+  </data>
+  <data name="ReportCopySaveFailed" xml:space="preserve">
+    <value>Odoslanú správu nemožno uložiť: {0}</value>
+  </data>
+  <data name="ReportErrorDetailsHint" xml:space="preserve">
+    <value>Chybové hlásenie a zodpovedajúce riadky denníka pádu, pridané na koniec správy.</value>
+  </data>
+  <data name="ReportFileFilter" xml:space="preserve">
+    <value>Textové súbory (*.txt;*.log)|*.txt;*.log|Všetky súbory (*.*)|*.*</value>
+  </data>
+  <data name="ReportIntro" xml:space="preserve">
+    <value>Správa ide priamo vývojárovi ZenTimings a pomáha nájsť príčinu vášho problému.</value>
+  </data>
+  <data name="ReportPrivacyHint" xml:space="preserve">
+    <value>Odoslané je len to, čo je zobrazené vyššie. Sériové čísla sú zahrnuté, len ak bolo pri vytváraní správy zapnuté 'Zobraziť sériové čísla'.</value>
+  </data>
+  <data name="ReportProblem" xml:space="preserve">
+    <value>Nahlásiť problém...</value>
+  </data>
+  <data name="ReportProblemMenu" xml:space="preserve">
+    <value>_Nahlásiť problém...</value>
+  </data>
+  <data name="ReportRateLimit" xml:space="preserve">
+    <value>Z vášho pripojenia bolo odoslaných príliš veľa správ. Skúste to prosím neskôr.</value>
+  </data>
+  <data name="ReportScreenshotFailed" xml:space="preserve">
+    <value>Hlavné okno nemožno zachytiť.</value>
+  </data>
+  <data name="ReportScreenshotHint" xml:space="preserve">
+    <value>Obrázok hlavného okna, aby vývojár videl to, čo vidíte vy.</value>
+  </data>
+  <data name="ReportSendFailed" xml:space="preserve">
+    <value>Správu nemožno odoslať: {0}</value>
+  </data>
+  <data name="ReportSent" xml:space="preserve">
+    <value>Správa odoslaná</value>
+  </data>
+  <data name="ReportServerError" xml:space="preserve">
+    <value>Server vrátil chybu ({0}).</value>
+  </data>
+  <data name="ReportServerTimeout" xml:space="preserve">
+    <value>Server neodpovedal včas. Skúste to prosím neskôr.</value>
+  </data>
+  <data name="ReportServerUnavailable" xml:space="preserve">
+    <value>Nemožno sa spojiť so serverom. Skontrolujte pripojenie k internetu a skúste to znova.</value>
+  </data>
+  <data name="ReportTextSize" xml:space="preserve">
+    <value>{0} textu</value>
+  </data>
+  <data name="ReportThankYou" xml:space="preserve">
+    <value>Ďakujeme! Vývojár sa na to pozrie.</value>
+  </data>
+  <data name="ReportThankYouWithEmail" xml:space="preserve">
+    <value>Ďakujeme! Vývojár sa na to pozrie a môže vás kontaktovať e-mailom.</value>
+  </data>
+  <data name="ReportUnexpectedResponse" xml:space="preserve">
+    <value>Server poslal neočakávanú odpoveď.</value>
+  </data>
+  <data name="RequiresWindows11" xml:space="preserve">
+    <value>Vyžaduje Windows 11</value>
+  </data>
+  <data name="ResetSettings" xml:space="preserve">
+    <value>Obnoviť</value>
+  </data>
+  <data name="ResetStats" xml:space="preserve">
+    <value>Vynulovať štatistiky</value>
+  </data>
+  <data name="ResizeWindowHint" xml:space="preserve">
+    <value>Dvojklikom prispôsobíte, ťahaním zmeníte veľkosť</value>
+  </data>
+  <data name="Resources" xml:space="preserve">
+    <value>Prostriedky</value>
+  </data>
+  <data name="Restart" xml:space="preserve">
+    <value>Reštartovať</value>
+  </data>
+  <data name="RestartFailed" xml:space="preserve">
+    <value>Nemožno reštartovať {0}.
+{1}</value>
+  </data>
+  <data name="RestoreWindow" xml:space="preserve">
+    <value>Obnoviť</value>
+  </data>
+  <data name="RowColumnAddressBits" xml:space="preserve">
+    <value>Bity riadkov: {0} / stĺpcov: {1}</value>
+  </data>
+  <data name="Save" xml:space="preserve">
+    <value>Uložiť</value>
+  </data>
+  <data name="SaveAs" xml:space="preserve">
+    <value>Uložiť ako</value>
+  </data>
+  <data name="SaveAsMenu" xml:space="preserve">
+    <value>Uložiť ako...</value>
+  </data>
+  <data name="SaveEllipsis" xml:space="preserve">
+    <value>Uložiť...</value>
+  </data>
+  <data name="SaveFailed" xml:space="preserve">
+    <value>Nemožno uložiť: {0}</value>
+  </data>
+  <data name="SaveScreenshotFailed" xml:space="preserve">
+    <value>Snímku obrazovky nemožno uložiť: {0}</value>
+  </data>
+  <data name="SaveSettingsFailed" xml:space="preserve">
+    <value>Nastavenia nemožno uložiť do súboru!</value>
+  </data>
+  <data name="SaveWindowPosition" xml:space="preserve">
+    <value>Uložiť pozíciu pri zatvorení aplikácie</value>
+  </data>
+  <data name="Screenshot" xml:space="preserve">
+    <value>Snímka obrazovky</value>
+  </data>
+  <data name="ScreenshotCopied" xml:space="preserve">
+    <value>Snímka obrazovky skopírovaná do schránky.</value>
+  </data>
+  <data name="ScreenshotTitle" xml:space="preserve">
+    <value>Snímka obrazovky ZenTimings</value>
+  </data>
+  <data name="SdramWidth" xml:space="preserve">
+    <value>Šírka SDRAM</value>
+  </data>
+  <data name="SearchTimings" xml:space="preserve">
+    <value>Hľadať časovanie...</value>
+  </data>
+  <data name="Second" xml:space="preserve">
+    <value>s</value>
+  </data>
+  <data name="Seconds" xml:space="preserve">
+    <value>s</value>
+  </data>
+  <data name="SelectScreenshotFolder" xml:space="preserve">
+    <value>Vyberte priečinok na ukladanie snímok obrazovky</value>
+  </data>
+  <data name="Send" xml:space="preserve">
+    <value>Odoslať</value>
+  </data>
+  <data name="SendDebugReport" xml:space="preserve">
+    <value>Odoslať ladiacu správu</value>
+  </data>
+  <data name="SendEllipsis" xml:space="preserve">
+    <value>Odoslať...</value>
+  </data>
+  <data name="Sending" xml:space="preserve">
+    <value>Odosiela sa...</value>
+  </data>
+  <data name="SendReportEllipsis" xml:space="preserve">
+    <value>Odoslať správu...</value>
+  </data>
+  <data name="SendToDeveloper" xml:space="preserve">
+    <value>Odoslať vývojárovi</value>
+  </data>
+  <data name="Sensor" xml:space="preserve">
+    <value>Senzor</value>
+  </data>
+  <data name="Sensors" xml:space="preserve">
+    <value>Senzory</value>
+  </data>
+  <data name="SensorsMenu" xml:space="preserve">
+    <value>_Senzory</value>
+  </data>
+  <data name="SensorSources" xml:space="preserve">
+    <value>Zdroje senzorov</value>
+  </data>
+  <data name="SensorsRunningTime" xml:space="preserve">
+    <value>Doba behu: {0}</value>
+  </data>
+  <data name="SerialNumber" xml:space="preserve">
+    <value>Sériové číslo</value>
+  </data>
+  <data name="SerialNumberShort" xml:space="preserve">
+    <value>Sér. č.</value>
+  </data>
+  <data name="Setting" xml:space="preserve">
+    <value>Nastavenie</value>
+  </data>
+  <data name="SettingsApplyOnRestart" xml:space="preserve">
+    <value>Niektoré nastavenia sa použijú pri ďalšom spustení.</value>
+  </data>
+  <data name="SettingsSaved" xml:space="preserve">
+    <value>Nastavenia uložené.</value>
+  </data>
+  <data name="SettingStatus" xml:space="preserve">
+    <value>{0} (stav 0x{1:X4})</value>
+  </data>
+  <data name="Show" xml:space="preserve">
+    <value>Zobraziť</value>
+  </data>
+  <data name="ShowDriverError" xml:space="preserve">
+    <value>Zobraziť chybu, keď ovládač nie je načítaný</value>
+  </data>
+  <data name="ShowingSpd" xml:space="preserve">
+    <value>SPD pre {0}</value>
+  </data>
+  <data name="SignatureDownloadFailed" xml:space="preserve">
+    <value>Súbor s podpisom nemožno stiahnuť.
+Aktualizácia bola z bezpečnostných dôvodov zrušená.</value>
+  </data>
+  <data name="SingleInstance" xml:space="preserve">
+    <value>Jediná inštancia</value>
+  </data>
+  <data name="Size" xml:space="preserve">
+    <value>Veľkosť</value>
+  </data>
+  <data name="Skip" xml:space="preserve">
+    <value>Preskočiť</value>
+  </data>
+  <data name="SkipAppUpdateVersion" xml:space="preserve">
+    <value>Na túto aktualizáciu sa už nepýtať</value>
+  </data>
+  <data name="SkipDriverUpdateVersion" xml:space="preserve">
+    <value>Na túto verziu už neupozorňovať</value>
+  </data>
+  <data name="Slot" xml:space="preserve">
+    <value>Slot</value>
+  </data>
+  <data name="SmallRadius" xml:space="preserve">
+    <value>Malé zaoblenie</value>
+  </data>
+  <data name="SmbiosHandle" xml:space="preserve">
+    <value>Popisovač SMBIOS</value>
+  </data>
+  <data name="SmuDriverMissing" xml:space="preserve">
+    <value>Modul Ryzen SMU nie je načítaný.
+Overte, že ovládač PawnIO je správne nainštalovaný.</value>
+  </data>
+  <data name="SnapWindows" xml:space="preserve">
+    <value>Prichytávať okná k sebe</value>
+  </data>
+  <data name="SocOdtHint" xml:space="preserve">
+    <value>SoC ODT oznámené DRAM (MR17)</value>
+  </data>
+  <data name="Source" xml:space="preserve">
+    <value>Zdroj</value>
+  </data>
+  <data name="SpdBankGroups.one" xml:space="preserve">
+    <value>{0} skupina x {1} = {2} bánk</value>
+  </data>
+  <data name="SpdBankGroups.few" xml:space="preserve">
+    <value>{0} skupiny x {1} = {2} bánk</value>
+  </data>
+  <data name="SpdBankGroups.other" xml:space="preserve">
+    <value>{0} skupín x {1} = {2} bánk</value>
+  </data>
+  <data name="SpdBusWidth" xml:space="preserve">
+    <value>{0} bitov</value>
+  </data>
+  <data name="SpdBusWidthEcc" xml:space="preserve">
+    <value>{0} bitov + {1} bitov ECC</value>
+  </data>
+  <data name="SpdBusWidthEccPerSubChannel" xml:space="preserve">
+    <value>{0} bitov + {1} bitov ECC na podkanál</value>
+  </data>
+  <data name="SpdBusWidthSubChannels" xml:space="preserve">
+    <value>{0} bitov ({1}x {2}-bitové podkanály)</value>
+  </data>
+  <data name="SpdBusWidthSubChannelsEcc" xml:space="preserve">
+    <value>{0} bitov ({1}x {2}-bitové podkanály) + {3} bitov ECC na podkanál</value>
+  </data>
+  <data name="SpdDataUnavailable" xml:space="preserve">
+    <value>N/A (žiadne dáta SPD)</value>
+  </data>
+  <data name="SpdDieDensityDies" xml:space="preserve">
+    <value>{0}, čipov na puzdro: {1}</value>
+  </data>
+  <data name="SpdDieDensityDiesOddRanks" xml:space="preserve">
+    <value>{0}, čipov na puzdro: {1} (nepárne ranky {2})</value>
+  </data>
+  <data name="SpdDieDensityOddRanks" xml:space="preserve">
+    <value>{0} (nepárne ranky {1})</value>
+  </data>
+  <data name="SpdDumpError" xml:space="preserve">
+    <value>Výpis SPD zlyhal: {0}</value>
+  </data>
+  <data name="SpdDumpFailed" xml:space="preserve">
+    <value>Výpis zlyhal.</value>
+  </data>
+  <data name="SpdDumpReturnedFalse" xml:space="preserve">
+    <value>Výpis SPD zlyhal. Operácia vrátila false.</value>
+  </data>
+  <data name="SpdDumpSaved" xml:space="preserve">
+    <value>SPD vypísané do {0}</value>
+  </data>
+  <data name="SpdFileFilter" xml:space="preserve">
+    <value>Súbory SPD (*.spd)|*.spd|Binárne súbory (*.bin)|*.bin|Všetky súbory (*.*)|*.*</value>
+  </data>
+  <data name="SpdHub" xml:space="preserve">
+    <value>SPD hub</value>
+  </data>
+  <data name="SpdHubTemperature" xml:space="preserve">
+    <value>Tepl. SPD Hub</value>
+  </data>
+  <data name="SpdInformation" xml:space="preserve">
+    <value>Informácie SPD</value>
+  </data>
+  <data name="SpdModulesLoaded" xml:space="preserve">
+    <value>Načítané moduly SPD: {0}</value>
+  </data>
+  <data name="SpdNoProfiles" xml:space="preserve">
+    <value>žiadne</value>
+  </data>
+  <data name="SpdNotDetected" xml:space="preserve">
+    <value>Nezistili sa žiadne dáta SPD</value>
+  </data>
+  <data name="SpdProfileList.one" xml:space="preserve">
+    <value>profil {1}</value>
+  </data>
+  <data name="SpdProfileList.few" xml:space="preserve">
+    <value>profily {1}</value>
+  </data>
+  <data name="SpdProfileList.other" xml:space="preserve">
+    <value>profily {1}</value>
+  </data>
+  <data name="SpdRanks.one" xml:space="preserve">
+    <value>{0} rank</value>
+  </data>
+  <data name="SpdRanks.few" xml:space="preserve">
+    <value>{0} ranky</value>
+  </data>
+  <data name="SpdRanks.other" xml:space="preserve">
+    <value>{0} rankov</value>
+  </data>
+  <data name="SpdRanksLogical.one" xml:space="preserve">
+    <value>{0} rank, logických: {1}</value>
+  </data>
+  <data name="SpdRanksLogical.few" xml:space="preserve">
+    <value>{0} ranky, logických: {1}</value>
+  </data>
+  <data name="SpdRanksLogical.other" xml:space="preserve">
+    <value>{0} rankov, logických: {1}</value>
+  </data>
+  <data name="SpdRegisterRevision" xml:space="preserve">
+    <value>{0} (rev 0x{1:X2})</value>
+  </data>
+  <data name="SpdRevision" xml:space="preserve">
+    <value>Revízia SPD</value>
+  </data>
+  <data name="SpdTimingMinimum" xml:space="preserve">
+    <value>{0} ps, min. {1} nCK</value>
+  </data>
+  <data name="Speed" xml:space="preserve">
+    <value>Rýchlosť</value>
+  </data>
+  <data name="Stable" xml:space="preserve">
+    <value>Stabilná</value>
+  </data>
+  <data name="StableOnly" xml:space="preserve">
+    <value>Len stabilné verzie</value>
+  </data>
+  <data name="StableUpdateAvailable" xml:space="preserve">
+    <value>Dostupná stabilná aktualizácia</value>
+  </data>
+  <data name="StartMinimized" xml:space="preserve">
+    <value>Spustiť minimalizované</value>
+  </data>
+  <data name="StartupAndWindow" xml:space="preserve">
+    <value>Spustenie a okno</value>
+  </data>
+  <data name="StartupTask" xml:space="preserve">
+    <value>Úloha automatického spustenia</value>
+  </data>
+  <data name="SupportedCl" xml:space="preserve">
+    <value>Podporované CL</value>
+  </data>
+  <data name="Svi2Plugin" xml:space="preserve">
+    <value>Doplnok SVI2</value>
+  </data>
+  <data name="System" xml:space="preserve">
+    <value>Systém</value>
+  </data>
+  <data name="SystemDefaultLanguage" xml:space="preserve">
+    <value>Predvolený systémový</value>
+  </data>
+  <data name="SystemInfo" xml:space="preserve">
+    <value>Informácie o systéme</value>
+  </data>
+  <data name="SystemInfoWindowTitle" xml:space="preserve">
+    <value>Informácie o systéme</value>
+  </data>
+  <data name="TableSize" xml:space="preserve">
+    <value>Veľkosť tabuľky</value>
+  </data>
+  <data name="Temperature" xml:space="preserve">
+    <value>Teplota</value>
+  </data>
+  <data name="TextExportFormat" xml:space="preserve">
+    <value>Text (cesta = hodnota)</value>
+  </data>
+  <data name="TextFileFilter" xml:space="preserve">
+    <value>Textové súbory (*.txt)|*.txt|Všetky súbory (*.*)|*.*</value>
+  </data>
+  <data name="TextFileFilterLower" xml:space="preserve">
+    <value>textové súbory (*.txt)|*.txt|Všetky súbory (*.*)|*.*</value>
+  </data>
+  <data name="Theme" xml:space="preserve">
+    <value>Motív</value>
+  </data>
+  <data name="ThemeBlack" xml:space="preserve">
+    <value>Black</value>
+  </data>
+  <data name="ThemeBurntOrange" xml:space="preserve">
+    <value>Burnt Orange</value>
+  </data>
+  <data name="ThemeDark" xml:space="preserve">
+    <value>Dark</value>
+  </data>
+  <data name="ThemeDarkMint" xml:space="preserve">
+    <value>Dark Mint</value>
+  </data>
+  <data name="ThemeDarkMintGradient" xml:space="preserve">
+    <value>Dark Mint Gradient</value>
+  </data>
+  <data name="ThemeLight" xml:space="preserve">
+    <value>Light</value>
+  </data>
+  <data name="ThemeRetroWave" xml:space="preserve">
+    <value>Retro Wave</value>
+  </data>
+  <data name="ThermalSensor" xml:space="preserve">
+    <value>Teplotný senzor</value>
+  </data>
+  <data name="ThermalSensors" xml:space="preserve">
+    <value>Teplotné senzory</value>
+  </data>
+  <data name="Thickness" xml:space="preserve">
+    <value>Hrúbka</value>
+  </data>
+  <data name="Threads" xml:space="preserve">
+    <value>Vlákna</value>
+  </data>
+  <data name="Timing" xml:space="preserve">
+    <value>Časovanie</value>
+  </data>
+  <data name="TimingBlockCount" xml:space="preserve">
+    <value>Bloky časovania: {0}</value>
+  </data>
+  <data name="Timings" xml:space="preserve">
+    <value>Časovanie</value>
+  </data>
+  <data name="TimingsPanelUnavailable" xml:space="preserve">
+    <value>Pre tento typ pamäte nie je panel časovania.</value>
+  </data>
+  <data name="TimingsShown" xml:space="preserve">
+    <value>Zobrazené časovania: {0}, kanály: {1}.</value>
+  </data>
+  <data name="ToggleModuleInfo" xml:space="preserve">
+    <value>Zobraziť/skryť informácie o module</value>
+  </data>
+  <data name="ToggleSection" xml:space="preserve">
+    <value>Zbaliť / rozbaliť sekciu</value>
+  </data>
+  <data name="Token" xml:space="preserve">
+    <value>Token</value>
+  </data>
+  <data name="TokensAndStatus" xml:space="preserve">
+    <value>Tokeny / stav</value>
+  </data>
+  <data name="ToolsMenu" xml:space="preserve">
+    <value>_Nástroje</value>
+  </data>
+  <data name="TopOfSystemMemory" xml:space="preserve">
+    <value>Horná hranica pamäte</value>
+  </data>
+  <data name="TotalPower" xml:space="preserve">
+    <value>Celkový príkon</value>
+  </data>
+  <data name="TrademarkNotice" xml:space="preserve">
+    <value>Logá ASUS, G.Skill, MSI, Colorful, OriginCode, Biwin a ďalšie ochranné známky sú majetkom príslušných vlastníkov.</value>
+  </data>
+  <data name="TrainedApob" xml:space="preserve">
+    <value>Natrénované (APOB)</value>
+  </data>
+  <data name="Type" xml:space="preserve">
+    <value>Typ</value>
+  </data>
+  <data name="UclkRatio" xml:space="preserve">
+    <value>Pomer UCLK</value>
+  </data>
+  <data name="UnexpectedError" xml:space="preserve">
+    <value>Došlo k neočakávanej chybe: {0}</value>
+  </data>
+  <data name="UnexpectedErrorWithLog" xml:space="preserve">
+    <value>Došlo k neočakávanej chybe: {0}
+
+Podrobnosti boli zapísané do {1}</value>
+  </data>
+  <data name="UninstallInpOutOnExit" xml:space="preserve">
+    <value>Odinštalovať ovládač inpoutx64 pri zatvorení</value>
+  </data>
+  <data name="UninstallNotifications" xml:space="preserve">
+    <value>Oznámenia o odinštalovaní</value>
+  </data>
+  <data name="Unknown" xml:space="preserve">
+    <value>Neznáme</value>
+  </data>
+  <data name="UnknownCpu" xml:space="preserve">
+    <value>Neznámy CPU</value>
+  </data>
+  <data name="UnknownDieStepping" xml:space="preserve">
+    <value>(Neznámy 0x{0:X2})</value>
+  </data>
+  <data name="UnknownError" xml:space="preserve">
+    <value>neznáma chyba</value>
+  </data>
+  <data name="UnknownToken" xml:space="preserve">
+    <value>Neznámy token</value>
+  </data>
+  <data name="UnreadableSettings" xml:space="preserve">
+    <value>Neplatný alebo zastaraný súbor nastavení!
+Nastavenia budú obnovené na predvolené a všetky vlastné nastavenia sa stratia.</value>
+  </data>
+  <data name="UnreadableSettingsBackup" xml:space="preserve">
+    <value>Neplatný alebo zastaraný súbor nastavení!
+Nastavenia budú obnovené na predvolené a všetky vlastné nastavenia sa stratia.
+
+Pôvodný súbor bol uchovaný ako {0}</value>
+  </data>
+  <data name="Unsupported" xml:space="preserve">
+    <value>Nepodporované</value>
+  </data>
+  <data name="UnsupportedCpu" xml:space="preserve">
+    <value>Nepodporovaný CPU</value>
+  </data>
+  <data name="UnsupportedCpuFamily" xml:space="preserve">
+    <value>Rodina CPU nie je podporovaná.</value>
+  </data>
+  <data name="UnsupportedCpuModel" xml:space="preserve">
+    <value>Model CPU nie je podporovaný.</value>
+  </data>
+  <data name="UnsupportedCpuModelTitle" xml:space="preserve">
+    <value>Nepodporovaný model CPU</value>
+  </data>
+  <data name="UnsupportedSpd" xml:space="preserve">
+    <value>Neplatné alebo nepodporované SPD (typ zariadenia 0x{0:X2})</value>
+  </data>
+  <data name="Update" xml:space="preserve">
+    <value>Aktualizovať</value>
+  </data>
+  <data name="UpdateAvailable" xml:space="preserve">
+    <value>Dostupná aktualizácia</value>
+  </data>
+  <data name="UpdateCheckError" xml:space="preserve">
+    <value>Pri kontrole aktualizácií došlo k chybe:
+{0}</value>
+  </data>
+  <data name="UpdateCheckFailed" xml:space="preserve">
+    <value>Kontrola aktualizácií zlyhala</value>
+  </data>
+  <data name="UpdateCheckFailedWithHint" xml:space="preserve">
+    <value>{0}
+
+Kontrolu pri spustení možno vypnúť tu a znova zapnúť v Možnostiach.</value>
+  </data>
+  <data name="UpdateChecksumMismatch" xml:space="preserve">
+    <value>Overenie aktualizácie zlyhalo. Kontrolný súčet stiahnutého súboru nezodpovedá očakávanej hodnote.
+Aktualizácia bola z bezpečnostných dôvodov zrušená.</value>
+  </data>
+  <data name="UpdateDownloadFailed" xml:space="preserve">
+    <value>Stiahnutie aktualizácie zlyhalo:
+{0}</value>
+  </data>
+  <data name="UpdateExeMissing" xml:space="preserve">
+    <value>Stiahnutá aktualizácia neobsahuje ZenTimings.exe.
+Aktualizácia bola zrušená.</value>
+  </data>
+  <data name="UpdateFailed" xml:space="preserve">
+    <value>Aktualizácia zlyhala</value>
+  </data>
+  <data name="UpdateMetadataSignatureInvalid" xml:space="preserve">
+    <value>Overenie podpisu metadát aktualizácie zlyhalo. XML aktualizácie mohlo byť upravené. Aktualizácia bola z bezpečnostných dôvodov zrušená.</value>
+  </data>
+  <data name="UpdateNotNewer" xml:space="preserve">
+    <value>Stiahnutá verzia ({0}) nie je novšia ako nainštalovaná verzia ({1}).
+Aktualizácia bola z bezpečnostných dôvodov zrušená.</value>
+  </data>
+  <data name="UpdateNow" xml:space="preserve">
+    <value>Aktualizovať teraz</value>
+  </data>
+  <data name="UpdateServerUnavailable" xml:space="preserve">
+    <value>Nemožno sa spojiť s aktualizačným serverom. Skontrolujte pripojenie k internetu a skúste to neskôr.</value>
+  </data>
+  <data name="UpdateSignatureInvalid" xml:space="preserve">
+    <value>Overenie podpisu aktualizácie zlyhalo. Stiahnutý súbor mohol byť upravený.
+Aktualizácia bola z bezpečnostných dôvodov zrušená.</value>
+  </data>
+  <data name="UpdateStartupTaskFailed" xml:space="preserve">
+    <value>Úlohu automatického spustenia Windows nemožno aktualizovať.</value>
+  </data>
+  <data name="UpdateTitle" xml:space="preserve">
+    <value>Aktualizácia ZenTimings</value>
+  </data>
+  <data name="Value" xml:space="preserve">
+    <value>Hodnota</value>
+  </data>
+  <data name="VerifyingChecksum" xml:space="preserve">
+    <value>Overovanie kontrolného súčtu...</value>
+  </data>
+  <data name="VerifyingSignature" xml:space="preserve">
+    <value>Overovanie digitálneho podpisu...</value>
+  </data>
+  <data name="VerifyingUpdate" xml:space="preserve">
+    <value>Overovanie aktualizácie...</value>
+  </data>
+  <data name="Version" xml:space="preserve">
+    <value>Verzia</value>
+  </data>
+  <data name="VersionNumber" xml:space="preserve">
+    <value>Verzia {0}</value>
+  </data>
+  <data name="ViewFullScreenshot" xml:space="preserve">
+    <value>Zobraziť celú snímku obrazovky</value>
+  </data>
+  <data name="VisitMotherboardPage" xml:space="preserve">
+    <value>Kliknutím prejdete na stránku {0}</value>
+  </data>
+  <data name="Voltage" xml:space="preserve">
+    <value>Napätie</value>
+  </data>
+  <data name="Voltages" xml:space="preserve">
+    <value>Napätia</value>
+  </data>
+  <data name="WaitingForDriverCleanup" xml:space="preserve">
+    <value>Čaká sa na upratanie ovládača...</value>
+  </data>
+  <data name="Warning" xml:space="preserve">
+    <value>Upozornenie</value>
+  </data>
+  <data name="WckCkRatioHint" xml:space="preserve">
+    <value>Pomer WCK ku CK, dáta bežia na WCK</value>
+  </data>
+  <data name="WhatHappened" xml:space="preserve">
+    <value>Čo sa stalo?</value>
+  </data>
+  <data name="WhatsNew" xml:space="preserve">
+    <value>Čo je nové</value>
+  </data>
+  <data name="WheaErrorsSinceBoot" xml:space="preserve">
+    <value>Chyby od spustenia</value>
+  </data>
+  <data name="Win32ErrorDescription" xml:space="preserve">
+    <value>{0} (chyba {1})</value>
+  </data>
+  <data name="Yes" xml:space="preserve">
+    <value>Áno</value>
+  </data>
+  <data name="Copyright" xml:space="preserve">
+    <value>Copyright {0}</value>
+  </data>
+  <data name="Author" xml:space="preserve">
+    <value>Autor: {0}</value>
+  </data>
+</root>

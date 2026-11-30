@@ -1,0 +1,7 @@
+# v143.764 beta Nov 30, 2026
+ - Interfaz traducida a 24 idiomas, con una nueva opción de Idioma
+ - Los errores del controlador de E/S al iniciar ahora explican la causa y cómo solucionarla
+ - La eliminación automática pregunta antes de borrar un servicio de controlador desactivado
+ - El informe de depuración explica por qué el controlador de E/S no está disponible en lugar de fallar
+ - El inicio es más rápido porque las mediciones de BCLK ahora se ejecutan en segundo plano
+ - El diálogo de Opciones se reorganizó para dar cabida a traducciones más largas

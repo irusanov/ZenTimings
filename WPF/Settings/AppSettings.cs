@@ -6,6 +6,7 @@ using System.IO;
 using System.Linq;
 using System.Windows;
 using ZenTimings.Helpers;
+using ZenTimings.Localization;
 using ZenTimings.Utils;
 using static ZenTimings.Helpers.DriverCleaner;
 
@@ -108,9 +109,8 @@ namespace ZenTimings.Settings
                 Debug.WriteLine(ex.Message);
                 string backup = BackupUnreadableFile();
                 MessageBox.Show(
-                    "Invalid or outdated settings file!\nSettings will be reset to defaults and any custom settings will be lost." +
-                    (backup != null ? "\n\nThe old file was kept as " + backup : string.Empty),
-                    "Error",
+                    backup != null ? UiText.Format("UnreadableSettingsBackup", backup) : UiText.Get("UnreadableSettings"),
+                    UiText.Get("Error"),
                     MessageBoxButton.OK,
                     MessageBoxImage.Error);
             }
@@ -155,8 +155,8 @@ namespace ZenTimings.Settings
             {
                 Debug.WriteLine(ex.Message);
                 ZenTimings.Theming.MessageBox.Show(
-                    "Could not save settings to file!",
-                    "Error",
+                    UiText.Get("SaveSettingsFailed"),
+                    UiText.Get("Error"),
                     ZenTimings.Theming.MessageBoxButton.OK,
                     ZenTimings.Theming.MessageBoxImage.Error);
             }
@@ -243,6 +243,42 @@ namespace ZenTimings.Settings
             }
         }
         public bool AdvancedMode { get; set; } = true;
+
+        private string _language = "";
+
+        /// <summary>
+        /// The user interface language: "" for the Windows display language, else a culture name such as "en" or "de".
+        /// Applied at startup; a name without texts falls back to the system language, then to English.
+        /// </summary>
+        public string Language
+        {
+            get => _language;
+            set => _language = NormalizeLanguage(value);
+        }
+
+        /// <summary>
+        /// Trims the setting and maps the values of the earlier numeric language option (System, English,
+        /// SimplifiedChinese, by name or number) to culture names, so an old settings file keeps its choice.
+        /// </summary>
+        internal static string NormalizeLanguage(string value)
+        {
+            string language = value?.Trim() ?? "";
+            switch (language)
+            {
+                case "0":
+                case "System":
+                    return "";
+                case "1":
+                case "English":
+                    return "en";
+                case "2":
+                case "SimplifiedChinese":
+                    return "zh-CN";
+                default:
+                    return language;
+            }
+        }
+
         public Theme AppTheme { get; set; } = Theme.DarkMintGradient;
         public ScreenshotType ScreenshotMode { get; set; } = ScreenshotType.Window;
         public string ScreenshotSaveLocation { get; set; } = Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "Screenshots");

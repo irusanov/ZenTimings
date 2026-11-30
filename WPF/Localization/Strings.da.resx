@@ -1,0 +1,2462 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Machine translation, not reviewed by a native speaker.
+  User interface texts in Dansk (da). See LOCALIZATION.md: same keys and {0}, {1}... placeholders as Strings.resx.
+-->
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="About" xml:space="preserve">
+    <value>Om</value>
+  </data>
+  <data name="AboutMenu" xml:space="preserve">
+    <value>_Om</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>Aktiv</value>
+  </data>
+  <data name="ActiveApcbInstance" xml:space="preserve">
+    <value>Aktiv APCB-instans</value>
+  </data>
+  <data name="ActiveMemoryClock" xml:space="preserve">
+    <value>Aktiv MemClk</value>
+  </data>
+  <data name="Address" xml:space="preserve">
+    <value>Adresse</value>
+  </data>
+  <data name="Addressing" xml:space="preserve">
+    <value>Adressering</value>
+  </data>
+  <data name="AddressRange" xml:space="preserve">
+    <value>Adresseområde</value>
+  </data>
+  <data name="AddressUnavailableFromFile" xml:space="preserve">
+    <value>i/t (indlæst fra en fil)</value>
+  </data>
+  <data name="AdvancedInfo" xml:space="preserve">
+    <value>Avancerede oplysninger</value>
+  </data>
+  <data name="AdvancedMode" xml:space="preserve">
+    <value>Avanceret tilstand</value>
+  </data>
+  <data name="AdvancedTimings" xml:space="preserve">
+    <value>Avancerede timings</value>
+  </data>
+  <data name="All" xml:space="preserve">
+    <value>Alle</value>
+  </data>
+  <data name="AllChannelsSideBySide" xml:space="preserve">
+    <value>Alle kanaler side om side</value>
+  </data>
+  <data name="AllDimmsSnapshot" xml:space="preserve">
+    <value>Alle DIMM'er (øjebliksbillede)</value>
+  </data>
+  <data name="AllDimmsTitle" xml:space="preserve">
+    <value>{0} - Alle DIMM'er</value>
+  </data>
+  <data name="Am5BiosList" xml:space="preserve">
+    <value>AM5 AGESA/UEFI/BIOS-liste af Reous</value>
+  </data>
+  <data name="AnotherProgram" xml:space="preserve">
+    <value>et andet program</value>
+  </data>
+  <data name="AnyReleaseChannel" xml:space="preserve">
+    <value>Alle</value>
+  </data>
+  <data name="AnyReleaseChannelHint" xml:space="preserve">
+    <value>Stabile versioner og betaversioner, den nyeste</value>
+  </data>
+  <data name="AodTable" xml:space="preserve">
+    <value>AOD-tabel</value>
+  </data>
+  <data name="ApcbAutoValueTooltip" xml:space="preserve">
+    <value>{0}
+Ikke gemt i APCB (Auto)</value>
+  </data>
+  <data name="ApcbDisplayFailed" xml:space="preserve">
+    <value>APCB kunne ikke vises: {0}</value>
+  </data>
+  <data name="ApcbEntryBackup" xml:space="preserve">
+    <value>0x{0:X2} sikkerhedskopi</value>
+  </data>
+  <data name="ApcbEntryWritable" xml:space="preserve">
+    <value>0x{0:X2} skrivbar</value>
+  </data>
+  <data name="ApcbImageError" xml:space="preserve">
+    <value>fejl: {0}</value>
+  </data>
+  <data name="ApcbImages" xml:space="preserve">
+    <value>APCB-billeder (SPI-flash)</value>
+  </data>
+  <data name="ApcbImageTokensChecksumBad.one" xml:space="preserve">
+    <value>{0} token, kontrolsum FORKERT</value>
+  </data>
+  <data name="ApcbImageTokensChecksumBad.other" xml:space="preserve">
+    <value>{0} tokens, kontrolsum FORKERT</value>
+  </data>
+  <data name="ApcbImageTokensChecksumBadBooted.one" xml:space="preserve">
+    <value>{0} token, kontrolsum FORKERT, startet</value>
+  </data>
+  <data name="ApcbImageTokensChecksumBadBooted.other" xml:space="preserve">
+    <value>{0} tokens, kontrolsum FORKERT, startet</value>
+  </data>
+  <data name="ApcbImageTokensChecksumOk.one" xml:space="preserve">
+    <value>{0} token, kontrolsum OK</value>
+  </data>
+  <data name="ApcbImageTokensChecksumOk.other" xml:space="preserve">
+    <value>{0} tokens, kontrolsum OK</value>
+  </data>
+  <data name="ApcbImageTokensChecksumOkBooted.one" xml:space="preserve">
+    <value>{0} token, kontrolsum OK, startet</value>
+  </data>
+  <data name="ApcbImageTokensChecksumOkBooted.other" xml:space="preserve">
+    <value>{0} tokens, kontrolsum OK, startet</value>
+  </data>
+  <data name="ApcbInfo" xml:space="preserve">
+    <value>APCB-info</value>
+  </data>
+  <data name="ApcbLiveSystemOnly" xml:space="preserve">
+    <value>APCB læses kun på det kørende system (ikke fra en fejlfindingsrapport eller et dump).</value>
+  </data>
+  <data name="ApcbNamedOptionsCount" xml:space="preserve">
+    <value>{0} ({1} med navn)</value>
+  </data>
+  <data name="ApcbNeedsApob" xml:space="preserve">
+    <value>APOB-tabellen er ikke tilgængelig på dette system, så APCB kan ikke findes.</value>
+  </data>
+  <data name="ApcbNotFound" xml:space="preserve">
+    <value>Der blev ikke fundet nogen APCB i BIOS-mapperne.</value>
+  </data>
+  <data name="ApcbOptionsHint" xml:space="preserve">
+    <value>Indstillinger, der står på Auto, gemmes ikke i APCB, så listen indeholder kun det, der er indstillet i BIOS (eller af bundkortets forudindstillinger).</value>
+  </data>
+  <data name="ApcbReadFailed" xml:space="preserve">
+    <value>APCB kunne ikke læses: {0}</value>
+  </data>
+  <data name="ApcbSetOptions" xml:space="preserve">
+    <value>Indstillede valg</value>
+  </data>
+  <data name="ApcbTokenDescription" xml:space="preserve">
+    <value>Token 0x{0:X8}, {1}, instans {2}, prioritet 0x{3:X2}</value>
+  </data>
+  <data name="ApobBiosCopy" xml:space="preserve">
+    <value>APOB (BIOS-kopi)</value>
+  </data>
+  <data name="ApobDump" xml:space="preserve">
+    <value>APOB-dump</value>
+  </data>
+  <data name="ApobDumpError" xml:space="preserve">
+    <value>Fejl ved APOB-dump</value>
+  </data>
+  <data name="ApobDumpFailed" xml:space="preserve">
+    <value>Fejl under APOB-dump:
+{0}</value>
+  </data>
+  <data name="ApobDumpSaved" xml:space="preserve">
+    <value>APOB-tabellen blev eksporteret til:
+{0}</value>
+  </data>
+  <data name="ApobEncryptedEntry" xml:space="preserve">
+    <value>{0} (krypteret)</value>
+  </data>
+  <data name="ApobEntries" xml:space="preserve">
+    <value>APOB-poster</value>
+  </data>
+  <data name="ApobEntriesCount" xml:space="preserve">
+    <value>{0} ({1} krypteret)</value>
+  </data>
+  <data name="ApobEntryCount" xml:space="preserve">
+    <value>{0} poster</value>
+  </data>
+  <data name="ApobFileFilter" xml:space="preserve">
+    <value>Binære filer (*.bin)|*.bin|APOB-filer (*.apob)|*.apob|Alle filer (*.*)|*.*</value>
+  </data>
+  <data name="ApobInfo" xml:space="preserve">
+    <value>APOB-info</value>
+  </data>
+  <data name="ApobTable" xml:space="preserve">
+    <value>APOB-tabel</value>
+  </data>
+  <data name="ApobTableUnavailable" xml:space="preserve">
+    <value>APOB-tabellen er ikke tilgængelig på dette system.</value>
+  </data>
+  <data name="ApobUnavailable" xml:space="preserve">
+    <value>APOB-tabellen er ikke tilgængelig på dette system.</value>
+  </data>
+  <data name="Appearance" xml:space="preserve">
+    <value>Udseende</value>
+  </data>
+  <data name="Apply" xml:space="preserve">
+    <value>Anvend</value>
+  </data>
+  <data name="ApplyingUpdate" xml:space="preserve">
+    <value>Anvender opdatering...</value>
+  </data>
+  <data name="AppUpToDate" xml:space="preserve">
+    <value>ZenTimings er opdateret.</value>
+  </data>
+  <data name="AppWindow" xml:space="preserve">
+    <value>Programvindue</value>
+  </data>
+  <data name="AsusWmiSensors" xml:space="preserve">
+    <value>ASUS WMI-sensorer</value>
+  </data>
+  <data name="AtLeastTwoDfeTaps" xml:space="preserve">
+    <value>2 eller flere (tap 2 trænet)</value>
+  </data>
+  <data name="AutoFit" xml:space="preserve">
+    <value>Tilpas automatisk</value>
+  </data>
+  <data name="AutoFitTimingsHint" xml:space="preserve">
+    <value>Ændrer vinduets størrelse, så alle viste timings kan ses uden at rulle. Vinduet bliver først højere, op til skærmens højde, og tilføjer kun kolonner side om side, når én kolonne ikke kan rumme dem alle. Tager højde for søgningen og filteret "Kun forskelle".</value>
+  </data>
+  <data name="Automatic" xml:space="preserve">
+    <value>Auto</value>
+  </data>
+  <data name="AutomaticWithValue" xml:space="preserve">
+    <value>Auto ({0})</value>
+  </data>
+  <data name="AutoOpen" xml:space="preserve">
+    <value>Åbn automatisk</value>
+  </data>
+  <data name="AutoRefresh" xml:space="preserve">
+    <value>Automatisk opdatering</value>
+  </data>
+  <data name="AutoRefreshOff" xml:space="preserve">
+    <value>Automatisk opdatering slået fra</value>
+  </data>
+  <data name="AutostartOnLogon" xml:space="preserve">
+    <value>Start automatisk ved logon</value>
+  </data>
+  <data name="AutostartWritablePathWarning" xml:space="preserve">
+    <value>Startopgaven kører ZenTimings med administratorrettigheder ved hvert logon, og {0} kan ændres uden disse rettigheder. Et program, der kører som din bruger, kan erstatte ZenTimings og få administratorrettigheder ved næste logon.
+
+Det undgås ved at flytte ZenTimings til en mappe, som kun administratorer kan skrive til (for eksempel under Program Files).
+
+Vil du aktivere startopgaven alligevel?</value>
+  </data>
+  <data name="AvailableVersion" xml:space="preserve">
+    <value>Tilgængelig version:</value>
+  </data>
+  <data name="Average" xml:space="preserve">
+    <value>Gennemsnit</value>
+  </data>
+  <data name="BackupApcbDefaults" xml:space="preserve">
+    <value>Standarder (backup-APCB)</value>
+  </data>
+  <data name="Banks" xml:space="preserve">
+    <value>Banker</value>
+  </data>
+  <data name="BaseAddress" xml:space="preserve">
+    <value>Start</value>
+  </data>
+  <data name="BclkStatus.Failed" xml:space="preserve">
+    <value>Mislykkedes</value>
+  </data>
+  <data name="BclkStatus.Ok" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="BclkStatus.Unavailable" xml:space="preserve">
+    <value>Ikke tilgængelig</value>
+  </data>
+  <data name="Beta" xml:space="preserve">
+    <value>Beta</value>
+  </data>
+  <data name="BetaBadge" xml:space="preserve">
+    <value>BETA</value>
+  </data>
+  <data name="BetaChannelSkipped" xml:space="preserve">
+    <value>Betakanalen blev sprunget over; kun den stabile kanal kontrolleres.</value>
+  </data>
+  <data name="BetaOnly" xml:space="preserve">
+    <value>Kun betaversioner</value>
+  </data>
+  <data name="BetaUpdateAvailable" xml:space="preserve">
+    <value>BETA-opdatering tilgængelig</value>
+  </data>
+  <data name="BetaUpdateCheckFailed" xml:space="preserve">
+    <value>Søgning efter betaopdateringer mislykkedes</value>
+  </data>
+  <data name="BetaVersionNumber" xml:space="preserve">
+    <value>Version {0} - beta</value>
+  </data>
+  <data name="BiosApcb" xml:space="preserve">
+    <value>BIOS (APCB)</value>
+  </data>
+  <data name="BiosOptions" xml:space="preserve">
+    <value>BIOS-indstillinger (startet APCB)</value>
+  </data>
+  <data name="BootedApcbInstance" xml:space="preserve">
+    <value>Startet APCB-instans</value>
+  </data>
+  <data name="BootedApcbNotFound" xml:space="preserve">
+    <value>0x{0:X} (ikke fundet i flashen, alle skrivbare APCB'er vises)</value>
+  </data>
+  <data name="BootedApcbUnknown" xml:space="preserve">
+    <value>ukendt (alle skrivbare APCB'er vises)</value>
+  </data>
+  <data name="Browse" xml:space="preserve">
+    <value>Gennemse</value>
+  </data>
+  <data name="BrowseEllipsis" xml:space="preserve">
+    <value>Gennemse...</value>
+  </data>
+  <data name="BundledPawnIoMissing" xml:space="preserve">
+    <value>Det medfølgende PawnIO-installationsprogram mangler.</value>
+  </data>
+  <data name="Burst" xml:space="preserve">
+    <value>Burst</value>
+  </data>
+  <data name="BusWidth" xml:space="preserve">
+    <value>Busbredde</value>
+  </data>
+  <data name="ByteCount" xml:space="preserve">
+    <value>{0} byte</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Annuller</value>
+  </data>
+  <data name="Capacity" xml:space="preserve">
+    <value>Kapacitet</value>
+  </data>
+  <data name="ChangedFromDefault" xml:space="preserve">
+    <value>Ændret fra standard</value>
+  </data>
+  <data name="Changelog" xml:space="preserve">
+    <value>Ændringslog</value>
+  </data>
+  <data name="ChangelogNotFound" xml:space="preserve">
+    <value>Ændringslogfilen blev ikke fundet: {0}</value>
+  </data>
+  <data name="ChannelInterleave" xml:space="preserve">
+    <value>Kanal-interleave</value>
+  </data>
+  <data name="ChannelShort" xml:space="preserve">
+    <value>Kan. {0}</value>
+  </data>
+  <data name="ChannelShortPState" xml:space="preserve">
+    <value>Kan. {0} P{1}</value>
+  </data>
+  <data name="ChannelTimings" xml:space="preserve">
+    <value>Kanaltimings</value>
+  </data>
+  <data name="CheckForUpdate" xml:space="preserve">
+    <value>Søg efter opdatering</value>
+  </data>
+  <data name="CheckForUpdates" xml:space="preserve">
+    <value>Søg efter opdateringer</value>
+  </data>
+  <data name="Checking" xml:space="preserve">
+    <value>Kontrollerer...</value>
+  </data>
+  <data name="CheckingForUpdates" xml:space="preserve">
+    <value>Søger efter opdateringer...</value>
+  </data>
+  <data name="Checksum" xml:space="preserve">
+    <value>Kontrolsum</value>
+  </data>
+  <data name="ChecksumBad" xml:space="preserve">
+    <value>Forkert</value>
+  </data>
+  <data name="ChecksumDownloadFailed" xml:space="preserve">
+    <value>Kontrolsumfilen kunne ikke hentes.
+Opdateringen er annulleret af sikkerhedshensyn.</value>
+  </data>
+  <data name="ChecksumOk" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="ChooseExportSections" xml:space="preserve">
+    <value>Vælg, hvad der skal med</value>
+  </data>
+  <data name="ChooseVisibleSensors" xml:space="preserve">
+    <value>Vælg, hvilke sensorer der vises</value>
+  </data>
+  <data name="Class" xml:space="preserve">
+    <value>Klasse</value>
+  </data>
+  <data name="Clipboard" xml:space="preserve">
+    <value>Udklipsholder</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>Luk</value>
+  </data>
+  <data name="CodeContributors" xml:space="preserve">
+    <value>Kodebidragydere: mann1x, Erruar, tsg2k2, deadfellow34, b1zya</value>
+  </data>
+  <data name="Collecting" xml:space="preserve">
+    <value>Indsamler...</value>
+  </data>
+  <data name="CollectingSystemInfo" xml:space="preserve">
+    <value>Indsamler systemoplysninger...</value>
+  </data>
+  <data name="Components" xml:space="preserve">
+    <value>Komponenter</value>
+  </data>
+  <data name="ConfiguredSpeed" xml:space="preserve">
+    <value>Konfigureret hastighed</value>
+  </data>
+  <data name="ConfiguredVoltage" xml:space="preserve">
+    <value>Konfigureret spænding</value>
+  </data>
+  <data name="ConfirmAppUpdate" xml:space="preserve">
+    <value>Vil du opdatere programmet nu?</value>
+  </data>
+  <data name="ConfirmResetSettings" xml:space="preserve">
+    <value>Nulstil alle programindstillinger til standardværdierne?</value>
+  </data>
+  <data name="ConfirmResetTitle" xml:space="preserve">
+    <value>Bekræft nulstilling</value>
+  </data>
+  <data name="Connecting" xml:space="preserve">
+    <value>Opretter forbindelse...</value>
+  </data>
+  <data name="Continue" xml:space="preserve">
+    <value>Fortsæt</value>
+  </data>
+  <data name="CopiedCharacterCount" xml:space="preserve">
+    <value>Kopieret til udklipsholderen ({0} tegn).</value>
+  </data>
+  <data name="Copy" xml:space="preserve">
+    <value>Kopiér</value>
+  </data>
+  <data name="CopyFailed" xml:space="preserve">
+    <value>Kunne ikke kopiere: {0}</value>
+  </data>
+  <data name="CopyReferenceId" xml:space="preserve">
+    <value>Kopiér reference-id</value>
+  </data>
+  <data name="CopyScreenshotFailed" xml:space="preserve">
+    <value>Skærmbilledet kunne ikke kopieres til udklipsholderen: {0}</value>
+  </data>
+  <data name="CopySelectedTab" xml:space="preserve">
+    <value>Kopiér den valgte fane til udklipsholderen</value>
+  </data>
+  <data name="CopyToClipboard" xml:space="preserve">
+    <value>Kopiér til udklipsholderen</value>
+  </data>
+  <data name="CopyVisibleTimings" xml:space="preserve">
+    <value>Kopiér de viste timings til udklipsholderen</value>
+  </data>
+  <data name="Core" xml:space="preserve">
+    <value>Kerne</value>
+  </data>
+  <data name="Core.AcpiRsdpChecksumFailed" xml:space="preserve">
+    <value>ACPI: validering af RSDP-kontrolsummen mislykkedes</value>
+  </data>
+  <data name="Core.AcpiRsdpNotFound" xml:space="preserve">
+    <value>ACPI: RSDP-signaturen blev ikke fundet</value>
+  </data>
+  <data name="Core.AcpiRsdpReadFailed" xml:space="preserve">
+    <value>ACPI: RSDP-regionen kunne ikke læses</value>
+  </data>
+  <data name="Core.AcpiRsdpTruncated" xml:space="preserve">
+    <value>ACPI: RSDP er afskåret i slutningen af regionen</value>
+  </data>
+  <data name="Core.ApcbFlashReadFailed" xml:space="preserve">
+    <value>læsning fra flash mislykkedes</value>
+  </data>
+  <data name="Core.ApcbGroupHeaderInvalid" xml:space="preserve">
+    <value>ugyldig gruppeheader ved +0x{0:X}</value>
+  </data>
+  <data name="Core.ApcbHeaderSizeInvalid" xml:space="preserve">
+    <value>ugyldig headerstørrelse</value>
+  </data>
+  <data name="Core.ApcbInvalidSignature" xml:space="preserve">
+    <value>ikke en APCB</value>
+  </data>
+  <data name="Core.ApcbSizeMismatch" xml:space="preserve">
+    <value>APCB-størrelsen 0x{0:X} passer ikke i sit slot på 0x{1:X}</value>
+  </data>
+  <data name="Core.ApcbTypeHeaderInvalid" xml:space="preserve">
+    <value>ugyldig typeheader ved +0x{0:X}</value>
+  </data>
+  <data name="Core.ApcbVersionUnsupported" xml:space="preserve">
+    <value>APCB-version 0x{0:X} afkodes ikke</value>
+  </data>
+  <data name="Core.ApobDriverUnavailable" xml:space="preserve">
+    <value>APOB-driveren {0} er ikke tilgængelig.</value>
+  </data>
+  <data name="Core.ApobHeaderInvalid" xml:space="preserve">
+    <value>APOB-headeren på adressen 0x{0:X8} kunne ikke fortolkes.</value>
+  </data>
+  <data name="Core.ApobMainConfigMissing" xml:space="preserve">
+    <value>Den primære APOB-konfigurationsblok kunne ikke findes eller valideres.</value>
+  </data>
+  <data name="Core.ApobNoDriver" xml:space="preserve">
+    <value>Ingen APOB-driver tilgængelig: hverken PawnIO-modulet AMDAPOB eller I/O-driveren kunne indlæses.</value>
+  </data>
+  <data name="Core.ApobNoEntries" xml:space="preserve">
+    <value>Der blev ikke fundet gyldige poster i APOB-tabellen.</value>
+  </data>
+  <data name="Core.ApobNotFound" xml:space="preserve">
+    <value>APOB-tabellen blev ikke fundet via driveren {0}.</value>
+  </data>
+  <data name="Core.ApobRawHeaderSizeInvalid" xml:space="preserve">
+    <value>Den rå tabel har en ugyldig headerstørrelse.</value>
+  </data>
+  <data name="Core.ApobRawSignatureMissing" xml:space="preserve">
+    <value>Den rå tabel starter ikke med APOB-signaturen.</value>
+  </data>
+  <data name="Core.ApobReadFailed" xml:space="preserve">
+    <value>APOB-tabellen ({0} byte) på adressen 0x{1:X8} kunne ikke læses via driveren {2}.</value>
+  </data>
+  <data name="Core.ApobReportBufferTooLarge" xml:space="preserve">
+    <value>APOB-dataenes offsets og størrelser overskrider den understøttede bufferlængde.</value>
+  </data>
+  <data name="Core.ApobReportOffsetsOutOfRange" xml:space="preserve">
+    <value>APOB-dataenes offsets overskrider det understøttede område.</value>
+  </data>
+  <data name="Core.ApobReportRawDataMissing" xml:space="preserve">
+    <value>Der blev ikke fundet en APOB-sektion 'Raw Data' i den angivne fejlfindingsrapport.</value>
+  </data>
+  <data name="Core.ApobUnsupportedFamily" xml:space="preserve">
+    <value>CPU-familien ({0}) understøttes ikke til APOB-fortolkning; der gættes ikke på et offset-layout.</value>
+  </data>
+  <data name="Core.CpuInitFailed" xml:space="preserve">
+    <value>Initialisering af CPU-modulet mislykkedes.</value>
+  </data>
+  <data name="Core.DllLoadFailed" xml:space="preserve">
+    <value>DLL'en {0} kan ikke indlæses</value>
+  </data>
+  <data name="Core.IoModuleInitFailed" xml:space="preserve">
+    <value>Fejl ved initialisering af IO-modulet.</value>
+  </data>
+  <data name="Core.IsaBusTimeout" xml:space="preserve">
+    <value>Tidsgrænsen udløb ved venten på ISA-buslåsen efter {0} ms.</value>
+  </data>
+  <data name="Core.NoDdr5Modules" xml:space="preserve">
+    <value>Der blev ikke fundet nogen DDR5-moduler.</value>
+  </data>
+  <data name="Core.None" xml:space="preserve">
+    <value>Ingen fejl.</value>
+  </data>
+  <data name="Core.NotAmdCpu" xml:space="preserve">
+    <value>Ikke en AMD-CPU</value>
+  </data>
+  <data name="Core.PawnIoAmdModuleInitFailed" xml:space="preserve">
+    <value>Fejl ved initialisering af PawnIO's AMD-modul.</value>
+  </data>
+  <data name="Core.PawnIoModuleFileNotFound" xml:space="preserve">
+    <value>PawnIO-modulet blev ikke fundet: {0}</value>
+  </data>
+  <data name="Core.PawnIoNotInstalled" xml:space="preserve">
+    <value>PawnIO er ikke installeret.</value>
+  </data>
+  <data name="Core.PawnIoResourceNotFound" xml:space="preserve">
+    <value>Den indlejrede ressource '{0}' blev ikke fundet.</value>
+  </data>
+  <data name="Core.PawnIoSmnModuleNotLoaded" xml:space="preserve">
+    <value>PawnIO-modulet Ryzen SMN kunne ikke indlæses. Sørg for, at PawnIO-driveren er installeret og kører, og at programmet kører som administrator.</value>
+  </data>
+  <data name="Core.PawnIoSmuModuleNotLoaded" xml:space="preserve">
+    <value>PawnIO-modulet Ryzen SMU kunne ikke indlæses. Sørg for, at PawnIO-driveren er installeret og kører, og at programmet kører som administrator.</value>
+  </data>
+  <data name="Core.PciBusTimeout" xml:space="preserve">
+    <value>Tidsgrænsen udløb ved venten på PCI-buslåsen efter {0} ms.</value>
+  </data>
+  <data name="Core.PmTableReadFailed" xml:space="preserve">
+    <value>PM-tabellen kunne ikke læses (0x{0:X8}).</value>
+  </data>
+  <data name="Core.PmTableResolveFailed" xml:space="preserve">
+    <value>PM-tabellen kunne ikke findes (0x{0:X8}, {1} værdi(er) returneret).</value>
+  </data>
+  <data name="Core.PowerTableInvalidSize" xml:space="preserve">
+    <value>Ugyldig tabelstørrelse.</value>
+  </data>
+  <data name="Core.SmbusTimeout" xml:space="preserve">
+    <value>Tidsgrænsen udløb ved venten på SMBus-låsen efter {0} ms.</value>
+  </data>
+  <data name="Core.SpdReadFailed" xml:space="preserve">
+    <value>SPD fra DIMM'et på adressen 0x{0:X2} kunne ikke læses.</value>
+  </data>
+  <data name="Core.SpdReadIncomplete" xml:space="preserve">
+    <value>Hele SPD'en fra DIMM'et på adressen 0x{0:X2} kunne ikke læses.</value>
+  </data>
+  <data name="Core.WmiConnectFailed" xml:space="preserve">
+    <value>Kunne ikke oprette forbindelse til {0}</value>
+  </data>
+  <data name="Core.WmiServiceNotRunning" xml:space="preserve">
+    <value>Tjenesten Windows Management Instrumentation kører ikke</value>
+  </data>
+  <data name="CoreLoading" xml:space="preserve">
+    <value>Kerne: {0}</value>
+  </data>
+  <data name="CoreMap" xml:space="preserve">
+    <value>Kernekort</value>
+  </data>
+  <data name="CoreStage.Aod" xml:space="preserve">
+    <value>AOD</value>
+  </data>
+  <data name="CoreStage.Apob" xml:space="preserve">
+    <value>APOB</value>
+  </data>
+  <data name="CoreStage.AsusWmi" xml:space="preserve">
+    <value>ASUS WMI</value>
+  </data>
+  <data name="CoreStage.Bclk" xml:space="preserve">
+    <value>BCLK</value>
+  </data>
+  <data name="CoreStage.Cpuid" xml:space="preserve">
+    <value>CPUID</value>
+  </data>
+  <data name="CoreStage.CpuTopology" xml:space="preserve">
+    <value>CPU-topologi</value>
+  </data>
+  <data name="CoreStage.MemoryConfiguration" xml:space="preserve">
+    <value>Hukommelseskonfiguration</value>
+  </data>
+  <data name="CoreStage.PawnIoModules" xml:space="preserve">
+    <value>PawnIO-moduler</value>
+  </data>
+  <data name="CoreStage.PowerTable" xml:space="preserve">
+    <value>Power-tabel</value>
+  </data>
+  <data name="CoreStage.Smu" xml:space="preserve">
+    <value>SMU</value>
+  </data>
+  <data name="CoreStage.SmuTest" xml:space="preserve">
+    <value>SMU-test</value>
+  </data>
+  <data name="CoreStage.SystemInfo" xml:space="preserve">
+    <value>Systemoplysninger</value>
+  </data>
+  <data name="CornerRadius" xml:space="preserve">
+    <value>Hjørneradius (Win 11)</value>
+  </data>
+  <data name="CpuNameError" xml:space="preserve">
+    <value>Fejl ved hentning af CPU-navnet</value>
+  </data>
+  <data name="CreateDebugReportMenu" xml:space="preserve">
+    <value>_Opret, gem eller send en fejlfindingsrapport...</value>
+  </data>
+  <data name="Current" xml:space="preserve">
+    <value>Aktuel</value>
+  </data>
+  <data name="CurrentReadings" xml:space="preserve">
+    <value>Aktuelle målinger</value>
+  </data>
+  <data name="CurrentVersion" xml:space="preserve">
+    <value>Aktuel version:</value>
+  </data>
+  <data name="Cycles" xml:space="preserve">
+    <value>Cyklusser</value>
+  </data>
+  <data name="DataA" xml:space="preserve">
+    <value>Data A</value>
+  </data>
+  <data name="DataB" xml:space="preserve">
+    <value>Data B</value>
+  </data>
+  <data name="DataRate" xml:space="preserve">
+    <value>Datahastighed</value>
+  </data>
+  <data name="Debug" xml:space="preserve">
+    <value>Debug</value>
+  </data>
+  <data name="DebugMenu" xml:space="preserve">
+    <value>_Debug</value>
+  </data>
+  <data name="DebugReport" xml:space="preserve">
+    <value>Fejlfindingsrapport</value>
+  </data>
+  <data name="DebugReportGenerationFailed" xml:space="preserve">
+    <value>Der opstod en fejl under oprettelsen af fejlfindingsrapporten:
+{0}</value>
+  </data>
+  <data name="DebugReportInstructions" xml:space="preserve">
+    <value>Klik på knappen Debug for at oprette en rapport.</value>
+  </data>
+  <data name="DebugReportSaved" xml:space="preserve">
+    <value>Fejlfindingsrapporten er gemt som {0}</value>
+  </data>
+  <data name="DebugReportSaveFailed" xml:space="preserve">
+    <value>Fejlfindingsrapporten kunne ikke gemmes i {0}:
+{1}</value>
+  </data>
+  <data name="DebugReportTimedOut" xml:space="preserve">
+    <value>Fejlfindingsrapporten blev ikke færdig i tide; den viser det, der blev indsamlet.</value>
+  </data>
+  <data name="DebugReportVersion" xml:space="preserve">
+    <value>Fejlfindingsrapport v{0}</value>
+  </data>
+  <data name="DebugReportWindow" xml:space="preserve">
+    <value>Rapportvindue</value>
+  </data>
+  <data name="Decrease" xml:space="preserve">
+    <value>Formindsk</value>
+  </data>
+  <data name="Default" xml:space="preserve">
+    <value>Standard</value>
+  </data>
+  <data name="DefaultRadius" xml:space="preserve">
+    <value>Standardradius</value>
+  </data>
+  <data name="DefaultTokens" xml:space="preserve">
+    <value>Standardtokens</value>
+  </data>
+  <data name="DeleteLiveFileOnExit" xml:space="preserve">
+    <value>Slet filen, når ZenTimings afsluttes</value>
+  </data>
+  <data name="DeleteLiveSnapshot" xml:space="preserve">
+    <value>Live-øjebliksbilledet er nu slået fra.
+
+Vil du slette filen, der blev skrevet?
+{0}</value>
+  </data>
+  <data name="DerivedByAmdOverclocking" xml:space="preserve">
+    <value>Beregnet af AMD Overclocking ud fra andre indstillinger</value>
+  </data>
+  <data name="DescribeProblem" xml:space="preserve">
+    <value>Beskriv problemet: hvad du gjorde, hvad du forventede, og hvad der skete i stedet.</value>
+  </data>
+  <data name="DfeTraining" xml:space="preserve">
+    <value>DFE- og 2D-træning</value>
+  </data>
+  <data name="DfeTrainingDescription" xml:space="preserve">
+    <value>RX/TX DFE- og RX2D/TX2D-indstillinger: BIOS-indstillingen (startet APCB) ved siden af det, APOB viser af træningen</value>
+  </data>
+  <data name="DieDensity" xml:space="preserve">
+    <value>Die-tæthed</value>
+  </data>
+  <data name="DifferencesOnly" xml:space="preserve">
+    <value>Kun forskelle</value>
+  </data>
+  <data name="Dimms" xml:space="preserve">
+    <value>DIMM'er</value>
+  </data>
+  <data name="DimmSlot" xml:space="preserve">
+    <value>DIMM-slot</value>
+  </data>
+  <data name="DimmsPerChannel" xml:space="preserve">
+    <value>DIMM'er/kanal</value>
+  </data>
+  <data name="DimmTemperature" xml:space="preserve">
+    <value>DIMM-temp.</value>
+  </data>
+  <data name="DisabledZero" xml:space="preserve">
+    <value>Deaktiveret (0)</value>
+  </data>
+  <data name="DismissScreenshot" xml:space="preserve">
+    <value>Klik eller tryk på Esc for at lukke</value>
+  </data>
+  <data name="DonatePayPal" xml:space="preserve">
+    <value>Donér med _PayPal</value>
+  </data>
+  <data name="DonateRevolut" xml:space="preserve">
+    <value>Donér med _Revolut</value>
+  </data>
+  <data name="Done" xml:space="preserve">
+    <value>Færdig</value>
+  </data>
+  <data name="DontCheckOnStartup" xml:space="preserve">
+    <value>Kontrollér ikke ved start</value>
+  </data>
+  <data name="DontShowAgain" xml:space="preserve">
+    <value>Vis ikke igen</value>
+  </data>
+  <data name="DownloadingUpdate" xml:space="preserve">
+    <value>Henter opdatering...</value>
+  </data>
+  <data name="DownloadingVerificationFiles" xml:space="preserve">
+    <value>Henter bekræftelsesfiler...</value>
+  </data>
+  <data name="DramCaOdtHint" xml:space="preserve">
+    <value>DRAM CA ODT (MR11)</value>
+  </data>
+  <data name="DramCkCsOdtHint" xml:space="preserve">
+    <value>DRAM CK / CS ODT aktiveret (MR17 ODTD-CK / ODTD-CS)</value>
+  </data>
+  <data name="DramDqOdtHint" xml:space="preserve">
+    <value>DRAM DQ ODT (MR11)</value>
+  </data>
+  <data name="DramMaker" xml:space="preserve">
+    <value>DRAM-producent</value>
+  </data>
+  <data name="DramManufacturer" xml:space="preserve">
+    <value>DRAM-producent</value>
+  </data>
+  <data name="DramNonTargetDqOdtHint" xml:space="preserve">
+    <value>DRAM non-target DQ ODT (MR11 / MR41)</value>
+  </data>
+  <data name="DramPullDownStrengthHint" xml:space="preserve">
+    <value>DRAM pull-down-styrke (MR3)</value>
+  </data>
+  <data name="DramStepping" xml:space="preserve">
+    <value>DRAM-stepping</value>
+  </data>
+  <data name="DramVrefCaHint" xml:space="preserve">
+    <value>DRAM VrefCA, som træningen starter fra (MR12)</value>
+  </data>
+  <data name="DramVrefDqHint" xml:space="preserve">
+    <value>DRAM VrefDQ, som træningen starter fra (MR14 / MR15)</value>
+  </data>
+  <data name="DramWckOdtHint" xml:space="preserve">
+    <value>DRAM WCK ODT (MR18)</value>
+  </data>
+  <data name="Driver" xml:space="preserve">
+    <value>Driver</value>
+  </data>
+  <data name="DriverCleanupBusy" xml:space="preserve">
+    <value>inpoutx64-driveren er allerede ved at blive stoppet eller er i brug. Oprydningen blev afbrudt.</value>
+  </data>
+  <data name="DriverCleanupDisabledService" xml:space="preserve">
+    <value>inpoutx64-drivertjenesten er deaktiveret.
+
+Den er sandsynligvis deaktiveret med vilje, af en sikkerhedsforanstaltning i Windows for denne driver eller af en administrator. Hvis den fjernes, fortrydes det, og ZenTimings installerer driveren igen næste gang, det starter.
+
+Vil du fjerne tjenesten alligevel?</value>
+  </data>
+  <data name="DriverCleanupDisabledServiceYesNo" xml:space="preserve">
+    <value>inpoutx64-drivertjenesten er deaktiveret.
+
+Den er sandsynligvis deaktiveret med vilje, af en sikkerhedsforanstaltning i Windows for denne driver eller af en administrator. Hvis den fjernes, fortrydes det, og ZenTimings installerer driveren igen næste gang, det starter.
+
+Vil du fjerne tjenesten alligevel?
+
+Ja: fjern driveren og dens tjeneste.
+Nej: lad den være som den er.</value>
+  </data>
+  <data name="DriverCleanupFileKept" xml:space="preserve">
+    <value>Tjenesten blev fjernet, men driverfilen kunne ikke slettes.</value>
+  </data>
+  <data name="DriverCleanupInUse" xml:space="preserve">
+    <value>inpoutx64-driveren blev ikke fjernet, fordi {0} bruger den.</value>
+  </data>
+  <data name="DriverCleanupRemoved" xml:space="preserve">
+    <value>inpoutx64-driveren blev fjernet.</value>
+  </data>
+  <data name="DriverCleanupScmOpenFailed" xml:space="preserve">
+    <value>Service Control Manager kunne ikke åbnes. Fejl: {0}</value>
+  </data>
+  <data name="DriverCleanupServiceDeleteFailed" xml:space="preserve">
+    <value>inpoutx64-driveren blev stoppet, men tjenesten kunne ikke slettes.</value>
+  </data>
+  <data name="DriverCleanupServiceOpenFailed" xml:space="preserve">
+    <value>inpoutx64-tjenesten kunne ikke åbnes. Fejl: {0}</value>
+  </data>
+  <data name="DriverCleanupServiceQueryFailed" xml:space="preserve">
+    <value>inpoutx64-tjenesten kunne ikke forespørges. Fejl: {0}</value>
+  </data>
+  <data name="DriverCleanupServiceRemovedFileKept" xml:space="preserve">
+    <value>inpoutx64-tjenesten blev fjernet, men driverfilen kunne ikke slettes.</value>
+  </data>
+  <data name="DriverCleanupStopFailed" xml:space="preserve">
+    <value>inpoutx64-driveren kunne ikke stoppes. Fejl: {0}</value>
+  </data>
+  <data name="DriverCleanupStopTimeout" xml:space="preserve">
+    <value>inpoutx64-driveren kunne ikke stoppes. Den bruges muligvis af et andet program. Oprydningen blev afbrudt.</value>
+  </data>
+  <data name="DriverError" xml:space="preserve">
+    <value>Driverfejl</value>
+  </data>
+  <data name="DriverUpdateDescription" xml:space="preserve">
+    <value>Der er en ny version af PawnIO-driveren. Opdatering sikrer den bedste ydeevne, stabilitet og kompatibilitet.</value>
+  </data>
+  <data name="DriverUpdateRestartHint" xml:space="preserve">
+    <value>Opdateringen kan kræve en genstart af systemet, men du kan udsætte den ved at vælge 'Genstart senere'. Programmet afinstallerer først den tidligere driver, før den nye version installeres.</value>
+  </data>
+  <data name="DriverUpdateTitle" xml:space="preserve">
+    <value>Opdatering af PawnIO-driveren tilgængelig</value>
+  </data>
+  <data name="DumpApobMenu" xml:space="preserve">
+    <value>Dump _APOB-tabel</value>
+  </data>
+  <data name="DumpingSpd" xml:space="preserve">
+    <value>Dumper SPD for {0}…</value>
+  </data>
+  <data name="DumpSpd" xml:space="preserve">
+    <value>Dump SPD</value>
+  </data>
+  <data name="EccDetected" xml:space="preserve">
+    <value>Hukommelse med fejlkorrektion (ECC) registreret</value>
+  </data>
+  <data name="EccEnabled" xml:space="preserve">
+    <value>ECC aktiveret</value>
+  </data>
+  <data name="EmailHint" xml:space="preserve">
+    <value>Kun nødvendig, hvis du vil have et svar</value>
+  </data>
+  <data name="EnableAdvancedForDebug" xml:space="preserve">
+    <value>Fejlfindingsfunktionerne kræver avanceret tilstand.
+
+Vil du aktivere den nu (programmet genstarter automatisk)?</value>
+  </data>
+  <data name="EnabledOne" xml:space="preserve">
+    <value>Aktiveret (1)</value>
+  </data>
+  <data name="EnableLiveSnapshot" xml:space="preserve">
+    <value>Aktivér live-øjebliksbilledfilen</value>
+  </data>
+  <data name="EndAddress" xml:space="preserve">
+    <value>Slut</value>
+  </data>
+  <data name="Entries" xml:space="preserve">
+    <value>Poster</value>
+  </data>
+  <data name="Error" xml:space="preserve">
+    <value>Fejl</value>
+  </data>
+  <data name="ErrorsOnly" xml:space="preserve">
+    <value>Kun fejl</value>
+  </data>
+  <data name="Event" xml:space="preserve">
+    <value>Hændelse</value>
+  </data>
+  <data name="EventCount" xml:space="preserve">
+    <value>{0} hændelse(r)</value>
+  </data>
+  <data name="EventLog" xml:space="preserve">
+    <value>Hændelseslog</value>
+  </data>
+  <data name="EventLogSentence" xml:space="preserve">
+    <value>Hændelseslog</value>
+  </data>
+  <data name="Exit" xml:space="preserve">
+    <value>Afslut</value>
+  </data>
+  <data name="ExitMenu" xml:space="preserve">
+    <value>_Afslut</value>
+  </data>
+  <data name="ExpoBadChecksum" xml:space="preserve">
+    <value>{0} (forkert kontrolsum)</value>
+  </data>
+  <data name="ExpoProfileOneTaa" xml:space="preserve">
+    <value>Profil 1 tAA</value>
+  </data>
+  <data name="ExpoProfileOneTck" xml:space="preserve">
+    <value>Profil 1 tCK</value>
+  </data>
+  <data name="ExpoProfiles" xml:space="preserve">
+    <value>EXPO-profiler</value>
+  </data>
+  <data name="ExpoRevision" xml:space="preserve">
+    <value>EXPO-revision</value>
+  </data>
+  <data name="Export" xml:space="preserve">
+    <value>Eksportér</value>
+  </data>
+  <data name="ExportAllTimings" xml:space="preserve">
+    <value>Timings, alle kanaler</value>
+  </data>
+  <data name="ExportAod" xml:space="preserve">
+    <value>AOD-tabel (DDR5 / LPDDR5)</value>
+  </data>
+  <data name="ExportApob" xml:space="preserve">
+    <value>APOB-tabel (DDR5 / LPDDR5)</value>
+  </data>
+  <data name="ExportBiosMemoryController" xml:space="preserve">
+    <value>BIOS-hukommelsescontroller (DDR4 / LPDDR4)</value>
+  </data>
+  <data name="ExportDimmReadings" xml:space="preserve">
+    <value>DIMM-spændinger og -temperaturer (DDR5 / LPDDR5)</value>
+  </data>
+  <data name="ExportMemoryRegisters" xml:space="preserve">
+    <value>Hukommelsescontrollerens registre (lavt niveau, DDR5 / LPDDR5)</value>
+  </data>
+  <data name="ExportMenu" xml:space="preserve">
+    <value>Eksportér...</value>
+  </data>
+  <data name="ExportPowerTable" xml:space="preserve">
+    <value>Power-tabel (clocks, SoC-spændinger)</value>
+  </data>
+  <data name="ExportSaved" xml:space="preserve">
+    <value>Gemt som {0}</value>
+  </data>
+  <data name="ExportSpd" xml:space="preserve">
+    <value>SPD, XMP/EXPO-profiler, PMIC-opsætning (DDR5 / LPDDR5)</value>
+  </data>
+  <data name="ExportSystem" xml:space="preserve">
+    <value>System (CPU, bundkort, BIOS, SMU)</value>
+  </data>
+  <data name="ExpoVersion" xml:space="preserve">
+    <value>EXPO-version</value>
+  </data>
+  <data name="ExtendedDriver" xml:space="preserve">
+    <value>Udvidet</value>
+  </data>
+  <data name="ExtractingUpdate" xml:space="preserve">
+    <value>Udpakker opdatering...</value>
+  </data>
+  <data name="FewerThanTwoDfeTaps" xml:space="preserve">
+    <value>1 eller fra (tap 2 ubrugt)</value>
+  </data>
+  <data name="FileMenu" xml:space="preserve">
+    <value>_Filer</value>
+  </data>
+  <data name="FileName" xml:space="preserve">
+    <value>Filnavn</value>
+  </data>
+  <data name="FileNotFound" xml:space="preserve">
+    <value>Filen blev ikke fundet</value>
+  </data>
+  <data name="FileWriteFailed" xml:space="preserve">
+    <value>Fejl ved skrivning af filen:
+{0}</value>
+  </data>
+  <data name="Format" xml:space="preserve">
+    <value>Format:</value>
+  </data>
+  <data name="FromAmdCbs" xml:space="preserve">
+    <value>Indstillet i menuen AMD CBS</value>
+  </data>
+  <data name="FromAmdOverclocking" xml:space="preserve">
+    <value>Indstillet i menuen AMD Overclocking</value>
+  </data>
+  <data name="FromOxideApcb" xml:space="preserve">
+    <value>Navn fra Oxides amd-apcb</value>
+  </data>
+  <data name="FullDesktop" xml:space="preserve">
+    <value>Hele skrivebordet</value>
+  </data>
+  <data name="General" xml:space="preserve">
+    <value>Generelt</value>
+  </data>
+  <data name="Group" xml:space="preserve">
+    <value>Gruppe</value>
+  </data>
+  <data name="Hardware" xml:space="preserve">
+    <value>Hardware</value>
+  </data>
+  <data name="Height" xml:space="preserve">
+    <value>Højde</value>
+  </data>
+  <data name="HeightWithHeatSpreader" xml:space="preserve">
+    <value>{0}, heatspreader</value>
+  </data>
+  <data name="HelpMenu" xml:space="preserve">
+    <value>_Hjælp</value>
+  </data>
+  <data name="HiddenValue" xml:space="preserve">
+    <value>(skjult)</value>
+  </data>
+  <data name="Hide" xml:space="preserve">
+    <value>Skjul</value>
+  </data>
+  <data name="HideAllFans" xml:space="preserve">
+    <value>Skjul alle blæsere</value>
+  </data>
+  <data name="HideAllTemperatures" xml:space="preserve">
+    <value>Skjul alle temperaturer</value>
+  </data>
+  <data name="HideAllVoltages" xml:space="preserve">
+    <value>Skjul alle spændinger</value>
+  </data>
+  <data name="HideAllZeroSensors" xml:space="preserve">
+    <value>Skjul alle sensorer med værdien nul</value>
+  </data>
+  <data name="HideSelected" xml:space="preserve">
+    <value>Skjul valgte</value>
+  </data>
+  <data name="HtmlFileFilter" xml:space="preserve">
+    <value>HTML-filer (*.html)|*.html|Alle filer (*.*)|*.*</value>
+  </data>
+  <data name="ImpedanceTable" xml:space="preserve">
+    <value>Impedanstabel</value>
+  </data>
+  <data name="IncludeErrorDetails" xml:space="preserve">
+    <value>Medtag fejldetaljer</value>
+  </data>
+  <data name="IncludeLegend" xml:space="preserve">
+    <value>Medtag en kort forklaring (hjælper AI-assistenter med at læse filen)</value>
+  </data>
+  <data name="IncludeScreenshot" xml:space="preserve">
+    <value>Medtag skærmbillede</value>
+  </data>
+  <data name="IncludeSerialNumbers" xml:space="preserve">
+    <value>Medtag hukommelsesmodulernes serienumre</value>
+  </data>
+  <data name="Increase" xml:space="preserve">
+    <value>Forøg</value>
+  </data>
+  <data name="Info" xml:space="preserve">
+    <value>Info</value>
+  </data>
+  <data name="Initializing" xml:space="preserve">
+    <value>Initialiserer...</value>
+  </data>
+  <data name="InpOutDriverNotResponding" xml:space="preserve">
+    <value>I/O-driveren svarer ikke eller er ikke indlæst.</value>
+  </data>
+  <data name="InpOutDriverUnavailable" xml:space="preserve">
+    <value>{0}
+
+Uden driveren gælder: {1}. Resten af ZenTimings fungerer som normalt. Du kan slå denne meddelelse til igen under Indstillinger.</value>
+  </data>
+  <data name="InstallPawnIo" xml:space="preserve">
+    <value>Installér PawnIO</value>
+  </data>
+  <data name="Instance" xml:space="preserve">
+    <value>Instans</value>
+  </data>
+  <data name="Interleaved" xml:space="preserve">
+    <value>Interleaved</value>
+  </data>
+  <data name="InterleaveMode" xml:space="preserve">
+    <value>Interleave-tilstand</value>
+  </data>
+  <data name="InterleaveModeDetails" xml:space="preserve">
+    <value>0x{0:X} (kapacitet 0x{1:X}, størrelse 0x{2:X})</value>
+  </data>
+  <data name="InvalidEmail" xml:space="preserve">
+    <value>Den e-mailadresse ser ikke rigtig ud. Ret den, eller lad feltet være tomt.</value>
+  </data>
+  <data name="IoDriver" xml:space="preserve">
+    <value>IO-driver</value>
+  </data>
+  <data name="IODriver.AntiCheatActive" xml:space="preserve">
+    <value>En anti-cheat-driver kører og blokerer sandsynligvis I/O-driveren: {0}.</value>
+  </data>
+  <data name="IODriver.DeviceAccessDenied" xml:space="preserve">
+    <value>Adgang til InpOut-enheden nægtes, selv om ZenTimings kører som administrator. Et andet program eller en anti-cheat har begrænset enheden.</value>
+  </data>
+  <data name="IODriver.DllBadImage" xml:space="preserve">
+    <value>{0} er beskadiget eller ikke bygget til denne version af Windows.</value>
+  </data>
+  <data name="IODriver.DllBlockedByAntivirus" xml:space="preserve">
+    <value>Dit antivirusprogram blokerede {0}.</value>
+  </data>
+  <data name="IODriver.DllBlockedByPolicy" xml:space="preserve">
+    <value>Windows blokerede {0} via en politik (Smart App Control, AppLocker eller en gruppepolitik).</value>
+  </data>
+  <data name="IODriver.DllDependencyMissing" xml:space="preserve">
+    <value>{0} kunne ikke indlæses, fordi et bibliotek, den skal bruge, mangler.</value>
+  </data>
+  <data name="IODriver.DllLoadFailed" xml:space="preserve">
+    <value>{0} kunne ikke indlæses: {1}.</value>
+  </data>
+  <data name="IODriver.DllMissing" xml:space="preserve">
+    <value>{0} blev ikke fundet i ZenTimings-mappen.</value>
+  </data>
+  <data name="IODriver.DriverBlockedByBlocklist" xml:space="preserve">
+    <value>Windows blokerede indlæsningen af InpOut-driveren. Driveren er sandsynligvis på Microsoft Vulnerable Driver Blocklist, som er slået til.</value>
+  </data>
+  <data name="IODriver.DriverBlockedByHvci" xml:space="preserve">
+    <value>Windows blokerede indlæsningen af InpOut-driveren. Hukommelsesintegritet (HVCI) er slået til og tillader ikke drivere, der ikke er kompatible med den.</value>
+  </data>
+  <data name="IODriver.DriverBlockedByPolicy" xml:space="preserve">
+    <value>Windows blokerede indlæsningen af InpOut-driveren. Årsagen kan være hukommelsesintegritet, Vulnerable Driver Blocklist eller en kodeintegritetspolitik.</value>
+  </data>
+  <data name="IODriver.DriverFileDeleted" xml:space="preserve">
+    <value>InpOut-driverfilen mangler: den er slettet, sandsynligvis af et antivirusprogram.</value>
+  </data>
+  <data name="IODriver.DriverFileNotFound" xml:space="preserve">
+    <value>InpOut-driverfilen, som tjenesten peger på, blev ikke fundet.</value>
+  </data>
+  <data name="IODriver.DriverSignatureRejected" xml:space="preserve">
+    <value>Windows afviste signaturen på InpOut-driverfilen (den er usigneret, ændret, eller dens signeringscertifikat accepteres ikke længere).</value>
+  </data>
+  <data name="IODriver.DriverStartFailed" xml:space="preserve">
+    <value>InpOut-drivertjenesten kunne ikke startes: {0}.</value>
+  </data>
+  <data name="IODriver.FixAntiCheatActive" xml:space="preserve">
+    <value>Luk spillet og dets anti-cheat (eller stop dets tjeneste), og genstart derefter ZenTimings. Nogle anti-cheats forbliver aktive, indtil computeren genstartes.</value>
+  </data>
+  <data name="IODriver.FixDeviceAccessDenied" xml:space="preserve">
+    <value>Luk andre hardwareovervågningsværktøjer og anti-cheat-software, og genstart derefter computeren.</value>
+  </data>
+  <data name="IODriver.FixDllBadImage" xml:space="preserve">
+    <value>Hent ZenTimings igen, og erstat hele mappen.</value>
+  </data>
+  <data name="IODriver.FixDllBlockedByAntivirus" xml:space="preserve">
+    <value>Føj ZenTimings-mappen til antivirusprogrammets undtagelser, gendan filen fra karantæne, og start ZenTimings igen.</value>
+  </data>
+  <data name="IODriver.FixDllBlockedByPolicy" xml:space="preserve">
+    <value>Slå Smart App Control fra (Windows Sikkerhed &gt; App- og browserkontrol), eller tillad ZenTimings i politikken, og start det derefter igen.</value>
+  </data>
+  <data name="IODriver.FixDllDependencyMissing" xml:space="preserve">
+    <value>Installér den nyeste Microsoft Visual C++ Redistributable (x64), og sørg for, at ZenTimings-mappen er pakket helt ud.</value>
+  </data>
+  <data name="IODriver.FixDllLoadFailed" xml:space="preserve">
+    <value>Hent ZenTimings igen, pak det ud i en mappe for sig, og start det som administrator.</value>
+  </data>
+  <data name="IODriver.FixDllMissing" xml:space="preserve">
+    <value>Geninstallér eller udpak ZenTimings igen. Hvis filen bliver ved med at forsvinde, sletter dit antivirusprogram den sandsynligvis: føj ZenTimings-mappen til dets undtagelser, og gendan filen.</value>
+  </data>
+  <data name="IODriver.FixDriverBlocked" xml:space="preserve">
+    <value>Hvis du vil tillade driveren, skal du slå hukommelsesintegritet (Windows Sikkerhed &gt; Enhedssikkerhed &gt; Kerneisolering) og/eller Microsoft Vulnerable Driver Blocklist fra og genstarte computeren. Bemærk, at disse beskyttelser slås fra for hele systemet, ikke kun for ZenTimings.</value>
+  </data>
+  <data name="IODriver.FixDriverFileDeleted" xml:space="preserve">
+    <value>Gendan filen fra antivirusprogrammets karantæne, eller genstart ZenTimings, så driveren pakkes ud igen, og føj ZenTimings-mappen til antivirusprogrammets undtagelser.</value>
+  </data>
+  <data name="IODriver.FixDriverFileNotFound" xml:space="preserve">
+    <value>Genstart ZenTimings, så driveren pakkes ud igen. Hvis filen forsvinder, sletter et antivirusprogram den sandsynligvis.</value>
+  </data>
+  <data name="IODriver.FixDriverSignatureRejected" xml:space="preserve">
+    <value>Hent ZenTimings igen for at få en uændret driver. Hvis problemet fortsætter, blokerer Smart App Control eller hukommelsesintegritet den muligvis (se detaljerne).</value>
+  </data>
+  <data name="IODriver.FixDriverStartFailed" xml:space="preserve">
+    <value>Genstart computeren, og start ZenTimings som administrator.</value>
+  </data>
+  <data name="IODriver.FixNotDetermined" xml:space="preserve">
+    <value>Luk andre værktøjer, der bruger InpOut- eller WinIo-driveren (HWiNFO, OpenHardwareMonitor, anti-cheat i spil), genstart computeren, og kør ZenTimings som administrator.</value>
+  </data>
+  <data name="IODriver.FixRecovered" xml:space="preserve">
+    <value>Genstart ZenTimings for at bruge den.</value>
+  </data>
+  <data name="IODriver.FixRunAsAdministrator" xml:space="preserve">
+    <value>Luk ZenTimings, og start det igen med "Kør som administrator".</value>
+  </data>
+  <data name="IODriver.FixRunningButNotAvailableAtStart" xml:space="preserve">
+    <value>Genstart ZenTimings. Hvis det bliver ved med at ske, så kontrollér tjenestens starttype (se detaljerne), og hvad der ellers starter eller stopper driveren.</value>
+  </data>
+  <data name="IODriver.FixRunningButNotResponding" xml:space="preserve">
+    <value>Et andet program holder muligvis driveren i eksklusiv brug, eller den er markeret til sletning. Luk andre hardwareovervågningsværktøjer; en genstart af computeren løser det også, men er ikke nødvendig.</value>
+  </data>
+  <data name="IODriver.FixServiceAccessDenied" xml:space="preserve">
+    <value>Luk anden sikkerheds- eller anti-cheat-software, og genstart computeren.</value>
+  </data>
+  <data name="IODriver.FixServiceConfigChanged" xml:space="preserve">
+    <value>Sæt den tilbage med "sc config inpoutx64 start= demand" i en kommandoprompt som administrator, og start derefter ZenTimings igen. Hvis det afvises, så kør uninstall_inpoutx64_driver.bat fra ZenTimings-mappen som administrator for at fjerne drivertjenesten.</value>
+  </data>
+  <data name="IODriver.FixServiceConfigChangedManaged" xml:space="preserve">
+    <value>Sæt den tilbage med "sc config inpoutx64 start= demand" i en kommandoprompt som administrator, og start derefter ZenTimings igen. Hvis det afvises, så kontakt din IT-administrator (denne pc ser ud til at være administreret af en organisation) i stedet for selv at fjerne tjenesten.</value>
+  </data>
+  <data name="IODriver.FixServiceDisabled" xml:space="preserve">
+    <value>Hvis du ikke selv har deaktiveret den, har en Windows-opdatering eller et sikkerhedsværktøj sandsynligvis gjort det på grund af kendte sikkerhedsproblemer med denne driver. ZenTimings kører uden den, men {0}. Hvis du vil bruge den alligevel, på egen risiko, så kør "sc config inpoutx64 start= demand" i en kommandoprompt som administrator, og genstart computeren.</value>
+  </data>
+  <data name="IODriver.FixServiceDisabledManaged" xml:space="preserve">
+    <value>Kontakt din IT-administrator, før du ændrer den: den er højst sandsynligt deaktiveret med vilje, og at aktivere eller fjerne den igen ville omgå organisationens indstillinger. ZenTimings kører uden den, men {0}.</value>
+  </data>
+  <data name="IODriver.FixServiceNotCreated" xml:space="preserve">
+    <value>Genstart computeren, og start ZenTimings som administrator. Hvis det stadig mislykkes, så kontrollér, at hukommelsesintegritet og Microsoft Vulnerable Driver Blocklist ikke blokerer driveren (se detaljerne).</value>
+  </data>
+  <data name="IODriver.FixServiceStartDenied" xml:space="preserve">
+    <value>Luk sikkerheds- eller anti-cheat-software, og start ZenTimings igen.</value>
+  </data>
+  <data name="IODriver.FixWaitForDriverUser" xml:space="preserve">
+    <value>Luk {0}: programmet har driveren åben. Tjenesten kommer sig af sig selv, når alle programmer, der bruger den, er lukket; start derefter ZenTimings igen. En genstart af computeren løser det også, men er ikke nødvendig. Hvis den stadig hænger, efter at de er lukket, så kør uninstall_inpoutx64_driver.bat fra ZenTimings-mappen som administrator for at fjerne drivertjenesten.</value>
+  </data>
+  <data name="IODriver.FixWaitForDriverUserManaged" xml:space="preserve">
+    <value>Luk {0}: programmet har driveren åben. Tjenesten kommer sig af sig selv, når alle programmer, der bruger den, er lukket; start derefter ZenTimings igen. En genstart af computeren løser det også, men er ikke nødvendig. Hvis den stadig hænger, efter at de er lukket, så kontakt din IT-administrator (denne pc ser ud til at være administreret af en organisation) i stedet for selv at fjerne tjenesten.</value>
+  </data>
+  <data name="IODriver.FixWaitForDriverUsers" xml:space="preserve">
+    <value>Luk de programmer, der bruger I/O-drivere (HWiNFO, andre hardwareovervågningsværktøjer, andre ZenTimings-vinduer, anti-cheat i spil). Tjenesten kommer sig af sig selv, når de er lukket; start derefter ZenTimings igen. En genstart af computeren løser det også, men er ikke nødvendig. Hvis den stadig hænger, efter at de er lukket, så kør uninstall_inpoutx64_driver.bat fra ZenTimings-mappen som administrator for at fjerne drivertjenesten.</value>
+  </data>
+  <data name="IODriver.FixWaitForDriverUsersManaged" xml:space="preserve">
+    <value>Luk de programmer, der bruger I/O-drivere (HWiNFO, andre hardwareovervågningsværktøjer, andre ZenTimings-vinduer, anti-cheat i spil). Tjenesten kommer sig af sig selv, når de er lukket; start derefter ZenTimings igen. En genstart af computeren løser det også, men er ikke nødvendig. Hvis den stadig hænger, efter at de er lukket, så kontakt din IT-administrator (denne pc ser ud til at være administreret af en organisation) i stedet for selv at fjerne tjenesten.</value>
+  </data>
+  <data name="IODriver.NotAdministrator" xml:space="preserve">
+    <value>ZenTimings kører ikke som administrator, så I/O-driveren kan ikke installeres eller åbnes.</value>
+  </data>
+  <data name="IODriver.NotDetermined" xml:space="preserve">
+    <value>I/O-driveren er ikke indlæst, og den præcise årsag kunne ikke fastslås.</value>
+  </data>
+  <data name="IODriver.Recovered" xml:space="preserve">
+    <value>InpOut-drivertjenesten var stoppet. Den kunne nu startes.</value>
+  </data>
+  <data name="IODriver.RunningButNotAvailableAtStart" xml:space="preserve">
+    <value>InpOut-driveren kører og kan åbnes nu, men den var ikke tilgængelig, da ZenTimings startede. Den var højst sandsynligt stoppet eller blokeret i det øjeblik og blev startet bagefter.</value>
+  </data>
+  <data name="IODriver.RunningButNotResponding" xml:space="preserve">
+    <value>InpOut-drivertjenesten kører, men ZenTimings kunne ikke kommunikere med den.</value>
+  </data>
+  <data name="IODriver.ServiceAccessDenied" xml:space="preserve">
+    <value>Adgang til InpOut-drivertjenesten blev nægtet, selv om ZenTimings kører som administrator. Et sikkerhedsprodukt eller en anti-cheat beskytter den sandsynligvis.</value>
+  </data>
+  <data name="IODriver.ServiceConfigChanged" xml:space="preserve">
+    <value>InpOut-drivertjenesten er stoppet og kan ikke startes: dens starttype er "{0}", men driveren installeres til start efter behov. Et andet program eller en tweak har ændret tjenestens indstillinger.</value>
+  </data>
+  <data name="IODriver.ServiceDisabled" xml:space="preserve">
+    <value>InpOut-drivertjenesten er deaktiveret (starttypen er sat til 4), så Windows indlæser den ikke. Det er sandsynligvis bevidst: en sikkerhedsforanstaltning fra Windows eller Microsoft for denne driver, et sikkerhedsværktøj eller en administrator kan slå drivere fra på denne måde.</value>
+  </data>
+  <data name="IODriver.ServiceMarkedForDeletion" xml:space="preserve">
+    <value>InpOut-drivertjenesten er markeret til sletning og kan derfor ikke startes. Et andet program fjernede den, mens et program stadig havde driveren åben.</value>
+  </data>
+  <data name="IODriver.ServiceNotCreated" xml:space="preserve">
+    <value>InpOut-drivertjenesten blev ikke oprettet. Et andet program kan have fjernet den, eller Windows eller et sikkerhedsprodukt har afvist at installere driveren.</value>
+  </data>
+  <data name="IODriver.ServiceStartDenied" xml:space="preserve">
+    <value>Windows nægtede at starte InpOut-drivertjenesten. Sikkerhedssoftware eller en anti-cheat beskytter sandsynligvis Service Control Manager.</value>
+  </data>
+  <data name="IODriver.ServiceStopPending" xml:space="preserve">
+    <value>InpOut-drivertjenesten er i tilstanden "stopper", så den kan ikke bruges lige nu. Windows kan ikke afslutte stoppet, mens et program stadig har driveren åben, for eksempel efter at et andet program har forsøgt at fjerne den.</value>
+  </data>
+  <data name="IODriverDetailLine" xml:space="preserve">
+    <value>- {0}</value>
+  </data>
+  <data name="IODriverFeature.BclkDetection" xml:space="preserve">
+    <value>BCLK-registrering er ikke tilgængelig</value>
+  </data>
+  <data name="IODriverFeature.MemoryImpedance" xml:space="preserve">
+    <value>hukommelsens impedansværdier (ProcODT, RTT, driverstyrker) er ikke tilgængelige</value>
+  </data>
+  <data name="IODriverFeature.MemoryImpedanceBclkDetection" xml:space="preserve">
+    <value>hukommelsens impedansværdier (ProcODT, RTT, driverstyrker) og BCLK-registrering er ikke tilgængelige</value>
+  </data>
+  <data name="IODriverHeadlineAndFix" xml:space="preserve">
+    <value>{0}
+
+{1}</value>
+  </data>
+  <data name="IODriverStartType.Automatic" xml:space="preserve">
+    <value>automatisk</value>
+  </data>
+  <data name="IODriverStartType.Boot" xml:space="preserve">
+    <value>boot</value>
+  </data>
+  <data name="IODriverStartType.Disabled" xml:space="preserve">
+    <value>DEAKTIVERET</value>
+  </data>
+  <data name="IODriverStartType.Manual" xml:space="preserve">
+    <value>manuel</value>
+  </data>
+  <data name="IODriverStartType.System" xml:space="preserve">
+    <value>system</value>
+  </data>
+  <data name="IODriverStartType.Unknown" xml:space="preserve">
+    <value>ukendt ({0})</value>
+  </data>
+  <data name="IODriverTextAndDetails" xml:space="preserve">
+    <value>{0}
+
+Detaljer:
+{1}</value>
+  </data>
+  <data name="JedecBase" xml:space="preserve">
+    <value>JEDEC-basis</value>
+  </data>
+  <data name="JsonFileFilter" xml:space="preserve">
+    <value>JSON-filer (*.json)|*.json|Alle filer (*.*)|*.*</value>
+  </data>
+  <data name="KnownTokens" xml:space="preserve">
+    <value>{0} kendte tokens (AM5 / Phoenix / Strix CBS og AOD)</value>
+  </data>
+  <data name="Language" xml:space="preserve">
+    <value>Sprog</value>
+  </data>
+  <data name="LanguageName" xml:space="preserve">
+    <value>Dansk</value>
+  </data>
+  <data name="LanguageRestartHint" xml:space="preserve">
+    <value>Genstart ZenTimings for at anvende sprogskiftet.</value>
+  </data>
+  <data name="LastMemoryTraining" xml:space="preserve">
+    <value>Seneste hukommelsestræning</value>
+  </data>
+  <data name="Later" xml:space="preserve">
+    <value>Senere</value>
+  </data>
+  <data name="LayoutProfile" xml:space="preserve">
+    <value>Layoutprofil</value>
+  </data>
+  <data name="LeaveServiceAsIs" xml:space="preserve">
+    <value>Lad den være som den er</value>
+  </data>
+  <data name="LegacyDriver" xml:space="preserve">
+    <value>Ældre</value>
+  </data>
+  <data name="LiveSnapshot" xml:space="preserve">
+    <value>Live-øjebliksbillede</value>
+  </data>
+  <data name="LiveSnapshotActiveHint" xml:space="preserve">
+    <value>Live-øjebliksbilledet er slået til, klik for at ændre
+{0}
+Skrives med den automatiske opdatering, højst hvert {1:0.#} s</value>
+  </data>
+  <data name="LiveSnapshotDescription" xml:space="preserve">
+    <value>Slået fra som standard. Når den er slået til, skrives filen igen sammen med opdateringen af hovedvinduet (automatisk opdatering i avanceret tilstand), uden ekstra hardwarelæsninger. Slå den fra her, og tryk på OK for at stoppe skrivningen og fjerne filen.</value>
+  </data>
+  <data name="LiveSnapshotFile" xml:space="preserve">
+    <value>Live-øjebliksbilledfil</value>
+  </data>
+  <data name="LiveSnapshotFileCollision" xml:space="preserve">
+    <value>{0} findes allerede og er ikke et ZenTimings-øjebliksbillede; vælg et andet filnavn.</value>
+  </data>
+  <data name="LiveSnapshotFolder" xml:space="preserve">
+    <value>Mappe til live-øjebliksbilledfilen</value>
+  </data>
+  <data name="LiveSnapshotInterval" xml:space="preserve">
+    <value>Skriv højst hvert</value>
+  </data>
+  <data name="LiveSnapshotIntervalRange" xml:space="preserve">
+    <value>Intervallet skal være mellem {0} og {1} sekunder.</value>
+  </data>
+  <data name="LiveSnapshotInvalidName" xml:space="preserve">
+    <value>Dette filnavn kan ikke bruges, prøv "{0}".</value>
+  </data>
+  <data name="LiveSnapshotLinkedFolder" xml:space="preserve">
+    <value>{0} er et link; skrivning afvises.</value>
+  </data>
+  <data name="LiveSnapshotMenu" xml:space="preserve">
+    <value>Live-øjebliksbilledfil...</value>
+  </data>
+  <data name="LiveSnapshotPrivacyHint" xml:space="preserve">
+    <value>Serienumre skrives aldrig til filen. Enhver, der kan skrive til den valgte mappe, kan erstatte filen; hold den i en mappe, du har tillid til, hvis andre programmer er afhængige af den.</value>
+  </data>
+  <data name="LiveSnapshotUseAppFolder" xml:space="preserve">
+    <value>Skriv filen ved siden af ZenTimings</value>
+  </data>
+  <data name="LiveSnapshotWriteFailed" xml:space="preserve">
+    <value>Live-øjebliksbilledfilen kunne ikke skrives.
+{0}</value>
+  </data>
+  <data name="LoadAdvancedTimingsError" xml:space="preserve">
+    <value>De avancerede timings kunne ikke indlæses:
+{0}</value>
+  </data>
+  <data name="LoadAdvancedTimingsFailed" xml:space="preserve">
+    <value>De avancerede timings kunne ikke indlæses.</value>
+  </data>
+  <data name="Loading" xml:space="preserve">
+    <value>Indlæser...</value>
+  </data>
+  <data name="LoadModuleDataFailed" xml:space="preserve">
+    <value>Fejl ved indlæsning af moduldata:
+{0}</value>
+  </data>
+  <data name="LoadModulesFailed" xml:space="preserve">
+    <value>Fejl ved indlæsning af moduler: {0}</value>
+  </data>
+  <data name="Location" xml:space="preserve">
+    <value>Placering</value>
+  </data>
+  <data name="Logical" xml:space="preserve">
+    <value>Logisk</value>
+  </data>
+  <data name="LogicalCore" xml:space="preserve">
+    <value>Logisk kerne</value>
+  </data>
+  <data name="MainWindowContents" xml:space="preserve">
+    <value>Hvad hovedvinduet viser</value>
+  </data>
+  <data name="ManageSensors" xml:space="preserve">
+    <value>Administrer sensorer</value>
+  </data>
+  <data name="Manufactured" xml:space="preserve">
+    <value>Produceret</value>
+  </data>
+  <data name="Manufacturer" xml:space="preserve">
+    <value>Producent</value>
+  </data>
+  <data name="Max" xml:space="preserve">
+    <value>Maks.</value>
+  </data>
+  <data name="Maximize" xml:space="preserve">
+    <value>Maksimér</value>
+  </data>
+  <data name="MbistResult" xml:space="preserve">
+    <value>MBIST-resultat</value>
+  </data>
+  <data name="MemoryBoost" xml:space="preserve">
+    <value>Memory boost</value>
+  </data>
+  <data name="MemoryConfiguration" xml:space="preserve">
+    <value>Hukommelseskonfiguration</value>
+  </data>
+  <data name="MemoryController" xml:space="preserve">
+    <value>Hukommelsescontroller</value>
+  </data>
+  <data name="MemoryControllerReadFailed" xml:space="preserve">
+    <value>Hukommelsescontrollerens konfiguration kunne ikke læses.</value>
+  </data>
+  <data name="MemoryMap" xml:space="preserve">
+    <value>Hukommelseskort</value>
+  </data>
+  <data name="MemoryModule" xml:space="preserve">
+    <value>Modul</value>
+  </data>
+  <data name="MemoryModules" xml:space="preserve">
+    <value>Hukommelsesmoduler</value>
+  </data>
+  <data name="MemoryProfileExpo" xml:space="preserve">
+    <value>Hukommelsesprofil (EXPO)</value>
+  </data>
+  <data name="MemoryPstateHint" xml:space="preserve">
+    <value>Hukommelses-P-state, som hukommelsescontrolleren kører i (P0 = fuld hastighed); APU'er skifter til lavere i tomgang</value>
+  </data>
+  <data name="MemorySettings" xml:space="preserve">
+    <value>Hukommelsesindstillinger</value>
+  </data>
+  <data name="MemorySpeed" xml:space="preserve">
+    <value>Hastighed</value>
+  </data>
+  <data name="MemoryTimings" xml:space="preserve">
+    <value>Hukommelsestimings</value>
+  </data>
+  <data name="MemoryType" xml:space="preserve">
+    <value>Hukommelsestype</value>
+  </data>
+  <data name="MemoryTypeEccCapable" xml:space="preserve">
+    <value>{0}, ECC-kompatibel</value>
+  </data>
+  <data name="Min" xml:space="preserve">
+    <value>Min.</value>
+  </data>
+  <data name="Minimize" xml:space="preserve">
+    <value>Minimér</value>
+  </data>
+  <data name="MinimizeToTray" xml:space="preserve">
+    <value>Minimér til meddelelsesområdet</value>
+  </data>
+  <data name="Missing" xml:space="preserve">
+    <value>mangler</value>
+  </data>
+  <data name="Mode" xml:space="preserve">
+    <value>Tilstand</value>
+  </data>
+  <data name="ModuleManufacturer" xml:space="preserve">
+    <value>Modulproducent</value>
+  </data>
+  <data name="Modules" xml:space="preserve">
+    <value>Moduler</value>
+  </data>
+  <data name="ModulesAndThermalSensorsLoaded" xml:space="preserve">
+    <value>{0} modul(er) indlæst - {1} temperatursensor(er)</value>
+  </data>
+  <data name="ModulesLoaded" xml:space="preserve">
+    <value>{0} modul(er) indlæst</value>
+  </data>
+  <data name="ModulesLoadedLimitedInfo" xml:space="preserve">
+    <value>{0} modul(er) indlæst - begrænsede oplysninger (ingen SPD/PMIC-data)</value>
+  </data>
+  <data name="ModuleType" xml:space="preserve">
+    <value>Modultype</value>
+  </data>
+  <data name="MotherboardSensors" xml:space="preserve">
+    <value>Bundkortsensorer</value>
+  </data>
+  <data name="MotherboardUnavailable" xml:space="preserve">
+    <value>Bundkort: i/t</value>
+  </data>
+  <data name="Name" xml:space="preserve">
+    <value>Navn</value>
+  </data>
+  <data name="Names" xml:space="preserve">
+    <value>Navne</value>
+  </data>
+  <data name="NewVersionAvailable" xml:space="preserve">
+    <value>Den nye version {0} er tilgængelig.
+Du bruger version {1}.</value>
+  </data>
+  <data name="No" xml:space="preserve">
+    <value>Nej</value>
+  </data>
+  <data name="NoApcbOptions" xml:space="preserve">
+    <value>Den startede APCB indeholder ingen indstillingstokens (alle indstillinger står på Auto).</value>
+  </data>
+  <data name="NoBackupApcb" xml:space="preserve">
+    <value>ingen backup-APCB</value>
+  </data>
+  <data name="NoData" xml:space="preserve">
+    <value>Ingen data</value>
+  </data>
+  <data name="NoDimmSlotSelected" xml:space="preserve">
+    <value>Der er ikke valgt noget DIMM-slot.</value>
+  </data>
+  <data name="NoEvents" xml:space="preserve">
+    <value>Ingen hændelser</value>
+  </data>
+  <data name="NoMemoryTimings" xml:space="preserve">
+    <value>Ingen hukommelsestimings tilgængelige.</value>
+  </data>
+  <data name="NoModulesDetected" xml:space="preserve">
+    <value>Ingen hukommelsesmoduler registreret</value>
+  </data>
+  <data name="NoModuleTelemetry" xml:space="preserve">
+    <value>Ingen telemetridata tilgængelige for dette modul</value>
+  </data>
+  <data name="None" xml:space="preserve">
+    <value>Ingen</value>
+  </data>
+  <data name="NonZeroByteCount" xml:space="preserve">
+    <value>{0} byte forskellige fra nul</value>
+  </data>
+  <data name="NoRadius" xml:space="preserve">
+    <value>Ingen radius</value>
+  </data>
+  <data name="NoSectionsSelected" xml:space="preserve">
+    <value>Intet er valgt.</value>
+  </data>
+  <data name="NoSensorsAvailable" xml:space="preserve">
+    <value>Ingen sensorer tilgængelige på dette system</value>
+  </data>
+  <data name="NoSpdData" xml:space="preserve">
+    <value>Ingen SPD-data tilgængelige.</value>
+  </data>
+  <data name="NotAvailable" xml:space="preserve">
+    <value>Ikke tilgængelig</value>
+  </data>
+  <data name="NotAvailableShort" xml:space="preserve">
+    <value>i/t</value>
+  </data>
+  <data name="NoTimingProfiles" xml:space="preserve">
+    <value>Ingen timingprofiler tilgængelige.</value>
+  </data>
+  <data name="NotInApob" xml:space="preserve">
+    <value>ikke i APOB</value>
+  </data>
+  <data name="NotNow" xml:space="preserve">
+    <value>Ikke nu</value>
+  </data>
+  <data name="NotSet" xml:space="preserve">
+    <value>Ikke angivet</value>
+  </data>
+  <data name="NoUpdateData" xml:space="preserve">
+    <value>Der blev ikke modtaget data.</value>
+  </data>
+  <data name="OdtDriveStrength" xml:space="preserve">
+    <value>ODT &amp; driverstyrke</value>
+  </data>
+  <data name="OdtDriveStrengthByBlock" xml:space="preserve">
+    <value>ODT &amp; driverstyrke pr. timingblok</value>
+  </data>
+  <data name="Off" xml:space="preserve">
+    <value>Fra</value>
+  </data>
+  <data name="OfferCrashReport" xml:space="preserve">
+    <value>ZenTimings lukkede uventet den {0}.
+
+Vil du sende en fejlfindingsrapport til udvikleren?</value>
+  </data>
+  <data name="OfferErrorReport" xml:space="preserve">
+    <value>{0}
+
+Du kan sende en fejlfindingsrapport til udvikleren for at hjælpe med at rette dette.</value>
+  </data>
+  <data name="Offset" xml:space="preserve">
+    <value>Offset</value>
+  </data>
+  <data name="OK" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="OpenApcbFailed" xml:space="preserve">
+    <value>Fejl ved åbning af APCB:
+{0}</value>
+  </data>
+  <data name="OpenApobFailed" xml:space="preserve">
+    <value>Fejl ved åbning af APOB:
+{0}</value>
+  </data>
+  <data name="OpenChangelogFailed" xml:space="preserve">
+    <value>Ændringsloggen kunne ikke åbnes: {0}</value>
+  </data>
+  <data name="OpenDebugReport" xml:space="preserve">
+    <value>Åbn ZenTimings-fejlfindingsrapport</value>
+  </data>
+  <data name="OpenDebugReportFailed" xml:space="preserve">
+    <value>Fejl ved åbning af fejlfindingsrapporten:
+{0}</value>
+  </data>
+  <data name="OpenDebugReportMenu" xml:space="preserve">
+    <value>Å_bn en fejlfindingsrapport (beta)...</value>
+  </data>
+  <data name="OpenFolder" xml:space="preserve">
+    <value>Åbn mappe</value>
+  </data>
+  <data name="OpenGitHub" xml:space="preserve">
+    <value>Åbn GitHub-siden</value>
+  </data>
+  <data name="OpenLinkFailed" xml:space="preserve">
+    <value>{0} kunne ikke åbnes: {1}</value>
+  </data>
+  <data name="OpenSensorsFailed" xml:space="preserve">
+    <value>Fejl ved åbning af sensorvinduet:
+{0}</value>
+  </data>
+  <data name="OpenSpdFailed" xml:space="preserve">
+    <value>Fejl ved åbning af SPD-info:
+{0}</value>
+  </data>
+  <data name="Option" xml:space="preserve">
+    <value>Indstilling</value>
+  </data>
+  <data name="OptionalEmail" xml:space="preserve">
+    <value>E-mail (valgfri)</value>
+  </data>
+  <data name="Options" xml:space="preserve">
+    <value>Indstillinger</value>
+  </data>
+  <data name="OptionsMenu" xml:space="preserve">
+    <value>_Indstillinger</value>
+  </data>
+  <data name="Overview" xml:space="preserve">
+    <value>Oversigt</value>
+  </data>
+  <data name="Package" xml:space="preserve">
+    <value>Pakke</value>
+  </data>
+  <data name="PartNumber" xml:space="preserve">
+    <value>Varenummer</value>
+  </data>
+  <data name="PawnIoInstallerExitCode" xml:space="preserve">
+    <value>PawnIO-installationsprogrammet afsluttede med koden {0}.</value>
+  </data>
+  <data name="PawnIoInstallerStartFailed" xml:space="preserve">
+    <value>PawnIO-installationsprogrammet kunne ikke startes.</value>
+  </data>
+  <data name="PawnIoInstallFailed" xml:space="preserve">
+    <value>PawnIO kunne ikke installeres.
+{0}</value>
+  </data>
+  <data name="PawnIoInstallPrompt" xml:space="preserve">
+    <value>ZenTimings læser hukommelsestimings og sensorer via PawnIO-driveren, som ikke er installeret på dette system.
+
+Vil du installere den medfølgende PawnIO{0} nu? PawnIO-installationsprogrammet åbnes, og ZenTimings genstarter, når det er færdigt.
+
+Uden driveren kan ZenTimings ikke køre og lukkes.
+
+PawnIO er open source: {1}</value>
+  </data>
+  <data name="PawnIoRequired" xml:space="preserve">
+    <value>PawnIO-driveren er påkrævet</value>
+  </data>
+  <data name="Physical" xml:space="preserve">
+    <value>Fysisk</value>
+  </data>
+  <data name="Plugins" xml:space="preserve">
+    <value>Plugins</value>
+  </data>
+  <data name="PmicHighTemperature" xml:space="preserve">
+    <value>PMIC maks. temp.</value>
+  </data>
+  <data name="PmicTemperature" xml:space="preserve">
+    <value>PMIC-temp.</value>
+  </data>
+  <data name="PmicVendorRevision" xml:space="preserve">
+    <value>{0} rev. {1}</value>
+  </data>
+  <data name="PmuTrainingFailure" xml:space="preserve">
+    <value>PMU-træningsfejl</value>
+  </data>
+  <data name="PngFileFilter" xml:space="preserve">
+    <value>PNG-filer (*.png)|*.png|Alle filer (*.*)|*.*</value>
+  </data>
+  <data name="PowerTableError" xml:space="preserve">
+    <value>Fejl i power-tabellen!</value>
+  </data>
+  <data name="PowerTableInitFailed" xml:space="preserve">
+    <value>Power-tabellen kunne ikke initialiseres.
+
+Luk programmet, og prøv igen. Hvis problemet fortsætter, kan du prøve at genstarte systemet.</value>
+  </data>
+  <data name="PowerTableSkipped" xml:space="preserve">
+    <value>Power-tabellen kunne ikke hentes.
+Springes over.</value>
+  </data>
+  <data name="PreparingUpdate" xml:space="preserve">
+    <value>Forbereder opdatering...</value>
+  </data>
+  <data name="PrintSerialNumbers" xml:space="preserve">
+    <value>Vis serienumre</value>
+  </data>
+  <data name="ProcessorOdtPullDownHint" xml:space="preserve">
+    <value>Processorens ODT-impedans, pull-down</value>
+  </data>
+  <data name="ProcessorOdtPullUpHint" xml:space="preserve">
+    <value>Processorens ODT-impedans, pull-up</value>
+  </data>
+  <data name="Profiles" xml:space="preserve">
+    <value>Profiler</value>
+  </data>
+  <data name="Rank" xml:space="preserve">
+    <value>Rank</value>
+  </data>
+  <data name="RawCard" xml:space="preserve">
+    <value>Raw card</value>
+  </data>
+  <data name="ReadingApcb" xml:space="preserve">
+    <value>Læser APCB fra SPI-flashen...</value>
+  </data>
+  <data name="ReadingPowerTable" xml:space="preserve">
+    <value>Læser power-tabellen</value>
+  </data>
+  <data name="ReadingPowerTableElapsed" xml:space="preserve">
+    <value>Læser power-tabellen ({0} s)</value>
+  </data>
+  <data name="ReadingSpd" xml:space="preserve">
+    <value>Læser SPD-data…</value>
+  </data>
+  <data name="ReadSpdFailed" xml:space="preserve">
+    <value>Fejl ved læsning af SPD: {0}</value>
+  </data>
+  <data name="ReadSpdWarning" xml:space="preserve">
+    <value>Advarsel: SPD-data kunne ikke læses - {0}</value>
+  </data>
+  <data name="Ready" xml:space="preserve">
+    <value>Klar</value>
+  </data>
+  <data name="ReferenceId" xml:space="preserve">
+    <value>Reference-id</value>
+  </data>
+  <data name="ReferenceIdHint" xml:space="preserve">
+    <value>Nævn dette id, hvis du skriver om problemet på GitHub eller i foraene.</value>
+  </data>
+  <data name="RefreshingPartialSpd" xml:space="preserve">
+    <value>Delvis SPD registreret, opdaterer…</value>
+  </data>
+  <data name="RefreshMode" xml:space="preserve">
+    <value>Refresh</value>
+  </data>
+  <data name="RefreshSensorsFailed" xml:space="preserve">
+    <value>Fejl ved opdatering af sensorer: {0}</value>
+  </data>
+  <data name="RefreshTelemetryFailed" xml:space="preserve">
+    <value>Fejl ved opdatering af telemetri: {0}</value>
+  </data>
+  <data name="Register" xml:space="preserve">
+    <value>Register</value>
+  </data>
+  <data name="ReleaseChannel" xml:space="preserve">
+    <value>Udgivelseskanal</value>
+  </data>
+  <data name="RemoveService" xml:space="preserve">
+    <value>Fjern tjenesten</value>
+  </data>
+  <data name="ReportAdvancedModeOff" xml:space="preserve">
+    <value>Avanceret tilstand er slået fra, så power-tabellen, APOB, AOD og AGESA-data er ikke med i rapporten.</value>
+  </data>
+  <data name="ReportCopyFailed" xml:space="preserve">
+    <value>Rapporten blev sendt, men der kunne ikke gemmes en kopi</value>
+  </data>
+  <data name="ReportCopySaved" xml:space="preserve">
+    <value>Der blev gemt en kopi af rapporten</value>
+  </data>
+  <data name="ReportCopySaveFailed" xml:space="preserve">
+    <value>Den sendte rapport kunne ikke gemmes: {0}</value>
+  </data>
+  <data name="ReportErrorDetailsHint" xml:space="preserve">
+    <value>Fejlmeddelelsen og de tilhørende linjer fra nedbrudsloggen, tilføjet sidst i rapporten.</value>
+  </data>
+  <data name="ReportFileFilter" xml:space="preserve">
+    <value>Tekstfiler (*.txt;*.log)|*.txt;*.log|Alle filer (*.*)|*.*</value>
+  </data>
+  <data name="ReportIntro" xml:space="preserve">
+    <value>Rapporten går direkte til udvikleren af ZenTimings og hjælper med at finde dit problem.</value>
+  </data>
+  <data name="ReportPrivacyHint" xml:space="preserve">
+    <value>Kun det, der vises ovenfor, sendes. Serienumre medtages kun, hvis 'Vis serienumre' var slået til, da rapporten blev oprettet.</value>
+  </data>
+  <data name="ReportProblem" xml:space="preserve">
+    <value>Rapportér et problem...</value>
+  </data>
+  <data name="ReportProblemMenu" xml:space="preserve">
+    <value>_Rapportér et problem...</value>
+  </data>
+  <data name="ReportRateLimit" xml:space="preserve">
+    <value>Der er sendt for mange rapporter fra din forbindelse. Prøv igen senere.</value>
+  </data>
+  <data name="ReportScreenshotFailed" xml:space="preserve">
+    <value>Hovedvinduet kunne ikke optages.</value>
+  </data>
+  <data name="ReportScreenshotHint" xml:space="preserve">
+    <value>Et billede af hovedvinduet, så udvikleren kan se det samme som dig.</value>
+  </data>
+  <data name="ReportSendFailed" xml:space="preserve">
+    <value>Rapporten kunne ikke sendes: {0}</value>
+  </data>
+  <data name="ReportSent" xml:space="preserve">
+    <value>Rapport sendt</value>
+  </data>
+  <data name="ReportServerError" xml:space="preserve">
+    <value>Serveren returnerede en fejl ({0}).</value>
+  </data>
+  <data name="ReportServerTimeout" xml:space="preserve">
+    <value>Serveren svarede ikke i tide. Prøv igen senere.</value>
+  </data>
+  <data name="ReportServerUnavailable" xml:space="preserve">
+    <value>Serveren kunne ikke nås. Kontrollér din internetforbindelse, og prøv igen.</value>
+  </data>
+  <data name="ReportTextSize" xml:space="preserve">
+    <value>{0} tekst</value>
+  </data>
+  <data name="ReportThankYou" xml:space="preserve">
+    <value>Tak! Udvikleren vil se på det.</value>
+  </data>
+  <data name="ReportThankYouWithEmail" xml:space="preserve">
+    <value>Tak! Udvikleren vil se på det og kontakter dig måske via e-mail.</value>
+  </data>
+  <data name="ReportUnexpectedResponse" xml:space="preserve">
+    <value>Serveren sendte et uventet svar.</value>
+  </data>
+  <data name="RequiresWindows11" xml:space="preserve">
+    <value>Kræver Windows 11</value>
+  </data>
+  <data name="ResetSettings" xml:space="preserve">
+    <value>Nulstil</value>
+  </data>
+  <data name="ResetStats" xml:space="preserve">
+    <value>Nulstil statistik</value>
+  </data>
+  <data name="ResizeWindowHint" xml:space="preserve">
+    <value>Dobbeltklik for at tilpasse, træk for at ændre størrelse</value>
+  </data>
+  <data name="Resources" xml:space="preserve">
+    <value>Ressourcer</value>
+  </data>
+  <data name="Restart" xml:space="preserve">
+    <value>Genstart</value>
+  </data>
+  <data name="RestartFailed" xml:space="preserve">
+    <value>{0} kunne ikke genstartes.
+{1}</value>
+  </data>
+  <data name="RestoreWindow" xml:space="preserve">
+    <value>Gendan</value>
+  </data>
+  <data name="RowColumnAddressBits" xml:space="preserve">
+    <value>{0} række- / {1} kolonnebit</value>
+  </data>
+  <data name="Save" xml:space="preserve">
+    <value>Gem</value>
+  </data>
+  <data name="SaveAs" xml:space="preserve">
+    <value>Gem som</value>
+  </data>
+  <data name="SaveAsMenu" xml:space="preserve">
+    <value>Gem som...</value>
+  </data>
+  <data name="SaveEllipsis" xml:space="preserve">
+    <value>Gem...</value>
+  </data>
+  <data name="SaveFailed" xml:space="preserve">
+    <value>Kunne ikke gemme: {0}</value>
+  </data>
+  <data name="SaveScreenshotFailed" xml:space="preserve">
+    <value>Skærmbilledet kunne ikke gemmes: {0}</value>
+  </data>
+  <data name="SaveSettingsFailed" xml:space="preserve">
+    <value>Indstillingerne kunne ikke gemmes i filen!</value>
+  </data>
+  <data name="SaveWindowPosition" xml:space="preserve">
+    <value>Gem placering ved lukning</value>
+  </data>
+  <data name="Screenshot" xml:space="preserve">
+    <value>Skærmbillede</value>
+  </data>
+  <data name="ScreenshotCopied" xml:space="preserve">
+    <value>Skærmbillede kopieret til udklipsholderen.</value>
+  </data>
+  <data name="ScreenshotTitle" xml:space="preserve">
+    <value>ZenTimings-skærmbillede</value>
+  </data>
+  <data name="SdramWidth" xml:space="preserve">
+    <value>SDRAM-bredde</value>
+  </data>
+  <data name="SearchTimings" xml:space="preserve">
+    <value>Søg i timings...</value>
+  </data>
+  <data name="Second" xml:space="preserve">
+    <value>s</value>
+  </data>
+  <data name="Seconds" xml:space="preserve">
+    <value>sekunder</value>
+  </data>
+  <data name="SelectScreenshotFolder" xml:space="preserve">
+    <value>Vælg en mappe til skærmbilleder</value>
+  </data>
+  <data name="Send" xml:space="preserve">
+    <value>Send</value>
+  </data>
+  <data name="SendDebugReport" xml:space="preserve">
+    <value>Send fejlfindingsrapport</value>
+  </data>
+  <data name="SendEllipsis" xml:space="preserve">
+    <value>Send...</value>
+  </data>
+  <data name="Sending" xml:space="preserve">
+    <value>Sender...</value>
+  </data>
+  <data name="SendReportEllipsis" xml:space="preserve">
+    <value>Send rapport...</value>
+  </data>
+  <data name="SendToDeveloper" xml:space="preserve">
+    <value>Send til udvikleren</value>
+  </data>
+  <data name="Sensor" xml:space="preserve">
+    <value>Sensor</value>
+  </data>
+  <data name="Sensors" xml:space="preserve">
+    <value>Sensorer</value>
+  </data>
+  <data name="SensorsMenu" xml:space="preserve">
+    <value>_Sensorer</value>
+  </data>
+  <data name="SensorSources" xml:space="preserve">
+    <value>Sensorkilder</value>
+  </data>
+  <data name="SensorsRunningTime" xml:space="preserve">
+    <value>Kørt i: {0}</value>
+  </data>
+  <data name="SerialNumber" xml:space="preserve">
+    <value>Serienummer</value>
+  </data>
+  <data name="SerialNumberShort" xml:space="preserve">
+    <value>Serienr.</value>
+  </data>
+  <data name="Setting" xml:space="preserve">
+    <value>Indstilling</value>
+  </data>
+  <data name="SettingsApplyOnRestart" xml:space="preserve">
+    <value>Nogle indstillinger anvendes ved næste start.</value>
+  </data>
+  <data name="SettingsSaved" xml:space="preserve">
+    <value>Indstillingerne er gemt.</value>
+  </data>
+  <data name="SettingStatus" xml:space="preserve">
+    <value>{0} (status 0x{1:X4})</value>
+  </data>
+  <data name="Show" xml:space="preserve">
+    <value>Vis</value>
+  </data>
+  <data name="ShowDriverError" xml:space="preserve">
+    <value>Vis fejl, når driveren ikke er indlæst</value>
+  </data>
+  <data name="ShowingSpd" xml:space="preserve">
+    <value>SPD for {0}</value>
+  </data>
+  <data name="SignatureDownloadFailed" xml:space="preserve">
+    <value>Signaturfilen kunne ikke hentes.
+Opdateringen er annulleret af sikkerhedshensyn.</value>
+  </data>
+  <data name="SingleInstance" xml:space="preserve">
+    <value>Kun én forekomst</value>
+  </data>
+  <data name="Size" xml:space="preserve">
+    <value>Størrelse</value>
+  </data>
+  <data name="Skip" xml:space="preserve">
+    <value>Spring over</value>
+  </data>
+  <data name="SkipAppUpdateVersion" xml:space="preserve">
+    <value>Spørg ikke om denne opdatering igen</value>
+  </data>
+  <data name="SkipDriverUpdateVersion" xml:space="preserve">
+    <value>Påmind mig ikke om denne version igen</value>
+  </data>
+  <data name="Slot" xml:space="preserve">
+    <value>Slot</value>
+  </data>
+  <data name="SmallRadius" xml:space="preserve">
+    <value>Lille radius</value>
+  </data>
+  <data name="SmbiosHandle" xml:space="preserve">
+    <value>SMBIOS-handle</value>
+  </data>
+  <data name="SmuDriverMissing" xml:space="preserve">
+    <value>Ryzen SMU-modulet er ikke indlæst.
+Sørg for, at PawnIO-driveren er installeret korrekt.</value>
+  </data>
+  <data name="SnapWindows" xml:space="preserve">
+    <value>Fastgør vinduer til hinanden</value>
+  </data>
+  <data name="SocOdtHint" xml:space="preserve">
+    <value>SoC ODT, som DRAM'en får oplyst (MR17)</value>
+  </data>
+  <data name="Source" xml:space="preserve">
+    <value>Kilde</value>
+  </data>
+  <data name="SpdBankGroups.one" xml:space="preserve">
+    <value>{0} gruppe x {1} = {2} banker</value>
+  </data>
+  <data name="SpdBankGroups.other" xml:space="preserve">
+    <value>{0} grupper x {1} = {2} banker</value>
+  </data>
+  <data name="SpdBusWidth" xml:space="preserve">
+    <value>{0} bit</value>
+  </data>
+  <data name="SpdBusWidthEcc" xml:space="preserve">
+    <value>{0} bit + {1} bit ECC</value>
+  </data>
+  <data name="SpdBusWidthEccPerSubChannel" xml:space="preserve">
+    <value>{0} bit + {1} bit ECC pr. underkanal</value>
+  </data>
+  <data name="SpdBusWidthSubChannels" xml:space="preserve">
+    <value>{0} bit ({1}x {2}-bit underkanaler)</value>
+  </data>
+  <data name="SpdBusWidthSubChannelsEcc" xml:space="preserve">
+    <value>{0} bit ({1}x {2}-bit underkanaler) + {3} bit ECC pr. underkanal</value>
+  </data>
+  <data name="SpdDataUnavailable" xml:space="preserve">
+    <value>i/t (ingen SPD-data)</value>
+  </data>
+  <data name="SpdDieDensityDies" xml:space="preserve">
+    <value>{0}, {1} dies pr. pakke</value>
+  </data>
+  <data name="SpdDieDensityDiesOddRanks" xml:space="preserve">
+    <value>{0}, {1} dies pr. pakke (ulige ranks {2})</value>
+  </data>
+  <data name="SpdDieDensityOddRanks" xml:space="preserve">
+    <value>{0} (ulige ranks {1})</value>
+  </data>
+  <data name="SpdDumpError" xml:space="preserve">
+    <value>SPD-dump mislykkedes: {0}</value>
+  </data>
+  <data name="SpdDumpFailed" xml:space="preserve">
+    <value>Dump mislykkedes.</value>
+  </data>
+  <data name="SpdDumpReturnedFalse" xml:space="preserve">
+    <value>SPD-dump mislykkedes. Handlingen returnerede false.</value>
+  </data>
+  <data name="SpdDumpSaved" xml:space="preserve">
+    <value>SPD dumpet til {0}</value>
+  </data>
+  <data name="SpdFileFilter" xml:space="preserve">
+    <value>SPD-filer (*.spd)|*.spd|Binære filer (*.bin)|*.bin|Alle filer (*.*)|*.*</value>
+  </data>
+  <data name="SpdHub" xml:space="preserve">
+    <value>SPD-hub</value>
+  </data>
+  <data name="SpdHubTemperature" xml:space="preserve">
+    <value>SPD-hub-temp.</value>
+  </data>
+  <data name="SpdInformation" xml:space="preserve">
+    <value>SPD-oplysninger</value>
+  </data>
+  <data name="SpdModulesLoaded" xml:space="preserve">
+    <value>{0} SPD-modul(er) indlæst</value>
+  </data>
+  <data name="SpdNoProfiles" xml:space="preserve">
+    <value>ingen</value>
+  </data>
+  <data name="SpdNotDetected" xml:space="preserve">
+    <value>Ingen SPD-data registreret</value>
+  </data>
+  <data name="SpdProfileList.one" xml:space="preserve">
+    <value>profil {1}</value>
+  </data>
+  <data name="SpdProfileList.other" xml:space="preserve">
+    <value>profiler {1}</value>
+  </data>
+  <data name="SpdRanks.one" xml:space="preserve">
+    <value>{0} rank</value>
+  </data>
+  <data name="SpdRanks.other" xml:space="preserve">
+    <value>{0} ranks</value>
+  </data>
+  <data name="SpdRanksLogical.one" xml:space="preserve">
+    <value>{0} rank, {1} logiske</value>
+  </data>
+  <data name="SpdRanksLogical.other" xml:space="preserve">
+    <value>{0} ranks, {1} logiske</value>
+  </data>
+  <data name="SpdRegisterRevision" xml:space="preserve">
+    <value>{0} (rev. 0x{1:X2})</value>
+  </data>
+  <data name="SpdRevision" xml:space="preserve">
+    <value>SPD-revision</value>
+  </data>
+  <data name="SpdTimingMinimum" xml:space="preserve">
+    <value>{0} ps, min. {1} nCK</value>
+  </data>
+  <data name="Speed" xml:space="preserve">
+    <value>Hastighed</value>
+  </data>
+  <data name="Stable" xml:space="preserve">
+    <value>Stabil</value>
+  </data>
+  <data name="StableOnly" xml:space="preserve">
+    <value>Kun stabile versioner</value>
+  </data>
+  <data name="StableUpdateAvailable" xml:space="preserve">
+    <value>Stabil opdatering tilgængelig</value>
+  </data>
+  <data name="StartMinimized" xml:space="preserve">
+    <value>Start minimeret</value>
+  </data>
+  <data name="StartupAndWindow" xml:space="preserve">
+    <value>Start og vindue</value>
+  </data>
+  <data name="StartupTask" xml:space="preserve">
+    <value>Startopgave</value>
+  </data>
+  <data name="SupportedCl" xml:space="preserve">
+    <value>Understøttede CL</value>
+  </data>
+  <data name="Svi2Plugin" xml:space="preserve">
+    <value>SVI2-plugin</value>
+  </data>
+  <data name="System" xml:space="preserve">
+    <value>System</value>
+  </data>
+  <data name="SystemDefaultLanguage" xml:space="preserve">
+    <value>Systemstandard</value>
+  </data>
+  <data name="SystemInfo" xml:space="preserve">
+    <value>Systemoplysninger</value>
+  </data>
+  <data name="SystemInfoWindowTitle" xml:space="preserve">
+    <value>Systemoplysninger</value>
+  </data>
+  <data name="TableSize" xml:space="preserve">
+    <value>Tabelstørrelse</value>
+  </data>
+  <data name="Temperature" xml:space="preserve">
+    <value>Temperatur</value>
+  </data>
+  <data name="TextExportFormat" xml:space="preserve">
+    <value>Tekst (sti = værdi)</value>
+  </data>
+  <data name="TextFileFilter" xml:space="preserve">
+    <value>Tekstfiler (*.txt)|*.txt|Alle filer (*.*)|*.*</value>
+  </data>
+  <data name="TextFileFilterLower" xml:space="preserve">
+    <value>tekstfiler (*.txt)|*.txt|Alle filer (*.*)|*.*</value>
+  </data>
+  <data name="Theme" xml:space="preserve">
+    <value>Tema</value>
+  </data>
+  <data name="ThemeBlack" xml:space="preserve">
+    <value>Black</value>
+  </data>
+  <data name="ThemeBurntOrange" xml:space="preserve">
+    <value>Burnt Orange</value>
+  </data>
+  <data name="ThemeDark" xml:space="preserve">
+    <value>Dark</value>
+  </data>
+  <data name="ThemeDarkMint" xml:space="preserve">
+    <value>Dark Mint</value>
+  </data>
+  <data name="ThemeDarkMintGradient" xml:space="preserve">
+    <value>Dark Mint Gradient</value>
+  </data>
+  <data name="ThemeLight" xml:space="preserve">
+    <value>Light</value>
+  </data>
+  <data name="ThemeRetroWave" xml:space="preserve">
+    <value>Retro Wave</value>
+  </data>
+  <data name="ThermalSensor" xml:space="preserve">
+    <value>Temperatursensor</value>
+  </data>
+  <data name="ThermalSensors" xml:space="preserve">
+    <value>Temperatursensorer</value>
+  </data>
+  <data name="Thickness" xml:space="preserve">
+    <value>Tykkelse</value>
+  </data>
+  <data name="Threads" xml:space="preserve">
+    <value>Tråde</value>
+  </data>
+  <data name="Timing" xml:space="preserve">
+    <value>Timing</value>
+  </data>
+  <data name="TimingBlockCount" xml:space="preserve">
+    <value>{0} timingblokke</value>
+  </data>
+  <data name="Timings" xml:space="preserve">
+    <value>Timings</value>
+  </data>
+  <data name="TimingsPanelUnavailable" xml:space="preserve">
+    <value>Intet timingpanel til denne hukommelsestype.</value>
+  </data>
+  <data name="TimingsShown" xml:space="preserve">
+    <value>{0} timings vist på tværs af {1} kanal(er).</value>
+  </data>
+  <data name="ToggleModuleInfo" xml:space="preserve">
+    <value>Vis/skjul moduloplysninger</value>
+  </data>
+  <data name="ToggleSection" xml:space="preserve">
+    <value>Skjul / udvid sektion</value>
+  </data>
+  <data name="Token" xml:space="preserve">
+    <value>Token</value>
+  </data>
+  <data name="TokensAndStatus" xml:space="preserve">
+    <value>Tokens / status</value>
+  </data>
+  <data name="ToolsMenu" xml:space="preserve">
+    <value>_Værktøjer</value>
+  </data>
+  <data name="TopOfSystemMemory" xml:space="preserve">
+    <value>Hukommelsens øvre grænse</value>
+  </data>
+  <data name="TotalPower" xml:space="preserve">
+    <value>Samlet effekt</value>
+  </data>
+  <data name="TrademarkNotice" xml:space="preserve">
+    <value>Logoerne for ASUS, G.Skill, MSI, Colorful, OriginCode og Biwin samt andre varemærker tilhører deres respektive ejere.</value>
+  </data>
+  <data name="TrainedApob" xml:space="preserve">
+    <value>Trænet (APOB)</value>
+  </data>
+  <data name="Type" xml:space="preserve">
+    <value>Type</value>
+  </data>
+  <data name="UclkRatio" xml:space="preserve">
+    <value>UCLK-forhold</value>
+  </data>
+  <data name="UnexpectedError" xml:space="preserve">
+    <value>Der opstod en uventet fejl: {0}</value>
+  </data>
+  <data name="UnexpectedErrorWithLog" xml:space="preserve">
+    <value>Der opstod en uventet fejl: {0}
+
+Detaljerne er skrevet til {1}</value>
+  </data>
+  <data name="UninstallInpOutOnExit" xml:space="preserve">
+    <value>Afinstallér inpoutx64-driveren ved lukning</value>
+  </data>
+  <data name="UninstallNotifications" xml:space="preserve">
+    <value>Meddelelser ved afinstallation</value>
+  </data>
+  <data name="Unknown" xml:space="preserve">
+    <value>Ukendt</value>
+  </data>
+  <data name="UnknownCpu" xml:space="preserve">
+    <value>Ukendt CPU</value>
+  </data>
+  <data name="UnknownDieStepping" xml:space="preserve">
+    <value>(Ukendt 0x{0:X2})</value>
+  </data>
+  <data name="UnknownError" xml:space="preserve">
+    <value>ukendt fejl</value>
+  </data>
+  <data name="UnknownToken" xml:space="preserve">
+    <value>Ukendt token</value>
+  </data>
+  <data name="UnreadableSettings" xml:space="preserve">
+    <value>Ugyldig eller forældet indstillingsfil!
+Indstillingerne nulstilles til standard, og alle tilpassede indstillinger går tabt.</value>
+  </data>
+  <data name="UnreadableSettingsBackup" xml:space="preserve">
+    <value>Ugyldig eller forældet indstillingsfil!
+Indstillingerne nulstilles til standard, og alle tilpassede indstillinger går tabt.
+
+Den gamle fil er gemt som {0}</value>
+  </data>
+  <data name="Unsupported" xml:space="preserve">
+    <value>Ikke understøttet</value>
+  </data>
+  <data name="UnsupportedCpu" xml:space="preserve">
+    <value>CPU understøttes ikke</value>
+  </data>
+  <data name="UnsupportedCpuFamily" xml:space="preserve">
+    <value>CPU-familien understøttes ikke.</value>
+  </data>
+  <data name="UnsupportedCpuModel" xml:space="preserve">
+    <value>CPU-modellen understøttes ikke.</value>
+  </data>
+  <data name="UnsupportedCpuModelTitle" xml:space="preserve">
+    <value>CPU-model understøttes ikke</value>
+  </data>
+  <data name="UnsupportedSpd" xml:space="preserve">
+    <value>Ugyldig eller ikke-understøttet SPD (enhedstype 0x{0:X2})</value>
+  </data>
+  <data name="Update" xml:space="preserve">
+    <value>Opdater</value>
+  </data>
+  <data name="UpdateAvailable" xml:space="preserve">
+    <value>Opdatering tilgængelig</value>
+  </data>
+  <data name="UpdateCheckError" xml:space="preserve">
+    <value>Der opstod en fejl under søgningen efter opdateringer:
+{0}</value>
+  </data>
+  <data name="UpdateCheckFailed" xml:space="preserve">
+    <value>Søgning efter opdateringer mislykkedes</value>
+  </data>
+  <data name="UpdateCheckFailedWithHint" xml:space="preserve">
+    <value>{0}
+
+Kontrollen ved start kan slås fra her og slås til igen under Indstillinger.</value>
+  </data>
+  <data name="UpdateChecksumMismatch" xml:space="preserve">
+    <value>Bekræftelse af opdateringen mislykkedes. Kontrolsummen for den hentede fil svarer ikke til den forventede værdi.
+Opdateringen er annulleret af sikkerhedshensyn.</value>
+  </data>
+  <data name="UpdateDownloadFailed" xml:space="preserve">
+    <value>Opdateringen kunne ikke hentes:
+{0}</value>
+  </data>
+  <data name="UpdateExeMissing" xml:space="preserve">
+    <value>Den hentede opdatering indeholder ikke ZenTimings.exe.
+Opdateringen er annulleret.</value>
+  </data>
+  <data name="UpdateFailed" xml:space="preserve">
+    <value>Opdatering mislykkedes</value>
+  </data>
+  <data name="UpdateMetadataSignatureInvalid" xml:space="preserve">
+    <value>Bekræftelse af signaturen på opdateringens metadata mislykkedes. Opdaterings-XML'en kan være blevet manipuleret. Opdateringen er annulleret af sikkerhedshensyn.</value>
+  </data>
+  <data name="UpdateNotNewer" xml:space="preserve">
+    <value>Den hentede version ({0}) er ikke nyere end den installerede version ({1}).
+Opdateringen er annulleret af sikkerhedshensyn.</value>
+  </data>
+  <data name="UpdateNow" xml:space="preserve">
+    <value>Opdater nu</value>
+  </data>
+  <data name="UpdateServerUnavailable" xml:space="preserve">
+    <value>Der er problemer med at nå opdateringsserveren. Kontrollér din internetforbindelse, og prøv igen senere.</value>
+  </data>
+  <data name="UpdateSignatureInvalid" xml:space="preserve">
+    <value>Bekræftelse af opdateringens signatur mislykkedes. Den hentede fil kan være blevet manipuleret.
+Opdateringen er annulleret af sikkerhedshensyn.</value>
+  </data>
+  <data name="UpdateStartupTaskFailed" xml:space="preserve">
+    <value>Windows-startopgaven kunne ikke opdateres.</value>
+  </data>
+  <data name="UpdateTitle" xml:space="preserve">
+    <value>ZenTimings-opdatering</value>
+  </data>
+  <data name="Value" xml:space="preserve">
+    <value>Værdi</value>
+  </data>
+  <data name="VerifyingChecksum" xml:space="preserve">
+    <value>Bekræfter kontrolsum...</value>
+  </data>
+  <data name="VerifyingSignature" xml:space="preserve">
+    <value>Bekræfter digital signatur...</value>
+  </data>
+  <data name="VerifyingUpdate" xml:space="preserve">
+    <value>Bekræfter opdatering...</value>
+  </data>
+  <data name="Version" xml:space="preserve">
+    <value>Version</value>
+  </data>
+  <data name="VersionNumber" xml:space="preserve">
+    <value>Version {0}</value>
+  </data>
+  <data name="ViewFullScreenshot" xml:space="preserve">
+    <value>Vis hele skærmbilledet</value>
+  </data>
+  <data name="VisitMotherboardPage" xml:space="preserve">
+    <value>Klik for at besøge siden for {0}</value>
+  </data>
+  <data name="Voltage" xml:space="preserve">
+    <value>Spænding</value>
+  </data>
+  <data name="Voltages" xml:space="preserve">
+    <value>Spændinger</value>
+  </data>
+  <data name="WaitingForDriverCleanup" xml:space="preserve">
+    <value>Venter på oprydning af driveren...</value>
+  </data>
+  <data name="Warning" xml:space="preserve">
+    <value>Advarsel</value>
+  </data>
+  <data name="WckCkRatioHint" xml:space="preserve">
+    <value>Forhold mellem WCK og CK; data kører på WCK</value>
+  </data>
+  <data name="WhatHappened" xml:space="preserve">
+    <value>Hvad skete der?</value>
+  </data>
+  <data name="WhatsNew" xml:space="preserve">
+    <value>Nyheder</value>
+  </data>
+  <data name="WheaErrorsSinceBoot" xml:space="preserve">
+    <value>Fejl siden start</value>
+  </data>
+  <data name="Win32ErrorDescription" xml:space="preserve">
+    <value>{0} (fejl {1})</value>
+  </data>
+  <data name="Yes" xml:space="preserve">
+    <value>Ja</value>
+  </data>
+  <data name="Copyright" xml:space="preserve">
+    <value>Copyright {0}</value>
+  </data>
+  <data name="Author" xml:space="preserve">
+    <value>Forfatter: {0}</value>
+  </data>
+</root>

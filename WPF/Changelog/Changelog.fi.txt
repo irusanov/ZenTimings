@@ -1,0 +1,7 @@
+# v143.764 beta Nov 30, 2026
+ - Käyttöliittymä käännetty 24 kielelle, uusi Kieli-asetus
+ - Käynnistyksen I/O-ajurivirheet kertovat nyt syyn ja korjausohjeen
+ - Automaattinen poisto kysyy ennen käytöstä poistetun ajuripalvelun poistamista
+ - Vianmääritysraportti kertoo, miksi I/O-ajuri ei ole käytettävissä, sen sijaan että se epäonnistuisi
+ - Käynnistys on nopeampi, koska BCLK-mittaukset tehdään nyt taustalla
+ - Asetukset-ikkuna järjestetty uudelleen pidempiä käännöksiä varten

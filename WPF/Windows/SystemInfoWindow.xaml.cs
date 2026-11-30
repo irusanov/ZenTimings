@@ -11,6 +11,7 @@ using ZenStates.Core.Hardware.Aod;
 using ZenStates.Core.Hardware.DRAM;
 using ZenStates.Core.OHWM;
 using ZenTimings.Common;
+using ZenTimings.Localization;
 using ZenTimings.Settings;
 using ZenTimings.Utils;
 using static ZenTimings.Common.BiosMemController;
@@ -138,7 +139,7 @@ namespace ZenTimings.Windows
 
                     var nameColumn = new System.Windows.Controls.DataGridTextColumn
                     {
-                        Header = "Name",
+                        Header = UiText.Get("Name"),
                         Binding = new System.Windows.Data.Binding("PropertyName"),
                         ElementStyle = (System.Windows.Style)this.FindResource("TimingNameTextStyle"),
                         HeaderStyle = (System.Windows.Style)this.FindResource("SectionGridColumnHeaderStyle"),

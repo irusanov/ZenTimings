@@ -1,0 +1,36 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!--
+    Checks the user interface texts: the neutral English file against the code (keys used in C# and XAML, the
+    ZenStates-Core status enums), any language file against the English one, and UiText / CoreText at run time.
+    No hardware access. Run: dotnet run -c Debug (exit code 0 = all checks passed).
+  -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net472</TargetFramework>
+    <LangVersion>7.3</LangVersion>
+    <RootNamespace>ZenTimings.LocalizationTests</RootNamespace>
+    <EnableDefaultEmbeddedResourceItems>false</EnableDefaultEmbeddedResourceItems>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\ZenStates-Core\ZenStates-Core.csproj" />
+    <Reference Include="System.Xml.Linq" />
+  </ItemGroup>
+  <ItemGroup>
+    <!-- The WPF localization code has no WPF dependencies and is compiled in here as is -->
+    <Compile Include="..\..\WPF\Localization\UiText.cs" Link="Linked\UiText.cs" />
+    <Compile Include="..\..\WPF\Localization\LanguageCatalog.cs" Link="Linked\LanguageCatalog.cs" />
+    <Compile Include="..\..\WPF\Localization\CoreText.cs" Link="Linked\CoreText.cs" />
+    <EmbeddedResource Include="..\..\WPF\Localization\Strings.resx" Link="Linked\Strings.resx">
+      <LogicalName>ZenTimings.Localization.Strings.resources</LogicalName>
+    </EmbeddedResource>
+    <!-- Test-only languages, to check discovery, the fallback chain, plurals and broken placeholders -->
+    <EmbeddedResource Include="TestData\Strings.de.resx">
+      <WithCulture>false</WithCulture>
+      <LogicalName>ZenTimings.Localization.Strings.de.resources</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TestData\Strings.de-AT.resx">
+      <WithCulture>false</WithCulture>
+      <LogicalName>ZenTimings.Localization.Strings.de-AT.resources</LogicalName>
+    </EmbeddedResource>
+  </ItemGroup>
+</Project>
