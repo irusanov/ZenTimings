@@ -229,6 +229,9 @@ Nincs tárolva az APCB-ben (Auto)</value>
   <data name="AutoOpen" xml:space="preserve">
     <value>Automatikus megnyitás</value>
   </data>
+  <data name="AutoOption" xml:space="preserve">
+    <value>Automatikus</value>
+  </data>
   <data name="AutoRefresh" xml:space="preserve">
     <value>Automatikus frissítés</value>
   </data>
@@ -1222,10 +1225,10 @@ Az illesztőprogram nélkül {1}. A ZenTimings többi része a szokásos módon 
     <value>Állítsa vissza a "sc config inpoutx64 start= demand" paranccsal egy rendszergazdai parancssorban, majd indítsa újra a ZenTimingst. Ha ezt elutasítja, a szolgáltatás saját eltávolítása helyett forduljon az informatikai rendszergazdához (ez a gép szervezet által felügyeltnek tűnik).</value>
   </data>
   <data name="IODriver.FixServiceDisabled" xml:space="preserve">
-    <value>Ha nem Ön tiltotta le, valószínűleg egy Windows-frissítés vagy biztonsági eszköz tette meg az illesztőprogram ismert biztonsági problémái miatt. A ZenTimings nélküle is fut, de {0}. Ha mégis használni szeretné, saját felelősségére futtassa a "sc config inpoutx64 start= demand" parancsot egy rendszergazdai parancssorban, és indítsa újra a számítógépet.</value>
+    <value>Ha nem Ön tiltotta le, valószínűleg egy Windows-frissítés vagy biztonsági eszköz tette meg az illesztőprogram ismert biztonsági problémái miatt. Az illesztőprogram újbóli használatához futtassa rendszergazdaként a ZenTimings mappájából az uninstall_inpoutx64_driver.bat fájlt, vagy kapcsolja be a(z) „Az inpoutx64 illesztőprogram eltávolítása bezáráskor” beállítást a(z) Beállítások részben, majd zárja be a ZenTimingset (letiltott szolgáltatás eltávolítása előtt rákérdez). A ZenTimings a következő indításakor újra telepíti az illesztőprogramot. Csak akkor tegye meg, ha megbízik az illesztőprogramban, mert ez feloldja a védelmet.</value>
   </data>
   <data name="IODriver.FixServiceDisabledManaged" xml:space="preserve">
-    <value>A módosítás előtt forduljon az informatikai rendszergazdához: valószínűleg szándékosan tiltották le, és az újraengedélyezése vagy eltávolítása megkerülné a szervezet beállításait. A ZenTimings nélküle is fut, de {0}.</value>
+    <value>A módosítás előtt forduljon az informatikai rendszergazdához: valószínűleg szándékosan tiltották le, és az újraengedélyezése vagy eltávolítása megkerülné a szervezet beállításait.</value>
   </data>
   <data name="IODriver.FixServiceNotCreated" xml:space="preserve">
     <value>Indítsa újra a számítógépet, és indítsa a ZenTimingst rendszergazdaként. Ha továbbra sem sikerül, ellenőrizze, hogy a memóriaintegritás és a Microsoft sebezhető illesztőprogramok tiltólistája nem blokkolja-e az illesztőprogramot (lásd a részleteket).</value>

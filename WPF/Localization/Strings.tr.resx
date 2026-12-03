@@ -229,6 +229,9 @@ APCB'de saklanmıyor (Auto)</value>
   <data name="AutoOpen" xml:space="preserve">
     <value>Otomatik aç</value>
   </data>
+  <data name="AutoOption" xml:space="preserve">
+    <value>Otomatik</value>
+  </data>
   <data name="AutoRefresh" xml:space="preserve">
     <value>Otomatik yenileme</value>
   </data>
@@ -1222,10 +1225,10 @@ Sürücü olmadan {1}. ZenTimings'in geri kalanı her zamanki gibi çalışır. 
     <value>Yönetici komut isteminde "sc config inpoutx64 start= demand" ile geri ayarlayın, ardından ZenTimings'i yeniden başlatın. Bu reddedilirse hizmeti kendiniz kaldırmak yerine BT yöneticinize başvurun (bu bilgisayar bir kuruluş tarafından yönetiliyor gibi görünüyor).</value>
   </data>
   <data name="IODriver.FixServiceDisabled" xml:space="preserve">
-    <value>Siz devre dışı bırakmadıysanız, büyük olasılıkla bu sürücünün bilinen güvenlik sorunları nedeniyle bir Windows güncellemesi veya güvenlik aracı yaptı. ZenTimings onsuz çalışır, ancak {0}. Yine de kullanmak isterseniz, riski size ait olmak üzere yönetici komut isteminde "sc config inpoutx64 start= demand" komutunu çalıştırın ve bilgisayarı yeniden başlatın.</value>
+    <value>Siz devre dışı bırakmadıysanız, büyük olasılıkla bu sürücünün bilinen güvenlik sorunları nedeniyle bir Windows güncellemesi veya güvenlik aracı yaptı. Sürücüyü yeniden kullanmak için uninstall_inpoutx64_driver.bat dosyasını ZenTimings klasöründen yönetici olarak çalıştırın veya Seçenekler bölümünde “Kapanışta inpoutx64 sürücüsünü kaldır” seçeneğini açıp ZenTimings’i kapatın (devre dışı bir hizmeti kaldırmadan önce sorar). ZenTimings, bir sonraki başlatılışında sürücüyü yeniden yükler. Korumayı kaldırdığı için bunu yalnızca sürücüye güveniyorsanız yapın.</value>
   </data>
   <data name="IODriver.FixServiceDisabledManaged" xml:space="preserve">
-    <value>Değiştirmeden önce BT yöneticinize başvurun: büyük olasılıkla bilerek devre dışı bırakıldı ve yeniden etkinleştirmek veya kaldırmak kuruluşunuzun ayarlarını atlatır. ZenTimings onsuz çalışır, ancak {0}.</value>
+    <value>Değiştirmeden önce BT yöneticinize başvurun: büyük olasılıkla bilerek devre dışı bırakıldı ve yeniden etkinleştirmek veya kaldırmak kuruluşunuzun ayarlarını atlatır.</value>
   </data>
   <data name="IODriver.FixServiceNotCreated" xml:space="preserve">
     <value>Bilgisayarı yeniden başlatın ve ZenTimings'i yönetici olarak başlatın. Hâlâ başarısız olursa Bellek Bütünlüğü ve Microsoft Güvenlik Açığı Bulunan Sürücü Engelleme Listesi'nin sürücüyü engellemediğini denetleyin (ayrıntılara bakın).</value>

@@ -233,6 +233,10 @@ Not stored in the APCB (Auto)</value>
   <data name="AutoOpen" xml:space="preserve">
     <value>Auto-open</value>
   </data>
+  <data name="AutoOption" xml:space="preserve">
+    <value>Auto</value>
+    <comment>Dropdown item in Options (corner radius, voltage sensor source); Options has space, so the full word is fine</comment>
+  </data>
   <data name="AutoRefresh" xml:space="preserve">
     <value>Auto refresh</value>
   </data>
@@ -1287,10 +1291,10 @@ Without the driver, {1}. The rest of ZenTimings works as usual. You can turn thi
     <value>Set it back with "sc config inpoutx64 start= demand" in an administrator command prompt, then start ZenTimings again. If that is refused, contact your IT administrator (this PC looks managed by an organization) instead of removing the service yourself.</value>
   </data>
   <data name="IODriver.FixServiceDisabled" xml:space="preserve">
-    <value>If you did not disable it yourself, a Windows update or a security tool probably did, because of known security problems with this driver. ZenTimings runs without it, but {0}. To use it anyway, at your own risk, run "sc config inpoutx64 start= demand" in an administrator command prompt and restart the computer.</value>
+    <value>If you did not disable it yourself, a Windows update or a security tool probably did, because of known security problems with this driver. To use the driver again, run uninstall_inpoutx64_driver.bat from the ZenTimings folder as administrator, or turn on "Uninstall inpoutx64 driver on close" in Options and close ZenTimings (it asks before removing a disabled service; allow it). ZenTimings installs the driver again the next time it starts. Do this only if you trust the driver, because it undoes the protection.</value>
   </data>
   <data name="IODriver.FixServiceDisabledManaged" xml:space="preserve">
-    <value>Contact your IT administrator before changing it: it was most likely disabled on purpose, and re-enabling or removing it would go around your organization's settings. ZenTimings runs without it, but {0}.</value>
+    <value>Contact your IT administrator before changing it: it was most likely disabled on purpose, and re-enabling or removing it would go around your organization's settings.</value>
   </data>
   <data name="IODriver.FixServiceNotCreated" xml:space="preserve">
     <value>Restart the computer and start ZenTimings as administrator. If it still fails, check that Memory Integrity and the Microsoft Vulnerable Driver Blocklist are not blocking the driver (see details).</value>

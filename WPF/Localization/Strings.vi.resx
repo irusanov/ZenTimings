@@ -229,6 +229,9 @@ Không lưu trong APCB (Auto)</value>
   <data name="AutoOpen" xml:space="preserve">
     <value>Tự động mở</value>
   </data>
+  <data name="AutoOption" xml:space="preserve">
+    <value>Tự động</value>
+  </data>
   <data name="AutoRefresh" xml:space="preserve">
     <value>Tự động làm mới</value>
   </data>
@@ -1222,10 +1225,10 @@ Không có driver, {1}. Phần còn lại của ZenTimings vẫn hoạt động 
     <value>Đặt lại bằng "sc config inpoutx64 start= demand" trong dấu nhắc lệnh quản trị, rồi khởi động lại ZenTimings. Nếu bị từ chối, hãy liên hệ quản trị viên IT (máy tính này có vẻ do một tổ chức quản lý) thay vì tự gỡ dịch vụ.</value>
   </data>
   <data name="IODriver.FixServiceDisabled" xml:space="preserve">
-    <value>Nếu bạn không tự vô hiệu hóa, có thể một bản cập nhật Windows hoặc công cụ bảo mật đã làm vậy do các vấn đề bảo mật đã biết của driver này. ZenTimings vẫn chạy mà không có nó, nhưng {0}. Nếu vẫn muốn dùng, tự chịu rủi ro, hãy chạy "sc config inpoutx64 start= demand" trong dấu nhắc lệnh quản trị và khởi động lại máy tính.</value>
+    <value>Nếu bạn không tự vô hiệu hóa, có thể một bản cập nhật Windows hoặc công cụ bảo mật đã làm vậy do các vấn đề bảo mật đã biết của driver này. Để dùng lại trình điều khiển, hãy chạy uninstall_inpoutx64_driver.bat trong thư mục ZenTimings bằng quyền quản trị viên, hoặc bật “Gỡ driver inpoutx64 khi đóng” trong Tùy chọn rồi đóng ZenTimings (ứng dụng sẽ hỏi trước khi gỡ một dịch vụ đã bị vô hiệu hóa). ZenTimings sẽ cài đặt lại trình điều khiển ở lần khởi động tiếp theo. Chỉ làm vậy nếu bạn tin tưởng trình điều khiển, vì việc này hủy bỏ lớp bảo vệ.</value>
   </data>
   <data name="IODriver.FixServiceDisabledManaged" xml:space="preserve">
-    <value>Hãy liên hệ quản trị viên IT trước khi thay đổi: rất có thể nó đã bị vô hiệu hóa có chủ đích, và bật lại hoặc gỡ bỏ sẽ vượt qua cài đặt của tổ chức bạn. ZenTimings vẫn chạy mà không có nó, nhưng {0}.</value>
+    <value>Hãy liên hệ quản trị viên IT trước khi thay đổi: rất có thể nó đã bị vô hiệu hóa có chủ đích, và bật lại hoặc gỡ bỏ sẽ vượt qua cài đặt của tổ chức bạn.</value>
   </data>
   <data name="IODriver.FixServiceNotCreated" xml:space="preserve">
     <value>Khởi động lại máy tính và chạy ZenTimings với quyền quản trị. Nếu vẫn thất bại, hãy kiểm tra Tính toàn vẹn bộ nhớ và Danh sách chặn driver có lỗ hổng của Microsoft không chặn driver (xem chi tiết).</value>

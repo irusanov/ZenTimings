@@ -229,6 +229,9 @@ APCB에 저장되지 않음 (Auto)</value>
   <data name="AutoOpen" xml:space="preserve">
     <value>자동으로 열기</value>
   </data>
+  <data name="AutoOption" xml:space="preserve">
+    <value>자동</value>
+  </data>
   <data name="AutoRefresh" xml:space="preserve">
     <value>자동 새로 고침</value>
   </data>
@@ -1222,10 +1225,10 @@ APCB에 저장되지 않음 (Auto)</value>
     <value>관리자 명령 프롬프트에서 "sc config inpoutx64 start= demand"로 되돌린 후 ZenTimings를 다시 시작하세요. 거부되면 직접 서비스를 제거하지 말고 IT 관리자에게 문의하세요(이 PC는 조직에서 관리하는 것으로 보입니다).</value>
   </data>
   <data name="IODriver.FixServiceDisabled" xml:space="preserve">
-    <value>직접 비활성화하지 않았다면, 이 드라이버의 알려진 보안 문제 때문에 Windows 업데이트나 보안 도구가 비활성화했을 가능성이 높습니다. ZenTimings는 드라이버 없이도 실행되지만 {0}. 그래도 위험을 감수하고 사용하려면 관리자 명령 프롬프트에서 "sc config inpoutx64 start= demand"를 실행하고 컴퓨터를 다시 시작하세요.</value>
+    <value>직접 비활성화하지 않았다면, 이 드라이버의 알려진 보안 문제 때문에 Windows 업데이트나 보안 도구가 비활성화했을 가능성이 높습니다. 드라이버를 다시 사용하려면 관리자 권한으로 ZenTimings 폴더의 uninstall_inpoutx64_driver.bat를 실행하거나, 옵션에서 "종료 시 inpoutx64 드라이버 제거"을(를) 켜고 ZenTimings를 닫으세요(비활성화된 서비스를 제거하기 전에 확인을 묻습니다). ZenTimings는 다음에 시작될 때 드라이버를 다시 설치합니다. 보호가 해제되므로 드라이버를 신뢰하는 경우에만 실행하세요.</value>
   </data>
   <data name="IODriver.FixServiceDisabledManaged" xml:space="preserve">
-    <value>변경하기 전에 IT 관리자에게 문의하세요: 의도적으로 비활성화되었을 가능성이 높으며, 다시 활성화하거나 제거하면 조직의 설정을 우회하게 됩니다. ZenTimings는 드라이버 없이도 실행되지만 {0}.</value>
+    <value>변경하기 전에 IT 관리자에게 문의하세요: 의도적으로 비활성화되었을 가능성이 높으며, 다시 활성화하거나 제거하면 조직의 설정을 우회하게 됩니다.</value>
   </data>
   <data name="IODriver.FixServiceNotCreated" xml:space="preserve">
     <value>컴퓨터를 다시 시작하고 ZenTimings를 관리자 권한으로 시작하세요. 그래도 실패하면 메모리 무결성과 Microsoft 취약한 드라이버 차단 목록이 드라이버를 차단하지 않는지 확인하세요(세부 정보 참조).</value>

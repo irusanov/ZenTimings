@@ -229,6 +229,9 @@
   <data name="AutoOpen" xml:space="preserve">
     <value>自动打开</value>
   </data>
+  <data name="AutoOption" xml:space="preserve">
+    <value>自动</value>
+  </data>
   <data name="AutoRefresh" xml:space="preserve">
     <value>自动刷新</value>
   </data>
@@ -1222,10 +1225,10 @@
     <value>在管理员命令提示符中运行 "sc config inpoutx64 start= demand" 将其改回，然后重新启动 ZenTimings。如果被拒绝，请联系 IT 管理员（此电脑似乎由组织管理），而不要自行删除服务。</value>
   </data>
   <data name="IODriver.FixServiceDisabled" xml:space="preserve">
-    <value>如果不是你自己禁用的，很可能是 Windows 更新或安全工具因此驱动程序已知的安全问题而将其禁用。ZenTimings 在没有它的情况下也能运行，但{0}。如仍要使用（风险自负），请在管理员命令提示符中运行 "sc config inpoutx64 start= demand" 并重启计算机。</value>
+    <value>如果不是你自己禁用的，很可能是 Windows 更新或安全工具因此驱动程序已知的安全问题而将其禁用。要再次使用该驱动程序，请以管理员身份运行 ZenTimings 文件夹中的 uninstall_inpoutx64_driver.bat，或在“选项”中启用“关闭时卸载 inpoutx64 驱动程序”并关闭 ZenTimings（移除已禁用的服务前会先询问）。ZenTimings 会在下次启动时重新安装驱动程序。这会取消保护，因此仅在你信任该驱动程序时才这样做。</value>
   </data>
   <data name="IODriver.FixServiceDisabledManaged" xml:space="preserve">
-    <value>更改前请联系 IT 管理员：它很可能是被有意禁用的，重新启用或删除会绕过你所在组织的设置。ZenTimings 在没有它的情况下也能运行，但{0}。</value>
+    <value>更改前请联系 IT 管理员：它很可能是被有意禁用的，重新启用或删除会绕过你所在组织的设置。</value>
   </data>
   <data name="IODriver.FixServiceNotCreated" xml:space="preserve">
     <value>重启计算机，并以管理员身份启动 ZenTimings。如果仍然失败，请检查内存完整性和 Microsoft 易受攻击驱动程序阻止列表是否阻止了该驱动程序（参见详细信息）。</value>

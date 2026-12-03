@@ -337,7 +337,7 @@
                             Grid.Column="1"
                             Grid.ColumnSpan="2"
                             Style="{StaticResource SettingCombo}">
-                            <ComboBoxItem Content="{loc:Text Automatic}" />
+                            <ComboBoxItem Content="{loc:Text AutoOption}" />
                             <ComboBoxItem Content="{loc:Text NoRadius}" />
                             <ComboBoxItem Content="{loc:Text DefaultRadius}" />
                             <ComboBoxItem Content="{loc:Text SmallRadius}" />

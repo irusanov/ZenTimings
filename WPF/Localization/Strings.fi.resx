@@ -229,6 +229,9 @@ Ei tallennettu APCB:hen (Auto)</value>
   <data name="AutoOpen" xml:space="preserve">
     <value>Avaa automaattisesti</value>
   </data>
+  <data name="AutoOption" xml:space="preserve">
+    <value>Automaattinen</value>
+  </data>
   <data name="AutoRefresh" xml:space="preserve">
     <value>Automaattinen päivitys</value>
   </data>
@@ -1222,10 +1225,10 @@ Ilman ajuria {1}. Muu osa ZenTimingsista toimii normaalisti. Voit ottaa tämän 
     <value>Palauta se komennolla "sc config inpoutx64 start= demand" järjestelmänvalvojan komentokehotteessa ja käynnistä ZenTimings uudelleen. Jos tämä evätään, ota yhteyttä IT-ylläpitoon (tämä tietokone näyttää olevan organisaation hallinnoima) sen sijaan, että poistaisit palvelun itse.</value>
   </data>
   <data name="IODriver.FixServiceDisabled" xml:space="preserve">
-    <value>Jos et poistanut sitä käytöstä itse, Windows-päivitys tai tietoturvatyökalu luultavasti teki sen tämän ajurin tunnettujen tietoturvaongelmien vuoksi. ZenTimings toimii ilman sitä, mutta {0}. Jos haluat silti käyttää sitä omalla vastuullasi, suorita "sc config inpoutx64 start= demand" järjestelmänvalvojan komentokehotteessa ja käynnistä tietokone uudelleen.</value>
+    <value>Jos et poistanut sitä käytöstä itse, Windows-päivitys tai tietoturvatyökalu luultavasti teki sen tämän ajurin tunnettujen tietoturvaongelmien vuoksi. Voit ottaa ohjaimen takaisin käyttöön suorittamalla järjestelmänvalvojana tiedoston uninstall_inpoutx64_driver.bat ZenTimings-kansiosta tai ottamalla käyttöön asetuksen "Poista inpoutx64-ajuri suljettaessa" kohdassa Asetukset ja sulkemalla ZenTimingsin (se kysyy ennen kuin poistaa käytöstä poistetun palvelun). ZenTimings asentaa ohjaimen uudelleen seuraavalla käynnistyskerralla. Tee tämä vain, jos luotat ohjaimeen, koska se kumoaa suojauksen.</value>
   </data>
   <data name="IODriver.FixServiceDisabledManaged" xml:space="preserve">
-    <value>Ota yhteyttä IT-ylläpitoon ennen muutoksia: se on todennäköisesti poistettu käytöstä tarkoituksella, ja sen uudelleen käyttöönotto tai poistaminen ohittaisi organisaatiosi asetukset. ZenTimings toimii ilman sitä, mutta {0}.</value>
+    <value>Ota yhteyttä IT-ylläpitoon ennen muutoksia: se on todennäköisesti poistettu käytöstä tarkoituksella, ja sen uudelleen käyttöönotto tai poistaminen ohittaisi organisaatiosi asetukset.</value>
   </data>
   <data name="IODriver.FixServiceNotCreated" xml:space="preserve">
     <value>Käynnistä tietokone uudelleen ja käynnistä ZenTimings järjestelmänvalvojana. Jos se epäonnistuu edelleen, tarkista, etteivät muistin eheys ja Microsoftin haavoittuvien ajurien estoluettelo estä ajuria (katso tiedot).</value>

@@ -183,7 +183,7 @@ namespace ZenTimings.Windows
                 string displayText;
                 if (source == VoltageSensorSource.Auto)
                 {
-                    displayText = UiText.Get("Automatic");
+                    displayText = UiText.Get("AutoOption");
                 }
                 else if (source == VoltageSensorSource.SuperIo)
                 {

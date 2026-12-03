@@ -241,6 +241,9 @@ Nav saglabāts APCB (Auto)</value>
   <data name="AutoOpen" xml:space="preserve">
     <value>Atvērt automātiski</value>
   </data>
+  <data name="AutoOption" xml:space="preserve">
+    <value>Automātiski</value>
+  </data>
   <data name="AutoRefresh" xml:space="preserve">
     <value>Automātiska atsvaidzināšana</value>
   </data>
@@ -1234,10 +1237,10 @@ Bez draivera {1}. Pārējā ZenTimings daļa darbojas kā parasti. Šo ziņojumu
     <value>Atjaunojiet to ar "sc config inpoutx64 start= demand" administratora komandu uzvednē, pēc tam palaidiet ZenTimings vēlreiz. Ja tas tiek atteikts, sazinieties ar IT administratoru (šis dators, šķiet, ir organizācijas pārvaldīts), nevis noņemiet pakalpojumu paši.</value>
   </data>
   <data name="IODriver.FixServiceDisabled" xml:space="preserve">
-    <value>Ja jūs to neatspējojāt paši, to, visticamāk, izdarīja Windows atjauninājums vai drošības rīks šī draivera zināmo drošības problēmu dēļ. ZenTimings darbojas bez tā, bet {0}. Lai to tomēr izmantotu uz savu risku, palaidiet "sc config inpoutx64 start= demand" administratora komandu uzvednē un restartējiet datoru.</value>
+    <value>Ja jūs to neatspējojāt paši, to, visticamāk, izdarīja Windows atjauninājums vai drošības rīks šī draivera zināmo drošības problēmu dēļ. Lai atkal izmantotu draiveri, palaidiet uninstall_inpoutx64_driver.bat no ZenTimings mapes kā administrators vai ieslēdziet “Atinstalēt inpoutx64 draiveri, aizverot” sadaļā Opcijas un aizveriet ZenTimings (pirms atspējota pakalpojuma noņemšanas tas vaicā). ZenTimings nākamajā startēšanas reizē draiveri instalēs vēlreiz. Dariet to tikai tad, ja uzticaties draiverim, jo tas atceļ aizsardzību.</value>
   </data>
   <data name="IODriver.FixServiceDisabledManaged" xml:space="preserve">
-    <value>Pirms izmaiņām sazinieties ar IT administratoru: tas, visticamāk, tika atspējots apzināti, un tā atkārtota iespējošana vai noņemšana apietu jūsu organizācijas iestatījumus. ZenTimings darbojas bez tā, bet {0}.</value>
+    <value>Pirms izmaiņām sazinieties ar IT administratoru: tas, visticamāk, tika atspējots apzināti, un tā atkārtota iespējošana vai noņemšana apietu jūsu organizācijas iestatījumus.</value>
   </data>
   <data name="IODriver.FixServiceNotCreated" xml:space="preserve">
     <value>Restartējiet datoru un palaidiet ZenTimings kā administrators. Ja tas joprojām neizdodas, pārbaudiet, vai atmiņas integritāte un Microsoft ievainojamo draiveru bloķēšanas saraksts nebloķē draiveri (skatiet detaļas).</value>

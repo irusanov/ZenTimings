@@ -229,6 +229,9 @@ Ikke lagret i APCB (Auto)</value>
   <data name="AutoOpen" xml:space="preserve">
     <value>Åpne automatisk</value>
   </data>
+  <data name="AutoOption" xml:space="preserve">
+    <value>Automatisk</value>
+  </data>
   <data name="AutoRefresh" xml:space="preserve">
     <value>Automatisk oppdatering</value>
   </data>
@@ -1222,10 +1225,10 @@ Uten driveren gjelder: {1}. Resten av ZenTimings fungerer som vanlig. Du kan sl�
     <value>Sett den tilbake med "sc config inpoutx64 start= demand" i en ledetekst som administrator, og start deretter ZenTimings på nytt. Hvis det nektes, kontakter du IT-administratoren din (denne PC-en ser ut til å være administrert av en organisasjon) i stedet for å fjerne tjenesten selv.</value>
   </data>
   <data name="IODriver.FixServiceDisabled" xml:space="preserve">
-    <value>Hvis du ikke har deaktivert den selv, har sannsynligvis en Windows-oppdatering eller et sikkerhetsverktøy gjort det på grunn av kjente sikkerhetsproblemer med denne driveren. ZenTimings kjører uten den, men {0}. Hvis du vil bruke den likevel, på egen risiko, kjører du "sc config inpoutx64 start= demand" i en ledetekst som administrator og starter datamaskinen på nytt.</value>
+    <value>Hvis du ikke har deaktivert den selv, har sannsynligvis en Windows-oppdatering eller et sikkerhetsverktøy gjort det på grunn av kjente sikkerhetsproblemer med denne driveren. For å bruke driveren igjen kan du kjøre uninstall_inpoutx64_driver.bat fra ZenTimings-mappen som administrator, eller slå på «Avinstaller inpoutx64-driveren ved lukking» under Innstillinger og lukke ZenTimings (den spør før den fjerner en deaktivert tjeneste). ZenTimings installerer driveren på nytt neste gang det starter. Gjør dette bare hvis du stoler på driveren, siden det opphever beskyttelsen.</value>
   </data>
   <data name="IODriver.FixServiceDisabledManaged" xml:space="preserve">
-    <value>Kontakt IT-administratoren din før du endrer den: den er mest sannsynlig deaktivert med vilje, og å aktivere eller fjerne den ville omgå organisasjonens innstillinger. ZenTimings kjører uten den, men {0}.</value>
+    <value>Kontakt IT-administratoren din før du endrer den: den er mest sannsynlig deaktivert med vilje, og å aktivere eller fjerne den ville omgå organisasjonens innstillinger.</value>
   </data>
   <data name="IODriver.FixServiceNotCreated" xml:space="preserve">
     <value>Start datamaskinen på nytt og start ZenTimings som administrator. Hvis det fortsatt mislykkes, kontrollerer du at minneintegritet og Microsoft Vulnerable Driver Blocklist ikke blokkerer driveren (se detaljene).</value>

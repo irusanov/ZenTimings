@@ -241,6 +241,9 @@ Neuloženo v APCB (Auto)</value>
   <data name="AutoOpen" xml:space="preserve">
     <value>Otevírat automaticky</value>
   </data>
+  <data name="AutoOption" xml:space="preserve">
+    <value>Automaticky</value>
+  </data>
   <data name="AutoRefresh" xml:space="preserve">
     <value>Automatické obnovení</value>
   </data>
@@ -1234,10 +1237,10 @@ Bez ovladače {1}. Zbytek ZenTimings funguje normálně. Tuto zprávu můžete z
     <value>Nastavte jej zpět příkazem "sc config inpoutx64 start= demand" v příkazovém řádku správce a pak ZenTimings spusťte znovu. Pokud je to odmítnuto, obraťte se na správce IT (tento počítač vypadá jako spravovaný organizací) místo toho, abyste službu odebírali sami.</value>
   </data>
   <data name="IODriver.FixServiceDisabled" xml:space="preserve">
-    <value>Pokud jste ji nezakázali sami, pravděpodobně to udělala aktualizace Windows nebo bezpečnostní nástroj kvůli známým bezpečnostním problémům tohoto ovladače. ZenTimings běží i bez něj, ale {0}. Chcete-li jej přesto používat, na vlastní riziko, spusťte "sc config inpoutx64 start= demand" v příkazovém řádku správce a restartujte počítač.</value>
+    <value>Pokud jste ji nezakázali sami, pravděpodobně to udělala aktualizace Windows nebo bezpečnostní nástroj kvůli známým bezpečnostním problémům tohoto ovladače. Chcete-li ovladač znovu používat, spusťte jako správce soubor uninstall_inpoutx64_driver.bat ze složky ZenTimings, nebo v části Možnosti zapněte „Odinstalovat ovladač inpoutx64 při zavření“ a zavřete ZenTimings (před odebráním zakázané služby se zeptá). ZenTimings při dalším spuštění ovladač nainstaluje znovu. Udělejte to jen tehdy, pokud ovladači důvěřujete, protože tím se ochrana ruší.</value>
   </data>
   <data name="IODriver.FixServiceDisabledManaged" xml:space="preserve">
-    <value>Před změnou se obraťte na správce IT: nejspíše byla zakázána záměrně a její opětovné zapnutí nebo odebrání by obešlo nastavení vaší organizace. ZenTimings běží i bez něj, ale {0}.</value>
+    <value>Před změnou se obraťte na správce IT: nejspíše byla zakázána záměrně a její opětovné zapnutí nebo odebrání by obešlo nastavení vaší organizace.</value>
   </data>
   <data name="IODriver.FixServiceNotCreated" xml:space="preserve">
     <value>Restartujte počítač a spusťte ZenTimings jako správce. Pokud to stále selhává, ověřte, že ovladač neblokuje integrita paměti a seznam blokovaných zranitelných ovladačů Microsoftu (viz podrobnosti).</value>

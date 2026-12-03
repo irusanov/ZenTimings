@@ -229,6 +229,9 @@ Non memorizzato nell'APCB (Auto)</value>
   <data name="AutoOpen" xml:space="preserve">
     <value>Apertura auto</value>
   </data>
+  <data name="AutoOption" xml:space="preserve">
+    <value>Automatico</value>
+  </data>
   <data name="AutoRefresh" xml:space="preserve">
     <value>Aggiornamento auto</value>
   </data>
@@ -1222,10 +1225,10 @@ Senza il driver, {1}. Il resto di ZenTimings funziona normalmente. Puoi riattiva
     <value>Ripristinalo con "sc config inpoutx64 start= demand" in un prompt dei comandi da amministratore, quindi avvia di nuovo ZenTimings. Se viene rifiutato, contatta il tuo amministratore IT (questo PC sembra gestito da un'organizzazione) invece di rimuovere tu il servizio.</value>
   </data>
   <data name="IODriver.FixServiceDisabled" xml:space="preserve">
-    <value>Se non l'hai disattivato tu, probabilmente l'ha fatto un aggiornamento di Windows o uno strumento di sicurezza, a causa di noti problemi di sicurezza di questo driver. ZenTimings funziona senza, ma {0}. Per usarlo comunque, a tuo rischio, esegui "sc config inpoutx64 start= demand" in un prompt dei comandi da amministratore e riavvia il computer.</value>
+    <value>Se non l'hai disattivato tu, probabilmente l'ha fatto un aggiornamento di Windows o uno strumento di sicurezza, a causa di noti problemi di sicurezza di questo driver. Per usare di nuovo il driver, esegui uninstall_inpoutx64_driver.bat dalla cartella di ZenTimings come amministratore, oppure attiva «Disinstalla il driver inpoutx64 alla chiusura» in Opzioni e chiudi ZenTimings (chiede conferma prima di rimuovere un servizio disabilitato). ZenTimings installa di nuovo il driver al prossimo avvio. Fallo solo se ti fidi del driver, perché annulla la protezione.</value>
   </data>
   <data name="IODriver.FixServiceDisabledManaged" xml:space="preserve">
-    <value>Contatta il tuo amministratore IT prima di modificarlo: molto probabilmente è stato disattivato di proposito, e riattivarlo o rimuoverlo aggirerebbe le impostazioni della tua organizzazione. ZenTimings funziona senza, ma {0}.</value>
+    <value>Contatta il tuo amministratore IT prima di modificarlo: molto probabilmente è stato disattivato di proposito, e riattivarlo o rimuoverlo aggirerebbe le impostazioni della tua organizzazione.</value>
   </data>
   <data name="IODriver.FixServiceNotCreated" xml:space="preserve">
     <value>Riavvia il computer e avvia ZenTimings come amministratore. Se non funziona ancora, verifica che l'integrità della memoria e la Microsoft Vulnerable Driver Blocklist non blocchino il driver (vedi i dettagli).</value>
