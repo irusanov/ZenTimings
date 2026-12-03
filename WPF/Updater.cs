@@ -348,7 +348,7 @@ namespace ZenTimings
                 {
                     try
                     {
-                        if (DownloadAndApplyUpdate(downloadUrl, checksumUrl, zipSignatureUrl, installedVersion))
+                        if (DownloadAndApplyUpdate(downloadUrl, checksumUrl, zipSignatureUrl, installedVersion, updaterArgs.Checksum))
                         {
                             if (!manual) SplashWindow.Stop();
                             Application.Current.Shutdown();
@@ -379,7 +379,8 @@ namespace ZenTimings
             }
         }
 
-        private bool DownloadAndApplyUpdate(string downloadUrl, string checksumUrl, string zipSignatureUrl, Version installedVersion)
+        private bool DownloadAndApplyUpdate(string downloadUrl, string checksumUrl, string zipSignatureUrl, Version installedVersion,
+            UpdaterArgsChecksum signedChecksum)
         {
             var progressWindow = new UpdateProgressWindow();
             progressWindow.Show();
@@ -392,7 +393,7 @@ namespace ZenTimings
 
             try
             {
-                return DownloadAndApplyUpdateCore(downloadUrl, checksumUrl, zipSignatureUrl, installedVersion, progressWindow);
+                return DownloadAndApplyUpdateCore(downloadUrl, checksumUrl, zipSignatureUrl, installedVersion, signedChecksum, progressWindow);
             }
             catch
             {
@@ -416,8 +417,27 @@ namespace ZenTimings
                 MessageBoxImage.Error);
         }
 
+        /// <summary>
+        /// Checks the zip against the hash carried in the signed update feed (the optional Checksum element).
+        /// Unlike the .sha256 file next to the zip, this hash is covered by the feed signature.
+        /// A feed without the element skips the check, so feeds written before it existed still work.
+        /// A hash that is present but empty or of an unsupported algorithm fails the update.
+        /// </summary>
+        private static bool SignedChecksumMatches(UpdaterArgsChecksum signedChecksum, byte[] zipData)
+        {
+            if (signedChecksum == null)
+                return true;
+
+            string algorithm = (signedChecksum.algorithm ?? "SHA256").Trim().Replace("-", string.Empty);
+            if (!string.Equals(algorithm, "SHA256", StringComparison.OrdinalIgnoreCase))
+                return false;
+
+            string expected = (signedChecksum.Value ?? string.Empty).Trim();
+            return string.Equals(ComputeHash(zipData, "SHA256"), expected, StringComparison.OrdinalIgnoreCase);
+        }
+
         private bool DownloadAndApplyUpdateCore(string downloadUrl, string checksumUrl, string zipSignatureUrl,
-            Version installedVersion, UpdateProgressWindow progressWindow)
+            Version installedVersion, UpdaterArgsChecksum signedChecksum, UpdateProgressWindow progressWindow)
         {
             string expectedHash;
             byte[] zipSignature;
@@ -534,6 +554,14 @@ namespace ZenTimings
 
             string actualHash = ComputeHash(zipData, "SHA256");
             if (!string.Equals(actualHash, expectedHash, StringComparison.OrdinalIgnoreCase))
+            {
+                ShowUpdateFailed(progressWindow,
+                    UiText.Get("UpdateChecksumMismatch"));
+                return false;
+            }
+
+            // Verify the hash from the signed feed, if the feed has one
+            if (!SignedChecksumMatches(signedChecksum, zipData))
             {
                 ShowUpdateFailed(progressWindow,
                     UiText.Get("UpdateChecksumMismatch"));
