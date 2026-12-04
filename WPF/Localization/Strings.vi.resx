@@ -1,0 +1,2465 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Machine translation, not reviewed by a native speaker.
+  User interface texts in Tiếng Việt (vi). See LOCALIZATION.md: same keys and {0}, {1}... placeholders as Strings.resx.
+-->
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="About" xml:space="preserve">
+    <value>Giới thiệu</value>
+  </data>
+  <data name="AboutMenu" xml:space="preserve">
+    <value>_Giới thiệu</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>Đang hoạt động</value>
+  </data>
+  <data name="ActiveApcbInstance" xml:space="preserve">
+    <value>Phiên bản APCB đang hoạt động</value>
+  </data>
+  <data name="ActiveMemoryClock" xml:space="preserve">
+    <value>MemClk đang hoạt động</value>
+  </data>
+  <data name="Address" xml:space="preserve">
+    <value>Địa chỉ</value>
+  </data>
+  <data name="Addressing" xml:space="preserve">
+    <value>Định địa chỉ</value>
+  </data>
+  <data name="AddressRange" xml:space="preserve">
+    <value>Dải địa chỉ</value>
+  </data>
+  <data name="AddressUnavailableFromFile" xml:space="preserve">
+    <value>không khả dụng (tải từ tệp)</value>
+  </data>
+  <data name="AdvancedInfo" xml:space="preserve">
+    <value>Thông tin nâng cao</value>
+  </data>
+  <data name="AdvancedMode" xml:space="preserve">
+    <value>Chế độ nâng cao</value>
+  </data>
+  <data name="AdvancedTimings" xml:space="preserve">
+    <value>Timing nâng cao</value>
+  </data>
+  <data name="All" xml:space="preserve">
+    <value>Tất cả</value>
+  </data>
+  <data name="AllChannelsSideBySide" xml:space="preserve">
+    <value>Tất cả kênh cạnh nhau</value>
+  </data>
+  <data name="AllDimmsSnapshot" xml:space="preserve">
+    <value>Tất cả DIMM (ảnh chụp)</value>
+  </data>
+  <data name="AllDimmsTitle" xml:space="preserve">
+    <value>{0} - Tất cả DIMM</value>
+  </data>
+  <data name="Am5BiosList" xml:space="preserve">
+    <value>Danh sách AGESA/UEFI/BIOS AM5 (Reous)</value>
+  </data>
+  <data name="AnotherProgram" xml:space="preserve">
+    <value>một chương trình khác</value>
+  </data>
+  <data name="AnyReleaseChannel" xml:space="preserve">
+    <value>Bất kỳ</value>
+  </data>
+  <data name="AnyReleaseChannelHint" xml:space="preserve">
+    <value>Bản ổn định và beta, bản nào mới hơn</value>
+  </data>
+  <data name="AodTable" xml:space="preserve">
+    <value>Bảng AOD</value>
+  </data>
+  <data name="ApcbAutoValueTooltip" xml:space="preserve">
+    <value>{0}
+Không lưu trong APCB (Auto)</value>
+  </data>
+  <data name="ApcbDisplayFailed" xml:space="preserve">
+    <value>Không thể hiển thị APCB: {0}</value>
+  </data>
+  <data name="ApcbEntryBackup" xml:space="preserve">
+    <value>0x{0:X2} dự phòng</value>
+  </data>
+  <data name="ApcbEntryWritable" xml:space="preserve">
+    <value>0x{0:X2} có thể ghi</value>
+  </data>
+  <data name="ApcbImageError" xml:space="preserve">
+    <value>lỗi: {0}</value>
+  </data>
+  <data name="ApcbImages" xml:space="preserve">
+    <value>Ảnh APCB (SPI flash)</value>
+  </data>
+  <data name="ApcbImageTokensChecksumBad.one" xml:space="preserve">
+    <value>{0} token, checksum SAI</value>
+  </data>
+  <data name="ApcbImageTokensChecksumBad.other" xml:space="preserve">
+    <value>{0} token, checksum SAI</value>
+  </data>
+  <data name="ApcbImageTokensChecksumBadBooted.one" xml:space="preserve">
+    <value>{0} token, checksum SAI, đang khởi động</value>
+  </data>
+  <data name="ApcbImageTokensChecksumBadBooted.other" xml:space="preserve">
+    <value>{0} token, checksum SAI, đang khởi động</value>
+  </data>
+  <data name="ApcbImageTokensChecksumOk.one" xml:space="preserve">
+    <value>{0} token, checksum OK</value>
+  </data>
+  <data name="ApcbImageTokensChecksumOk.other" xml:space="preserve">
+    <value>{0} token, checksum OK</value>
+  </data>
+  <data name="ApcbImageTokensChecksumOkBooted.one" xml:space="preserve">
+    <value>{0} token, checksum OK, đang khởi động</value>
+  </data>
+  <data name="ApcbImageTokensChecksumOkBooted.other" xml:space="preserve">
+    <value>{0} token, checksum OK, đang khởi động</value>
+  </data>
+  <data name="ApcbInfo" xml:space="preserve">
+    <value>Thông tin APCB</value>
+  </data>
+  <data name="ApcbLiveSystemOnly" xml:space="preserve">
+    <value>APCB chỉ được đọc từ hệ thống đang chạy (không từ báo cáo gỡ lỗi hoặc bản dump).</value>
+  </data>
+  <data name="ApcbNamedOptionsCount" xml:space="preserve">
+    <value>{0} ({1} có tên)</value>
+  </data>
+  <data name="ApcbNeedsApob" xml:space="preserve">
+    <value>Bảng APOB không khả dụng trên hệ thống này nên không thể định vị APCB.</value>
+  </data>
+  <data name="ApcbNotFound" xml:space="preserve">
+    <value>Không tìm thấy APCB trong các thư mục BIOS.</value>
+  </data>
+  <data name="ApcbOptionsHint" xml:space="preserve">
+    <value>Các tùy chọn để Auto không được lưu trong APCB, nên danh sách chỉ gồm các giá trị được đặt trong BIOS (hoặc bởi cấu hình mặc định của bo mạch chủ).</value>
+  </data>
+  <data name="ApcbReadFailed" xml:space="preserve">
+    <value>Không thể đọc APCB: {0}</value>
+  </data>
+  <data name="ApcbSetOptions" xml:space="preserve">
+    <value>Tùy chọn đã đặt</value>
+  </data>
+  <data name="ApcbTokenDescription" xml:space="preserve">
+    <value>Token 0x{0:X8}, {1}, phiên bản {2}, ưu tiên 0x{3:X2}</value>
+  </data>
+  <data name="ApobBiosCopy" xml:space="preserve">
+    <value>APOB (bản sao BIOS)</value>
+  </data>
+  <data name="ApobDump" xml:space="preserve">
+    <value>Dump APOB</value>
+  </data>
+  <data name="ApobDumpError" xml:space="preserve">
+    <value>Lỗi dump APOB</value>
+  </data>
+  <data name="ApobDumpFailed" xml:space="preserve">
+    <value>Lỗi khi dump APOB:
+{0}</value>
+  </data>
+  <data name="ApobDumpSaved" xml:space="preserve">
+    <value>Bảng APOB đã được xuất thành công vào:
+{0}</value>
+  </data>
+  <data name="ApobEncryptedEntry" xml:space="preserve">
+    <value>{0} (đã mã hóa)</value>
+  </data>
+  <data name="ApobEntries" xml:space="preserve">
+    <value>Mục APOB</value>
+  </data>
+  <data name="ApobEntriesCount" xml:space="preserve">
+    <value>{0} ({1} đã mã hóa)</value>
+  </data>
+  <data name="ApobEntryCount" xml:space="preserve">
+    <value>{0} mục</value>
+  </data>
+  <data name="ApobFileFilter" xml:space="preserve">
+    <value>Tệp nhị phân (*.bin)|*.bin|Tệp APOB (*.apob)|*.apob|Tất cả tệp (*.*)|*.*</value>
+  </data>
+  <data name="ApobInfo" xml:space="preserve">
+    <value>Thông tin APOB</value>
+  </data>
+  <data name="ApobTable" xml:space="preserve">
+    <value>Bảng APOB</value>
+  </data>
+  <data name="ApobTableUnavailable" xml:space="preserve">
+    <value>Bảng APOB không khả dụng trên hệ thống này.</value>
+  </data>
+  <data name="ApobUnavailable" xml:space="preserve">
+    <value>Bảng APOB không khả dụng trên hệ thống này.</value>
+  </data>
+  <data name="Appearance" xml:space="preserve">
+    <value>Giao diện</value>
+  </data>
+  <data name="Apply" xml:space="preserve">
+    <value>Áp dụng</value>
+  </data>
+  <data name="ApplyingUpdate" xml:space="preserve">
+    <value>Đang áp dụng bản cập nhật...</value>
+  </data>
+  <data name="AppUpToDate" xml:space="preserve">
+    <value>ZenTimings đã là bản mới nhất.</value>
+  </data>
+  <data name="AppWindow" xml:space="preserve">
+    <value>Cửa sổ ứng dụng</value>
+  </data>
+  <data name="AsusWmiSensors" xml:space="preserve">
+    <value>Cảm biến ASUS WMI</value>
+  </data>
+  <data name="AtLeastTwoDfeTaps" xml:space="preserve">
+    <value>2 trở lên (tap 2 đã huấn luyện)</value>
+  </data>
+  <data name="AutoFit" xml:space="preserve">
+    <value>Tự động vừa khít</value>
+  </data>
+  <data name="AutoFitTimingsHint" xml:space="preserve">
+    <value>Thay đổi kích thước cửa sổ để mọi timing đang hiển thị đều thấy được mà không cần cuộn. Cửa sổ tăng chiều cao trước, tối đa bằng chiều cao màn hình, và chỉ thêm cột cạnh nhau khi một cột không chứa đủ. Tính đến tìm kiếm và bộ lọc "Chỉ khác biệt".</value>
+  </data>
+  <data name="Automatic" xml:space="preserve">
+    <value>Auto</value>
+  </data>
+  <data name="AutomaticWithValue" xml:space="preserve">
+    <value>Auto ({0})</value>
+  </data>
+  <data name="AutoOpen" xml:space="preserve">
+    <value>Tự động mở</value>
+  </data>
+  <data name="AutoOption" xml:space="preserve">
+    <value>Tự động</value>
+  </data>
+  <data name="AutoRefresh" xml:space="preserve">
+    <value>Tự động làm mới</value>
+  </data>
+  <data name="AutoRefreshOff" xml:space="preserve">
+    <value>Tắt tự động làm mới</value>
+  </data>
+  <data name="AutostartOnLogon" xml:space="preserve">
+    <value>Tự khởi động khi đăng nhập</value>
+  </data>
+  <data name="AutostartWritablePathWarning" xml:space="preserve">
+    <value>Tác vụ khởi động chạy ZenTimings với quyền quản trị mỗi lần đăng nhập, và {0} có thể bị sửa đổi mà không cần các quyền đó. Một chương trình chạy dưới tài khoản của bạn có thể thay thế ZenTimings và giành quyền quản trị ở lần đăng nhập tiếp theo.
+
+Để tránh điều này, hãy chuyển ZenTimings vào thư mục chỉ quản trị viên mới ghi được (ví dụ Program Files).
+
+Vẫn bật tự khởi động?</value>
+  </data>
+  <data name="AvailableVersion" xml:space="preserve">
+    <value>Phiên bản hiện có:</value>
+  </data>
+  <data name="Average" xml:space="preserve">
+    <value>Trung bình</value>
+  </data>
+  <data name="BackupApcbDefaults" xml:space="preserve">
+    <value>Mặc định (APCB dự phòng)</value>
+  </data>
+  <data name="Banks" xml:space="preserve">
+    <value>Bank</value>
+  </data>
+  <data name="BaseAddress" xml:space="preserve">
+    <value>Bắt đầu</value>
+  </data>
+  <data name="BclkStatus.Failed" xml:space="preserve">
+    <value>Thất bại</value>
+  </data>
+  <data name="BclkStatus.Ok" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="BclkStatus.Unavailable" xml:space="preserve">
+    <value>Không khả dụng</value>
+  </data>
+  <data name="Beta" xml:space="preserve">
+    <value>Beta</value>
+  </data>
+  <data name="BetaBadge" xml:space="preserve">
+    <value>BETA</value>
+  </data>
+  <data name="BetaChannelSkipped" xml:space="preserve">
+    <value>Đã bỏ qua kênh beta, chỉ kiểm tra kênh ổn định.</value>
+  </data>
+  <data name="BetaOnly" xml:space="preserve">
+    <value>Chỉ bản beta</value>
+  </data>
+  <data name="BetaUpdateAvailable" xml:space="preserve">
+    <value>Có bản cập nhật BETA</value>
+  </data>
+  <data name="BetaUpdateCheckFailed" xml:space="preserve">
+    <value>Kiểm tra cập nhật beta thất bại</value>
+  </data>
+  <data name="BetaVersionNumber" xml:space="preserve">
+    <value>Phiên bản {0} - beta</value>
+  </data>
+  <data name="BiosApcb" xml:space="preserve">
+    <value>BIOS (APCB)</value>
+  </data>
+  <data name="BiosOptions" xml:space="preserve">
+    <value>Tùy chọn BIOS (APCB đang khởi động)</value>
+  </data>
+  <data name="BootedApcbInstance" xml:space="preserve">
+    <value>Phiên bản APCB đang khởi động</value>
+  </data>
+  <data name="BootedApcbNotFound" xml:space="preserve">
+    <value>0x{0:X} (không tìm thấy trong flash, liệt kê mọi APCB có thể ghi)</value>
+  </data>
+  <data name="BootedApcbUnknown" xml:space="preserve">
+    <value>không rõ (liệt kê mọi APCB có thể ghi)</value>
+  </data>
+  <data name="Browse" xml:space="preserve">
+    <value>Duyệt</value>
+  </data>
+  <data name="BrowseEllipsis" xml:space="preserve">
+    <value>Duyệt...</value>
+  </data>
+  <data name="BundledPawnIoMissing" xml:space="preserve">
+    <value>Thiếu trình cài đặt PawnIO đi kèm.</value>
+  </data>
+  <data name="Burst" xml:space="preserve">
+    <value>Burst</value>
+  </data>
+  <data name="BusWidth" xml:space="preserve">
+    <value>Độ rộng bus</value>
+  </data>
+  <data name="ByteCount" xml:space="preserve">
+    <value>{0} byte</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Hủy</value>
+  </data>
+  <data name="Capacity" xml:space="preserve">
+    <value>Dung lượng</value>
+  </data>
+  <data name="ChangedFromDefault" xml:space="preserve">
+    <value>Đã thay đổi so với mặc định</value>
+  </data>
+  <data name="Changelog" xml:space="preserve">
+    <value>Nhật ký thay đổi</value>
+  </data>
+  <data name="ChangelogNotFound" xml:space="preserve">
+    <value>Không tìm thấy nhật ký thay đổi: {0}</value>
+  </data>
+  <data name="ChannelInterleave" xml:space="preserve">
+    <value>Interleave kênh</value>
+  </data>
+  <data name="ChannelShort" xml:space="preserve">
+    <value>Kênh {0}</value>
+  </data>
+  <data name="ChannelShortPState" xml:space="preserve">
+    <value>Kênh {0} P{1}</value>
+  </data>
+  <data name="ChannelTimings" xml:space="preserve">
+    <value>Timing kênh</value>
+  </data>
+  <data name="CheckForUpdate" xml:space="preserve">
+    <value>Kiểm tra cập nhật</value>
+  </data>
+  <data name="CheckForUpdates" xml:space="preserve">
+    <value>Kiểm tra cập nhật</value>
+  </data>
+  <data name="Checking" xml:space="preserve">
+    <value>Đang kiểm tra...</value>
+  </data>
+  <data name="CheckingForUpdates" xml:space="preserve">
+    <value>Đang kiểm tra cập nhật...</value>
+  </data>
+  <data name="Checksum" xml:space="preserve">
+    <value>Checksum</value>
+  </data>
+  <data name="ChecksumBad" xml:space="preserve">
+    <value>Sai</value>
+  </data>
+  <data name="ChecksumDownloadFailed" xml:space="preserve">
+    <value>Không thể tải tệp checksum.
+Đã hủy cập nhật vì lý do bảo mật.</value>
+  </data>
+  <data name="ChecksumOk" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="ChooseExportSections" xml:space="preserve">
+    <value>Chọn các mục cần đưa vào</value>
+  </data>
+  <data name="ChooseVisibleSensors" xml:space="preserve">
+    <value>Chọn cảm biến hiển thị</value>
+  </data>
+  <data name="Class" xml:space="preserve">
+    <value>Lớp</value>
+  </data>
+  <data name="Clipboard" xml:space="preserve">
+    <value>Bộ nhớ tạm</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>Đóng</value>
+  </data>
+  <data name="CodeContributors" xml:space="preserve">
+    <value>Người đóng góp mã: mann1x, Erruar, tsg2k2, deadfellow34, b1zya</value>
+  </data>
+  <data name="Collecting" xml:space="preserve">
+    <value>Đang thu thập...</value>
+  </data>
+  <data name="CollectingSystemInfo" xml:space="preserve">
+    <value>Đang thu thập thông tin hệ thống...</value>
+  </data>
+  <data name="Components" xml:space="preserve">
+    <value>Thành phần</value>
+  </data>
+  <data name="ConfiguredSpeed" xml:space="preserve">
+    <value>Tốc độ đã cấu hình</value>
+  </data>
+  <data name="ConfiguredVoltage" xml:space="preserve">
+    <value>Điện áp đã cấu hình</value>
+  </data>
+  <data name="ConfirmAppUpdate" xml:space="preserve">
+    <value>Bạn có muốn cập nhật ứng dụng ngay bây giờ?</value>
+  </data>
+  <data name="ConfirmResetSettings" xml:space="preserve">
+    <value>Đặt lại mọi cài đặt ứng dụng về mặc định?</value>
+  </data>
+  <data name="ConfirmResetTitle" xml:space="preserve">
+    <value>Xác nhận đặt lại</value>
+  </data>
+  <data name="Connecting" xml:space="preserve">
+    <value>Đang kết nối...</value>
+  </data>
+  <data name="Continue" xml:space="preserve">
+    <value>Tiếp tục</value>
+  </data>
+  <data name="CopiedCharacterCount" xml:space="preserve">
+    <value>Đã sao chép vào bộ nhớ tạm ({0} ký tự).</value>
+  </data>
+  <data name="Copy" xml:space="preserve">
+    <value>Sao chép</value>
+  </data>
+  <data name="CopyFailed" xml:space="preserve">
+    <value>Sao chép thất bại: {0}</value>
+  </data>
+  <data name="CopyReferenceId" xml:space="preserve">
+    <value>Sao chép mã tham chiếu</value>
+  </data>
+  <data name="CopyScreenshotFailed" xml:space="preserve">
+    <value>Không thể sao chép ảnh chụp màn hình vào bộ nhớ tạm: {0}</value>
+  </data>
+  <data name="CopySelectedTab" xml:space="preserve">
+    <value>Sao chép thẻ đang chọn vào bộ nhớ tạm</value>
+  </data>
+  <data name="CopyToClipboard" xml:space="preserve">
+    <value>Sao chép vào bộ nhớ tạm</value>
+  </data>
+  <data name="CopyVisibleTimings" xml:space="preserve">
+    <value>Sao chép các timing đang hiển thị vào bộ nhớ tạm</value>
+  </data>
+  <data name="Core" xml:space="preserve">
+    <value>Lõi</value>
+  </data>
+  <data name="Core.AcpiRsdpChecksumFailed" xml:space="preserve">
+    <value>ACPI: xác minh checksum RSDP thất bại</value>
+  </data>
+  <data name="Core.AcpiRsdpNotFound" xml:space="preserve">
+    <value>ACPI: không tìm thấy chữ ký RSDP</value>
+  </data>
+  <data name="Core.AcpiRsdpReadFailed" xml:space="preserve">
+    <value>ACPI: không thể đọc vùng RSDP</value>
+  </data>
+  <data name="Core.AcpiRsdpTruncated" xml:space="preserve">
+    <value>ACPI: RSDP bị cắt ở cuối vùng</value>
+  </data>
+  <data name="Core.ApcbFlashReadFailed" xml:space="preserve">
+    <value>đọc flash thất bại</value>
+  </data>
+  <data name="Core.ApcbGroupHeaderInvalid" xml:space="preserve">
+    <value>header nhóm không hợp lệ tại +0x{0:X}</value>
+  </data>
+  <data name="Core.ApcbHeaderSizeInvalid" xml:space="preserve">
+    <value>kích thước header không hợp lệ</value>
+  </data>
+  <data name="Core.ApcbInvalidSignature" xml:space="preserve">
+    <value>không phải APCB</value>
+  </data>
+  <data name="Core.ApcbSizeMismatch" xml:space="preserve">
+    <value>kích thước APCB 0x{0:X} không vừa khe 0x{1:X} của nó</value>
+  </data>
+  <data name="Core.ApcbTypeHeaderInvalid" xml:space="preserve">
+    <value>header loại không hợp lệ tại +0x{0:X}</value>
+  </data>
+  <data name="Core.ApcbVersionUnsupported" xml:space="preserve">
+    <value>phiên bản APCB 0x{0:X} không được giải mã</value>
+  </data>
+  <data name="Core.ApobDriverUnavailable" xml:space="preserve">
+    <value>Driver APOB {0} không khả dụng.</value>
+  </data>
+  <data name="Core.ApobHeaderInvalid" xml:space="preserve">
+    <value>Không thể phân tích header APOB tại địa chỉ 0x{0:X8}.</value>
+  </data>
+  <data name="Core.ApobMainConfigMissing" xml:space="preserve">
+    <value>Không tìm thấy hoặc không xác minh được khối cấu hình APOB chính.</value>
+  </data>
+  <data name="Core.ApobNoDriver" xml:space="preserve">
+    <value>Không có driver APOB khả dụng: không tải được mô-đun PawnIO AMDAPOB lẫn driver I/O.</value>
+  </data>
+  <data name="Core.ApobNoEntries" xml:space="preserve">
+    <value>Không tìm thấy mục hợp lệ nào trong bảng APOB.</value>
+  </data>
+  <data name="Core.ApobNotFound" xml:space="preserve">
+    <value>Không tìm thấy bảng APOB qua driver {0}.</value>
+  </data>
+  <data name="Core.ApobRawHeaderSizeInvalid" xml:space="preserve">
+    <value>Kích thước header bảng thô không hợp lệ.</value>
+  </data>
+  <data name="Core.ApobRawSignatureMissing" xml:space="preserve">
+    <value>Bảng thô không bắt đầu bằng chữ ký APOB.</value>
+  </data>
+  <data name="Core.ApobReadFailed" xml:space="preserve">
+    <value>Không thể đọc bảng APOB ({0} byte) tại địa chỉ 0x{1:X8} qua driver {2}.</value>
+  </data>
+  <data name="Core.ApobReportBufferTooLarge" xml:space="preserve">
+    <value>Offset và kích thước dữ liệu APOB vượt quá độ dài bộ đệm được hỗ trợ.</value>
+  </data>
+  <data name="Core.ApobReportOffsetsOutOfRange" xml:space="preserve">
+    <value>Offset dữ liệu APOB vượt quá phạm vi được hỗ trợ.</value>
+  </data>
+  <data name="Core.ApobReportRawDataMissing" xml:space="preserve">
+    <value>Không tìm thấy mục APOB 'Raw Data' trong báo cáo gỡ lỗi đã cho.</value>
+  </data>
+  <data name="Core.ApobUnsupportedFamily" xml:space="preserve">
+    <value>Họ CPU ({0}) không được phân tích APOB hỗ trợ; bố cục offset sẽ không được đoán.</value>
+  </data>
+  <data name="Core.CpuInitFailed" xml:space="preserve">
+    <value>Khởi tạo mô-đun CPU thất bại.</value>
+  </data>
+  <data name="Core.DllLoadFailed" xml:space="preserve">
+    <value>Không thể tải {0}</value>
+  </data>
+  <data name="Core.IoModuleInitFailed" xml:space="preserve">
+    <value>Lỗi khi khởi tạo mô-đun IO.</value>
+  </data>
+  <data name="Core.IsaBusTimeout" xml:space="preserve">
+    <value>Hết thời gian chờ khóa bus ISA sau {0} ms.</value>
+  </data>
+  <data name="Core.NoDdr5Modules" xml:space="preserve">
+    <value>Không tìm thấy mô-đun DDR5.</value>
+  </data>
+  <data name="Core.None" xml:space="preserve">
+    <value>Không có lỗi.</value>
+  </data>
+  <data name="Core.NotAmdCpu" xml:space="preserve">
+    <value>Không phải bộ xử lý AMD</value>
+  </data>
+  <data name="Core.PawnIoAmdModuleInitFailed" xml:space="preserve">
+    <value>Lỗi khi khởi tạo mô-đun PawnIO AMD.</value>
+  </data>
+  <data name="Core.PawnIoModuleFileNotFound" xml:space="preserve">
+    <value>Không tìm thấy mô-đun PawnIO: {0}</value>
+  </data>
+  <data name="Core.PawnIoNotInstalled" xml:space="preserve">
+    <value>PawnIO chưa được cài đặt.</value>
+  </data>
+  <data name="Core.PawnIoResourceNotFound" xml:space="preserve">
+    <value>Không tìm thấy tài nguyên nhúng '{0}'.</value>
+  </data>
+  <data name="Core.PawnIoSmnModuleNotLoaded" xml:space="preserve">
+    <value>Không thể tải mô-đun PawnIO Ryzen SMN. Hãy đảm bảo driver PawnIO đã được cài đặt và đang chạy, và ứng dụng chạy với quyền quản trị.</value>
+  </data>
+  <data name="Core.PawnIoSmuModuleNotLoaded" xml:space="preserve">
+    <value>Không thể tải mô-đun PawnIO Ryzen SMU. Hãy đảm bảo driver PawnIO đã được cài đặt và đang chạy, và ứng dụng chạy với quyền quản trị.</value>
+  </data>
+  <data name="Core.PciBusTimeout" xml:space="preserve">
+    <value>Hết thời gian chờ khóa bus PCI sau {0} ms.</value>
+  </data>
+  <data name="Core.PmTableReadFailed" xml:space="preserve">
+    <value>Không thể đọc bảng PM (0x{0:X8}).</value>
+  </data>
+  <data name="Core.PmTableResolveFailed" xml:space="preserve">
+    <value>Không thể xác định bảng PM (0x{0:X8}, giá trị trả về: {1}).</value>
+  </data>
+  <data name="Core.PowerTableInvalidSize" xml:space="preserve">
+    <value>Kích thước bảng không hợp lệ.</value>
+  </data>
+  <data name="Core.SmbusTimeout" xml:space="preserve">
+    <value>Hết thời gian chờ khóa SMBus sau {0} ms.</value>
+  </data>
+  <data name="Core.SpdReadFailed" xml:space="preserve">
+    <value>Không thể đọc SPD của DIMM tại 0x{0:X2}.</value>
+  </data>
+  <data name="Core.SpdReadIncomplete" xml:space="preserve">
+    <value>Không thể đọc toàn bộ SPD của DIMM tại 0x{0:X2}.</value>
+  </data>
+  <data name="Core.WmiConnectFailed" xml:space="preserve">
+    <value>Không kết nối được tới {0}</value>
+  </data>
+  <data name="Core.WmiServiceNotRunning" xml:space="preserve">
+    <value>Dịch vụ Windows Management Instrumentation không chạy</value>
+  </data>
+  <data name="CoreLoading" xml:space="preserve">
+    <value>Lõi: {0}</value>
+  </data>
+  <data name="CoreMap" xml:space="preserve">
+    <value>Sơ đồ lõi</value>
+  </data>
+  <data name="CoreStage.Aod" xml:space="preserve">
+    <value>AOD</value>
+  </data>
+  <data name="CoreStage.Apob" xml:space="preserve">
+    <value>APOB</value>
+  </data>
+  <data name="CoreStage.AsusWmi" xml:space="preserve">
+    <value>ASUS WMI</value>
+  </data>
+  <data name="CoreStage.Bclk" xml:space="preserve">
+    <value>BCLK</value>
+  </data>
+  <data name="CoreStage.Cpuid" xml:space="preserve">
+    <value>CPUID</value>
+  </data>
+  <data name="CoreStage.CpuTopology" xml:space="preserve">
+    <value>Cấu trúc CPU</value>
+  </data>
+  <data name="CoreStage.MemoryConfiguration" xml:space="preserve">
+    <value>Cấu hình bộ nhớ</value>
+  </data>
+  <data name="CoreStage.PawnIoModules" xml:space="preserve">
+    <value>Mô-đun PawnIO</value>
+  </data>
+  <data name="CoreStage.PowerTable" xml:space="preserve">
+    <value>Bảng nguồn</value>
+  </data>
+  <data name="CoreStage.Smu" xml:space="preserve">
+    <value>SMU</value>
+  </data>
+  <data name="CoreStage.SmuTest" xml:space="preserve">
+    <value>Kiểm tra SMU</value>
+  </data>
+  <data name="CoreStage.SystemInfo" xml:space="preserve">
+    <value>Thông tin hệ thống</value>
+  </data>
+  <data name="CornerRadius" xml:space="preserve">
+    <value>Bo góc (Win 11)</value>
+  </data>
+  <data name="CpuNameError" xml:space="preserve">
+    <value>Lỗi lấy tên CPU</value>
+  </data>
+  <data name="CreateDebugReportMenu" xml:space="preserve">
+    <value>_Tạo, lưu hoặc gửi báo cáo gỡ lỗi...</value>
+  </data>
+  <data name="Current" xml:space="preserve">
+    <value>Hiện tại</value>
+  </data>
+  <data name="CurrentReadings" xml:space="preserve">
+    <value>Giá trị hiện tại</value>
+  </data>
+  <data name="CurrentVersion" xml:space="preserve">
+    <value>Phiên bản hiện tại:</value>
+  </data>
+  <data name="Cycles" xml:space="preserve">
+    <value>Chu kỳ</value>
+  </data>
+  <data name="DataA" xml:space="preserve">
+    <value>Dữ liệu A</value>
+  </data>
+  <data name="DataB" xml:space="preserve">
+    <value>Dữ liệu B</value>
+  </data>
+  <data name="DataRate" xml:space="preserve">
+    <value>Tốc độ dữ liệu</value>
+  </data>
+  <data name="Debug" xml:space="preserve">
+    <value>Debug</value>
+  </data>
+  <data name="DebugMenu" xml:space="preserve">
+    <value>_Debug</value>
+  </data>
+  <data name="DebugReport" xml:space="preserve">
+    <value>Báo cáo gỡ lỗi</value>
+  </data>
+  <data name="DebugReportGenerationFailed" xml:space="preserve">
+    <value>Đã xảy ra lỗi khi tạo báo cáo gỡ lỗi:
+{0}</value>
+  </data>
+  <data name="DebugReportInstructions" xml:space="preserve">
+    <value>Nhấn nút Debug để tạo báo cáo.</value>
+  </data>
+  <data name="DebugReportSaved" xml:space="preserve">
+    <value>Đã lưu báo cáo gỡ lỗi thành {0}</value>
+  </data>
+  <data name="DebugReportSaveFailed" xml:space="preserve">
+    <value>Không thể lưu báo cáo gỡ lỗi vào {0}:
+{1}</value>
+  </data>
+  <data name="DebugReportTimedOut" xml:space="preserve">
+    <value>Báo cáo gỡ lỗi không hoàn tất kịp thời; báo cáo hiển thị dữ liệu đã thu thập được.</value>
+  </data>
+  <data name="DebugReportVersion" xml:space="preserve">
+    <value>Báo cáo gỡ lỗi v{0}</value>
+  </data>
+  <data name="DebugReportWindow" xml:space="preserve">
+    <value>Cửa sổ báo cáo</value>
+  </data>
+  <data name="Decrease" xml:space="preserve">
+    <value>Giảm</value>
+  </data>
+  <data name="Default" xml:space="preserve">
+    <value>Mặc định</value>
+  </data>
+  <data name="DefaultRadius" xml:space="preserve">
+    <value>Bo góc mặc định</value>
+  </data>
+  <data name="DefaultTokens" xml:space="preserve">
+    <value>Token mặc định</value>
+  </data>
+  <data name="DeleteLiveFileOnExit" xml:space="preserve">
+    <value>Xóa tệp khi đóng ZenTimings</value>
+  </data>
+  <data name="DeleteLiveSnapshot" xml:space="preserve">
+    <value>Ảnh chụp trực tiếp hiện đã tắt.
+
+Xóa tệp đã ghi?
+{0}</value>
+  </data>
+  <data name="DerivedByAmdOverclocking" xml:space="preserve">
+    <value>AMD Overclocking tính từ các tùy chọn khác</value>
+  </data>
+  <data name="DescribeProblem" xml:space="preserve">
+    <value>Mô tả sự cố: bạn đã làm gì, bạn mong đợi gì và điều gì đã xảy ra thay vào đó.</value>
+  </data>
+  <data name="DfeTraining" xml:space="preserve">
+    <value>Huấn luyện DFE và 2D</value>
+  </data>
+  <data name="DfeTrainingDescription" xml:space="preserve">
+    <value>Cài đặt RX/TX DFE và RX2D/TX2D: tùy chọn BIOS (APCB đang khởi động) cạnh những gì APOB cho thấy về quá trình huấn luyện</value>
+  </data>
+  <data name="DieDensity" xml:space="preserve">
+    <value>Mật độ die</value>
+  </data>
+  <data name="DifferencesOnly" xml:space="preserve">
+    <value>Chỉ khác biệt</value>
+  </data>
+  <data name="Dimms" xml:space="preserve">
+    <value>DIMM</value>
+  </data>
+  <data name="DimmSlot" xml:space="preserve">
+    <value>Khe DIMM</value>
+  </data>
+  <data name="DimmsPerChannel" xml:space="preserve">
+    <value>DIMM/kênh</value>
+  </data>
+  <data name="DimmTemperature" xml:space="preserve">
+    <value>Nhiệt độ DIMM</value>
+  </data>
+  <data name="DisabledZero" xml:space="preserve">
+    <value>Tắt (0)</value>
+  </data>
+  <data name="DismissScreenshot" xml:space="preserve">
+    <value>Nhấn chuột hoặc Esc để đóng</value>
+  </data>
+  <data name="DonatePayPal" xml:space="preserve">
+    <value>Ủng hộ qua _PayPal</value>
+  </data>
+  <data name="DonateRevolut" xml:space="preserve">
+    <value>Ủng hộ qua _Revolut</value>
+  </data>
+  <data name="Done" xml:space="preserve">
+    <value>Xong</value>
+  </data>
+  <data name="DontCheckOnStartup" xml:space="preserve">
+    <value>Không kiểm tra khi khởi động</value>
+  </data>
+  <data name="DontShowAgain" xml:space="preserve">
+    <value>Không hiển thị lại</value>
+  </data>
+  <data name="DownloadingUpdate" xml:space="preserve">
+    <value>Đang tải bản cập nhật...</value>
+  </data>
+  <data name="DownloadingVerificationFiles" xml:space="preserve">
+    <value>Đang tải tệp xác minh...</value>
+  </data>
+  <data name="DramCaOdtHint" xml:space="preserve">
+    <value>DRAM CA ODT (MR11)</value>
+  </data>
+  <data name="DramCkCsOdtHint" xml:space="preserve">
+    <value>DRAM CK / CS ODT bật (MR17 ODTD-CK / ODTD-CS)</value>
+  </data>
+  <data name="DramDqOdtHint" xml:space="preserve">
+    <value>DRAM DQ ODT (MR11)</value>
+  </data>
+  <data name="DramMaker" xml:space="preserve">
+    <value>Hãng DRAM</value>
+  </data>
+  <data name="DramManufacturer" xml:space="preserve">
+    <value>Nhà sản xuất DRAM</value>
+  </data>
+  <data name="DramNonTargetDqOdtHint" xml:space="preserve">
+    <value>DRAM non-target DQ ODT (MR11 / MR41)</value>
+  </data>
+  <data name="DramPullDownStrengthHint" xml:space="preserve">
+    <value>Cường độ driver pull-down DRAM (MR3)</value>
+  </data>
+  <data name="DramStepping" xml:space="preserve">
+    <value>DRAM stepping</value>
+  </data>
+  <data name="DramVrefCaHint" xml:space="preserve">
+    <value>DRAM VrefCA mà quá trình huấn luyện bắt đầu (MR12)</value>
+  </data>
+  <data name="DramVrefDqHint" xml:space="preserve">
+    <value>DRAM VrefDQ mà quá trình huấn luyện bắt đầu (MR14 / MR15)</value>
+  </data>
+  <data name="DramWckOdtHint" xml:space="preserve">
+    <value>DRAM WCK ODT (MR18)</value>
+  </data>
+  <data name="Driver" xml:space="preserve">
+    <value>Driver</value>
+  </data>
+  <data name="DriverCleanupBusy" xml:space="preserve">
+    <value>Driver inpoutx64 đang được dừng hoặc đang được sử dụng. Đã hủy dọn dẹp.</value>
+  </data>
+  <data name="DriverCleanupDisabledService" xml:space="preserve">
+    <value>Dịch vụ driver inpoutx64 đã bị vô hiệu hóa.
+
+Rất có thể nó đã bị vô hiệu hóa có chủ đích, bởi biện pháp bảo mật của Windows cho driver này hoặc bởi quản trị viên. Gỡ bỏ sẽ hoàn tác điều đó, và ZenTimings sẽ cài lại driver ở lần khởi động tiếp theo.
+
+Vẫn gỡ bỏ dịch vụ?</value>
+  </data>
+  <data name="DriverCleanupDisabledServiceYesNo" xml:space="preserve">
+    <value>Dịch vụ driver inpoutx64 đã bị vô hiệu hóa.
+
+Rất có thể nó đã bị vô hiệu hóa có chủ đích, bởi biện pháp bảo mật của Windows cho driver này hoặc bởi quản trị viên. Gỡ bỏ sẽ hoàn tác điều đó, và ZenTimings sẽ cài lại driver ở lần khởi động tiếp theo.
+
+Vẫn gỡ bỏ dịch vụ?
+
+Có: gỡ driver và dịch vụ của nó.
+Không: giữ nguyên.</value>
+  </data>
+  <data name="DriverCleanupFileKept" xml:space="preserve">
+    <value>Dịch vụ đã được gỡ nhưng không thể xóa tệp driver.</value>
+  </data>
+  <data name="DriverCleanupInUse" xml:space="preserve">
+    <value>Driver inpoutx64 được giữ lại vì {0} đang sử dụng.</value>
+  </data>
+  <data name="DriverCleanupRemoved" xml:space="preserve">
+    <value>Đã gỡ driver inpoutx64 thành công.</value>
+  </data>
+  <data name="DriverCleanupScmOpenFailed" xml:space="preserve">
+    <value>Không thể mở Service Control Manager. Lỗi: {0}</value>
+  </data>
+  <data name="DriverCleanupServiceDeleteFailed" xml:space="preserve">
+    <value>Driver inpoutx64 đã dừng nhưng không thể xóa dịch vụ.</value>
+  </data>
+  <data name="DriverCleanupServiceOpenFailed" xml:space="preserve">
+    <value>Không thể mở dịch vụ inpoutx64. Lỗi: {0}</value>
+  </data>
+  <data name="DriverCleanupServiceQueryFailed" xml:space="preserve">
+    <value>Không thể truy vấn dịch vụ inpoutx64. Lỗi: {0}</value>
+  </data>
+  <data name="DriverCleanupServiceRemovedFileKept" xml:space="preserve">
+    <value>Dịch vụ inpoutx64 đã được gỡ nhưng không thể xóa tệp driver.</value>
+  </data>
+  <data name="DriverCleanupStopFailed" xml:space="preserve">
+    <value>Không thể dừng driver inpoutx64. Lỗi: {0}</value>
+  </data>
+  <data name="DriverCleanupStopTimeout" xml:space="preserve">
+    <value>Không thể dừng driver inpoutx64. Có thể ứng dụng khác đang dùng nó. Đã hủy dọn dẹp.</value>
+  </data>
+  <data name="DriverError" xml:space="preserve">
+    <value>Lỗi driver</value>
+  </data>
+  <data name="DriverUpdateDescription" xml:space="preserve">
+    <value>Đã có phiên bản driver PawnIO mới. Cập nhật đảm bảo hiệu năng, độ ổn định và khả năng tương thích tốt nhất.</value>
+  </data>
+  <data name="DriverUpdateRestartHint" xml:space="preserve">
+    <value>Bản cập nhật có thể yêu cầu khởi động lại hệ thống, nhưng bạn có thể hoãn lại bằng cách chọn 'Khởi động lại sau'. Ứng dụng sẽ gỡ driver cũ trước khi cài phiên bản mới.</value>
+  </data>
+  <data name="DriverUpdateTitle" xml:space="preserve">
+    <value>Có bản cập nhật driver PawnIO</value>
+  </data>
+  <data name="DumpApobMenu" xml:space="preserve">
+    <value>Dump bảng _APOB</value>
+  </data>
+  <data name="DumpingSpd" xml:space="preserve">
+    <value>Đang dump SPD cho {0}…</value>
+  </data>
+  <data name="DumpSpd" xml:space="preserve">
+    <value>Dump SPD</value>
+  </data>
+  <data name="EccDetected" xml:space="preserve">
+    <value>Phát hiện bộ nhớ sửa lỗi (ECC)</value>
+  </data>
+  <data name="EccEnabled" xml:space="preserve">
+    <value>ECC đã bật</value>
+  </data>
+  <data name="EmailHint" xml:space="preserve">
+    <value>Chỉ cần nếu bạn muốn được phản hồi</value>
+  </data>
+  <data name="EnableAdvancedForDebug" xml:space="preserve">
+    <value>Chức năng gỡ lỗi yêu cầu chế độ nâng cao.
+
+Bạn có muốn bật ngay bây giờ (ứng dụng sẽ tự khởi động lại)?</value>
+  </data>
+  <data name="EnabledOne" xml:space="preserve">
+    <value>Bật (1)</value>
+  </data>
+  <data name="EnableLiveSnapshot" xml:space="preserve">
+    <value>Bật tệp ảnh chụp trực tiếp</value>
+  </data>
+  <data name="EndAddress" xml:space="preserve">
+    <value>Kết thúc</value>
+  </data>
+  <data name="Entries" xml:space="preserve">
+    <value>Mục</value>
+  </data>
+  <data name="Error" xml:space="preserve">
+    <value>Lỗi</value>
+  </data>
+  <data name="ErrorsOnly" xml:space="preserve">
+    <value>Chỉ lỗi</value>
+  </data>
+  <data name="Event" xml:space="preserve">
+    <value>Sự kiện</value>
+  </data>
+  <data name="EventCount" xml:space="preserve">
+    <value>{0} sự kiện</value>
+  </data>
+  <data name="EventLog" xml:space="preserve">
+    <value>Nhật ký sự kiện</value>
+  </data>
+  <data name="EventLogSentence" xml:space="preserve">
+    <value>Nhật ký sự kiện</value>
+  </data>
+  <data name="Exit" xml:space="preserve">
+    <value>Thoát</value>
+  </data>
+  <data name="ExitMenu" xml:space="preserve">
+    <value>_Thoát</value>
+  </data>
+  <data name="ExpoBadChecksum" xml:space="preserve">
+    <value>{0} (checksum sai)</value>
+  </data>
+  <data name="ExpoProfileOneTaa" xml:space="preserve">
+    <value>Profile 1 tAA</value>
+  </data>
+  <data name="ExpoProfileOneTck" xml:space="preserve">
+    <value>Profile 1 tCK</value>
+  </data>
+  <data name="ExpoProfiles" xml:space="preserve">
+    <value>Profile EXPO</value>
+  </data>
+  <data name="ExpoRevision" xml:space="preserve">
+    <value>Bản sửa đổi EXPO</value>
+  </data>
+  <data name="Export" xml:space="preserve">
+    <value>Xuất</value>
+  </data>
+  <data name="ExportAllTimings" xml:space="preserve">
+    <value>Timing, tất cả kênh</value>
+  </data>
+  <data name="ExportAod" xml:space="preserve">
+    <value>Bảng AOD (DDR5 / LPDDR5)</value>
+  </data>
+  <data name="ExportApob" xml:space="preserve">
+    <value>Bảng APOB (DDR5 / LPDDR5)</value>
+  </data>
+  <data name="ExportBiosMemoryController" xml:space="preserve">
+    <value>Bộ điều khiển bộ nhớ BIOS (DDR4 / LPDDR4)</value>
+  </data>
+  <data name="ExportDimmReadings" xml:space="preserve">
+    <value>Điện áp và nhiệt độ DIMM (DDR5 / LPDDR5)</value>
+  </data>
+  <data name="ExportMemoryRegisters" xml:space="preserve">
+    <value>Thanh ghi bộ điều khiển bộ nhớ (mức thấp, DDR5 / LPDDR5)</value>
+  </data>
+  <data name="ExportMenu" xml:space="preserve">
+    <value>Xuất...</value>
+  </data>
+  <data name="ExportPowerTable" xml:space="preserve">
+    <value>Bảng nguồn (xung nhịp, điện áp SoC)</value>
+  </data>
+  <data name="ExportSaved" xml:space="preserve">
+    <value>Đã lưu thành {0}</value>
+  </data>
+  <data name="ExportSpd" xml:space="preserve">
+    <value>SPD, profile XMP/EXPO, cài đặt PMIC (DDR5 / LPDDR5)</value>
+  </data>
+  <data name="ExportSystem" xml:space="preserve">
+    <value>Hệ thống (CPU, bo mạch, BIOS, SMU)</value>
+  </data>
+  <data name="ExpoVersion" xml:space="preserve">
+    <value>Phiên bản EXPO</value>
+  </data>
+  <data name="ExtendedDriver" xml:space="preserve">
+    <value>Mở rộng</value>
+  </data>
+  <data name="ExtractingUpdate" xml:space="preserve">
+    <value>Đang giải nén bản cập nhật...</value>
+  </data>
+  <data name="FewerThanTwoDfeTaps" xml:space="preserve">
+    <value>1 hoặc tắt (không dùng tap 2)</value>
+  </data>
+  <data name="FileMenu" xml:space="preserve">
+    <value>_Tệp</value>
+  </data>
+  <data name="FileName" xml:space="preserve">
+    <value>Tên tệp</value>
+  </data>
+  <data name="FileNotFound" xml:space="preserve">
+    <value>Không tìm thấy tệp</value>
+  </data>
+  <data name="FileWriteFailed" xml:space="preserve">
+    <value>Lỗi ghi tệp:
+{0}</value>
+  </data>
+  <data name="Format" xml:space="preserve">
+    <value>Định dạng:</value>
+  </data>
+  <data name="FromAmdCbs" xml:space="preserve">
+    <value>Đặt từ menu AMD CBS</value>
+  </data>
+  <data name="FromAmdOverclocking" xml:space="preserve">
+    <value>Đặt từ menu AMD Overclocking</value>
+  </data>
+  <data name="FromOxideApcb" xml:space="preserve">
+    <value>Tên lấy từ amd-apcb của Oxide</value>
+  </data>
+  <data name="FullDesktop" xml:space="preserve">
+    <value>Toàn màn hình nền</value>
+  </data>
+  <data name="General" xml:space="preserve">
+    <value>Chung</value>
+  </data>
+  <data name="Group" xml:space="preserve">
+    <value>Nhóm</value>
+  </data>
+  <data name="Hardware" xml:space="preserve">
+    <value>Phần cứng</value>
+  </data>
+  <data name="Height" xml:space="preserve">
+    <value>Chiều cao</value>
+  </data>
+  <data name="HeightWithHeatSpreader" xml:space="preserve">
+    <value>{0}, có tản nhiệt</value>
+  </data>
+  <data name="HelpMenu" xml:space="preserve">
+    <value>_Trợ giúp</value>
+  </data>
+  <data name="HiddenValue" xml:space="preserve">
+    <value>(ẩn)</value>
+  </data>
+  <data name="Hide" xml:space="preserve">
+    <value>Ẩn</value>
+  </data>
+  <data name="HideAllFans" xml:space="preserve">
+    <value>Ẩn tất cả quạt</value>
+  </data>
+  <data name="HideAllTemperatures" xml:space="preserve">
+    <value>Ẩn tất cả nhiệt độ</value>
+  </data>
+  <data name="HideAllVoltages" xml:space="preserve">
+    <value>Ẩn tất cả điện áp</value>
+  </data>
+  <data name="HideAllZeroSensors" xml:space="preserve">
+    <value>Ẩn tất cả cảm biến có giá trị 0</value>
+  </data>
+  <data name="HideSelected" xml:space="preserve">
+    <value>Ẩn mục đã chọn</value>
+  </data>
+  <data name="HtmlFileFilter" xml:space="preserve">
+    <value>Tệp HTML (*.html)|*.html|Tất cả tệp (*.*)|*.*</value>
+  </data>
+  <data name="ImpedanceTable" xml:space="preserve">
+    <value>Bảng trở kháng</value>
+  </data>
+  <data name="IncludeErrorDetails" xml:space="preserve">
+    <value>Bao gồm chi tiết lỗi</value>
+  </data>
+  <data name="IncludeLegend" xml:space="preserve">
+    <value>Bao gồm chú giải ngắn (giúp trợ lý AI đọc tệp)</value>
+  </data>
+  <data name="IncludeScreenshot" xml:space="preserve">
+    <value>Bao gồm ảnh chụp màn hình</value>
+  </data>
+  <data name="IncludeSerialNumbers" xml:space="preserve">
+    <value>Bao gồm số sê-ri mô-đun bộ nhớ</value>
+  </data>
+  <data name="Increase" xml:space="preserve">
+    <value>Tăng</value>
+  </data>
+  <data name="Info" xml:space="preserve">
+    <value>Thông tin</value>
+  </data>
+  <data name="Initializing" xml:space="preserve">
+    <value>Đang khởi tạo...</value>
+  </data>
+  <data name="InpOutDriverNotResponding" xml:space="preserve">
+    <value>Driver I/O không phản hồi hoặc chưa được tải.</value>
+  </data>
+  <data name="InpOutDriverUnavailable" xml:space="preserve">
+    <value>{0}
+
+Không có driver, {1}. Phần còn lại của ZenTimings vẫn hoạt động bình thường. Bạn có thể bật lại thông báo này trong Tùy chọn.</value>
+  </data>
+  <data name="InstallPawnIo" xml:space="preserve">
+    <value>Cài đặt PawnIO</value>
+  </data>
+  <data name="Instance" xml:space="preserve">
+    <value>Phiên bản</value>
+  </data>
+  <data name="Interleaved" xml:space="preserve">
+    <value>Interleave</value>
+  </data>
+  <data name="InterleaveMode" xml:space="preserve">
+    <value>Chế độ interleave</value>
+  </data>
+  <data name="InterleaveModeDetails" xml:space="preserve">
+    <value>0x{0:X} (khả năng 0x{1:X}, kích thước 0x{2:X})</value>
+  </data>
+  <data name="InvalidEmail" xml:space="preserve">
+    <value>Địa chỉ email đó có vẻ không đúng. Hãy sửa hoặc để trống ô này.</value>
+  </data>
+  <data name="IoDriver" xml:space="preserve">
+    <value>Driver IO</value>
+  </data>
+  <data name="IODriver.AntiCheatActive" xml:space="preserve">
+    <value>Một driver anti-cheat đang chạy và có thể đang chặn driver I/O: {0}.</value>
+  </data>
+  <data name="IODriver.DeviceAccessDenied" xml:space="preserve">
+    <value>Truy cập thiết bị InpOut bị từ chối dù ZenTimings đang chạy với quyền quản trị. Một ứng dụng khác hoặc anti-cheat đã hạn chế thiết bị.</value>
+  </data>
+  <data name="IODriver.DllBadImage" xml:space="preserve">
+    <value>{0} bị hỏng hoặc không được xây dựng cho phiên bản Windows này.</value>
+  </data>
+  <data name="IODriver.DllBlockedByAntivirus" xml:space="preserve">
+    <value>Phần mềm diệt virus đã chặn {0}.</value>
+  </data>
+  <data name="IODriver.DllBlockedByPolicy" xml:space="preserve">
+    <value>Windows đã chặn {0} theo chính sách (Smart App Control, AppLocker hoặc Group Policy).</value>
+  </data>
+  <data name="IODriver.DllDependencyMissing" xml:space="preserve">
+    <value>Không thể tải {0} vì thiếu một thư viện cần thiết.</value>
+  </data>
+  <data name="IODriver.DllLoadFailed" xml:space="preserve">
+    <value>Không thể tải {0}: {1}.</value>
+  </data>
+  <data name="IODriver.DllMissing" xml:space="preserve">
+    <value>Không tìm thấy {0} trong thư mục ZenTimings.</value>
+  </data>
+  <data name="IODriver.DriverBlockedByBlocklist" xml:space="preserve">
+    <value>Windows đã chặn tải driver InpOut. Driver có thể nằm trong Danh sách chặn driver có lỗ hổng của Microsoft, đang được bật.</value>
+  </data>
+  <data name="IODriver.DriverBlockedByHvci" xml:space="preserve">
+    <value>Windows đã chặn tải driver InpOut. Tính toàn vẹn bộ nhớ (HVCI) đang bật và không cho phép driver không tương thích với nó.</value>
+  </data>
+  <data name="IODriver.DriverBlockedByPolicy" xml:space="preserve">
+    <value>Windows đã chặn tải driver InpOut. Nguyên nhân có thể là Tính toàn vẹn bộ nhớ, Danh sách chặn driver có lỗ hổng hoặc chính sách toàn vẹn mã.</value>
+  </data>
+  <data name="IODriver.DriverFileDeleted" xml:space="preserve">
+    <value>Thiếu tệp driver InpOut: tệp đã bị xóa, có thể do phần mềm diệt virus.</value>
+  </data>
+  <data name="IODriver.DriverFileNotFound" xml:space="preserve">
+    <value>Không tìm thấy tệp driver InpOut mà dịch vụ trỏ tới.</value>
+  </data>
+  <data name="IODriver.DriverSignatureRejected" xml:space="preserve">
+    <value>Windows đã từ chối chữ ký của tệp driver InpOut (chưa ký, đã bị sửa đổi hoặc chứng chỉ ký không còn được chấp nhận).</value>
+  </data>
+  <data name="IODriver.DriverStartFailed" xml:space="preserve">
+    <value>Không thể khởi động dịch vụ driver InpOut: {0}.</value>
+  </data>
+  <data name="IODriver.FixAntiCheatActive" xml:space="preserve">
+    <value>Đóng trò chơi và anti-cheat của nó (hoặc dừng dịch vụ của nó), rồi khởi động lại ZenTimings. Một số anti-cheat vẫn hoạt động cho đến khi máy tính khởi động lại.</value>
+  </data>
+  <data name="IODriver.FixDeviceAccessDenied" xml:space="preserve">
+    <value>Đóng các công cụ giám sát phần cứng khác và phần mềm anti-cheat, rồi khởi động lại máy tính.</value>
+  </data>
+  <data name="IODriver.FixDllBadImage" xml:space="preserve">
+    <value>Tải lại ZenTimings và thay toàn bộ thư mục.</value>
+  </data>
+  <data name="IODriver.FixDllBlockedByAntivirus" xml:space="preserve">
+    <value>Thêm thư mục ZenTimings vào danh sách loại trừ của phần mềm diệt virus, khôi phục tệp từ vùng cách ly và khởi động lại ZenTimings.</value>
+  </data>
+  <data name="IODriver.FixDllBlockedByPolicy" xml:space="preserve">
+    <value>Tắt Smart App Control (Bảo mật Windows &gt; Kiểm soát ứng dụng và trình duyệt) hoặc cho phép ZenTimings trong chính sách, rồi khởi động lại.</value>
+  </data>
+  <data name="IODriver.FixDllDependencyMissing" xml:space="preserve">
+    <value>Cài đặt Microsoft Visual C++ Redistributable (x64) mới nhất và đảm bảo thư mục ZenTimings đã được giải nén đầy đủ.</value>
+  </data>
+  <data name="IODriver.FixDllLoadFailed" xml:space="preserve">
+    <value>Tải lại ZenTimings, giải nén vào thư mục riêng và chạy với quyền quản trị.</value>
+  </data>
+  <data name="IODriver.FixDllMissing" xml:space="preserve">
+    <value>Cài đặt lại hoặc giải nén lại ZenTimings. Nếu tệp vẫn biến mất, có thể phần mềm diệt virus đang xóa nó: thêm thư mục ZenTimings vào danh sách loại trừ và khôi phục tệp.</value>
+  </data>
+  <data name="IODriver.FixDriverBlocked" xml:space="preserve">
+    <value>Để cho phép driver, hãy tắt Tính toàn vẹn bộ nhớ (Bảo mật Windows &gt; Bảo mật thiết bị &gt; Cách ly lõi) và/hoặc Danh sách chặn driver có lỗ hổng của Microsoft, rồi khởi động lại máy tính. Lưu ý rằng các biện pháp bảo vệ này sẽ bị tắt cho toàn hệ thống, không chỉ cho ZenTimings.</value>
+  </data>
+  <data name="IODriver.FixDriverFileDeleted" xml:space="preserve">
+    <value>Khôi phục tệp từ vùng cách ly của phần mềm diệt virus hoặc khởi động lại ZenTimings để giải nén lại driver, và thêm thư mục ZenTimings vào danh sách loại trừ của phần mềm diệt virus.</value>
+  </data>
+  <data name="IODriver.FixDriverFileNotFound" xml:space="preserve">
+    <value>Khởi động lại ZenTimings để giải nén lại driver. Nếu tệp biến mất, có thể phần mềm diệt virus đang xóa nó.</value>
+  </data>
+  <data name="IODriver.FixDriverSignatureRejected" xml:space="preserve">
+    <value>Tải lại ZenTimings để có driver chưa bị sửa đổi. Nếu sự cố vẫn còn, Smart App Control hoặc Tính toàn vẹn bộ nhớ có thể đang chặn nó (xem chi tiết).</value>
+  </data>
+  <data name="IODriver.FixDriverStartFailed" xml:space="preserve">
+    <value>Khởi động lại máy tính và chạy ZenTimings với quyền quản trị.</value>
+  </data>
+  <data name="IODriver.FixNotDetermined" xml:space="preserve">
+    <value>Đóng các công cụ khác dùng driver InpOut hoặc WinIo (HWiNFO, OpenHardwareMonitor, anti-cheat trò chơi), khởi động lại máy tính và chạy ZenTimings với quyền quản trị.</value>
+  </data>
+  <data name="IODriver.FixRecovered" xml:space="preserve">
+    <value>Khởi động lại ZenTimings để sử dụng.</value>
+  </data>
+  <data name="IODriver.FixRunAsAdministrator" xml:space="preserve">
+    <value>Đóng ZenTimings và khởi động lại bằng "Run as administrator".</value>
+  </data>
+  <data name="IODriver.FixRunningButNotAvailableAtStart" xml:space="preserve">
+    <value>Khởi động lại ZenTimings. Nếu việc này lặp lại, hãy kiểm tra kiểu khởi động của dịch vụ (xem chi tiết) và những gì khác khởi động hoặc dừng driver.</value>
+  </data>
+  <data name="IODriver.FixRunningButNotResponding" xml:space="preserve">
+    <value>Một ứng dụng khác có thể đang giữ driver ở trạng thái độc quyền, hoặc driver đã bị đánh dấu xóa. Đóng các công cụ giám sát phần cứng khác; khởi động lại máy tính cũng khắc phục được nhưng không bắt buộc.</value>
+  </data>
+  <data name="IODriver.FixServiceAccessDenied" xml:space="preserve">
+    <value>Đóng phần mềm bảo mật hoặc anti-cheat khác và khởi động lại máy tính.</value>
+  </data>
+  <data name="IODriver.FixServiceConfigChanged" xml:space="preserve">
+    <value>Đặt lại bằng "sc config inpoutx64 start= demand" trong dấu nhắc lệnh quản trị, rồi khởi động lại ZenTimings. Nếu bị từ chối, hãy chạy uninstall_inpoutx64_driver.bat từ thư mục ZenTimings với quyền quản trị để gỡ dịch vụ driver.</value>
+  </data>
+  <data name="IODriver.FixServiceConfigChangedManaged" xml:space="preserve">
+    <value>Đặt lại bằng "sc config inpoutx64 start= demand" trong dấu nhắc lệnh quản trị, rồi khởi động lại ZenTimings. Nếu bị từ chối, hãy liên hệ quản trị viên IT (máy tính này có vẻ do một tổ chức quản lý) thay vì tự gỡ dịch vụ.</value>
+  </data>
+  <data name="IODriver.FixServiceDisabled" xml:space="preserve">
+    <value>Nếu bạn không tự vô hiệu hóa, có thể một bản cập nhật Windows hoặc công cụ bảo mật đã làm vậy do các vấn đề bảo mật đã biết của driver này. Để dùng lại trình điều khiển, hãy chạy uninstall_inpoutx64_driver.bat trong thư mục ZenTimings bằng quyền quản trị viên, hoặc bật “Gỡ driver inpoutx64 khi đóng” trong Tùy chọn rồi đóng ZenTimings (ứng dụng sẽ hỏi trước khi gỡ một dịch vụ đã bị vô hiệu hóa). ZenTimings sẽ cài đặt lại trình điều khiển ở lần khởi động tiếp theo. Chỉ làm vậy nếu bạn tin tưởng trình điều khiển, vì việc này hủy bỏ lớp bảo vệ.</value>
+  </data>
+  <data name="IODriver.FixServiceDisabledManaged" xml:space="preserve">
+    <value>Hãy liên hệ quản trị viên IT trước khi thay đổi: rất có thể nó đã bị vô hiệu hóa có chủ đích, và bật lại hoặc gỡ bỏ sẽ vượt qua cài đặt của tổ chức bạn.</value>
+  </data>
+  <data name="IODriver.FixServiceNotCreated" xml:space="preserve">
+    <value>Khởi động lại máy tính và chạy ZenTimings với quyền quản trị. Nếu vẫn thất bại, hãy kiểm tra Tính toàn vẹn bộ nhớ và Danh sách chặn driver có lỗ hổng của Microsoft không chặn driver (xem chi tiết).</value>
+  </data>
+  <data name="IODriver.FixServiceStartDenied" xml:space="preserve">
+    <value>Đóng phần mềm bảo mật hoặc anti-cheat và khởi động lại ZenTimings.</value>
+  </data>
+  <data name="IODriver.FixWaitForDriverUser" xml:space="preserve">
+    <value>Đóng {0}: chương trình này đang mở driver. Dịch vụ sẽ tự phục hồi khi mọi chương trình dùng nó đã đóng; sau đó khởi động lại ZenTimings. Khởi động lại máy tính cũng khắc phục được nhưng không bắt buộc. Nếu vẫn bị kẹt sau khi đã đóng, hãy chạy uninstall_inpoutx64_driver.bat từ thư mục ZenTimings với quyền quản trị để gỡ dịch vụ driver.</value>
+  </data>
+  <data name="IODriver.FixWaitForDriverUserManaged" xml:space="preserve">
+    <value>Đóng {0}: chương trình này đang mở driver. Dịch vụ sẽ tự phục hồi khi mọi chương trình dùng nó đã đóng; sau đó khởi động lại ZenTimings. Khởi động lại máy tính cũng khắc phục được nhưng không bắt buộc. Nếu vẫn bị kẹt sau khi đã đóng, hãy liên hệ quản trị viên IT (máy tính này có vẻ do một tổ chức quản lý) thay vì tự gỡ dịch vụ.</value>
+  </data>
+  <data name="IODriver.FixWaitForDriverUsers" xml:space="preserve">
+    <value>Đóng các chương trình dùng driver I/O (HWiNFO, công cụ giám sát phần cứng khác, các cửa sổ ZenTimings khác, anti-cheat trò chơi). Dịch vụ sẽ tự phục hồi khi chúng đã đóng; sau đó khởi động lại ZenTimings. Khởi động lại máy tính cũng khắc phục được nhưng không bắt buộc. Nếu vẫn bị kẹt sau khi đã đóng, hãy chạy uninstall_inpoutx64_driver.bat từ thư mục ZenTimings với quyền quản trị để gỡ dịch vụ driver.</value>
+  </data>
+  <data name="IODriver.FixWaitForDriverUsersManaged" xml:space="preserve">
+    <value>Đóng các chương trình dùng driver I/O (HWiNFO, công cụ giám sát phần cứng khác, các cửa sổ ZenTimings khác, anti-cheat trò chơi). Dịch vụ sẽ tự phục hồi khi chúng đã đóng; sau đó khởi động lại ZenTimings. Khởi động lại máy tính cũng khắc phục được nhưng không bắt buộc. Nếu vẫn bị kẹt sau khi đã đóng, hãy liên hệ quản trị viên IT (máy tính này có vẻ do một tổ chức quản lý) thay vì tự gỡ dịch vụ.</value>
+  </data>
+  <data name="IODriver.NotAdministrator" xml:space="preserve">
+    <value>ZenTimings không chạy với quyền quản trị nên không thể cài đặt hoặc mở driver I/O.</value>
+  </data>
+  <data name="IODriver.NotDetermined" xml:space="preserve">
+    <value>Driver I/O chưa được tải và không xác định được nguyên nhân chính xác.</value>
+  </data>
+  <data name="IODriver.Recovered" xml:space="preserve">
+    <value>Dịch vụ driver InpOut đã bị dừng. Giờ có thể khởi động nó.</value>
+  </data>
+  <data name="IODriver.RunningButNotAvailableAtStart" xml:space="preserve">
+    <value>Driver InpOut đang chạy và có thể mở ngay, nhưng nó không khả dụng khi ZenTimings khởi động. Rất có thể lúc đó nó bị dừng hoặc bị chặn và đã khởi động sau đó.</value>
+  </data>
+  <data name="IODriver.RunningButNotResponding" xml:space="preserve">
+    <value>Dịch vụ driver InpOut đang chạy nhưng ZenTimings không thể giao tiếp với nó.</value>
+  </data>
+  <data name="IODriver.ServiceAccessDenied" xml:space="preserve">
+    <value>Truy cập dịch vụ driver InpOut bị từ chối dù ZenTimings đang chạy với quyền quản trị. Có thể một sản phẩm bảo mật hoặc anti-cheat đang bảo vệ nó.</value>
+  </data>
+  <data name="IODriver.ServiceConfigChanged" xml:space="preserve">
+    <value>Dịch vụ driver InpOut đã dừng và không thể khởi động: kiểu khởi động của nó là "{0}", nhưng driver được cài đặt để khởi động theo yêu cầu. Một chương trình khác hoặc tinh chỉnh đã thay đổi cài đặt dịch vụ.</value>
+  </data>
+  <data name="IODriver.ServiceDisabled" xml:space="preserve">
+    <value>Dịch vụ driver InpOut đã bị vô hiệu hóa (kiểu khởi động đặt là 4), nên Windows sẽ không tải nó. Điều này có thể là cố ý: biện pháp bảo mật của Windows hoặc Microsoft cho driver này, công cụ bảo mật hoặc quản trị viên có thể tắt driver theo cách này.</value>
+  </data>
+  <data name="IODriver.ServiceMarkedForDeletion" xml:space="preserve">
+    <value>Dịch vụ driver InpOut đã bị đánh dấu xóa nên không thể khởi động. Một ứng dụng khác đã gỡ nó trong khi một chương trình vẫn đang mở driver.</value>
+  </data>
+  <data name="IODriver.ServiceNotCreated" xml:space="preserve">
+    <value>Dịch vụ driver InpOut chưa được tạo. Có thể một ứng dụng khác đã gỡ nó, hoặc Windows hay một sản phẩm bảo mật đã từ chối cài đặt driver.</value>
+  </data>
+  <data name="IODriver.ServiceStartDenied" xml:space="preserve">
+    <value>Windows từ chối khởi động dịch vụ driver InpOut. Có thể phần mềm bảo mật hoặc anti-cheat đang bảo vệ trình quản lý điều khiển dịch vụ.</value>
+  </data>
+  <data name="IODriver.ServiceStopPending" xml:space="preserve">
+    <value>Dịch vụ driver InpOut đang ở trạng thái "đang dừng" nên hiện không thể sử dụng. Windows không thể hoàn tất việc dừng khi một chương trình vẫn đang mở driver, ví dụ sau khi một ứng dụng khác cố gỡ nó.</value>
+  </data>
+  <data name="IODriverDetailLine" xml:space="preserve">
+    <value>- {0}</value>
+  </data>
+  <data name="IODriverFeature.BclkDetection" xml:space="preserve">
+    <value>không có tính năng phát hiện BCLK</value>
+  </data>
+  <data name="IODriverFeature.MemoryImpedance" xml:space="preserve">
+    <value>không có các giá trị trở kháng bộ nhớ (ProcODT, RTT, cường độ driver)</value>
+  </data>
+  <data name="IODriverFeature.MemoryImpedanceBclkDetection" xml:space="preserve">
+    <value>không có các giá trị trở kháng bộ nhớ (ProcODT, RTT, cường độ driver) và tính năng phát hiện BCLK</value>
+  </data>
+  <data name="IODriverHeadlineAndFix" xml:space="preserve">
+    <value>{0}
+
+{1}</value>
+  </data>
+  <data name="IODriverStartType.Automatic" xml:space="preserve">
+    <value>tự động</value>
+  </data>
+  <data name="IODriverStartType.Boot" xml:space="preserve">
+    <value>khởi động hệ thống</value>
+  </data>
+  <data name="IODriverStartType.Disabled" xml:space="preserve">
+    <value>VÔ HIỆU HÓA</value>
+  </data>
+  <data name="IODriverStartType.Manual" xml:space="preserve">
+    <value>thủ công</value>
+  </data>
+  <data name="IODriverStartType.System" xml:space="preserve">
+    <value>hệ thống</value>
+  </data>
+  <data name="IODriverStartType.Unknown" xml:space="preserve">
+    <value>không rõ ({0})</value>
+  </data>
+  <data name="IODriverTextAndDetails" xml:space="preserve">
+    <value>{0}
+
+Chi tiết:
+{1}</value>
+  </data>
+  <data name="JedecBase" xml:space="preserve">
+    <value>JEDEC cơ bản</value>
+  </data>
+  <data name="JsonFileFilter" xml:space="preserve">
+    <value>Tệp JSON (*.json)|*.json|Tất cả tệp (*.*)|*.*</value>
+  </data>
+  <data name="KnownTokens" xml:space="preserve">
+    <value>{0} token đã biết (AM5 / Phoenix / Strix CBS và AOD)</value>
+  </data>
+  <data name="Language" xml:space="preserve">
+    <value>Ngôn ngữ</value>
+  </data>
+  <data name="LanguageName" xml:space="preserve">
+    <value>Tiếng Việt</value>
+  </data>
+  <data name="LanguageRestartHint" xml:space="preserve">
+    <value>Khởi động lại ZenTimings để áp dụng thay đổi ngôn ngữ.</value>
+  </data>
+  <data name="LastMemoryTraining" xml:space="preserve">
+    <value>Lần huấn luyện bộ nhớ gần nhất</value>
+  </data>
+  <data name="Later" xml:space="preserve">
+    <value>Để sau</value>
+  </data>
+  <data name="LayoutProfile" xml:space="preserve">
+    <value>Hồ sơ bố cục</value>
+  </data>
+  <data name="LeaveServiceAsIs" xml:space="preserve">
+    <value>Giữ nguyên</value>
+  </data>
+  <data name="LegacyDriver" xml:space="preserve">
+    <value>Cũ</value>
+  </data>
+  <data name="LiveSnapshot" xml:space="preserve">
+    <value>Ảnh chụp trực tiếp</value>
+  </data>
+  <data name="LiveSnapshotActiveHint" xml:space="preserve">
+    <value>Ảnh chụp trực tiếp đang bật, nhấn để thay đổi
+{0}
+Ghi cùng tự động làm mới, tối đa mỗi {1:0.#} giây</value>
+  </data>
+  <data name="LiveSnapshotDescription" xml:space="preserve">
+    <value>Tắt theo mặc định. Khi bật, tệp được ghi lại cùng lúc với làm mới cửa sổ chính (tự động làm mới ở chế độ nâng cao), không đọc phần cứng thêm. Tắt ở đây và nhấn OK để ngừng ghi và xóa tệp.</value>
+  </data>
+  <data name="LiveSnapshotFile" xml:space="preserve">
+    <value>Tệp ảnh chụp trực tiếp</value>
+  </data>
+  <data name="LiveSnapshotFileCollision" xml:space="preserve">
+    <value>{0} đã tồn tại và không phải ảnh chụp ZenTimings, hãy chọn tên tệp khác.</value>
+  </data>
+  <data name="LiveSnapshotFolder" xml:space="preserve">
+    <value>Thư mục cho tệp ảnh chụp trực tiếp</value>
+  </data>
+  <data name="LiveSnapshotInterval" xml:space="preserve">
+    <value>Ghi tối đa mỗi</value>
+  </data>
+  <data name="LiveSnapshotIntervalRange" xml:space="preserve">
+    <value>Khoảng thời gian phải từ {0} đến {1} giây.</value>
+  </data>
+  <data name="LiveSnapshotInvalidName" xml:space="preserve">
+    <value>Không thể dùng tên tệp này, hãy thử "{0}".</value>
+  </data>
+  <data name="LiveSnapshotLinkedFolder" xml:space="preserve">
+    <value>{0} là liên kết, từ chối ghi vào đó.</value>
+  </data>
+  <data name="LiveSnapshotMenu" xml:space="preserve">
+    <value>Tệp ảnh chụp trực tiếp...</value>
+  </data>
+  <data name="LiveSnapshotPrivacyHint" xml:space="preserve">
+    <value>Số sê-ri không bao giờ được ghi vào tệp. Bất kỳ ai có thể ghi vào thư mục đã chọn đều có thể thay thế tệp; hãy để tệp trong thư mục bạn tin cậy nếu chương trình khác dựa vào nó.</value>
+  </data>
+  <data name="LiveSnapshotUseAppFolder" xml:space="preserve">
+    <value>Ghi tệp cạnh ZenTimings</value>
+  </data>
+  <data name="LiveSnapshotWriteFailed" xml:space="preserve">
+    <value>Không thể ghi tệp ảnh chụp trực tiếp.
+{0}</value>
+  </data>
+  <data name="LoadAdvancedTimingsError" xml:space="preserve">
+    <value>Không tải được timing nâng cao:
+{0}</value>
+  </data>
+  <data name="LoadAdvancedTimingsFailed" xml:space="preserve">
+    <value>Không tải được timing nâng cao.</value>
+  </data>
+  <data name="Loading" xml:space="preserve">
+    <value>Đang tải...</value>
+  </data>
+  <data name="LoadModuleDataFailed" xml:space="preserve">
+    <value>Lỗi tải dữ liệu mô-đun:
+{0}</value>
+  </data>
+  <data name="LoadModulesFailed" xml:space="preserve">
+    <value>Lỗi tải mô-đun: {0}</value>
+  </data>
+  <data name="Location" xml:space="preserve">
+    <value>Vị trí</value>
+  </data>
+  <data name="Logical" xml:space="preserve">
+    <value>Logic</value>
+  </data>
+  <data name="LogicalCore" xml:space="preserve">
+    <value>Lõi logic</value>
+  </data>
+  <data name="MainWindowContents" xml:space="preserve">
+    <value>Nội dung cửa sổ chính</value>
+  </data>
+  <data name="ManageSensors" xml:space="preserve">
+    <value>Quản lý cảm biến</value>
+  </data>
+  <data name="Manufactured" xml:space="preserve">
+    <value>Ngày sản xuất</value>
+  </data>
+  <data name="Manufacturer" xml:space="preserve">
+    <value>Nhà sản xuất</value>
+  </data>
+  <data name="Max" xml:space="preserve">
+    <value>Tối đa</value>
+  </data>
+  <data name="Maximize" xml:space="preserve">
+    <value>Phóng to</value>
+  </data>
+  <data name="MbistResult" xml:space="preserve">
+    <value>Kết quả MBIST</value>
+  </data>
+  <data name="MemoryBoost" xml:space="preserve">
+    <value>Memory boost</value>
+  </data>
+  <data name="MemoryConfiguration" xml:space="preserve">
+    <value>Cấu hình bộ nhớ</value>
+  </data>
+  <data name="MemoryController" xml:space="preserve">
+    <value>Bộ điều khiển bộ nhớ</value>
+  </data>
+  <data name="MemoryControllerReadFailed" xml:space="preserve">
+    <value>Không thể đọc cấu hình bộ điều khiển bộ nhớ.</value>
+  </data>
+  <data name="MemoryMap" xml:space="preserve">
+    <value>Bản đồ bộ nhớ</value>
+  </data>
+  <data name="MemoryModule" xml:space="preserve">
+    <value>Mô-đun</value>
+  </data>
+  <data name="MemoryModules" xml:space="preserve">
+    <value>Mô-đun bộ nhớ</value>
+  </data>
+  <data name="MemoryProfileExpo" xml:space="preserve">
+    <value>Profile bộ nhớ (EXPO)</value>
+  </data>
+  <data name="MemoryPstateHint" xml:space="preserve">
+    <value>P-state bộ nhớ mà bộ điều khiển bộ nhớ đang chạy (P0 = tốc độ tối đa); APU chuyển sang mức thấp hơn khi nhàn rỗi</value>
+  </data>
+  <data name="MemorySettings" xml:space="preserve">
+    <value>Cài đặt bộ nhớ</value>
+  </data>
+  <data name="MemorySpeed" xml:space="preserve">
+    <value>Tốc độ</value>
+  </data>
+  <data name="MemoryTimings" xml:space="preserve">
+    <value>Timing bộ nhớ</value>
+  </data>
+  <data name="MemoryType" xml:space="preserve">
+    <value>Loại bộ nhớ</value>
+  </data>
+  <data name="MemoryTypeEccCapable" xml:space="preserve">
+    <value>{0}, hỗ trợ ECC</value>
+  </data>
+  <data name="Min" xml:space="preserve">
+    <value>Tối thiểu</value>
+  </data>
+  <data name="Minimize" xml:space="preserve">
+    <value>Thu nhỏ</value>
+  </data>
+  <data name="MinimizeToTray" xml:space="preserve">
+    <value>Thu nhỏ xuống khay hệ thống</value>
+  </data>
+  <data name="Missing" xml:space="preserve">
+    <value>thiếu</value>
+  </data>
+  <data name="Mode" xml:space="preserve">
+    <value>Chế độ</value>
+  </data>
+  <data name="ModuleManufacturer" xml:space="preserve">
+    <value>Nhà sản xuất mô-đun</value>
+  </data>
+  <data name="Modules" xml:space="preserve">
+    <value>Mô-đun</value>
+  </data>
+  <data name="ModulesAndThermalSensorsLoaded" xml:space="preserve">
+    <value>Đã tải {0} mô-đun - {1} cảm biến nhiệt</value>
+  </data>
+  <data name="ModulesLoaded" xml:space="preserve">
+    <value>Đã tải {0} mô-đun</value>
+  </data>
+  <data name="ModulesLoadedLimitedInfo" xml:space="preserve">
+    <value>Đã tải {0} mô-đun - Thông tin hạn chế (không có dữ liệu SPD/PMIC)</value>
+  </data>
+  <data name="ModuleType" xml:space="preserve">
+    <value>Loại mô-đun</value>
+  </data>
+  <data name="MotherboardSensors" xml:space="preserve">
+    <value>Cảm biến bo mạch chủ</value>
+  </data>
+  <data name="MotherboardUnavailable" xml:space="preserve">
+    <value>Bo mạch chủ: N/A</value>
+  </data>
+  <data name="Name" xml:space="preserve">
+    <value>Tên</value>
+  </data>
+  <data name="Names" xml:space="preserve">
+    <value>Tên</value>
+  </data>
+  <data name="NewVersionAvailable" xml:space="preserve">
+    <value>Đã có phiên bản mới {0}.
+Bạn đang dùng phiên bản {1}.</value>
+  </data>
+  <data name="No" xml:space="preserve">
+    <value>Không</value>
+  </data>
+  <data name="NoApcbOptions" xml:space="preserve">
+    <value>APCB đang khởi động không chứa token tùy chọn nào (mọi tùy chọn đều ở Auto).</value>
+  </data>
+  <data name="NoBackupApcb" xml:space="preserve">
+    <value>không có APCB dự phòng</value>
+  </data>
+  <data name="NoData" xml:space="preserve">
+    <value>Không có dữ liệu</value>
+  </data>
+  <data name="NoDimmSlotSelected" xml:space="preserve">
+    <value>Chưa chọn khe DIMM.</value>
+  </data>
+  <data name="NoEvents" xml:space="preserve">
+    <value>Không có sự kiện</value>
+  </data>
+  <data name="NoMemoryTimings" xml:space="preserve">
+    <value>Không có timing bộ nhớ.</value>
+  </data>
+  <data name="NoModulesDetected" xml:space="preserve">
+    <value>Không phát hiện mô-đun bộ nhớ</value>
+  </data>
+  <data name="NoModuleTelemetry" xml:space="preserve">
+    <value>Không có dữ liệu đo cho mô-đun này</value>
+  </data>
+  <data name="None" xml:space="preserve">
+    <value>Không có</value>
+  </data>
+  <data name="NonZeroByteCount" xml:space="preserve">
+    <value>{0} byte khác 0</value>
+  </data>
+  <data name="NoRadius" xml:space="preserve">
+    <value>Không bo góc</value>
+  </data>
+  <data name="NoSectionsSelected" xml:space="preserve">
+    <value>Chưa chọn gì.</value>
+  </data>
+  <data name="NoSensorsAvailable" xml:space="preserve">
+    <value>Không có cảm biến nào trên hệ thống này</value>
+  </data>
+  <data name="NoSpdData" xml:space="preserve">
+    <value>Không có dữ liệu SPD.</value>
+  </data>
+  <data name="NotAvailable" xml:space="preserve">
+    <value>Không khả dụng</value>
+  </data>
+  <data name="NotAvailableShort" xml:space="preserve">
+    <value>N/A</value>
+  </data>
+  <data name="NoTimingProfiles" xml:space="preserve">
+    <value>Không có profile timing.</value>
+  </data>
+  <data name="NotInApob" xml:space="preserve">
+    <value>không có trong APOB</value>
+  </data>
+  <data name="NotNow" xml:space="preserve">
+    <value>Không phải bây giờ</value>
+  </data>
+  <data name="NotSet" xml:space="preserve">
+    <value>Chưa đặt</value>
+  </data>
+  <data name="NoUpdateData" xml:space="preserve">
+    <value>Không nhận được dữ liệu.</value>
+  </data>
+  <data name="OdtDriveStrength" xml:space="preserve">
+    <value>ODT và cường độ driver</value>
+  </data>
+  <data name="OdtDriveStrengthByBlock" xml:space="preserve">
+    <value>ODT và cường độ driver theo khối timing</value>
+  </data>
+  <data name="Off" xml:space="preserve">
+    <value>Tắt</value>
+  </data>
+  <data name="OfferCrashReport" xml:space="preserve">
+    <value>ZenTimings đã đóng bất ngờ vào {0}.
+
+Bạn có muốn gửi báo cáo gỡ lỗi cho nhà phát triển?</value>
+  </data>
+  <data name="OfferErrorReport" xml:space="preserve">
+    <value>{0}
+
+Bạn có thể gửi báo cáo gỡ lỗi cho nhà phát triển để giúp khắc phục.</value>
+  </data>
+  <data name="Offset" xml:space="preserve">
+    <value>Offset</value>
+  </data>
+  <data name="OK" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="OpenApcbFailed" xml:space="preserve">
+    <value>Lỗi mở APCB:
+{0}</value>
+  </data>
+  <data name="OpenApobFailed" xml:space="preserve">
+    <value>Lỗi mở APOB:
+{0}</value>
+  </data>
+  <data name="OpenChangelogFailed" xml:space="preserve">
+    <value>Không mở được nhật ký thay đổi: {0}</value>
+  </data>
+  <data name="OpenDebugReport" xml:space="preserve">
+    <value>Mở báo cáo gỡ lỗi ZenTimings</value>
+  </data>
+  <data name="OpenDebugReportFailed" xml:space="preserve">
+    <value>Lỗi mở báo cáo gỡ lỗi:
+{0}</value>
+  </data>
+  <data name="OpenDebugReportMenu" xml:space="preserve">
+    <value>_Mở báo cáo gỡ lỗi (beta)...</value>
+  </data>
+  <data name="OpenFolder" xml:space="preserve">
+    <value>Mở thư mục</value>
+  </data>
+  <data name="OpenGitHub" xml:space="preserve">
+    <value>Mở trang GitHub</value>
+  </data>
+  <data name="OpenLinkFailed" xml:space="preserve">
+    <value>Không thể mở {0} {1}</value>
+  </data>
+  <data name="OpenSensorsFailed" xml:space="preserve">
+    <value>Lỗi mở cửa sổ Cảm biến:
+{0}</value>
+  </data>
+  <data name="OpenSpdFailed" xml:space="preserve">
+    <value>Lỗi mở thông tin SPD:
+{0}</value>
+  </data>
+  <data name="Option" xml:space="preserve">
+    <value>Tùy chọn</value>
+  </data>
+  <data name="OptionalEmail" xml:space="preserve">
+    <value>Email (tùy chọn)</value>
+  </data>
+  <data name="Options" xml:space="preserve">
+    <value>Tùy chọn</value>
+  </data>
+  <data name="OptionsMenu" xml:space="preserve">
+    <value>_Tùy chọn</value>
+  </data>
+  <data name="Overview" xml:space="preserve">
+    <value>Tổng quan</value>
+  </data>
+  <data name="Package" xml:space="preserve">
+    <value>Gói</value>
+  </data>
+  <data name="PartNumber" xml:space="preserve">
+    <value>Mã linh kiện</value>
+  </data>
+  <data name="PawnIoInstallerExitCode" xml:space="preserve">
+    <value>Trình cài đặt PawnIO kết thúc với mã {0}.</value>
+  </data>
+  <data name="PawnIoInstallerStartFailed" xml:space="preserve">
+    <value>Không thể khởi động trình cài đặt PawnIO.</value>
+  </data>
+  <data name="PawnIoInstallFailed" xml:space="preserve">
+    <value>Không thể cài đặt PawnIO.
+{0}</value>
+  </data>
+  <data name="PawnIoInstallPrompt" xml:space="preserve">
+    <value>ZenTimings đọc timing bộ nhớ và cảm biến thông qua driver PawnIO, vốn chưa được cài đặt trên hệ thống này.
+
+Cài đặt PawnIO{0} đi kèm ngay bây giờ? Trình cài đặt PawnIO sẽ mở ra, và ZenTimings sẽ khởi động lại khi cài xong.
+
+Không có driver, ZenTimings không thể chạy và sẽ thoát.
+
+PawnIO là mã nguồn mở: {1}</value>
+  </data>
+  <data name="PawnIoRequired" xml:space="preserve">
+    <value>Cần driver PawnIO</value>
+  </data>
+  <data name="Physical" xml:space="preserve">
+    <value>Vật lý</value>
+  </data>
+  <data name="Plugins" xml:space="preserve">
+    <value>Plugin</value>
+  </data>
+  <data name="PmicHighTemperature" xml:space="preserve">
+    <value>Nhiệt độ cao PMIC</value>
+  </data>
+  <data name="PmicTemperature" xml:space="preserve">
+    <value>Nhiệt độ PMIC</value>
+  </data>
+  <data name="PmicVendorRevision" xml:space="preserve">
+    <value>{0} rev {1}</value>
+  </data>
+  <data name="PmuTrainingFailure" xml:space="preserve">
+    <value>Huấn luyện PMU thất bại</value>
+  </data>
+  <data name="PngFileFilter" xml:space="preserve">
+    <value>tệp png (*.png)|*.png|Tất cả tệp (*.*)|*.*</value>
+  </data>
+  <data name="PowerTableError" xml:space="preserve">
+    <value>Lỗi bảng nguồn!</value>
+  </data>
+  <data name="PowerTableInitFailed" xml:space="preserve">
+    <value>Không thể khởi tạo bảng nguồn.
+
+Đóng ứng dụng và thử lại. Nếu sự cố vẫn còn, hãy thử khởi động lại hệ thống.</value>
+  </data>
+  <data name="PowerTableSkipped" xml:space="preserve">
+    <value>Không thể lấy bảng nguồn.
+Bỏ qua.</value>
+  </data>
+  <data name="PreparingUpdate" xml:space="preserve">
+    <value>Đang chuẩn bị cập nhật...</value>
+  </data>
+  <data name="PrintSerialNumbers" xml:space="preserve">
+    <value>Hiển thị số sê-ri</value>
+  </data>
+  <data name="ProcessorOdtPullDownHint" xml:space="preserve">
+    <value>Trở kháng ODT bộ xử lý, pull-down</value>
+  </data>
+  <data name="ProcessorOdtPullUpHint" xml:space="preserve">
+    <value>Trở kháng ODT bộ xử lý, pull-up</value>
+  </data>
+  <data name="Profiles" xml:space="preserve">
+    <value>Profile</value>
+  </data>
+  <data name="Rank" xml:space="preserve">
+    <value>Rank</value>
+  </data>
+  <data name="RawCard" xml:space="preserve">
+    <value>Raw card</value>
+  </data>
+  <data name="ReadingApcb" xml:space="preserve">
+    <value>Đang đọc APCB từ SPI flash...</value>
+  </data>
+  <data name="ReadingPowerTable" xml:space="preserve">
+    <value>Đang đọc bảng nguồn</value>
+  </data>
+  <data name="ReadingPowerTableElapsed" xml:space="preserve">
+    <value>Đang đọc bảng nguồn ({0} giây)</value>
+  </data>
+  <data name="ReadingSpd" xml:space="preserve">
+    <value>Đang đọc dữ liệu SPD…</value>
+  </data>
+  <data name="ReadSpdFailed" xml:space="preserve">
+    <value>Lỗi đọc SPD: {0}</value>
+  </data>
+  <data name="ReadSpdWarning" xml:space="preserve">
+    <value>Cảnh báo: Không thể đọc dữ liệu SPD - {0}</value>
+  </data>
+  <data name="Ready" xml:space="preserve">
+    <value>Sẵn sàng</value>
+  </data>
+  <data name="ReferenceId" xml:space="preserve">
+    <value>Mã tham chiếu</value>
+  </data>
+  <data name="ReferenceIdHint" xml:space="preserve">
+    <value>Hãy nêu mã này nếu bạn liên hệ về sự cố trên GitHub hoặc diễn đàn.</value>
+  </data>
+  <data name="RefreshingPartialSpd" xml:space="preserve">
+    <value>Phát hiện SPD không đầy đủ, đang làm mới…</value>
+  </data>
+  <data name="RefreshMode" xml:space="preserve">
+    <value>Refresh</value>
+  </data>
+  <data name="RefreshSensorsFailed" xml:space="preserve">
+    <value>Lỗi làm mới cảm biến: {0}</value>
+  </data>
+  <data name="RefreshTelemetryFailed" xml:space="preserve">
+    <value>Lỗi làm mới dữ liệu đo: {0}</value>
+  </data>
+  <data name="Register" xml:space="preserve">
+    <value>Thanh ghi</value>
+  </data>
+  <data name="ReleaseChannel" xml:space="preserve">
+    <value>Kênh phát hành</value>
+  </data>
+  <data name="RemoveService" xml:space="preserve">
+    <value>Gỡ dịch vụ</value>
+  </data>
+  <data name="ReportAdvancedModeOff" xml:space="preserve">
+    <value>Chế độ nâng cao đang tắt, nên bảng nguồn, APOB, AOD và dữ liệu AGESA không có trong báo cáo.</value>
+  </data>
+  <data name="ReportCopyFailed" xml:space="preserve">
+    <value>Báo cáo đã được gửi nhưng không thể lưu bản sao</value>
+  </data>
+  <data name="ReportCopySaved" xml:space="preserve">
+    <value>Đã lưu một bản sao của báo cáo</value>
+  </data>
+  <data name="ReportCopySaveFailed" xml:space="preserve">
+    <value>Không thể lưu báo cáo đã gửi: {0}</value>
+  </data>
+  <data name="ReportErrorDetailsHint" xml:space="preserve">
+    <value>Thông báo lỗi và các dòng nhật ký sự cố tương ứng, được thêm vào cuối báo cáo.</value>
+  </data>
+  <data name="ReportFileFilter" xml:space="preserve">
+    <value>Tệp văn bản (*.txt;*.log)|*.txt;*.log|Tất cả tệp (*.*)|*.*</value>
+  </data>
+  <data name="ReportIntro" xml:space="preserve">
+    <value>Báo cáo được gửi trực tiếp đến nhà phát triển ZenTimings và giúp tìm ra sự cố của bạn.</value>
+  </data>
+  <data name="ReportPrivacyHint" xml:space="preserve">
+    <value>Chỉ những gì hiển thị ở trên được gửi đi. Số sê-ri chỉ được đưa vào nếu 'Hiển thị số sê-ri' được bật khi tạo báo cáo.</value>
+  </data>
+  <data name="ReportProblem" xml:space="preserve">
+    <value>Báo cáo sự cố...</value>
+  </data>
+  <data name="ReportProblemMenu" xml:space="preserve">
+    <value>_Báo cáo sự cố...</value>
+  </data>
+  <data name="ReportRateLimit" xml:space="preserve">
+    <value>Đã có quá nhiều báo cáo được gửi từ kết nối của bạn. Vui lòng thử lại sau.</value>
+  </data>
+  <data name="ReportScreenshotFailed" xml:space="preserve">
+    <value>Không thể chụp cửa sổ chính.</value>
+  </data>
+  <data name="ReportScreenshotHint" xml:space="preserve">
+    <value>Ảnh cửa sổ chính, để nhà phát triển thấy những gì bạn thấy.</value>
+  </data>
+  <data name="ReportSendFailed" xml:space="preserve">
+    <value>Không thể gửi báo cáo: {0}</value>
+  </data>
+  <data name="ReportSent" xml:space="preserve">
+    <value>Đã gửi báo cáo</value>
+  </data>
+  <data name="ReportServerError" xml:space="preserve">
+    <value>Máy chủ trả về lỗi ({0}).</value>
+  </data>
+  <data name="ReportServerTimeout" xml:space="preserve">
+    <value>Máy chủ không phản hồi kịp thời. Vui lòng thử lại sau.</value>
+  </data>
+  <data name="ReportServerUnavailable" xml:space="preserve">
+    <value>Không thể kết nối tới máy chủ. Hãy kiểm tra kết nối internet và thử lại.</value>
+  </data>
+  <data name="ReportTextSize" xml:space="preserve">
+    <value>{0} văn bản</value>
+  </data>
+  <data name="ReportThankYou" xml:space="preserve">
+    <value>Cảm ơn bạn! Nhà phát triển sẽ xem xét.</value>
+  </data>
+  <data name="ReportThankYouWithEmail" xml:space="preserve">
+    <value>Cảm ơn bạn! Nhà phát triển sẽ xem xét và có thể liên hệ bạn qua email.</value>
+  </data>
+  <data name="ReportUnexpectedResponse" xml:space="preserve">
+    <value>Máy chủ gửi phản hồi không mong đợi.</value>
+  </data>
+  <data name="RequiresWindows11" xml:space="preserve">
+    <value>Cần Windows 11</value>
+  </data>
+  <data name="ResetSettings" xml:space="preserve">
+    <value>Đặt lại</value>
+  </data>
+  <data name="ResetStats" xml:space="preserve">
+    <value>Đặt lại thống kê</value>
+  </data>
+  <data name="ResizeWindowHint" xml:space="preserve">
+    <value>Nhấp đúp để tự động vừa khít, kéo để đổi kích thước</value>
+  </data>
+  <data name="Resources" xml:space="preserve">
+    <value>Tài nguyên</value>
+  </data>
+  <data name="Restart" xml:space="preserve">
+    <value>Khởi động lại</value>
+  </data>
+  <data name="RestartFailed" xml:space="preserve">
+    <value>Không thể khởi động lại {0}.
+{1}</value>
+  </data>
+  <data name="RestoreWindow" xml:space="preserve">
+    <value>Khôi phục</value>
+  </data>
+  <data name="RowColumnAddressBits" xml:space="preserve">
+    <value>{0} bit hàng / {1} bit cột</value>
+  </data>
+  <data name="Save" xml:space="preserve">
+    <value>Lưu</value>
+  </data>
+  <data name="SaveAs" xml:space="preserve">
+    <value>Lưu thành</value>
+  </data>
+  <data name="SaveAsMenu" xml:space="preserve">
+    <value>Lưu thành...</value>
+  </data>
+  <data name="SaveEllipsis" xml:space="preserve">
+    <value>Lưu...</value>
+  </data>
+  <data name="SaveFailed" xml:space="preserve">
+    <value>Không thể lưu: {0}</value>
+  </data>
+  <data name="SaveScreenshotFailed" xml:space="preserve">
+    <value>Không lưu được ảnh chụp màn hình: {0}</value>
+  </data>
+  <data name="SaveSettingsFailed" xml:space="preserve">
+    <value>Không thể lưu cài đặt vào tệp!</value>
+  </data>
+  <data name="SaveWindowPosition" xml:space="preserve">
+    <value>Lưu vị trí khi đóng ứng dụng</value>
+  </data>
+  <data name="Screenshot" xml:space="preserve">
+    <value>Ảnh chụp màn hình</value>
+  </data>
+  <data name="ScreenshotCopied" xml:space="preserve">
+    <value>Đã sao chép ảnh chụp màn hình vào bộ nhớ tạm.</value>
+  </data>
+  <data name="ScreenshotTitle" xml:space="preserve">
+    <value>Ảnh chụp màn hình ZenTimings</value>
+  </data>
+  <data name="SdramWidth" xml:space="preserve">
+    <value>Độ rộng SDRAM</value>
+  </data>
+  <data name="SearchTimings" xml:space="preserve">
+    <value>Tìm timing...</value>
+  </data>
+  <data name="Second" xml:space="preserve">
+    <value>giây</value>
+  </data>
+  <data name="Seconds" xml:space="preserve">
+    <value>giây</value>
+  </data>
+  <data name="SelectScreenshotFolder" xml:space="preserve">
+    <value>Chọn thư mục lưu ảnh chụp màn hình</value>
+  </data>
+  <data name="Send" xml:space="preserve">
+    <value>Gửi</value>
+  </data>
+  <data name="SendDebugReport" xml:space="preserve">
+    <value>Gửi báo cáo gỡ lỗi</value>
+  </data>
+  <data name="SendEllipsis" xml:space="preserve">
+    <value>Gửi...</value>
+  </data>
+  <data name="Sending" xml:space="preserve">
+    <value>Đang gửi...</value>
+  </data>
+  <data name="SendReportEllipsis" xml:space="preserve">
+    <value>Gửi báo cáo...</value>
+  </data>
+  <data name="SendToDeveloper" xml:space="preserve">
+    <value>Gửi cho nhà phát triển</value>
+  </data>
+  <data name="Sensor" xml:space="preserve">
+    <value>Cảm biến</value>
+  </data>
+  <data name="Sensors" xml:space="preserve">
+    <value>Cảm biến</value>
+  </data>
+  <data name="SensorsMenu" xml:space="preserve">
+    <value>_Cảm biến</value>
+  </data>
+  <data name="SensorSources" xml:space="preserve">
+    <value>Nguồn cảm biến</value>
+  </data>
+  <data name="SensorsRunningTime" xml:space="preserve">
+    <value>Thời gian chạy: {0}</value>
+  </data>
+  <data name="SerialNumber" xml:space="preserve">
+    <value>Số sê-ri</value>
+  </data>
+  <data name="SerialNumberShort" xml:space="preserve">
+    <value>Sê-ri</value>
+  </data>
+  <data name="Setting" xml:space="preserve">
+    <value>Cài đặt</value>
+  </data>
+  <data name="SettingsApplyOnRestart" xml:space="preserve">
+    <value>Một số cài đặt sẽ được áp dụng ở lần khởi động tiếp theo.</value>
+  </data>
+  <data name="SettingsSaved" xml:space="preserve">
+    <value>Đã lưu cài đặt.</value>
+  </data>
+  <data name="SettingStatus" xml:space="preserve">
+    <value>{0} (trạng thái 0x{1:X4})</value>
+  </data>
+  <data name="Show" xml:space="preserve">
+    <value>Hiển thị</value>
+  </data>
+  <data name="ShowDriverError" xml:space="preserve">
+    <value>Hiển thị lỗi khi driver chưa được tải</value>
+  </data>
+  <data name="ShowingSpd" xml:space="preserve">
+    <value>SPD của {0}</value>
+  </data>
+  <data name="SignatureDownloadFailed" xml:space="preserve">
+    <value>Không thể tải tệp chữ ký.
+Đã hủy cập nhật vì lý do bảo mật.</value>
+  </data>
+  <data name="SingleInstance" xml:space="preserve">
+    <value>Một phiên bản duy nhất</value>
+  </data>
+  <data name="Size" xml:space="preserve">
+    <value>Kích thước</value>
+  </data>
+  <data name="Skip" xml:space="preserve">
+    <value>Bỏ qua</value>
+  </data>
+  <data name="SkipAppUpdateVersion" xml:space="preserve">
+    <value>Không hỏi lại về bản cập nhật này</value>
+  </data>
+  <data name="SkipDriverUpdateVersion" xml:space="preserve">
+    <value>Không nhắc lại về phiên bản này</value>
+  </data>
+  <data name="Slot" xml:space="preserve">
+    <value>Khe</value>
+  </data>
+  <data name="SmallRadius" xml:space="preserve">
+    <value>Bo góc nhỏ</value>
+  </data>
+  <data name="SmbiosHandle" xml:space="preserve">
+    <value>Handle SMBIOS</value>
+  </data>
+  <data name="SmuDriverMissing" xml:space="preserve">
+    <value>Mô-đun Ryzen SMU chưa được tải.
+Hãy đảm bảo driver PawnIO đã được cài đặt đúng.</value>
+  </data>
+  <data name="SnapWindows" xml:space="preserve">
+    <value>Gắn các cửa sổ vào nhau</value>
+  </data>
+  <data name="SocOdtHint" xml:space="preserve">
+    <value>SoC ODT được thông báo cho DRAM (MR17)</value>
+  </data>
+  <data name="Source" xml:space="preserve">
+    <value>Nguồn</value>
+  </data>
+  <data name="SpdBankGroups.one" xml:space="preserve">
+    <value>{0} nhóm x {1} = {2} bank</value>
+  </data>
+  <data name="SpdBankGroups.other" xml:space="preserve">
+    <value>{0} nhóm x {1} = {2} bank</value>
+  </data>
+  <data name="SpdBusWidth" xml:space="preserve">
+    <value>{0}-bit</value>
+  </data>
+  <data name="SpdBusWidthEcc" xml:space="preserve">
+    <value>{0}-bit + {1}-bit ECC</value>
+  </data>
+  <data name="SpdBusWidthEccPerSubChannel" xml:space="preserve">
+    <value>{0}-bit + {1}-bit ECC mỗi kênh con</value>
+  </data>
+  <data name="SpdBusWidthSubChannels" xml:space="preserve">
+    <value>{0}-bit ({1}x kênh con {2}-bit)</value>
+  </data>
+  <data name="SpdBusWidthSubChannelsEcc" xml:space="preserve">
+    <value>{0}-bit ({1}x kênh con {2}-bit) + {3}-bit ECC mỗi kênh con</value>
+  </data>
+  <data name="SpdDataUnavailable" xml:space="preserve">
+    <value>N/A (không có dữ liệu SPD)</value>
+  </data>
+  <data name="SpdDieDensityDies" xml:space="preserve">
+    <value>{0}, {1} die mỗi gói</value>
+  </data>
+  <data name="SpdDieDensityDiesOddRanks" xml:space="preserve">
+    <value>{0}, {1} die mỗi gói (rank lẻ {2})</value>
+  </data>
+  <data name="SpdDieDensityOddRanks" xml:space="preserve">
+    <value>{0} (rank lẻ {1})</value>
+  </data>
+  <data name="SpdDumpError" xml:space="preserve">
+    <value>Không dump được SPD: {0}</value>
+  </data>
+  <data name="SpdDumpFailed" xml:space="preserve">
+    <value>Dump thất bại.</value>
+  </data>
+  <data name="SpdDumpReturnedFalse" xml:space="preserve">
+    <value>Không dump được SPD. Thao tác trả về false.</value>
+  </data>
+  <data name="SpdDumpSaved" xml:space="preserve">
+    <value>Đã dump SPD vào {0}</value>
+  </data>
+  <data name="SpdFileFilter" xml:space="preserve">
+    <value>Tệp SPD (*.spd)|*.spd|Tệp nhị phân (*.bin)|*.bin|Tất cả tệp (*.*)|*.*</value>
+  </data>
+  <data name="SpdHub" xml:space="preserve">
+    <value>SPD hub</value>
+  </data>
+  <data name="SpdHubTemperature" xml:space="preserve">
+    <value>Nhiệt độ SPD Hub</value>
+  </data>
+  <data name="SpdInformation" xml:space="preserve">
+    <value>Thông tin SPD</value>
+  </data>
+  <data name="SpdModulesLoaded" xml:space="preserve">
+    <value>Đã tải {0} mô-đun SPD</value>
+  </data>
+  <data name="SpdNoProfiles" xml:space="preserve">
+    <value>không có</value>
+  </data>
+  <data name="SpdNotDetected" xml:space="preserve">
+    <value>Không phát hiện dữ liệu SPD</value>
+  </data>
+  <data name="SpdProfileList.one" xml:space="preserve">
+    <value>profile {1}</value>
+  </data>
+  <data name="SpdProfileList.other" xml:space="preserve">
+    <value>profile {1}</value>
+  </data>
+  <data name="SpdRanks.one" xml:space="preserve">
+    <value>{0} rank</value>
+  </data>
+  <data name="SpdRanks.other" xml:space="preserve">
+    <value>{0} rank</value>
+  </data>
+  <data name="SpdRanksLogical.one" xml:space="preserve">
+    <value>{0} rank, {1} logic</value>
+  </data>
+  <data name="SpdRanksLogical.other" xml:space="preserve">
+    <value>{0} rank, {1} logic</value>
+  </data>
+  <data name="SpdRegisterRevision" xml:space="preserve">
+    <value>{0} (rev 0x{1:X2})</value>
+  </data>
+  <data name="SpdRevision" xml:space="preserve">
+    <value>Bản sửa đổi SPD</value>
+  </data>
+  <data name="SpdTimingMinimum" xml:space="preserve">
+    <value>{0} ps, tối thiểu {1} nCK</value>
+  </data>
+  <data name="Speed" xml:space="preserve">
+    <value>Tốc độ</value>
+  </data>
+  <data name="Stable" xml:space="preserve">
+    <value>Ổn định</value>
+  </data>
+  <data name="StableOnly" xml:space="preserve">
+    <value>Chỉ bản ổn định</value>
+  </data>
+  <data name="StableUpdateAvailable" xml:space="preserve">
+    <value>Có bản cập nhật ổn định</value>
+  </data>
+  <data name="StartMinimized" xml:space="preserve">
+    <value>Khởi động thu nhỏ</value>
+  </data>
+  <data name="StartupAndWindow" xml:space="preserve">
+    <value>Khởi động và cửa sổ</value>
+  </data>
+  <data name="StartupTask" xml:space="preserve">
+    <value>Tác vụ khởi động</value>
+  </data>
+  <data name="SupportedCl" xml:space="preserve">
+    <value>CL hỗ trợ</value>
+  </data>
+  <data name="Svi2Plugin" xml:space="preserve">
+    <value>Plugin SVI2</value>
+  </data>
+  <data name="System" xml:space="preserve">
+    <value>Hệ thống</value>
+  </data>
+  <data name="SystemDefaultLanguage" xml:space="preserve">
+    <value>Mặc định hệ thống</value>
+  </data>
+  <data name="SystemInfo" xml:space="preserve">
+    <value>Thông tin hệ thống</value>
+  </data>
+  <data name="SystemInfoWindowTitle" xml:space="preserve">
+    <value>Thông tin hệ thống</value>
+  </data>
+  <data name="TableSize" xml:space="preserve">
+    <value>Kích thước bảng</value>
+  </data>
+  <data name="Temperature" xml:space="preserve">
+    <value>Nhiệt độ</value>
+  </data>
+  <data name="TextExportFormat" xml:space="preserve">
+    <value>Văn bản (đường dẫn = giá trị)</value>
+  </data>
+  <data name="TextFileFilter" xml:space="preserve">
+    <value>Tệp văn bản (*.txt)|*.txt|Tất cả tệp (*.*)|*.*</value>
+  </data>
+  <data name="TextFileFilterLower" xml:space="preserve">
+    <value>tệp văn bản (*.txt)|*.txt|Tất cả tệp (*.*)|*.*</value>
+  </data>
+  <data name="Theme" xml:space="preserve">
+    <value>Chủ đề</value>
+  </data>
+  <data name="ThemeBlack" xml:space="preserve">
+    <value>Black</value>
+  </data>
+  <data name="ThemeBurntOrange" xml:space="preserve">
+    <value>Burnt Orange</value>
+  </data>
+  <data name="ThemeDark" xml:space="preserve">
+    <value>Dark</value>
+  </data>
+  <data name="ThemeDarkMint" xml:space="preserve">
+    <value>Dark Mint</value>
+  </data>
+  <data name="ThemeDarkMintGradient" xml:space="preserve">
+    <value>Dark Mint Gradient</value>
+  </data>
+  <data name="ThemeLight" xml:space="preserve">
+    <value>Light</value>
+  </data>
+  <data name="ThemeRetroWave" xml:space="preserve">
+    <value>Retro Wave</value>
+  </data>
+  <data name="ThermalSensor" xml:space="preserve">
+    <value>Cảm biến nhiệt</value>
+  </data>
+  <data name="ThermalSensors" xml:space="preserve">
+    <value>Cảm biến nhiệt</value>
+  </data>
+  <data name="Thickness" xml:space="preserve">
+    <value>Độ dày</value>
+  </data>
+  <data name="Threads" xml:space="preserve">
+    <value>Luồng</value>
+  </data>
+  <data name="Timing" xml:space="preserve">
+    <value>Timing</value>
+  </data>
+  <data name="TimingBlockCount" xml:space="preserve">
+    <value>{0} khối timing</value>
+  </data>
+  <data name="Timings" xml:space="preserve">
+    <value>Timing</value>
+  </data>
+  <data name="TimingsPanelUnavailable" xml:space="preserve">
+    <value>Không có bảng timing cho loại bộ nhớ này.</value>
+  </data>
+  <data name="TimingsShown" xml:space="preserve">
+    <value>Hiển thị {0} timing trên {1} kênh.</value>
+  </data>
+  <data name="ToggleModuleInfo" xml:space="preserve">
+    <value>Hiện/ẩn thông tin mô-đun</value>
+  </data>
+  <data name="ToggleSection" xml:space="preserve">
+    <value>Thu gọn / mở rộng mục</value>
+  </data>
+  <data name="Token" xml:space="preserve">
+    <value>Token</value>
+  </data>
+  <data name="TokensAndStatus" xml:space="preserve">
+    <value>Token / trạng thái</value>
+  </data>
+  <data name="ToolsMenu" xml:space="preserve">
+    <value>_Công cụ</value>
+  </data>
+  <data name="TopOfSystemMemory" xml:space="preserve">
+    <value>Giới hạn trên bộ nhớ</value>
+  </data>
+  <data name="TotalPower" xml:space="preserve">
+    <value>Tổng công suất</value>
+  </data>
+  <data name="TrademarkNotice" xml:space="preserve">
+    <value>Logo ASUS, G.Skill, MSI, Colorful, OriginCode, Biwin và các nhãn hiệu khác thuộc về chủ sở hữu tương ứng.</value>
+  </data>
+  <data name="TrainedApob" xml:space="preserve">
+    <value>Đã huấn luyện (APOB)</value>
+  </data>
+  <data name="Type" xml:space="preserve">
+    <value>Loại</value>
+  </data>
+  <data name="UclkRatio" xml:space="preserve">
+    <value>Tỷ lệ UCLK</value>
+  </data>
+  <data name="UnexpectedError" xml:space="preserve">
+    <value>Đã xảy ra lỗi không mong đợi: {0}</value>
+  </data>
+  <data name="UnexpectedErrorWithLog" xml:space="preserve">
+    <value>Đã xảy ra lỗi không mong đợi: {0}
+
+Chi tiết đã được ghi vào {1}</value>
+  </data>
+  <data name="UninstallInpOutOnExit" xml:space="preserve">
+    <value>Gỡ driver inpoutx64 khi đóng</value>
+  </data>
+  <data name="UninstallNotifications" xml:space="preserve">
+    <value>Thông báo gỡ cài đặt</value>
+  </data>
+  <data name="Unknown" xml:space="preserve">
+    <value>Không rõ</value>
+  </data>
+  <data name="UnknownCpu" xml:space="preserve">
+    <value>CPU không rõ</value>
+  </data>
+  <data name="UnknownDieStepping" xml:space="preserve">
+    <value>(Không rõ 0x{0:X2})</value>
+  </data>
+  <data name="UnknownError" xml:space="preserve">
+    <value>lỗi không rõ</value>
+  </data>
+  <data name="UnknownToken" xml:space="preserve">
+    <value>Token không rõ</value>
+  </data>
+  <data name="UnreadableSettings" xml:space="preserve">
+    <value>Tệp cài đặt không hợp lệ hoặc đã cũ!
+Cài đặt sẽ được đặt lại về mặc định và mọi cài đặt tùy chỉnh sẽ bị mất.</value>
+  </data>
+  <data name="UnreadableSettingsBackup" xml:space="preserve">
+    <value>Tệp cài đặt không hợp lệ hoặc đã cũ!
+Cài đặt sẽ được đặt lại về mặc định và mọi cài đặt tùy chỉnh sẽ bị mất.
+
+Tệp cũ được giữ lại thành {0}</value>
+  </data>
+  <data name="Unsupported" xml:space="preserve">
+    <value>Không được hỗ trợ</value>
+  </data>
+  <data name="UnsupportedCpu" xml:space="preserve">
+    <value>CPU không được hỗ trợ</value>
+  </data>
+  <data name="UnsupportedCpuFamily" xml:space="preserve">
+    <value>Họ CPU không được hỗ trợ.</value>
+  </data>
+  <data name="UnsupportedCpuModel" xml:space="preserve">
+    <value>Mẫu CPU không được hỗ trợ.</value>
+  </data>
+  <data name="UnsupportedCpuModelTitle" xml:space="preserve">
+    <value>Mẫu CPU không được hỗ trợ</value>
+  </data>
+  <data name="UnsupportedSpd" xml:space="preserve">
+    <value>SPD không hợp lệ hoặc không được hỗ trợ (loại thiết bị 0x{0:X2})</value>
+  </data>
+  <data name="Update" xml:space="preserve">
+    <value>Cập nhật</value>
+  </data>
+  <data name="UpdateAvailable" xml:space="preserve">
+    <value>Có bản cập nhật</value>
+  </data>
+  <data name="UpdateCheckError" xml:space="preserve">
+    <value>Đã xảy ra lỗi khi kiểm tra cập nhật:
+{0}</value>
+  </data>
+  <data name="UpdateCheckFailed" xml:space="preserve">
+    <value>Kiểm tra cập nhật thất bại</value>
+  </data>
+  <data name="UpdateCheckFailedWithHint" xml:space="preserve">
+    <value>{0}
+
+Có thể tắt kiểm tra khi khởi động tại đây và bật lại trong Tùy chọn.</value>
+  </data>
+  <data name="UpdateChecksumMismatch" xml:space="preserve">
+    <value>Xác minh bản cập nhật thất bại. Checksum của tệp đã tải không khớp với giá trị mong đợi.
+Đã hủy cập nhật vì lý do bảo mật.</value>
+  </data>
+  <data name="UpdateDownloadFailed" xml:space="preserve">
+    <value>Không tải được bản cập nhật:
+{0}</value>
+  </data>
+  <data name="UpdateExeMissing" xml:space="preserve">
+    <value>Bản cập nhật đã tải không chứa ZenTimings.exe.
+Đã hủy cập nhật.</value>
+  </data>
+  <data name="UpdateFailed" xml:space="preserve">
+    <value>Cập nhật thất bại</value>
+  </data>
+  <data name="UpdateMetadataSignatureInvalid" xml:space="preserve">
+    <value>Xác minh chữ ký siêu dữ liệu cập nhật thất bại. XML cập nhật có thể đã bị can thiệp. Đã hủy cập nhật vì lý do bảo mật.</value>
+  </data>
+  <data name="UpdateNotNewer" xml:space="preserve">
+    <value>Phiên bản đã tải ({0}) không mới hơn phiên bản đã cài ({1}).
+Đã hủy cập nhật vì lý do bảo mật.</value>
+  </data>
+  <data name="UpdateNow" xml:space="preserve">
+    <value>Cập nhật ngay</value>
+  </data>
+  <data name="UpdateServerUnavailable" xml:space="preserve">
+    <value>Có sự cố khi kết nối tới máy chủ cập nhật. Hãy kiểm tra kết nối internet và thử lại sau.</value>
+  </data>
+  <data name="UpdateSignatureInvalid" xml:space="preserve">
+    <value>Xác minh chữ ký bản cập nhật thất bại. Tệp đã tải có thể đã bị can thiệp.
+Đã hủy cập nhật vì lý do bảo mật.</value>
+  </data>
+  <data name="UpdateStartupTaskFailed" xml:space="preserve">
+    <value>Không thể cập nhật tác vụ khởi động của Windows.</value>
+  </data>
+  <data name="UpdateTitle" xml:space="preserve">
+    <value>Cập nhật ZenTimings</value>
+  </data>
+  <data name="Value" xml:space="preserve">
+    <value>Giá trị</value>
+  </data>
+  <data name="VerifyingChecksum" xml:space="preserve">
+    <value>Đang xác minh checksum...</value>
+  </data>
+  <data name="VerifyingSignature" xml:space="preserve">
+    <value>Đang xác minh chữ ký số...</value>
+  </data>
+  <data name="VerifyingUpdate" xml:space="preserve">
+    <value>Đang xác minh bản cập nhật...</value>
+  </data>
+  <data name="Version" xml:space="preserve">
+    <value>Phiên bản</value>
+  </data>
+  <data name="VersionNumber" xml:space="preserve">
+    <value>Phiên bản {0}</value>
+  </data>
+  <data name="ViewFullScreenshot" xml:space="preserve">
+    <value>Xem toàn bộ ảnh chụp màn hình</value>
+  </data>
+  <data name="VisitMotherboardPage" xml:space="preserve">
+    <value>Nhấn để truy cập trang {0}</value>
+  </data>
+  <data name="Voltage" xml:space="preserve">
+    <value>Điện áp</value>
+  </data>
+  <data name="Voltages" xml:space="preserve">
+    <value>Điện áp</value>
+  </data>
+  <data name="WaitingForDriverCleanup" xml:space="preserve">
+    <value>Đang chờ dọn dẹp driver...</value>
+  </data>
+  <data name="Warning" xml:space="preserve">
+    <value>Cảnh báo</value>
+  </data>
+  <data name="WckCkRatioHint" xml:space="preserve">
+    <value>Tỷ lệ WCK so với CK, dữ liệu chạy trên WCK</value>
+  </data>
+  <data name="WhatHappened" xml:space="preserve">
+    <value>Đã xảy ra chuyện gì?</value>
+  </data>
+  <data name="WhatsNew" xml:space="preserve">
+    <value>Có gì mới</value>
+  </data>
+  <data name="WheaErrorsSinceBoot" xml:space="preserve">
+    <value>Lỗi từ lúc khởi động</value>
+  </data>
+  <data name="Win32ErrorDescription" xml:space="preserve">
+    <value>{0} (lỗi {1})</value>
+  </data>
+  <data name="Yes" xml:space="preserve">
+    <value>Có</value>
+  </data>
+  <data name="Copyright" xml:space="preserve">
+    <value>Bản quyền {0}</value>
+  </data>
+  <data name="Author" xml:space="preserve">
+    <value>Tác giả: {0}</value>
+  </data>
+</root>

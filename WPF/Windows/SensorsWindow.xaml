@@ -1,28 +1,29 @@
 <local:ThemedWindow
-    x:Name="RootWindow"
-    xmlns:local="clr-namespace:ZenTimings"
     x:Class="ZenTimings.Windows.SensorsWindow"
     xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:controls="clr-namespace:ZenTimings.Controls"
+    xmlns:converters="clr-namespace:ZenTimings.Converters"
     xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:loc="clr-namespace:ZenTimings.Localization"
+    xmlns:local="clr-namespace:ZenTimings"
     xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
     xmlns:theming="clr-namespace:ZenTimings.Theming"
     xmlns:windows="clr-namespace:ZenTimings.Windows"
-    xmlns:controls="clr-namespace:ZenTimings.Controls"
-    xmlns:converters="clr-namespace:ZenTimings.Converters"
-    mc:Ignorable="d"
-    Title="Sensors"
-    SnapIdentifier="SensorsWindow"
-    Height="500"
+    x:Name="RootWindow"
+    Title="{loc:Text Sensors}"
     Width="400"
+    Height="500"
     MinWidth="386"
     MinHeight="280"
-    WindowStartupLocation="CenterOwner"
     BorderThickness="1"
-    UseLayoutRounding="True"
-    Style="{DynamicResource WindowStyles}"
+    Closing="Window_Closing"
     Loaded="Window_Loaded"
-    Closing="Window_Closing">
+    SnapIdentifier="SensorsWindow"
+    Style="{DynamicResource WindowStyles}"
+    UseLayoutRounding="True"
+    WindowStartupLocation="CenterOwner"
+    mc:Ignorable="d">
 
     <Window.Resources>
         <BooleanToVisibilityConverter x:Key="BoolToVis" />
@@ -32,121 +33,126 @@
         <windows:PixelToDataGridLengthConverter x:Key="PixelToDataGridLength" />
         <windows:TotalColumnWidthConverter x:Key="TotalColumnWidth" />
         <windows:ColumnLayout x:Key="ColumnLayout" />
-        <SolidColorBrush x:Key="ThermalAlarmHighBrush"     Color="{DynamicResource {x:Static theming:ThemeColors.WarningColor}}"/>
-        <SolidColorBrush x:Key="ThermalAlarmCriticalBrush" Color="{DynamicResource {x:Static theming:ThemeColors.ErrorColor}}"/>
-        <!-- Sensor type icons are defined in Themes/AppIcons.xaml -->
+        <SolidColorBrush x:Key="ThermalAlarmHighBrush" Color="{DynamicResource {x:Static theming:ThemeColors.WarningColor}}" />
+        <SolidColorBrush x:Key="ThermalAlarmCriticalBrush" Color="{DynamicResource {x:Static theming:ThemeColors.ErrorColor}}" />
+        <!--  Sensor type icons are defined in Themes/AppIcons.xaml  -->
 
         <Style x:Key="SensorIconStyle" TargetType="{x:Type Path}">
-            <Setter Property="Width" Value="11"/>
-            <Setter Property="Height" Value="11"/>
-            <Setter Property="Stretch" Value="Uniform"/>
-            <Setter Property="Margin" Value="0,0,4,0"/>
-            <Setter Property="VerticalAlignment" Value="Center"/>
-            <Setter Property="Fill" Value="{DynamicResource TextColor}"/>
-            <Setter Property="Opacity" Value="0.7"/>
-            <Setter Property="Data" Value="{StaticResource IconGeneric}"/>
+            <Setter Property="Width" Value="11" />
+            <Setter Property="Height" Value="11" />
+            <Setter Property="Stretch" Value="Uniform" />
+            <Setter Property="Margin" Value="0,0,4,0" />
+            <Setter Property="VerticalAlignment" Value="Center" />
+            <Setter Property="Fill" Value="{DynamicResource TextColor}" />
+            <Setter Property="Opacity" Value="0.7" />
+            <Setter Property="Data" Value="{StaticResource IconGeneric}" />
             <Style.Triggers>
                 <DataTrigger Binding="{Binding IconKind}" Value="{x:Static windows:SensorIconKind.Voltage}">
-                    <Setter Property="Data" Value="{StaticResource IconVoltage}"/>
+                    <Setter Property="Data" Value="{StaticResource IconVoltage}" />
                 </DataTrigger>
                 <DataTrigger Binding="{Binding IconKind}" Value="{x:Static windows:SensorIconKind.Temperature}">
-                    <Setter Property="Data" Value="{StaticResource IconTemperature}"/>
+                    <Setter Property="Data" Value="{StaticResource IconTemperature}" />
                 </DataTrigger>
                 <DataTrigger Binding="{Binding IconKind}" Value="{x:Static windows:SensorIconKind.Power}">
-                    <Setter Property="Data" Value="{StaticResource IconPower}"/>
+                    <Setter Property="Data" Value="{StaticResource IconPower}" />
                 </DataTrigger>
                 <DataTrigger Binding="{Binding IconKind}" Value="{x:Static windows:SensorIconKind.Fan}">
-                    <Setter Property="Data" Value="{StaticResource IconFan}"/>
+                    <Setter Property="Data" Value="{StaticResource IconFan}" />
                 </DataTrigger>
             </Style.Triggers>
         </Style>
 
         <Style x:Key="MenuIconStyle" TargetType="{x:Type controls:AppIcon}">
-            <Setter Property="IconWidth" Value="12"/>
-            <Setter Property="IconHeight" Value="12"/>
-            <Setter Property="VerticalAlignment" Value="Center"/>
-            <Setter Property="HorizontalAlignment" Value="Center"/>
-            <Setter Property="Fill" Value="{DynamicResource TextColor}"/>
-            <Setter Property="Opacity" Value="0.7"/>
+            <Setter Property="IconWidth" Value="12" />
+            <Setter Property="IconHeight" Value="12" />
+            <Setter Property="VerticalAlignment" Value="Center" />
+            <Setter Property="HorizontalAlignment" Value="Center" />
+            <Setter Property="Fill" Value="{DynamicResource TextColor}" />
+            <Setter Property="Opacity" Value="0.7" />
         </Style>
 
         <DataTemplate x:Key="SensorNameCellTemplate">
             <StackPanel Orientation="Horizontal">
-                <Path Style="{StaticResource SensorIconStyle}"/>
-                <TextBlock Text="{Binding Name}" Foreground="{DynamicResource TextColor}" Padding="3,0" VerticalAlignment="Center" TextWrapping="Wrap"/>
+                <Path Style="{StaticResource SensorIconStyle}" />
+                <TextBlock
+                    Padding="3,0"
+                    VerticalAlignment="Center"
+                    Foreground="{DynamicResource TextColor}"
+                    Text="{Binding DisplayName}"
+                    TextWrapping="Wrap" />
             </StackPanel>
         </DataTemplate>
 
         <Style x:Key="LabelStyle" TargetType="{x:Type TextBlock}">
-            <Setter Property="Foreground" Value="{DynamicResource {x:Static theming:ThemeBrushes.ForegroundBrush}}"/>
-            <Setter Property="Opacity" Value="0.6"/>
-            <Setter Property="FontSize" Value="11"/>
-            <Setter Property="VerticalAlignment" Value="Center"/>
+            <Setter Property="Foreground" Value="{DynamicResource {x:Static theming:ThemeBrushes.ForegroundBrush}}" />
+            <Setter Property="Opacity" Value="0.6" />
+            <Setter Property="FontSize" Value="11" />
+            <Setter Property="VerticalAlignment" Value="Center" />
         </Style>
 
         <Style x:Key="ValueStyle" TargetType="{x:Type TextBlock}">
-            <Setter Property="Foreground" Value="{DynamicResource TextColor}"/>
-            <Setter Property="FontSize" Value="11"/>
-            <Setter Property="VerticalAlignment" Value="Center"/>
-            <Setter Property="TextWrapping" Value="Wrap"/>
+            <Setter Property="Foreground" Value="{DynamicResource TextColor}" />
+            <Setter Property="FontSize" Value="11" />
+            <Setter Property="VerticalAlignment" Value="Center" />
+            <Setter Property="TextWrapping" Value="Wrap" />
         </Style>
 
-        <!-- CURRENT column -->
+        <!--  CURRENT column  -->
         <Style x:Key="TelemetryCurrentValueCellStyle" TargetType="{x:Type TextBlock}">
-            <Setter Property="Foreground" Value="{DynamicResource AccentTextColor}"/>
-            <Setter Property="Padding" Value="3,0"/>
-            <Setter Property="HorizontalAlignment" Value="Right"/>
+            <Setter Property="Foreground" Value="{DynamicResource AccentTextColor}" />
+            <Setter Property="Padding" Value="3,0" />
+            <Setter Property="HorizontalAlignment" Value="Right" />
 
             <Style.Triggers>
                 <DataTrigger Binding="{Binding CurrentAlarmLevel}" Value="{x:Static windows:ThermalAlarmLevel.High}">
-                    <Setter Property="Foreground" Value="{StaticResource ThermalAlarmHighBrush}"/>
+                    <Setter Property="Foreground" Value="{StaticResource ThermalAlarmHighBrush}" />
                 </DataTrigger>
 
                 <DataTrigger Binding="{Binding CurrentAlarmLevel}" Value="{x:Static windows:ThermalAlarmLevel.CriticalHigh}">
-                    <Setter Property="Foreground" Value="{StaticResource ThermalAlarmCriticalBrush}"/>
+                    <Setter Property="Foreground" Value="{StaticResource ThermalAlarmCriticalBrush}" />
                 </DataTrigger>
             </Style.Triggers>
         </Style>
 
-        <!-- MIN column -->
+        <!--  MIN column  -->
         <Style x:Key="TelemetryMinValueCellStyle" TargetType="{x:Type TextBlock}">
-            <Setter Property="Foreground" Value="{DynamicResource TextColor}"/>
-            <Setter Property="Padding" Value="3,0"/>
-            <Setter Property="HorizontalAlignment" Value="Right"/>
+            <Setter Property="Foreground" Value="{DynamicResource TextColor}" />
+            <Setter Property="Padding" Value="3,0" />
+            <Setter Property="HorizontalAlignment" Value="Right" />
 
             <Style.Triggers>
                 <DataTrigger Binding="{Binding MinAlarmLevel}" Value="{x:Static windows:ThermalAlarmLevel.High}">
-                    <Setter Property="Foreground" Value="{StaticResource ThermalAlarmHighBrush}"/>
+                    <Setter Property="Foreground" Value="{StaticResource ThermalAlarmHighBrush}" />
                 </DataTrigger>
 
                 <DataTrigger Binding="{Binding MinAlarmLevel}" Value="{x:Static windows:ThermalAlarmLevel.CriticalHigh}">
-                    <Setter Property="Foreground" Value="{StaticResource ThermalAlarmCriticalBrush}"/>
+                    <Setter Property="Foreground" Value="{StaticResource ThermalAlarmCriticalBrush}" />
                 </DataTrigger>
             </Style.Triggers>
         </Style>
 
-        <!-- MAX column -->
+        <!--  MAX column  -->
         <Style x:Key="TelemetryMaxValueCellStyle" TargetType="{x:Type TextBlock}">
-            <Setter Property="Foreground" Value="{DynamicResource TextColor}"/>
-            <Setter Property="Padding" Value="3,0"/>
-            <Setter Property="HorizontalAlignment" Value="Right"/>
+            <Setter Property="Foreground" Value="{DynamicResource TextColor}" />
+            <Setter Property="Padding" Value="3,0" />
+            <Setter Property="HorizontalAlignment" Value="Right" />
 
             <Style.Triggers>
                 <DataTrigger Binding="{Binding MaxAlarmLevel}" Value="{x:Static windows:ThermalAlarmLevel.High}">
-                    <Setter Property="Foreground" Value="{StaticResource ThermalAlarmHighBrush}"/>
+                    <Setter Property="Foreground" Value="{StaticResource ThermalAlarmHighBrush}" />
                 </DataTrigger>
 
                 <DataTrigger Binding="{Binding MaxAlarmLevel}" Value="{x:Static windows:ThermalAlarmLevel.CriticalHigh}">
-                    <Setter Property="Foreground" Value="{StaticResource ThermalAlarmCriticalBrush}"/>
+                    <Setter Property="Foreground" Value="{StaticResource ThermalAlarmCriticalBrush}" />
                 </DataTrigger>
             </Style.Triggers>
         </Style>
 
-        <!-- AVERAGE column (temporary: no alarm coloring yet) -->
+        <!--  AVERAGE column (temporary: no alarm coloring yet)  -->
         <Style x:Key="TelemetryAverageValueCellStyle" TargetType="{x:Type TextBlock}">
-            <Setter Property="Foreground" Value="{DynamicResource TextColor}"/>
-            <Setter Property="Padding" Value="3,0"/>
-            <Setter Property="HorizontalAlignment" Value="Right"/>
+            <Setter Property="Foreground" Value="{DynamicResource TextColor}" />
+            <Setter Property="Padding" Value="3,0" />
+            <Setter Property="HorizontalAlignment" Value="Right" />
         </Style>
 
         <!--
@@ -159,66 +165,77 @@
             so the whole window reads as one table with one header.
         -->
         <DataTemplate x:Key="SensorSectionTemplate">
-            <GroupBox x:Name="SectionGroupBox"
-                      Style="{StaticResource SectionGroupBoxStyle}">
+            <GroupBox x:Name="SectionGroupBox" Style="{StaticResource SectionGroupBoxStyle}">
                 <GroupBox.Visibility>
-                    <!-- A module section is always shown; a chip group section only once it has a telemetry item. -->
+                    <!--  A module section is always shown; a chip group section only once it has a telemetry item.  -->
                     <MultiBinding Converter="{StaticResource SectionVisibility}">
-                        <Binding Path="HasModuleInfo"/>
-                        <Binding Path="TelemetryItems.Count"/>
+                        <Binding Path="HasModuleInfo" />
+                        <Binding Path="TelemetryItems.Count" />
                     </MultiBinding>
                 </GroupBox.Visibility>
                 <GroupBox.Header>
-                    <!-- Sized from the viewport, not the section itself: the section's width follows its content, so binding to it would only ever grow. -->
+                    <!--  Sized from the viewport, not the section itself: the section's width follows its content, so binding to it would only ever grow.  -->
                     <Grid Width="{Binding ViewportWidth, RelativeSource={RelativeSource AncestorType=ScrollViewer}, Converter={StaticResource WidthOffset}}" MinHeight="22">
                         <Grid.ColumnDefinitions>
-                            <ColumnDefinition Width="*"/>
-                            <ColumnDefinition Width="Auto"/>
-                            <ColumnDefinition Width="Auto"/>
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="Auto" />
+                            <ColumnDefinition Width="Auto" />
                         </Grid.ColumnDefinitions>
-                        <ToggleButton Grid.Column="0"
-                                      IsChecked="{Binding IsExpanded, Mode=TwoWay}"
-                                      Style="{StaticResource SectionToggleStyle}"
-                                      HorizontalContentAlignment="Left">
+                        <ToggleButton
+                            Grid.Column="0"
+                            HorizontalContentAlignment="Left"
+                            IsChecked="{Binding IsExpanded, Mode=TwoWay}"
+                            Style="{StaticResource SectionToggleStyle}">
                             <StackPanel Orientation="Horizontal">
-                                <TextBlock Text="{Binding Header}" Style="{StaticResource SectionHeaderTextStyle}"/>
-                                <TextBlock Text="{Binding HiddenDisplay}"
-                                           Margin="8,0,0,0"
-                                           VerticalAlignment="Center"
-                                           FontSize="10"
-                                           FontFamily="Consolas"
-                                           Foreground="{DynamicResource {x:Static theming:ThemeBrushes.ForegroundBrush}}"
-                                           Opacity="0.5"/>
+                                <TextBlock Style="{StaticResource SectionHeaderTextStyle}" Text="{Binding Header}" />
+                                <TextBlock
+                                    Margin="8,0,0,0"
+                                    VerticalAlignment="Center"
+                                    FontFamily="Consolas"
+                                    FontSize="10"
+                                    Foreground="{DynamicResource {x:Static theming:ThemeBrushes.ForegroundBrush}}"
+                                    Opacity="0.5"
+                                    Text="{Binding HiddenDisplay}" />
                             </StackPanel>
                         </ToggleButton>
-                        <Button Grid.Column="1"
-                                Style="{DynamicResource IconButtonStyle}"
-                                ToolTip="Show/hide module info"
-                                Margin="0,0,2,0"
-                                Visibility="{Binding HasModuleInfo, Converter={StaticResource BoolToVis}}"
-                                Click="ToggleModuleInfo_Click">
-                            <controls:AppIcon Kind="IconInfo" IconWidth="11" IconHeight="11" Fill="{DynamicResource TextColor}">
+                        <Button
+                            Grid.Column="1"
+                            Margin="0,0,2,0"
+                            Click="ToggleModuleInfo_Click"
+                            Style="{DynamicResource IconButtonStyle}"
+                            ToolTip="{loc:Text ToggleModuleInfo}"
+                            Visibility="{Binding HasModuleInfo, Converter={StaticResource BoolToVis}}">
+                            <controls:AppIcon
+                                Fill="{DynamicResource TextColor}"
+                                IconHeight="11"
+                                IconWidth="11"
+                                Kind="IconInfo">
                                 <controls:AppIcon.Style>
                                     <Style TargetType="controls:AppIcon">
-                                        <Setter Property="Opacity" Value="1"/>
+                                        <Setter Property="Opacity" Value="1" />
                                         <Style.Triggers>
                                             <DataTrigger Binding="{Binding ShowModuleInfo}" Value="False">
-                                                <Setter Property="Opacity" Value="0.45"/>
+                                                <Setter Property="Opacity" Value="0.45" />
                                             </DataTrigger>
                                         </Style.Triggers>
                                     </Style>
                                 </controls:AppIcon.Style>
                             </controls:AppIcon>
                         </Button>
-                        <Button Grid.Column="2"
-                                Style="{DynamicResource IconButtonStyle}"
-                                ToolTip="Copy to clipboard"
-                                Click="CopyGroup_Click">
-                            <controls:AppIcon Kind="IconCopy" IconWidth="11" IconHeight="11" Fill="{DynamicResource TextColor}" />
+                        <Button
+                            Grid.Column="2"
+                            Click="CopyGroup_Click"
+                            Style="{DynamicResource IconButtonStyle}"
+                            ToolTip="{loc:Text CopyToClipboard}">
+                            <controls:AppIcon
+                                Fill="{DynamicResource TextColor}"
+                                IconHeight="11"
+                                IconWidth="11"
+                                Kind="IconCopy" />
                         </Button>
                     </Grid>
                 </GroupBox.Header>
-                <StackPanel Margin="4, 2, 4, 2" Visibility="{Binding IsExpanded, Converter={StaticResource BoolToVis}}">
+                <StackPanel Margin="4,2,4,2" Visibility="{Binding IsExpanded, Converter={StaticResource BoolToVis}}">
 
                     <!--
                         Module info
@@ -228,190 +245,253 @@
                         is resized.
                     -->
                     <Grid Margin="0,2,0,3" Visibility="{Binding IsModuleInfoVisible, Converter={StaticResource BoolToVis}}">
-                    <!-- Star column capped at the column total: the block never asks for more width than the section has, so toggling it can't widen the layout. -->
-                    <Grid.ColumnDefinitions>
-                        <ColumnDefinition Width="*">
-                            <ColumnDefinition.MaxWidth>
-                                <MultiBinding Converter="{StaticResource TotalColumnWidth}">
-                                    <Binding Path="SensorColumnWidth" Source="{StaticResource ColumnLayout}"/>
-                                    <Binding Path="CurrentColumnWidth" Source="{StaticResource ColumnLayout}"/>
-                                    <Binding Path="MinColumnWidth" Source="{StaticResource ColumnLayout}"/>
-                                    <Binding Path="MaxColumnWidth" Source="{StaticResource ColumnLayout}"/>
-                                    <Binding Path="AverageColumnWidth" Source="{StaticResource ColumnLayout}"/>
-                                </MultiBinding>
-                            </ColumnDefinition.MaxWidth>
-                        </ColumnDefinition>
-                    </Grid.ColumnDefinitions>
-                    <Border Background="{DynamicResource SensorModuleInfoBackground}"
+                        <!--  Star column capped at the column total: the block never asks for more width than the section has, so toggling it can't widen the layout.  -->
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*">
+                                <ColumnDefinition.MaxWidth>
+                                    <MultiBinding Converter="{StaticResource TotalColumnWidth}">
+                                        <Binding Path="SensorColumnWidth" Source="{StaticResource ColumnLayout}" />
+                                        <Binding Path="CurrentColumnWidth" Source="{StaticResource ColumnLayout}" />
+                                        <Binding Path="MinColumnWidth" Source="{StaticResource ColumnLayout}" />
+                                        <Binding Path="MaxColumnWidth" Source="{StaticResource ColumnLayout}" />
+                                        <Binding Path="AverageColumnWidth" Source="{StaticResource ColumnLayout}" />
+                                    </MultiBinding>
+                                </ColumnDefinition.MaxWidth>
+                            </ColumnDefinition>
+                        </Grid.ColumnDefinitions>
+                        <Border
+                            Padding="6,4"
+                            Background="{DynamicResource SensorModuleInfoBackground}"
                             BorderBrush="{DynamicResource SensorModuleInfoBorder}"
                             BorderThickness="1"
-                            CornerRadius="3" Padding="6,4">
-                        <!--
-                            Two independent groups (manufacturer/capacity/DRAM on the left, part
-                            number/rank/PMIC on the right), each its own Auto-sized 2-column Grid so its
-                            own label/value pairs stay snug regardless of the other group's content
-                            width. The outer Grid splits the box exactly in half ("*"/"*") and each group
-                            is left-aligned within its half, so the right group starts at a fixed,
-                            consistent point (the box's midpoint) instead of hugging the left group's
-                            text or stretching across the whole remaining width.
-                        -->
-                        <Grid>
-                            <Grid.ColumnDefinitions>
-                                <ColumnDefinition Width="auto"/>
-                                <ColumnDefinition Width="*"/>
-                                <ColumnDefinition Width="auto"/>
-                            </Grid.ColumnDefinitions>
-
-                            <Grid Grid.Column="0" HorizontalAlignment="Left">
+                            CornerRadius="3">
+                            <!--
+                                Two independent groups (manufacturer/capacity/DRAM on the left, part
+                                number/rank/PMIC on the right), each its own Auto-sized 2-column Grid so its
+                                own label/value pairs stay snug regardless of the other group's content
+                                width. The outer Grid splits the box exactly in half ("*"/"*") and each group
+                                is left-aligned within its half, so the right group starts at a fixed,
+                                consistent point (the box's midpoint) instead of hugging the left group's
+                                text or stretching across the whole remaining width.
+                            -->
+                            <Grid>
                                 <Grid.ColumnDefinitions>
-                                    <ColumnDefinition Width="Auto"/>
-                                    <ColumnDefinition Width="Auto"/>
+                                    <ColumnDefinition Width="auto" />
+                                    <ColumnDefinition Width="*" />
+                                    <ColumnDefinition Width="auto" />
                                 </Grid.ColumnDefinitions>
-                                <Grid.RowDefinitions>
-                                    <RowDefinition MinHeight="18"/>
-                                    <RowDefinition MinHeight="18"/>
-                                    <RowDefinition Height="Auto"/>
-                                </Grid.RowDefinitions>
 
-                                <TextBlock Grid.Row="0" Grid.Column="0" Grid.ColumnSpan="2" Text="{Binding Manufacturer}" Style="{StaticResource ValueStyle}" Margin="0,2,0,0"/>
+                                <Grid Grid.Column="0" HorizontalAlignment="Left">
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="Auto" />
+                                        <ColumnDefinition Width="Auto" />
+                                    </Grid.ColumnDefinitions>
+                                    <Grid.RowDefinitions>
+                                        <RowDefinition MinHeight="18" />
+                                        <RowDefinition MinHeight="18" />
+                                        <RowDefinition Height="Auto" />
+                                    </Grid.RowDefinitions>
 
-                                <TextBlock Grid.Row="1" Grid.Column="0" Text="Capacity" Style="{StaticResource LabelStyle}" Margin="0,2,8,0"/>
-                                <TextBlock Grid.Row="1" Grid.Column="1" Text="{Binding Capacity}" Style="{StaticResource ValueStyle}"/>
+                                    <TextBlock
+                                        Grid.Row="0"
+                                        Grid.Column="0"
+                                        Grid.ColumnSpan="2"
+                                        Margin="0,2,0,0"
+                                        Style="{StaticResource ValueStyle}"
+                                        Text="{Binding Manufacturer}" />
 
-                                <TextBlock Grid.Row="2" Grid.Column="0" Text="DRAM" Style="{StaticResource LabelStyle}" Margin="0,2,8,0"/>
-                                <TextBlock Grid.Row="2" Grid.Column="1" Text="{Binding MemoryChip}" Style="{StaticResource ValueStyle}" Margin="0,2,0,0"/>
+                                    <TextBlock
+                                        Grid.Row="1"
+                                        Grid.Column="0"
+                                        Margin="0,2,8,0"
+                                        Style="{StaticResource LabelStyle}"
+                                        Text="{loc:Text Capacity}" />
+                                    <TextBlock
+                                        Grid.Row="1"
+                                        Grid.Column="1"
+                                        Style="{StaticResource ValueStyle}"
+                                        Text="{Binding Capacity}" />
+
+                                    <TextBlock
+                                        Grid.Row="2"
+                                        Grid.Column="0"
+                                        Margin="0,2,8,0"
+                                        Style="{StaticResource LabelStyle}"
+                                        Text="DRAM" />
+                                    <TextBlock
+                                        Grid.Row="2"
+                                        Grid.Column="1"
+                                        Margin="0,2,0,0"
+                                        Style="{StaticResource ValueStyle}"
+                                        Text="{Binding MemoryChip}" />
+                                </Grid>
+
+                                <Grid Grid.Column="2" HorizontalAlignment="Left">
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="Auto" />
+                                        <ColumnDefinition Width="Auto" />
+                                    </Grid.ColumnDefinitions>
+                                    <Grid.RowDefinitions>
+                                        <RowDefinition MinHeight="18" />
+                                        <RowDefinition MinHeight="18" />
+                                        <RowDefinition Height="Auto" />
+                                    </Grid.RowDefinitions>
+
+                                    <TextBlock
+                                        Grid.Row="0"
+                                        Grid.Column="0"
+                                        Grid.ColumnSpan="2"
+                                        Margin="0,2,0,0"
+                                        Style="{StaticResource ValueStyle}"
+                                        Text="{Binding PartNumber}" />
+
+                                    <TextBlock
+                                        Grid.Row="1"
+                                        Grid.Column="0"
+                                        Margin="0,2,8,0"
+                                        Style="{StaticResource LabelStyle}"
+                                        Text="{loc:Text Rank}" />
+                                    <TextBlock
+                                        Grid.Row="1"
+                                        Grid.Column="1"
+                                        Style="{StaticResource ValueStyle}"
+                                        Text="{Binding Rank}" />
+
+                                    <TextBlock
+                                        Grid.Row="2"
+                                        Grid.Column="0"
+                                        Margin="0,2,8,0"
+                                        Style="{StaticResource LabelStyle}"
+                                        Text="PMIC"
+                                        Visibility="{Binding HasPmic, Converter={StaticResource BoolToVis}}" />
+                                    <TextBlock
+                                        Grid.Row="2"
+                                        Grid.Column="1"
+                                        Margin="0,2,0,0"
+                                        Style="{StaticResource ValueStyle}"
+                                        Visibility="{Binding HasPmic, Converter={StaticResource BoolToVis}}">
+                                        <TextBlock.Text>
+                                            <MultiBinding StringFormat="{loc:Text PmicVendorRevision}">
+                                                <Binding Path="PmicVendor" />
+                                                <Binding Path="PmicRevision" />
+                                            </MultiBinding>
+                                        </TextBlock.Text>
+                                    </TextBlock>
+                                </Grid>
                             </Grid>
-
-                            <Grid Grid.Column="2" HorizontalAlignment="Left">
-                                <Grid.ColumnDefinitions>
-                                    <ColumnDefinition Width="Auto"/>
-                                    <ColumnDefinition Width="Auto"/>
-                                </Grid.ColumnDefinitions>
-                                <Grid.RowDefinitions>
-                                    <RowDefinition MinHeight="18"/>
-                                    <RowDefinition MinHeight="18"/>
-                                    <RowDefinition Height="Auto"/>
-                                </Grid.RowDefinitions>
-
-                                <TextBlock Grid.Row="0" Grid.Column="0" Grid.ColumnSpan="2" Text="{Binding PartNumber}" Style="{StaticResource ValueStyle}" Margin="0,2,0,0"/>
-
-                                <TextBlock Grid.Row="1" Grid.Column="0" Text="Rank" Style="{StaticResource LabelStyle}" Margin="0,2,8,0"/>
-                                <TextBlock Grid.Row="1" Grid.Column="1" Text="{Binding Rank}" Style="{StaticResource ValueStyle}"/>
-
-                                <TextBlock Grid.Row="2" Grid.Column="0" Text="PMIC" Style="{StaticResource LabelStyle}" Margin="0,2,8,0"
-                                       Visibility="{Binding HasPmic, Converter={StaticResource BoolToVis}}"/>
-                                <TextBlock Grid.Row="2" Grid.Column="1" Style="{StaticResource ValueStyle}" Margin="0,2,0,0"
-                                       Visibility="{Binding HasPmic, Converter={StaticResource BoolToVis}}">
-                                <Run Text="{Binding PmicVendor}"/>
-                                <Run Text="rev"/>
-                                <Run Text="{Binding PmicRevision}"/>
-                                </TextBlock>
-                            </Grid>
-                        </Grid>
-                    </Border>
+                        </Border>
                     </Grid>
 
-                    <!-- Telemetry DataGrid - no header of its own; see the shared header row above the list -->
-                    <DataGrid ItemsSource="{Binding TelemetryItems}"
-                          AutoGenerateColumns="False"
-                          GridLinesVisibility="None"
-                          HeadersVisibility="None"
-                          CanUserAddRows="False"
-                          CanUserDeleteRows="False"
-                          CanUserResizeRows="False"
-                          CanUserReorderColumns="False"
-                          CanUserResizeColumns="False"
-                          CanUserSortColumns="False"
-                          Focusable="False"
-                          IsReadOnly="True"
-                          FontSize="11"
-                          RowHeight="18"
-                          SelectionMode="Extended"
-                          SelectionUnit="FullRow"
-                          PreviewMouseWheel="DataGrid_PreviewMouseWheel"
-                          Visibility="{Binding HasTelemetry, Converter={StaticResource BoolToVis}}">
+                    <!--  Telemetry DataGrid - no header of its own; see the shared header row above the list  -->
+                    <DataGrid
+                        AutoGenerateColumns="False"
+                        CanUserAddRows="False"
+                        CanUserDeleteRows="False"
+                        CanUserReorderColumns="False"
+                        CanUserResizeColumns="False"
+                        CanUserResizeRows="False"
+                        CanUserSortColumns="False"
+                        Focusable="False"
+                        FontSize="11"
+                        GridLinesVisibility="None"
+                        HeadersVisibility="None"
+                        IsReadOnly="True"
+                        ItemsSource="{Binding TelemetryItems}"
+                        PreviewMouseWheel="DataGrid_PreviewMouseWheel"
+                        RowHeight="18"
+                        SelectionMode="Extended"
+                        SelectionUnit="FullRow"
+                        Visibility="{Binding HasTelemetry, Converter={StaticResource BoolToVis}}">
                         <DataGrid.ContextMenu>
                             <ContextMenu>
-                                <MenuItem Header="Hide selected" Click="HideSensors_Click">
+                                <MenuItem Click="HideSensors_Click" Header="{loc:Text HideSelected}">
                                     <MenuItem.Icon>
-                                        <controls:AppIcon Kind="IconHide" Style="{StaticResource MenuIconStyle}"/>
+                                        <controls:AppIcon Kind="IconHide" Style="{StaticResource MenuIconStyle}" />
                                     </MenuItem.Icon>
                                 </MenuItem>
-                                <MenuItem Header="Hide all zero-value sensors" Click="HideZeroValueSensors_Click">
+                                <MenuItem Click="HideZeroValueSensors_Click" Header="{loc:Text HideAllZeroSensors}">
                                     <MenuItem.Icon>
-                                        <controls:AppIcon Kind="IconBlock" Style="{StaticResource MenuIconStyle}"/>
+                                        <controls:AppIcon Kind="IconBlock" Style="{StaticResource MenuIconStyle}" />
                                     </MenuItem.Icon>
                                 </MenuItem>
-                                <MenuItem Header="Hide all fans" Click="HideAllFans_Click">
+                                <MenuItem Click="HideAllFans_Click" Header="{loc:Text HideAllFans}">
                                     <MenuItem.Icon>
-                                        <controls:AppIcon Kind="IconFan" Style="{StaticResource MenuIconStyle}"/>
+                                        <controls:AppIcon Kind="IconFan" Style="{StaticResource MenuIconStyle}" />
                                     </MenuItem.Icon>
                                 </MenuItem>
-                                <MenuItem Header="Hide all temperatures" Click="HideAllTemperatures_Click">
+                                <MenuItem Click="HideAllTemperatures_Click" Header="{loc:Text HideAllTemperatures}">
                                     <MenuItem.Icon>
-                                        <controls:AppIcon Kind="IconTemperature" Style="{StaticResource MenuIconStyle}"/>
+                                        <controls:AppIcon Kind="IconTemperature" Style="{StaticResource MenuIconStyle}" />
                                     </MenuItem.Icon>
                                 </MenuItem>
-                                <MenuItem Header="Hide all voltages" Click="HideAllVoltages_Click">
+                                <MenuItem Click="HideAllVoltages_Click" Header="{loc:Text HideAllVoltages}">
                                     <MenuItem.Icon>
-                                        <controls:AppIcon Kind="IconVoltage" Style="{StaticResource MenuIconStyle}"/>
+                                        <controls:AppIcon Kind="IconVoltage" Style="{StaticResource MenuIconStyle}" />
                                     </MenuItem.Icon>
                                 </MenuItem>
                             </ContextMenu>
                         </DataGrid.ContextMenu>
                         <DataGrid.RowStyle>
-                            <Style TargetType="{x:Type DataGridRow}" BasedOn="{StaticResource SectionRowStyle}">
-                                <EventSetter Event="PreviewMouseLeftButtonDown" Handler="SensorRow_PreviewMouseLeftButtonDown"/>
+                            <Style BasedOn="{StaticResource SectionRowStyle}" TargetType="{x:Type DataGridRow}">
+                                <EventSetter Event="PreviewMouseLeftButtonDown" Handler="SensorRow_PreviewMouseLeftButtonDown" />
                             </Style>
                         </DataGrid.RowStyle>
                         <DataGrid.Columns>
-                            <DataGridTemplateColumn CellTemplate="{StaticResource SensorNameCellTemplate}"
-                                                     Width="{Binding SensorColumnWidth, Source={StaticResource ColumnLayout}, Converter={StaticResource PixelToDataGridLength}}"
-                                                     MinWidth="60"/>
+                            <DataGridTemplateColumn
+                                Width="{Binding SensorColumnWidth, Source={StaticResource ColumnLayout}, Converter={StaticResource PixelToDataGridLength}}"
+                                MinWidth="60"
+                                CellTemplate="{StaticResource SensorNameCellTemplate}" />
 
-                            <DataGridTextColumn Binding="{Binding Current}"
-                                                 Width="{Binding CurrentColumnWidth, Source={StaticResource ColumnLayout}, Converter={StaticResource PixelToDataGridLength}}"
-                                                 MinWidth="40">
+                            <DataGridTextColumn
+                                Width="{Binding CurrentColumnWidth, Source={StaticResource ColumnLayout}, Converter={StaticResource PixelToDataGridLength}}"
+                                MinWidth="40"
+                                Binding="{Binding Current}">
                                 <DataGridTextColumn.ElementStyle>
-                                    <Style TargetType="{x:Type TextBlock}" BasedOn="{StaticResource TelemetryCurrentValueCellStyle}"/>
+                                    <Style BasedOn="{StaticResource TelemetryCurrentValueCellStyle}" TargetType="{x:Type TextBlock}" />
                                 </DataGridTextColumn.ElementStyle>
                             </DataGridTextColumn>
 
-                            <DataGridTextColumn Binding="{Binding Min}"
-                                                 Width="{Binding MinColumnWidth, Source={StaticResource ColumnLayout}, Converter={StaticResource PixelToDataGridLength}}"
-                                                 MinWidth="40">
+                            <DataGridTextColumn
+                                Width="{Binding MinColumnWidth, Source={StaticResource ColumnLayout}, Converter={StaticResource PixelToDataGridLength}}"
+                                MinWidth="40"
+                                Binding="{Binding Min}">
                                 <DataGridTextColumn.ElementStyle>
-                                    <Style TargetType="{x:Type TextBlock}" BasedOn="{StaticResource TelemetryMinValueCellStyle}"/>
+                                    <Style BasedOn="{StaticResource TelemetryMinValueCellStyle}" TargetType="{x:Type TextBlock}" />
                                 </DataGridTextColumn.ElementStyle>
                             </DataGridTextColumn>
 
-                            <DataGridTextColumn Binding="{Binding Max}"
-                                                 Width="{Binding MaxColumnWidth, Source={StaticResource ColumnLayout}, Converter={StaticResource PixelToDataGridLength}}"
-                                                 MinWidth="40">
+                            <DataGridTextColumn
+                                Width="{Binding MaxColumnWidth, Source={StaticResource ColumnLayout}, Converter={StaticResource PixelToDataGridLength}}"
+                                MinWidth="40"
+                                Binding="{Binding Max}">
                                 <DataGridTextColumn.ElementStyle>
-                                    <Style TargetType="{x:Type TextBlock}" BasedOn="{StaticResource TelemetryMaxValueCellStyle}"/>
+                                    <Style BasedOn="{StaticResource TelemetryMaxValueCellStyle}" TargetType="{x:Type TextBlock}" />
                                 </DataGridTextColumn.ElementStyle>
                             </DataGridTextColumn>
 
-                            <DataGridTextColumn Binding="{Binding Average}"
-                                                 Width="{Binding AverageColumnWidth, Source={StaticResource ColumnLayout}, Converter={StaticResource PixelToDataGridLength}}"
-                                                 MinWidth="40">
+                            <DataGridTextColumn
+                                Width="{Binding AverageColumnWidth, Source={StaticResource ColumnLayout}, Converter={StaticResource PixelToDataGridLength}}"
+                                MinWidth="40"
+                                Binding="{Binding Average}">
                                 <DataGridTextColumn.ElementStyle>
-                                    <Style TargetType="{x:Type TextBlock}" BasedOn="{StaticResource TelemetryAverageValueCellStyle}"/>
+                                    <Style BasedOn="{StaticResource TelemetryAverageValueCellStyle}" TargetType="{x:Type TextBlock}" />
                                 </DataGridTextColumn.ElementStyle>
                             </DataGridTextColumn>
                         </DataGrid.Columns>
                     </DataGrid>
 
-                    <!-- No telemetry message - can only show for a module section; a chip group section stays
-                         hidden entirely (via GroupBox.Visibility above) whenever it has no telemetry items -->
-                    <TextBlock Text="No telemetry data available for this module"
-                           Margin="2"
-                           FontStyle="Italic"
-                           FontSize="11"
-                           Foreground="{DynamicResource TextColor}"
-                           Opacity="0.6"
-                           Visibility="{Binding HasNoTelemetry, Converter={StaticResource BoolToVis}}"/>
+                    <!--
+                        No telemetry message - can only show for a module section; a chip group section stays
+                        hidden entirely (via GroupBox.Visibility above) whenever it has no telemetry items
+                    -->
+                    <TextBlock
+                        Margin="2"
+                        FontSize="11"
+                        FontStyle="Italic"
+                        Foreground="{DynamicResource TextColor}"
+                        Opacity="0.6"
+                        Text="{loc:Text NoModuleTelemetry}"
+                        Visibility="{Binding HasNoTelemetry, Converter={StaticResource BoolToVis}}" />
                 </StackPanel>
             </GroupBox>
         </DataTemplate>
@@ -419,10 +499,10 @@
 
     <Grid>
         <Grid.RowDefinitions>
-            <RowDefinition Height="Auto"/>
-            <RowDefinition Height="*"/>
-            <RowDefinition Height="Auto"/>
-            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
         </Grid.RowDefinitions>
 
         <!--
@@ -430,7 +510,7 @@
             column; every section's DataGrid columns share the same bound widths (see
             SensorSectionTemplate above), so they all move together. Widths are plain pixel values
             (not "*"), so a resize sticks and does not get rescaled when the window itself is resized.
-
+            
             Real DataGridColumnHeader controls are used for the labels (not plain TextBlocks) so they
             pick up the app's normal themed header chrome (background/border) automatically, the same
             as every other DataGrid header in the app - a standalone DataGridColumnHeader renders with
@@ -438,85 +518,145 @@
             separator is turned off; the GridSplitters are the actual (and only) divider line, styled
             with the same brush as the app's other section dividers so they're clearly visible.
         -->
-        <Border Grid.Row="0"
-                Background="{DynamicResource SensorColumnHeaderBackground}"
-                BorderBrush="{DynamicResource SensorColumnHeaderBorder}"
-                BorderThickness="0,0,0,1">
+        <Border
+            Grid.Row="0"
+            Background="{DynamicResource SensorColumnHeaderBackground}"
+            BorderBrush="{DynamicResource SensorColumnHeaderBorder}"
+            BorderThickness="0,0,0,1">
             <Grid>
                 <Grid.ColumnDefinitions>
-                    <ColumnDefinition Width="{Binding SensorColumnWidth, Source={StaticResource ColumnLayout}, Converter={StaticResource PixelToGridLength}, Mode=TwoWay}" MinWidth="60"/>
-                    <ColumnDefinition Width="3"/>
-                    <ColumnDefinition Width="{Binding CurrentColumnWidth, Source={StaticResource ColumnLayout}, Converter={StaticResource PixelToGridLength}, Mode=TwoWay}" MinWidth="40"/>
-                    <ColumnDefinition Width="3"/>
-                    <ColumnDefinition Width="{Binding MinColumnWidth, Source={StaticResource ColumnLayout}, Converter={StaticResource PixelToGridLength}, Mode=TwoWay}" MinWidth="40"/>
-                    <ColumnDefinition Width="3"/>
-                    <ColumnDefinition Width="{Binding MaxColumnWidth, Source={StaticResource ColumnLayout}, Converter={StaticResource PixelToGridLength}, Mode=TwoWay}" MinWidth="40"/>
-                    <ColumnDefinition Width="3"/>
-                    <ColumnDefinition Width="{Binding AverageColumnWidth, Source={StaticResource ColumnLayout}, Converter={StaticResource PixelToGridLength}, Mode=TwoWay}" MinWidth="40"/>
+                    <ColumnDefinition Width="{Binding SensorColumnWidth, Source={StaticResource ColumnLayout}, Converter={StaticResource PixelToGridLength}, Mode=TwoWay}" MinWidth="60" />
+                    <ColumnDefinition Width="3" />
+                    <ColumnDefinition Width="{Binding CurrentColumnWidth, Source={StaticResource ColumnLayout}, Converter={StaticResource PixelToGridLength}, Mode=TwoWay}" MinWidth="40" />
+                    <ColumnDefinition Width="3" />
+                    <ColumnDefinition Width="{Binding MinColumnWidth, Source={StaticResource ColumnLayout}, Converter={StaticResource PixelToGridLength}, Mode=TwoWay}" MinWidth="40" />
+                    <ColumnDefinition Width="3" />
+                    <ColumnDefinition Width="{Binding MaxColumnWidth, Source={StaticResource ColumnLayout}, Converter={StaticResource PixelToGridLength}, Mode=TwoWay}" MinWidth="40" />
+                    <ColumnDefinition Width="3" />
+                    <ColumnDefinition Width="{Binding AverageColumnWidth, Source={StaticResource ColumnLayout}, Converter={StaticResource PixelToGridLength}, Mode=TwoWay}" MinWidth="40" />
                 </Grid.ColumnDefinitions>
 
-                <DataGridColumnHeader Grid.Column="0" Content="Sensor" HorizontalContentAlignment="Left" Style="{StaticResource SectionColumnHeaderStyle}"/>
-                <GridSplitter Grid.Column="1" Style="{StaticResource SectionColumnSplitterStyle}" Tag="Sensor" PreviewMouseLeftButtonDown="ColumnSplitter_PreviewMouseLeftButtonDown"/>
+                <DataGridColumnHeader
+                    Grid.Column="0"
+                    HorizontalContentAlignment="Left"
+                    Content="{loc:Text Sensor}"
+                    Style="{StaticResource SectionColumnHeaderStyle}" />
+                <GridSplitter
+                    Grid.Column="1"
+                    PreviewMouseLeftButtonDown="ColumnSplitter_PreviewMouseLeftButtonDown"
+                    Style="{StaticResource SectionColumnSplitterStyle}"
+                    Tag="Sensor" />
 
-                <DataGridColumnHeader Grid.Column="2" Content="Current" HorizontalContentAlignment="Right" Style="{StaticResource SectionColumnHeaderStyle}"/>
-                <GridSplitter Grid.Column="3" Style="{StaticResource SectionColumnSplitterStyle}" Tag="Current" PreviewMouseLeftButtonDown="ColumnSplitter_PreviewMouseLeftButtonDown"/>
+                <DataGridColumnHeader
+                    Grid.Column="2"
+                    HorizontalContentAlignment="Right"
+                    Content="{loc:Text Current}"
+                    Style="{StaticResource SectionColumnHeaderStyle}" />
+                <GridSplitter
+                    Grid.Column="3"
+                    PreviewMouseLeftButtonDown="ColumnSplitter_PreviewMouseLeftButtonDown"
+                    Style="{StaticResource SectionColumnSplitterStyle}"
+                    Tag="Current" />
 
-                <DataGridColumnHeader Grid.Column="4" Content="Min" HorizontalContentAlignment="Right" Style="{StaticResource SectionColumnHeaderStyle}"/>
-                <GridSplitter Grid.Column="5" Style="{StaticResource SectionColumnSplitterStyle}" Tag="Min" PreviewMouseLeftButtonDown="ColumnSplitter_PreviewMouseLeftButtonDown"/>
+                <DataGridColumnHeader
+                    Grid.Column="4"
+                    HorizontalContentAlignment="Right"
+                    Content="{loc:Text Min}"
+                    Style="{StaticResource SectionColumnHeaderStyle}" />
+                <GridSplitter
+                    Grid.Column="5"
+                    PreviewMouseLeftButtonDown="ColumnSplitter_PreviewMouseLeftButtonDown"
+                    Style="{StaticResource SectionColumnSplitterStyle}"
+                    Tag="Min" />
 
-                <DataGridColumnHeader Grid.Column="6" Content="Max" HorizontalContentAlignment="Right" Style="{StaticResource SectionColumnHeaderStyle}"/>
-                <GridSplitter Grid.Column="7" Style="{StaticResource SectionColumnSplitterStyle}" Tag="Max" PreviewMouseLeftButtonDown="ColumnSplitter_PreviewMouseLeftButtonDown"/>
+                <DataGridColumnHeader
+                    Grid.Column="6"
+                    HorizontalContentAlignment="Right"
+                    Content="{loc:Text Max}"
+                    Style="{StaticResource SectionColumnHeaderStyle}" />
+                <GridSplitter
+                    Grid.Column="7"
+                    PreviewMouseLeftButtonDown="ColumnSplitter_PreviewMouseLeftButtonDown"
+                    Style="{StaticResource SectionColumnSplitterStyle}"
+                    Tag="Max" />
 
-                <DataGridColumnHeader Grid.Column="8" Content="Average" HorizontalContentAlignment="Right" Style="{StaticResource SectionColumnHeaderStyle}"/>
+                <DataGridColumnHeader
+                    Grid.Column="8"
+                    HorizontalContentAlignment="Right"
+                    Content="{loc:Text Average}"
+                    Style="{StaticResource SectionColumnHeaderStyle}" />
             </Grid>
         </Border>
 
-        <!-- Module grid — all DIMMs visible simultaneously -->
-        <ScrollViewer x:Name="SectionsScroll" Grid.Row="1" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled" Padding="0" Margin="0">
+        <!--  Module grid — all DIMMs visible simultaneously  -->
+        <ScrollViewer
+            x:Name="SectionsScroll"
+            Grid.Row="1"
+            Margin="0"
+            Padding="0"
+            HorizontalScrollBarVisibility="Disabled"
+            VerticalScrollBarVisibility="Auto">
             <StackPanel>
-            <ItemsControl x:Name="ModulesContainer" ItemTemplate="{StaticResource SensorSectionTemplate}"/>
+                <ItemsControl x:Name="ModulesContainer" ItemTemplate="{StaticResource SensorSectionTemplate}" />
 
-            <!-- Sensor groups — SuperIO sensors grouped per chip -->
-            <ItemsControl x:Name="SensorGroupsContainer" ItemTemplate="{StaticResource SensorSectionTemplate}"/>
+                <!--  Sensor groups — SuperIO sensors grouped per chip  -->
+                <ItemsControl x:Name="SensorGroupsContainer" ItemTemplate="{StaticResource SensorSectionTemplate}" />
 
-            <!-- Shown when no supported sensors were found on this system -->
-            <TextBlock x:Name="NoSensorsMessage"
-                       Text="No sensors available on this system"
-                       Margin="4,12"
-                       FontStyle="Italic"
-                       FontSize="12"
-                       HorizontalAlignment="Center"
-                       Foreground="{DynamicResource TextColor}"
-                       Opacity="0.6"
-                       Visibility="Collapsed"/>
+                <!--  Shown when no supported sensors were found on this system  -->
+                <TextBlock
+                    x:Name="NoSensorsMessage"
+                    Margin="4,12"
+                    HorizontalAlignment="Center"
+                    FontSize="12"
+                    FontStyle="Italic"
+                    Foreground="{DynamicResource TextColor}"
+                    Opacity="0.6"
+                    Text="{loc:Text NoSensorsAvailable}"
+                    Visibility="Collapsed" />
             </StackPanel>
         </ScrollViewer>
 
-        <Border Grid.Row="2" Style="{DynamicResource Separator}"/>
+        <Border Grid.Row="2" Style="{DynamicResource Separator}" />
 
         <Border Grid.Row="3" Style="{DynamicResource BottomPanelStyles}">
             <DockPanel>
-                <TextBlock x:Name="StatusText" Text="Ready" VerticalAlignment="Center" Foreground="{DynamicResource TextColor}" FontSize="11"/>
-                <Button x:Name="BtnSensorSettings" DockPanel.Dock="Right"
-                    HorizontalAlignment="Right"
-                    Width="28" Padding="0"
+                <TextBlock
+                    x:Name="StatusText"
+                    VerticalAlignment="Center"
+                    FontSize="11"
+                    Foreground="{DynamicResource TextColor}"
+                    Text="{loc:Text Ready}" />
+                <Button
+                    x:Name="BtnSensorSettings"
+                    Width="28"
                     Margin="6,0,0,0"
-                    ToolTip="Manage Sensors"
-                    Click="BtnSensorSettings_Click">
-                    <controls:AppIcon Kind="IconSettings" IconWidth="12" IconHeight="12" Fill="{DynamicResource TextColor}"/>
-                </Button>
-                <Button x:Name="BtnResetStats" DockPanel.Dock="Right"
+                    Padding="0"
                     HorizontalAlignment="Right"
-                    Content="Reset Stats" Width="80"
-                    Click="BtnResetStats_Click"/>
-                <ToggleButton x:Name="ToggleAutoOpen"
-                              DockPanel.Dock="Right"
-                              Content="Auto-open"
-                              Style="{DynamicResource {x:Static theming:ThemeStyles.ToggleSwitch}}"
-                              HorizontalAlignment="Right"
-                              Margin="0,0,12,0"
-                              FontSize="11"
-                              Click="ToggleAutoOpen_Click"/>
+                    Click="BtnSensorSettings_Click"
+                    DockPanel.Dock="Right"
+                    ToolTip="{loc:Text ManageSensors}">
+                    <controls:AppIcon
+                        Fill="{DynamicResource TextColor}"
+                        IconHeight="12"
+                        IconWidth="12"
+                        Kind="IconSettings" />
+                </Button>
+                <Button
+                    x:Name="BtnResetStats"
+                    Width="80"
+                    HorizontalAlignment="Right"
+                    Click="BtnResetStats_Click"
+                    Content="{loc:Text ResetStats}"
+                    DockPanel.Dock="Right" />
+                <ToggleButton
+                    x:Name="ToggleAutoOpen"
+                    Margin="0,0,12,0"
+                    HorizontalAlignment="Right"
+                    Click="ToggleAutoOpen_Click"
+                    Content="{loc:Text AutoOpen}"
+                    DockPanel.Dock="Right"
+                    FontSize="11"
+                    Style="{DynamicResource {x:Static theming:ThemeStyles.ToggleSwitch}}" />
             </DockPanel>
         </Border>
     </Grid>

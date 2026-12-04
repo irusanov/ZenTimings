@@ -1,0 +1,2465 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Machine translation, not reviewed by a native speaker.
+  User interface texts in Suomi (fi). See LOCALIZATION.md: same keys and {0}, {1}... placeholders as Strings.resx.
+-->
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="About" xml:space="preserve">
+    <value>Tietoja</value>
+  </data>
+  <data name="AboutMenu" xml:space="preserve">
+    <value>_Tietoja</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>Aktiivinen</value>
+  </data>
+  <data name="ActiveApcbInstance" xml:space="preserve">
+    <value>Aktiivinen APCB-instanssi</value>
+  </data>
+  <data name="ActiveMemoryClock" xml:space="preserve">
+    <value>Aktiivinen MemClk</value>
+  </data>
+  <data name="Address" xml:space="preserve">
+    <value>Osoite</value>
+  </data>
+  <data name="Addressing" xml:space="preserve">
+    <value>Osoitteistus</value>
+  </data>
+  <data name="AddressRange" xml:space="preserve">
+    <value>Osoitealue</value>
+  </data>
+  <data name="AddressUnavailableFromFile" xml:space="preserve">
+    <value>ei saatavilla (ladattu tiedostosta)</value>
+  </data>
+  <data name="AdvancedInfo" xml:space="preserve">
+    <value>Lisätiedot</value>
+  </data>
+  <data name="AdvancedMode" xml:space="preserve">
+    <value>Lisätila</value>
+  </data>
+  <data name="AdvancedTimings" xml:space="preserve">
+    <value>Lisäajoitukset</value>
+  </data>
+  <data name="All" xml:space="preserve">
+    <value>Kaikki</value>
+  </data>
+  <data name="AllChannelsSideBySide" xml:space="preserve">
+    <value>Kaikki kanavat rinnakkain</value>
+  </data>
+  <data name="AllDimmsSnapshot" xml:space="preserve">
+    <value>Kaikki DIMM-moduulit (tilannekuva)</value>
+  </data>
+  <data name="AllDimmsTitle" xml:space="preserve">
+    <value>{0} - Kaikki DIMM-moduulit</value>
+  </data>
+  <data name="Am5BiosList" xml:space="preserve">
+    <value>AM5 AGESA/UEFI/BIOS-luettelo (Reous)</value>
+  </data>
+  <data name="AnotherProgram" xml:space="preserve">
+    <value>toinen ohjelma</value>
+  </data>
+  <data name="AnyReleaseChannel" xml:space="preserve">
+    <value>Mikä tahansa</value>
+  </data>
+  <data name="AnyReleaseChannelHint" xml:space="preserve">
+    <value>Vakaat ja beetaversiot, kumpi on uudempi</value>
+  </data>
+  <data name="AodTable" xml:space="preserve">
+    <value>AOD-taulukko</value>
+  </data>
+  <data name="ApcbAutoValueTooltip" xml:space="preserve">
+    <value>{0}
+Ei tallennettu APCB:hen (Auto)</value>
+  </data>
+  <data name="ApcbDisplayFailed" xml:space="preserve">
+    <value>APCB:tä ei voitu näyttää: {0}</value>
+  </data>
+  <data name="ApcbEntryBackup" xml:space="preserve">
+    <value>0x{0:X2} varmuuskopio</value>
+  </data>
+  <data name="ApcbEntryWritable" xml:space="preserve">
+    <value>0x{0:X2} kirjoitettava</value>
+  </data>
+  <data name="ApcbImageError" xml:space="preserve">
+    <value>virhe: {0}</value>
+  </data>
+  <data name="ApcbImages" xml:space="preserve">
+    <value>APCB-kuvat (SPI-flash)</value>
+  </data>
+  <data name="ApcbImageTokensChecksumBad.one" xml:space="preserve">
+    <value>{0} tunnus, tarkistussumma VIRHEELLINEN</value>
+  </data>
+  <data name="ApcbImageTokensChecksumBad.other" xml:space="preserve">
+    <value>{0} tunnusta, tarkistussumma VIRHEELLINEN</value>
+  </data>
+  <data name="ApcbImageTokensChecksumBadBooted.one" xml:space="preserve">
+    <value>{0} tunnus, tarkistussumma VIRHEELLINEN, käynnistetty</value>
+  </data>
+  <data name="ApcbImageTokensChecksumBadBooted.other" xml:space="preserve">
+    <value>{0} tunnusta, tarkistussumma VIRHEELLINEN, käynnistetty</value>
+  </data>
+  <data name="ApcbImageTokensChecksumOk.one" xml:space="preserve">
+    <value>{0} tunnus, tarkistussumma OK</value>
+  </data>
+  <data name="ApcbImageTokensChecksumOk.other" xml:space="preserve">
+    <value>{0} tunnusta, tarkistussumma OK</value>
+  </data>
+  <data name="ApcbImageTokensChecksumOkBooted.one" xml:space="preserve">
+    <value>{0} tunnus, tarkistussumma OK, käynnistetty</value>
+  </data>
+  <data name="ApcbImageTokensChecksumOkBooted.other" xml:space="preserve">
+    <value>{0} tunnusta, tarkistussumma OK, käynnistetty</value>
+  </data>
+  <data name="ApcbInfo" xml:space="preserve">
+    <value>APCB-tiedot</value>
+  </data>
+  <data name="ApcbLiveSystemOnly" xml:space="preserve">
+    <value>APCB luetaan vain käynnissä olevasta järjestelmästä (ei vianmääritysraportista eikä vedoksesta).</value>
+  </data>
+  <data name="ApcbNamedOptionsCount" xml:space="preserve">
+    <value>{0} ({1} nimettyä)</value>
+  </data>
+  <data name="ApcbNeedsApob" xml:space="preserve">
+    <value>APOB-taulukko ei ole käytettävissä tässä järjestelmässä, joten APCB:tä ei löydy.</value>
+  </data>
+  <data name="ApcbNotFound" xml:space="preserve">
+    <value>BIOS-hakemistoista ei löytynyt APCB:tä.</value>
+  </data>
+  <data name="ApcbOptionsHint" xml:space="preserve">
+    <value>Auto-arvoon jätettyjä asetuksia ei tallenneta APCB:hen, joten luettelo sisältää vain BIOSissa (tai emolevyn esiasetuksilla) asetetut arvot.</value>
+  </data>
+  <data name="ApcbReadFailed" xml:space="preserve">
+    <value>APCB:tä ei voitu lukea: {0}</value>
+  </data>
+  <data name="ApcbSetOptions" xml:space="preserve">
+    <value>Asetetut valinnat</value>
+  </data>
+  <data name="ApcbTokenDescription" xml:space="preserve">
+    <value>Tunnus 0x{0:X8}, {1}, instanssi {2}, prioriteetti 0x{3:X2}</value>
+  </data>
+  <data name="ApobBiosCopy" xml:space="preserve">
+    <value>APOB (BIOS-kopio)</value>
+  </data>
+  <data name="ApobDump" xml:space="preserve">
+    <value>APOB-vedos</value>
+  </data>
+  <data name="ApobDumpError" xml:space="preserve">
+    <value>APOB-vedoksen virhe</value>
+  </data>
+  <data name="ApobDumpFailed" xml:space="preserve">
+    <value>Virhe APOB-vedoksen aikana:
+{0}</value>
+  </data>
+  <data name="ApobDumpSaved" xml:space="preserve">
+    <value>APOB-taulukko vietiin onnistuneesti kohteeseen:
+{0}</value>
+  </data>
+  <data name="ApobEncryptedEntry" xml:space="preserve">
+    <value>{0} (salattu)</value>
+  </data>
+  <data name="ApobEntries" xml:space="preserve">
+    <value>APOB-merkinnät</value>
+  </data>
+  <data name="ApobEntriesCount" xml:space="preserve">
+    <value>{0} ({1} salattua)</value>
+  </data>
+  <data name="ApobEntryCount" xml:space="preserve">
+    <value>{0} merkintää</value>
+  </data>
+  <data name="ApobFileFilter" xml:space="preserve">
+    <value>Binääritiedostot (*.bin)|*.bin|APOB-tiedostot (*.apob)|*.apob|Kaikki tiedostot (*.*)|*.*</value>
+  </data>
+  <data name="ApobInfo" xml:space="preserve">
+    <value>APOB-tiedot</value>
+  </data>
+  <data name="ApobTable" xml:space="preserve">
+    <value>APOB-taulukko</value>
+  </data>
+  <data name="ApobTableUnavailable" xml:space="preserve">
+    <value>APOB-taulukko ei ole käytettävissä tässä järjestelmässä.</value>
+  </data>
+  <data name="ApobUnavailable" xml:space="preserve">
+    <value>APOB-taulukko ei ole käytettävissä tässä järjestelmässä.</value>
+  </data>
+  <data name="Appearance" xml:space="preserve">
+    <value>Ulkoasu</value>
+  </data>
+  <data name="Apply" xml:space="preserve">
+    <value>Käytä</value>
+  </data>
+  <data name="ApplyingUpdate" xml:space="preserve">
+    <value>Otetaan päivitys käyttöön...</value>
+  </data>
+  <data name="AppUpToDate" xml:space="preserve">
+    <value>ZenTimings on ajan tasalla.</value>
+  </data>
+  <data name="AppWindow" xml:space="preserve">
+    <value>Sovellusikkuna</value>
+  </data>
+  <data name="AsusWmiSensors" xml:space="preserve">
+    <value>ASUS WMI -anturit</value>
+  </data>
+  <data name="AtLeastTwoDfeTaps" xml:space="preserve">
+    <value>2 tai enemmän (tap 2 koulutettu)</value>
+  </data>
+  <data name="AutoFit" xml:space="preserve">
+    <value>Automaattinen sovitus</value>
+  </data>
+  <data name="AutoFitTimingsHint" xml:space="preserve">
+    <value>Muuttaa ikkunan kokoa niin, että kaikki näytetyt ajoitukset näkyvät ilman vieritystä. Ikkuna kasvaa ensin korkeutta näytön korkeuteen asti ja lisää sarakkeita rinnakkain vasta, kun yksi sarake ei riitä kaikille. Ottaa huomioon haun ja suodattimen "Vain erot".</value>
+  </data>
+  <data name="Automatic" xml:space="preserve">
+    <value>Auto</value>
+  </data>
+  <data name="AutomaticWithValue" xml:space="preserve">
+    <value>Auto ({0})</value>
+  </data>
+  <data name="AutoOpen" xml:space="preserve">
+    <value>Avaa automaattisesti</value>
+  </data>
+  <data name="AutoOption" xml:space="preserve">
+    <value>Automaattinen</value>
+  </data>
+  <data name="AutoRefresh" xml:space="preserve">
+    <value>Automaattinen päivitys</value>
+  </data>
+  <data name="AutoRefreshOff" xml:space="preserve">
+    <value>Automaattinen päivitys pois</value>
+  </data>
+  <data name="AutostartOnLogon" xml:space="preserve">
+    <value>Käynnistä automaattisesti kirjautuessa</value>
+  </data>
+  <data name="AutostartWritablePathWarning" xml:space="preserve">
+    <value>Käynnistystehtävä suorittaa ZenTimingsin järjestelmänvalvojan oikeuksin jokaisella kirjautumiskerralla, ja kohdetta {0} voi muuttaa ilman näitä oikeuksia. Käyttäjänäsi toimiva ohjelma voisi korvata ZenTimingsin ja saada järjestelmänvalvojan oikeudet seuraavalla kirjautumiskerralla.
+
+Tämä vältetään siirtämällä ZenTimings kansioon, johon vain järjestelmänvalvojat voivat kirjoittaa (esimerkiksi Program Files -kansioon).
+
+Otetaanko käynnistystehtävä silti käyttöön?</value>
+  </data>
+  <data name="AvailableVersion" xml:space="preserve">
+    <value>Saatavilla oleva versio:</value>
+  </data>
+  <data name="Average" xml:space="preserve">
+    <value>Keskiarvo</value>
+  </data>
+  <data name="BackupApcbDefaults" xml:space="preserve">
+    <value>Oletukset (varmuuskopio-APCB)</value>
+  </data>
+  <data name="Banks" xml:space="preserve">
+    <value>Pankit</value>
+  </data>
+  <data name="BaseAddress" xml:space="preserve">
+    <value>Alku</value>
+  </data>
+  <data name="BclkStatus.Failed" xml:space="preserve">
+    <value>Epäonnistui</value>
+  </data>
+  <data name="BclkStatus.Ok" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="BclkStatus.Unavailable" xml:space="preserve">
+    <value>Ei saatavilla</value>
+  </data>
+  <data name="Beta" xml:space="preserve">
+    <value>Beeta</value>
+  </data>
+  <data name="BetaBadge" xml:space="preserve">
+    <value>BEETA</value>
+  </data>
+  <data name="BetaChannelSkipped" xml:space="preserve">
+    <value>Beetakanava ohitettiin; vain vakaa kanava tarkistetaan.</value>
+  </data>
+  <data name="BetaOnly" xml:space="preserve">
+    <value>Vain beetaversiot</value>
+  </data>
+  <data name="BetaUpdateAvailable" xml:space="preserve">
+    <value>BEETA-päivitys saatavilla</value>
+  </data>
+  <data name="BetaUpdateCheckFailed" xml:space="preserve">
+    <value>Beetapäivitysten haku epäonnistui</value>
+  </data>
+  <data name="BetaVersionNumber" xml:space="preserve">
+    <value>Versio {0} - beeta</value>
+  </data>
+  <data name="BiosApcb" xml:space="preserve">
+    <value>BIOS (APCB)</value>
+  </data>
+  <data name="BiosOptions" xml:space="preserve">
+    <value>BIOS-asetukset (käynnistetty APCB)</value>
+  </data>
+  <data name="BootedApcbInstance" xml:space="preserve">
+    <value>Käynnistetty APCB-instanssi</value>
+  </data>
+  <data name="BootedApcbNotFound" xml:space="preserve">
+    <value>0x{0:X} (ei löytynyt flashista, kaikki kirjoitettavat APCB:t luetellaan)</value>
+  </data>
+  <data name="BootedApcbUnknown" xml:space="preserve">
+    <value>tuntematon (kaikki kirjoitettavat APCB:t luetellaan)</value>
+  </data>
+  <data name="Browse" xml:space="preserve">
+    <value>Selaa</value>
+  </data>
+  <data name="BrowseEllipsis" xml:space="preserve">
+    <value>Selaa...</value>
+  </data>
+  <data name="BundledPawnIoMissing" xml:space="preserve">
+    <value>Mukana toimitettu PawnIO-asennusohjelma puuttuu.</value>
+  </data>
+  <data name="Burst" xml:space="preserve">
+    <value>Burst</value>
+  </data>
+  <data name="BusWidth" xml:space="preserve">
+    <value>Väylän leveys</value>
+  </data>
+  <data name="ByteCount" xml:space="preserve">
+    <value>{0} tavua</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Peruuta</value>
+  </data>
+  <data name="Capacity" xml:space="preserve">
+    <value>Kapasiteetti</value>
+  </data>
+  <data name="ChangedFromDefault" xml:space="preserve">
+    <value>Muutettu oletuksesta</value>
+  </data>
+  <data name="Changelog" xml:space="preserve">
+    <value>Muutosloki</value>
+  </data>
+  <data name="ChangelogNotFound" xml:space="preserve">
+    <value>Muutoslokia ei löytynyt: {0}</value>
+  </data>
+  <data name="ChannelInterleave" xml:space="preserve">
+    <value>Kanavalomitus</value>
+  </data>
+  <data name="ChannelShort" xml:space="preserve">
+    <value>Kan. {0}</value>
+  </data>
+  <data name="ChannelShortPState" xml:space="preserve">
+    <value>Kan. {0} P{1}</value>
+  </data>
+  <data name="ChannelTimings" xml:space="preserve">
+    <value>Kanava-ajoitukset</value>
+  </data>
+  <data name="CheckForUpdate" xml:space="preserve">
+    <value>Tarkista päivitys</value>
+  </data>
+  <data name="CheckForUpdates" xml:space="preserve">
+    <value>Tarkista päivitykset</value>
+  </data>
+  <data name="Checking" xml:space="preserve">
+    <value>Tarkistetaan...</value>
+  </data>
+  <data name="CheckingForUpdates" xml:space="preserve">
+    <value>Tarkistetaan päivityksiä...</value>
+  </data>
+  <data name="Checksum" xml:space="preserve">
+    <value>Tarkistussumma</value>
+  </data>
+  <data name="ChecksumBad" xml:space="preserve">
+    <value>Virheellinen</value>
+  </data>
+  <data name="ChecksumDownloadFailed" xml:space="preserve">
+    <value>Tarkistussummatiedostoa ei voitu ladata.
+Päivitys on peruttu tietoturvasyistä.</value>
+  </data>
+  <data name="ChecksumOk" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="ChooseExportSections" xml:space="preserve">
+    <value>Valitse sisällytettävät osat</value>
+  </data>
+  <data name="ChooseVisibleSensors" xml:space="preserve">
+    <value>Valitse näkyvät anturit</value>
+  </data>
+  <data name="Class" xml:space="preserve">
+    <value>Luokka</value>
+  </data>
+  <data name="Clipboard" xml:space="preserve">
+    <value>Leikepöytä</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>Sulje</value>
+  </data>
+  <data name="CodeContributors" xml:space="preserve">
+    <value>Koodin tekijät: mann1x, Erruar, tsg2k2, deadfellow34, b1zya</value>
+  </data>
+  <data name="Collecting" xml:space="preserve">
+    <value>Kerätään...</value>
+  </data>
+  <data name="CollectingSystemInfo" xml:space="preserve">
+    <value>Kerätään järjestelmätietoja...</value>
+  </data>
+  <data name="Components" xml:space="preserve">
+    <value>Komponentit</value>
+  </data>
+  <data name="ConfiguredSpeed" xml:space="preserve">
+    <value>Määritetty nopeus</value>
+  </data>
+  <data name="ConfiguredVoltage" xml:space="preserve">
+    <value>Määritetty jännite</value>
+  </data>
+  <data name="ConfirmAppUpdate" xml:space="preserve">
+    <value>Haluatko päivittää sovelluksen nyt?</value>
+  </data>
+  <data name="ConfirmResetSettings" xml:space="preserve">
+    <value>Palautetaanko kaikki sovelluksen asetukset oletusarvoihin?</value>
+  </data>
+  <data name="ConfirmResetTitle" xml:space="preserve">
+    <value>Vahvista palautus</value>
+  </data>
+  <data name="Connecting" xml:space="preserve">
+    <value>Yhdistetään...</value>
+  </data>
+  <data name="Continue" xml:space="preserve">
+    <value>Jatka</value>
+  </data>
+  <data name="CopiedCharacterCount" xml:space="preserve">
+    <value>Kopioitu leikepöydälle ({0} merkkiä).</value>
+  </data>
+  <data name="Copy" xml:space="preserve">
+    <value>Kopioi</value>
+  </data>
+  <data name="CopyFailed" xml:space="preserve">
+    <value>Kopiointi epäonnistui: {0}</value>
+  </data>
+  <data name="CopyReferenceId" xml:space="preserve">
+    <value>Kopioi viitetunnus</value>
+  </data>
+  <data name="CopyScreenshotFailed" xml:space="preserve">
+    <value>Kuvakaappausta ei voitu kopioida leikepöydälle: {0}</value>
+  </data>
+  <data name="CopySelectedTab" xml:space="preserve">
+    <value>Kopioi valittu välilehti leikepöydälle</value>
+  </data>
+  <data name="CopyToClipboard" xml:space="preserve">
+    <value>Kopioi leikepöydälle</value>
+  </data>
+  <data name="CopyVisibleTimings" xml:space="preserve">
+    <value>Kopioi näytetyt ajoitukset leikepöydälle</value>
+  </data>
+  <data name="Core" xml:space="preserve">
+    <value>Ydin</value>
+  </data>
+  <data name="Core.AcpiRsdpChecksumFailed" xml:space="preserve">
+    <value>ACPI: RSDP:n tarkistussumman vahvistus epäonnistui</value>
+  </data>
+  <data name="Core.AcpiRsdpNotFound" xml:space="preserve">
+    <value>ACPI: RSDP-allekirjoitusta ei löytynyt</value>
+  </data>
+  <data name="Core.AcpiRsdpReadFailed" xml:space="preserve">
+    <value>ACPI: RSDP-aluetta ei voitu lukea</value>
+  </data>
+  <data name="Core.AcpiRsdpTruncated" xml:space="preserve">
+    <value>ACPI: RSDP katkeaa alueen lopussa</value>
+  </data>
+  <data name="Core.ApcbFlashReadFailed" xml:space="preserve">
+    <value>flashin luku epäonnistui</value>
+  </data>
+  <data name="Core.ApcbGroupHeaderInvalid" xml:space="preserve">
+    <value>virheellinen ryhmän otsake kohdassa +0x{0:X}</value>
+  </data>
+  <data name="Core.ApcbHeaderSizeInvalid" xml:space="preserve">
+    <value>virheellinen otsakkeen koko</value>
+  </data>
+  <data name="Core.ApcbInvalidSignature" xml:space="preserve">
+    <value>ei APCB</value>
+  </data>
+  <data name="Core.ApcbSizeMismatch" xml:space="preserve">
+    <value>APCB:n koko 0x{0:X} ei mahdu 0x{1:X}:n paikkaansa</value>
+  </data>
+  <data name="Core.ApcbTypeHeaderInvalid" xml:space="preserve">
+    <value>virheellinen tyypin otsake kohdassa +0x{0:X}</value>
+  </data>
+  <data name="Core.ApcbVersionUnsupported" xml:space="preserve">
+    <value>APCB-versiota 0x{0:X} ei pureta</value>
+  </data>
+  <data name="Core.ApobDriverUnavailable" xml:space="preserve">
+    <value>APOB-ajuri {0} ei ole käytettävissä.</value>
+  </data>
+  <data name="Core.ApobHeaderInvalid" xml:space="preserve">
+    <value>APOB-otsaketta osoitteessa 0x{0:X8} ei voitu jäsentää.</value>
+  </data>
+  <data name="Core.ApobMainConfigMissing" xml:space="preserve">
+    <value>Ensisijaista APOB-määrityslohkoa ei löytynyt tai sitä ei voitu vahvistaa.</value>
+  </data>
+  <data name="Core.ApobNoDriver" xml:space="preserve">
+    <value>APOB-ajuria ei ole käytettävissä: PawnIO-moduulia AMDAPOB ja I/O-ajuria ei voitu ladata.</value>
+  </data>
+  <data name="Core.ApobNoEntries" xml:space="preserve">
+    <value>APOB-taulukosta ei löytynyt kelvollisia merkintöjä.</value>
+  </data>
+  <data name="Core.ApobNotFound" xml:space="preserve">
+    <value>APOB-taulukkoa ei löytynyt ajurin {0} kautta.</value>
+  </data>
+  <data name="Core.ApobRawHeaderSizeInvalid" xml:space="preserve">
+    <value>Raakataulukon otsakkeen koko on virheellinen.</value>
+  </data>
+  <data name="Core.ApobRawSignatureMissing" xml:space="preserve">
+    <value>Raakataulukko ei ala APOB-allekirjoituksella.</value>
+  </data>
+  <data name="Core.ApobReadFailed" xml:space="preserve">
+    <value>APOB-taulukkoa ({0} tavua) osoitteessa 0x{1:X8} ei voitu lukea ajurin {2} kautta.</value>
+  </data>
+  <data name="Core.ApobReportBufferTooLarge" xml:space="preserve">
+    <value>APOB-tietojen siirtymät ja koot ylittävät tuetun puskurin pituuden.</value>
+  </data>
+  <data name="Core.ApobReportOffsetsOutOfRange" xml:space="preserve">
+    <value>APOB-tietojen siirtymät ylittävät tuetun alueen.</value>
+  </data>
+  <data name="Core.ApobReportRawDataMissing" xml:space="preserve">
+    <value>Annetusta vianmääritysraportista ei löytynyt APOB-osiota 'Raw Data'.</value>
+  </data>
+  <data name="Core.ApobUnsupportedFamily" xml:space="preserve">
+    <value>CPU-perhettä ({0}) ei tueta APOB-jäsennyksessä; siirtymäasettelua ei arvata.</value>
+  </data>
+  <data name="Core.CpuInitFailed" xml:space="preserve">
+    <value>CPU-moduulin alustus epäonnistui.</value>
+  </data>
+  <data name="Core.DllLoadFailed" xml:space="preserve">
+    <value>DLL-tiedostoa {0} ei voi ladata</value>
+  </data>
+  <data name="Core.IoModuleInitFailed" xml:space="preserve">
+    <value>Virhe IO-moduulin alustuksessa.</value>
+  </data>
+  <data name="Core.IsaBusTimeout" xml:space="preserve">
+    <value>ISA-väylän lukon odotus aikakatkaistiin {0} ms:n jälkeen.</value>
+  </data>
+  <data name="Core.NoDdr5Modules" xml:space="preserve">
+    <value>DDR5-moduuleja ei löytynyt.</value>
+  </data>
+  <data name="Core.None" xml:space="preserve">
+    <value>Ei virhettä.</value>
+  </data>
+  <data name="Core.NotAmdCpu" xml:space="preserve">
+    <value>Ei AMD-suoritin</value>
+  </data>
+  <data name="Core.PawnIoAmdModuleInitFailed" xml:space="preserve">
+    <value>Virhe PawnIO:n AMD-moduulin alustuksessa.</value>
+  </data>
+  <data name="Core.PawnIoModuleFileNotFound" xml:space="preserve">
+    <value>PawnIO-moduulia ei löytynyt: {0}</value>
+  </data>
+  <data name="Core.PawnIoNotInstalled" xml:space="preserve">
+    <value>PawnIO:ta ei ole asennettu.</value>
+  </data>
+  <data name="Core.PawnIoResourceNotFound" xml:space="preserve">
+    <value>Upotettua resurssia '{0}' ei löytynyt.</value>
+  </data>
+  <data name="Core.PawnIoSmnModuleNotLoaded" xml:space="preserve">
+    <value>PawnIO-moduulia Ryzen SMN ei voitu ladata. Varmista, että PawnIO-ajuri on asennettu ja käynnissä ja että sovellus suoritetaan järjestelmänvalvojana.</value>
+  </data>
+  <data name="Core.PawnIoSmuModuleNotLoaded" xml:space="preserve">
+    <value>PawnIO-moduulia Ryzen SMU ei voitu ladata. Varmista, että PawnIO-ajuri on asennettu ja käynnissä ja että sovellus suoritetaan järjestelmänvalvojana.</value>
+  </data>
+  <data name="Core.PciBusTimeout" xml:space="preserve">
+    <value>PCI-väylän lukon odotus aikakatkaistiin {0} ms:n jälkeen.</value>
+  </data>
+  <data name="Core.PmTableReadFailed" xml:space="preserve">
+    <value>PM-taulukkoa ei voitu lukea (0x{0:X8}).</value>
+  </data>
+  <data name="Core.PmTableResolveFailed" xml:space="preserve">
+    <value>PM-taulukkoa ei voitu selvittää (0x{0:X8}, palautettuja arvoja: {1}).</value>
+  </data>
+  <data name="Core.PowerTableInvalidSize" xml:space="preserve">
+    <value>Virheellinen taulukon koko.</value>
+  </data>
+  <data name="Core.SmbusTimeout" xml:space="preserve">
+    <value>SMBus-lukon odotus aikakatkaistiin {0} ms:n jälkeen.</value>
+  </data>
+  <data name="Core.SpdReadFailed" xml:space="preserve">
+    <value>DIMM-moduulin SPD:tä osoitteessa 0x{0:X2} ei voitu lukea.</value>
+  </data>
+  <data name="Core.SpdReadIncomplete" xml:space="preserve">
+    <value>DIMM-moduulin koko SPD:tä osoitteessa 0x{0:X2} ei voitu lukea.</value>
+  </data>
+  <data name="Core.WmiConnectFailed" xml:space="preserve">
+    <value>Yhteyden muodostus kohteeseen {0} epäonnistui</value>
+  </data>
+  <data name="Core.WmiServiceNotRunning" xml:space="preserve">
+    <value>Windows Management Instrumentation -palvelu ei ole käynnissä</value>
+  </data>
+  <data name="CoreLoading" xml:space="preserve">
+    <value>Ydin: {0}</value>
+  </data>
+  <data name="CoreMap" xml:space="preserve">
+    <value>Ydinkartta</value>
+  </data>
+  <data name="CoreStage.Aod" xml:space="preserve">
+    <value>AOD</value>
+  </data>
+  <data name="CoreStage.Apob" xml:space="preserve">
+    <value>APOB</value>
+  </data>
+  <data name="CoreStage.AsusWmi" xml:space="preserve">
+    <value>ASUS WMI</value>
+  </data>
+  <data name="CoreStage.Bclk" xml:space="preserve">
+    <value>BCLK</value>
+  </data>
+  <data name="CoreStage.Cpuid" xml:space="preserve">
+    <value>CPUID</value>
+  </data>
+  <data name="CoreStage.CpuTopology" xml:space="preserve">
+    <value>CPU-topologia</value>
+  </data>
+  <data name="CoreStage.MemoryConfiguration" xml:space="preserve">
+    <value>Muistin määritys</value>
+  </data>
+  <data name="CoreStage.PawnIoModules" xml:space="preserve">
+    <value>PawnIO-moduulit</value>
+  </data>
+  <data name="CoreStage.PowerTable" xml:space="preserve">
+    <value>Tehotaulukko</value>
+  </data>
+  <data name="CoreStage.Smu" xml:space="preserve">
+    <value>SMU</value>
+  </data>
+  <data name="CoreStage.SmuTest" xml:space="preserve">
+    <value>SMU-testi</value>
+  </data>
+  <data name="CoreStage.SystemInfo" xml:space="preserve">
+    <value>Järjestelmätiedot</value>
+  </data>
+  <data name="CornerRadius" xml:space="preserve">
+    <value>Kulmien pyöristys (Win 11)</value>
+  </data>
+  <data name="CpuNameError" xml:space="preserve">
+    <value>Virhe CPU:n nimen haussa</value>
+  </data>
+  <data name="CreateDebugReportMenu" xml:space="preserve">
+    <value>_Luo, tallenna tai lähetä vianmääritysraportti...</value>
+  </data>
+  <data name="Current" xml:space="preserve">
+    <value>Nykyinen</value>
+  </data>
+  <data name="CurrentReadings" xml:space="preserve">
+    <value>Nykyiset lukemat</value>
+  </data>
+  <data name="CurrentVersion" xml:space="preserve">
+    <value>Nykyinen versio:</value>
+  </data>
+  <data name="Cycles" xml:space="preserve">
+    <value>Jaksot</value>
+  </data>
+  <data name="DataA" xml:space="preserve">
+    <value>Data A</value>
+  </data>
+  <data name="DataB" xml:space="preserve">
+    <value>Data B</value>
+  </data>
+  <data name="DataRate" xml:space="preserve">
+    <value>Tiedonsiirtonopeus</value>
+  </data>
+  <data name="Debug" xml:space="preserve">
+    <value>Debug</value>
+  </data>
+  <data name="DebugMenu" xml:space="preserve">
+    <value>_Debug</value>
+  </data>
+  <data name="DebugReport" xml:space="preserve">
+    <value>Vianmääritysraportti</value>
+  </data>
+  <data name="DebugReportGenerationFailed" xml:space="preserve">
+    <value>Vianmääritysraportin luonnissa tapahtui virhe:
+{0}</value>
+  </data>
+  <data name="DebugReportInstructions" xml:space="preserve">
+    <value>Luo raportti napsauttamalla Debug-painiketta.</value>
+  </data>
+  <data name="DebugReportSaved" xml:space="preserve">
+    <value>Vianmääritysraportti tallennettiin nimellä {0}</value>
+  </data>
+  <data name="DebugReportSaveFailed" xml:space="preserve">
+    <value>Vianmääritysraporttia ei voitu tallentaa kohteeseen {0}:
+{1}</value>
+  </data>
+  <data name="DebugReportTimedOut" xml:space="preserve">
+    <value>Vianmääritysraportti ei valmistunut ajoissa; se näyttää kerätyt tiedot.</value>
+  </data>
+  <data name="DebugReportVersion" xml:space="preserve">
+    <value>Vianmääritysraportti v{0}</value>
+  </data>
+  <data name="DebugReportWindow" xml:space="preserve">
+    <value>Raportti-ikkuna</value>
+  </data>
+  <data name="Decrease" xml:space="preserve">
+    <value>Vähennä</value>
+  </data>
+  <data name="Default" xml:space="preserve">
+    <value>Oletus</value>
+  </data>
+  <data name="DefaultRadius" xml:space="preserve">
+    <value>Oletuspyöristys</value>
+  </data>
+  <data name="DefaultTokens" xml:space="preserve">
+    <value>Oletustunnukset</value>
+  </data>
+  <data name="DeleteLiveFileOnExit" xml:space="preserve">
+    <value>Poista tiedosto, kun ZenTimings suljetaan</value>
+  </data>
+  <data name="DeleteLiveSnapshot" xml:space="preserve">
+    <value>Reaaliaikainen tilannekuva on nyt pois päältä.
+
+Poistetaanko kirjoitettu tiedosto?
+{0}</value>
+  </data>
+  <data name="DerivedByAmdOverclocking" xml:space="preserve">
+    <value>AMD Overclockingin muista asetuksista laskema</value>
+  </data>
+  <data name="DescribeProblem" xml:space="preserve">
+    <value>Kuvaile ongelma: mitä teit, mitä odotit ja mitä tapahtui sen sijaan.</value>
+  </data>
+  <data name="DfeTraining" xml:space="preserve">
+    <value>DFE- ja 2D-koulutus</value>
+  </data>
+  <data name="DfeTrainingDescription" xml:space="preserve">
+    <value>RX/TX DFE- ja RX2D/TX2D-asetukset: BIOS-asetus (käynnistetty APCB) sen vieressä, mitä APOB näyttää koulutuksesta</value>
+  </data>
+  <data name="DieDensity" xml:space="preserve">
+    <value>Sirun tiheys</value>
+  </data>
+  <data name="DifferencesOnly" xml:space="preserve">
+    <value>Vain erot</value>
+  </data>
+  <data name="Dimms" xml:space="preserve">
+    <value>DIMM-moduulit</value>
+  </data>
+  <data name="DimmSlot" xml:space="preserve">
+    <value>DIMM-paikka</value>
+  </data>
+  <data name="DimmsPerChannel" xml:space="preserve">
+    <value>DIMM/kanava</value>
+  </data>
+  <data name="DimmTemperature" xml:space="preserve">
+    <value>DIMM-lämp.</value>
+  </data>
+  <data name="DisabledZero" xml:space="preserve">
+    <value>Poissa käytöstä (0)</value>
+  </data>
+  <data name="DismissScreenshot" xml:space="preserve">
+    <value>Sulje napsauttamalla tai painamalla Esc</value>
+  </data>
+  <data name="DonatePayPal" xml:space="preserve">
+    <value>Lahjoita _PayPalilla</value>
+  </data>
+  <data name="DonateRevolut" xml:space="preserve">
+    <value>Lahjoita _Revolutilla</value>
+  </data>
+  <data name="Done" xml:space="preserve">
+    <value>Valmis</value>
+  </data>
+  <data name="DontCheckOnStartup" xml:space="preserve">
+    <value>Älä tarkista käynnistyksessä</value>
+  </data>
+  <data name="DontShowAgain" xml:space="preserve">
+    <value>Älä näytä uudelleen</value>
+  </data>
+  <data name="DownloadingUpdate" xml:space="preserve">
+    <value>Ladataan päivitystä...</value>
+  </data>
+  <data name="DownloadingVerificationFiles" xml:space="preserve">
+    <value>Ladataan tarkistustiedostoja...</value>
+  </data>
+  <data name="DramCaOdtHint" xml:space="preserve">
+    <value>DRAM CA ODT (MR11)</value>
+  </data>
+  <data name="DramCkCsOdtHint" xml:space="preserve">
+    <value>DRAM CK / CS ODT käytössä (MR17 ODTD-CK / ODTD-CS)</value>
+  </data>
+  <data name="DramDqOdtHint" xml:space="preserve">
+    <value>DRAM DQ ODT (MR11)</value>
+  </data>
+  <data name="DramMaker" xml:space="preserve">
+    <value>DRAM-valmistaja</value>
+  </data>
+  <data name="DramManufacturer" xml:space="preserve">
+    <value>DRAM-valmistaja</value>
+  </data>
+  <data name="DramNonTargetDqOdtHint" xml:space="preserve">
+    <value>DRAM non-target DQ ODT (MR11 / MR41)</value>
+  </data>
+  <data name="DramPullDownStrengthHint" xml:space="preserve">
+    <value>DRAM pull-down -ajovoimakkuus (MR3)</value>
+  </data>
+  <data name="DramStepping" xml:space="preserve">
+    <value>DRAM-stepping</value>
+  </data>
+  <data name="DramVrefCaHint" xml:space="preserve">
+    <value>DRAM VrefCA, josta koulutus alkaa (MR12)</value>
+  </data>
+  <data name="DramVrefDqHint" xml:space="preserve">
+    <value>DRAM VrefDQ, josta koulutus alkaa (MR14 / MR15)</value>
+  </data>
+  <data name="DramWckOdtHint" xml:space="preserve">
+    <value>DRAM WCK ODT (MR18)</value>
+  </data>
+  <data name="Driver" xml:space="preserve">
+    <value>Ajuri</value>
+  </data>
+  <data name="DriverCleanupBusy" xml:space="preserve">
+    <value>inpoutx64-ajuria pysäytetään jo tai se on käytössä. Siivous keskeytettiin.</value>
+  </data>
+  <data name="DriverCleanupDisabledService" xml:space="preserve">
+    <value>inpoutx64-ajuripalvelu on poistettu käytöstä.
+
+Se on luultavasti poistettu käytöstä tarkoituksella, Windowsin tätä ajuria koskevalla tietoturvatoimella tai järjestelmänvalvojan toimesta. Poistaminen kumoaa tämän, ja ZenTimings asentaa ajurin uudelleen seuraavalla käynnistyskerralla.
+
+Poistetaanko palvelu silti?</value>
+  </data>
+  <data name="DriverCleanupDisabledServiceYesNo" xml:space="preserve">
+    <value>inpoutx64-ajuripalvelu on poistettu käytöstä.
+
+Se on luultavasti poistettu käytöstä tarkoituksella, Windowsin tätä ajuria koskevalla tietoturvatoimella tai järjestelmänvalvojan toimesta. Poistaminen kumoaa tämän, ja ZenTimings asentaa ajurin uudelleen seuraavalla käynnistyskerralla.
+
+Poistetaanko palvelu silti?
+
+Kyllä: poista ajuri ja sen palvelu.
+Ei: jätä se ennalleen.</value>
+  </data>
+  <data name="DriverCleanupFileKept" xml:space="preserve">
+    <value>Palvelu poistettiin, mutta ajuritiedostoa ei voitu poistaa.</value>
+  </data>
+  <data name="DriverCleanupInUse" xml:space="preserve">
+    <value>inpoutx64-ajuri jätettiin asennetuksi, koska {0} käyttää sitä.</value>
+  </data>
+  <data name="DriverCleanupRemoved" xml:space="preserve">
+    <value>inpoutx64-ajuri poistettiin onnistuneesti.</value>
+  </data>
+  <data name="DriverCleanupScmOpenFailed" xml:space="preserve">
+    <value>Palvelunhallintaa ei voitu avata. Virhe: {0}</value>
+  </data>
+  <data name="DriverCleanupServiceDeleteFailed" xml:space="preserve">
+    <value>inpoutx64-ajuri pysähtyi, mutta palvelua ei voitu poistaa.</value>
+  </data>
+  <data name="DriverCleanupServiceOpenFailed" xml:space="preserve">
+    <value>inpoutx64-palvelua ei voitu avata. Virhe: {0}</value>
+  </data>
+  <data name="DriverCleanupServiceQueryFailed" xml:space="preserve">
+    <value>inpoutx64-palvelua ei voitu kysellä. Virhe: {0}</value>
+  </data>
+  <data name="DriverCleanupServiceRemovedFileKept" xml:space="preserve">
+    <value>inpoutx64-palvelu poistettiin, mutta ajuritiedostoa ei voitu poistaa.</value>
+  </data>
+  <data name="DriverCleanupStopFailed" xml:space="preserve">
+    <value>inpoutx64-ajuria ei voitu pysäyttää. Virhe: {0}</value>
+  </data>
+  <data name="DriverCleanupStopTimeout" xml:space="preserve">
+    <value>inpoutx64-ajuria ei voitu pysäyttää. Toinen sovellus saattaa käyttää sitä. Siivous keskeytettiin.</value>
+  </data>
+  <data name="DriverError" xml:space="preserve">
+    <value>Ajurivirhe</value>
+  </data>
+  <data name="DriverUpdateDescription" xml:space="preserve">
+    <value>Uusi PawnIO-ajurin versio on saatavilla. Päivitys takaa parhaan suorituskyvyn, vakauden ja yhteensopivuuden.</value>
+  </data>
+  <data name="DriverUpdateRestartHint" xml:space="preserve">
+    <value>Päivitys saattaa vaatia järjestelmän uudelleenkäynnistyksen, mutta voit lykätä sitä valitsemalla 'Käynnistä myöhemmin'. Sovellus poistaa ensin edellisen ajurin ennen uuden version asentamista.</value>
+  </data>
+  <data name="DriverUpdateTitle" xml:space="preserve">
+    <value>PawnIO-ajurin päivitys saatavilla</value>
+  </data>
+  <data name="DumpApobMenu" xml:space="preserve">
+    <value>Vedosta _APOB-taulukko</value>
+  </data>
+  <data name="DumpingSpd" xml:space="preserve">
+    <value>Vedostetaan SPD:tä: {0}…</value>
+  </data>
+  <data name="DumpSpd" xml:space="preserve">
+    <value>Vedosta SPD</value>
+  </data>
+  <data name="EccDetected" xml:space="preserve">
+    <value>Virheenkorjaava (ECC) muisti havaittu</value>
+  </data>
+  <data name="EccEnabled" xml:space="preserve">
+    <value>ECC käytössä</value>
+  </data>
+  <data name="EmailHint" xml:space="preserve">
+    <value>Tarvitaan vain, jos haluat vastauksen</value>
+  </data>
+  <data name="EnableAdvancedForDebug" xml:space="preserve">
+    <value>Debug-toiminnot vaativat lisätilan.
+
+Otetaanko se käyttöön nyt (sovellus käynnistyy automaattisesti uudelleen)?</value>
+  </data>
+  <data name="EnabledOne" xml:space="preserve">
+    <value>Käytössä (1)</value>
+  </data>
+  <data name="EnableLiveSnapshot" xml:space="preserve">
+    <value>Ota reaaliaikainen tilannekuvatiedosto käyttöön</value>
+  </data>
+  <data name="EndAddress" xml:space="preserve">
+    <value>Loppu</value>
+  </data>
+  <data name="Entries" xml:space="preserve">
+    <value>Merkinnät</value>
+  </data>
+  <data name="Error" xml:space="preserve">
+    <value>Virhe</value>
+  </data>
+  <data name="ErrorsOnly" xml:space="preserve">
+    <value>Vain virheet</value>
+  </data>
+  <data name="Event" xml:space="preserve">
+    <value>Tapahtuma</value>
+  </data>
+  <data name="EventCount" xml:space="preserve">
+    <value>{0} tapahtumaa</value>
+  </data>
+  <data name="EventLog" xml:space="preserve">
+    <value>Tapahtumaloki</value>
+  </data>
+  <data name="EventLogSentence" xml:space="preserve">
+    <value>Tapahtumaloki</value>
+  </data>
+  <data name="Exit" xml:space="preserve">
+    <value>Lopeta</value>
+  </data>
+  <data name="ExitMenu" xml:space="preserve">
+    <value>_Lopeta</value>
+  </data>
+  <data name="ExpoBadChecksum" xml:space="preserve">
+    <value>{0} (virheellinen tarkistussumma)</value>
+  </data>
+  <data name="ExpoProfileOneTaa" xml:space="preserve">
+    <value>Profiili 1 tAA</value>
+  </data>
+  <data name="ExpoProfileOneTck" xml:space="preserve">
+    <value>Profiili 1 tCK</value>
+  </data>
+  <data name="ExpoProfiles" xml:space="preserve">
+    <value>EXPO-profiilit</value>
+  </data>
+  <data name="ExpoRevision" xml:space="preserve">
+    <value>EXPO-revisio</value>
+  </data>
+  <data name="Export" xml:space="preserve">
+    <value>Vie</value>
+  </data>
+  <data name="ExportAllTimings" xml:space="preserve">
+    <value>Ajoitukset, kaikki kanavat</value>
+  </data>
+  <data name="ExportAod" xml:space="preserve">
+    <value>AOD-taulukko (DDR5 / LPDDR5)</value>
+  </data>
+  <data name="ExportApob" xml:space="preserve">
+    <value>APOB-taulukko (DDR5 / LPDDR5)</value>
+  </data>
+  <data name="ExportBiosMemoryController" xml:space="preserve">
+    <value>BIOS-muistiohjain (DDR4 / LPDDR4)</value>
+  </data>
+  <data name="ExportDimmReadings" xml:space="preserve">
+    <value>DIMM-jännitteet ja -lämpötilat (DDR5 / LPDDR5)</value>
+  </data>
+  <data name="ExportMemoryRegisters" xml:space="preserve">
+    <value>Muistiohjaimen rekisterit (matala taso, DDR5 / LPDDR5)</value>
+  </data>
+  <data name="ExportMenu" xml:space="preserve">
+    <value>Vie...</value>
+  </data>
+  <data name="ExportPowerTable" xml:space="preserve">
+    <value>Tehotaulukko (kellot, SoC-jännitteet)</value>
+  </data>
+  <data name="ExportSaved" xml:space="preserve">
+    <value>Tallennettu nimellä {0}</value>
+  </data>
+  <data name="ExportSpd" xml:space="preserve">
+    <value>SPD, XMP/EXPO-profiilit, PMIC-asetukset (DDR5 / LPDDR5)</value>
+  </data>
+  <data name="ExportSystem" xml:space="preserve">
+    <value>Järjestelmä (CPU, emolevy, BIOS, SMU)</value>
+  </data>
+  <data name="ExpoVersion" xml:space="preserve">
+    <value>EXPO-versio</value>
+  </data>
+  <data name="ExtendedDriver" xml:space="preserve">
+    <value>Laajennettu</value>
+  </data>
+  <data name="ExtractingUpdate" xml:space="preserve">
+    <value>Puretaan päivitystä...</value>
+  </data>
+  <data name="FewerThanTwoDfeTaps" xml:space="preserve">
+    <value>1 tai pois (tap 2 ei käytössä)</value>
+  </data>
+  <data name="FileMenu" xml:space="preserve">
+    <value>_Tiedosto</value>
+  </data>
+  <data name="FileName" xml:space="preserve">
+    <value>Tiedostonimi</value>
+  </data>
+  <data name="FileNotFound" xml:space="preserve">
+    <value>Tiedostoa ei löytynyt</value>
+  </data>
+  <data name="FileWriteFailed" xml:space="preserve">
+    <value>Virhe tiedoston kirjoituksessa:
+{0}</value>
+  </data>
+  <data name="Format" xml:space="preserve">
+    <value>Muoto:</value>
+  </data>
+  <data name="FromAmdCbs" xml:space="preserve">
+    <value>Asetettu AMD CBS -valikosta</value>
+  </data>
+  <data name="FromAmdOverclocking" xml:space="preserve">
+    <value>Asetettu AMD Overclocking -valikosta</value>
+  </data>
+  <data name="FromOxideApcb" xml:space="preserve">
+    <value>Nimi Oxiden amd-apcb:stä</value>
+  </data>
+  <data name="FullDesktop" xml:space="preserve">
+    <value>Koko työpöytä</value>
+  </data>
+  <data name="General" xml:space="preserve">
+    <value>Yleiset</value>
+  </data>
+  <data name="Group" xml:space="preserve">
+    <value>Ryhmä</value>
+  </data>
+  <data name="Hardware" xml:space="preserve">
+    <value>Laitteisto</value>
+  </data>
+  <data name="Height" xml:space="preserve">
+    <value>Korkeus</value>
+  </data>
+  <data name="HeightWithHeatSpreader" xml:space="preserve">
+    <value>{0}, jäähdytyslevyllä</value>
+  </data>
+  <data name="HelpMenu" xml:space="preserve">
+    <value>_Ohje</value>
+  </data>
+  <data name="HiddenValue" xml:space="preserve">
+    <value>(piilotettu)</value>
+  </data>
+  <data name="Hide" xml:space="preserve">
+    <value>Piilota</value>
+  </data>
+  <data name="HideAllFans" xml:space="preserve">
+    <value>Piilota kaikki tuulettimet</value>
+  </data>
+  <data name="HideAllTemperatures" xml:space="preserve">
+    <value>Piilota kaikki lämpötilat</value>
+  </data>
+  <data name="HideAllVoltages" xml:space="preserve">
+    <value>Piilota kaikki jännitteet</value>
+  </data>
+  <data name="HideAllZeroSensors" xml:space="preserve">
+    <value>Piilota kaikki nolla-arvoiset anturit</value>
+  </data>
+  <data name="HideSelected" xml:space="preserve">
+    <value>Piilota valitut</value>
+  </data>
+  <data name="HtmlFileFilter" xml:space="preserve">
+    <value>HTML-tiedostot (*.html)|*.html|Kaikki tiedostot (*.*)|*.*</value>
+  </data>
+  <data name="ImpedanceTable" xml:space="preserve">
+    <value>Impedanssitaulukko</value>
+  </data>
+  <data name="IncludeErrorDetails" xml:space="preserve">
+    <value>Sisällytä virheen tiedot</value>
+  </data>
+  <data name="IncludeLegend" xml:space="preserve">
+    <value>Sisällytä lyhyt selite (auttaa tekoälyavustajia lukemaan tiedostoa)</value>
+  </data>
+  <data name="IncludeScreenshot" xml:space="preserve">
+    <value>Sisällytä kuvakaappaus</value>
+  </data>
+  <data name="IncludeSerialNumbers" xml:space="preserve">
+    <value>Sisällytä muistimoduulien sarjanumerot</value>
+  </data>
+  <data name="Increase" xml:space="preserve">
+    <value>Lisää</value>
+  </data>
+  <data name="Info" xml:space="preserve">
+    <value>Tiedot</value>
+  </data>
+  <data name="Initializing" xml:space="preserve">
+    <value>Alustetaan...</value>
+  </data>
+  <data name="InpOutDriverNotResponding" xml:space="preserve">
+    <value>I/O-ajuri ei vastaa tai sitä ei ole ladattu.</value>
+  </data>
+  <data name="InpOutDriverUnavailable" xml:space="preserve">
+    <value>{0}
+
+Ilman ajuria {1}. Muu osa ZenTimingsista toimii normaalisti. Voit ottaa tämän viestin uudelleen käyttöön Asetuksista.</value>
+  </data>
+  <data name="InstallPawnIo" xml:space="preserve">
+    <value>Asenna PawnIO</value>
+  </data>
+  <data name="Instance" xml:space="preserve">
+    <value>Instanssi</value>
+  </data>
+  <data name="Interleaved" xml:space="preserve">
+    <value>Lomitettu</value>
+  </data>
+  <data name="InterleaveMode" xml:space="preserve">
+    <value>Lomitustila</value>
+  </data>
+  <data name="InterleaveModeDetails" xml:space="preserve">
+    <value>0x{0:X} (kyky 0x{1:X}, koko 0x{2:X})</value>
+  </data>
+  <data name="InvalidEmail" xml:space="preserve">
+    <value>Sähköpostiosoite ei näytä oikealta. Korjaa se tai jätä kenttä tyhjäksi.</value>
+  </data>
+  <data name="IoDriver" xml:space="preserve">
+    <value>IO-ajuri</value>
+  </data>
+  <data name="IODriver.AntiCheatActive" xml:space="preserve">
+    <value>Anti-cheat-ajuri on käynnissä ja estää luultavasti I/O-ajurin: {0}.</value>
+  </data>
+  <data name="IODriver.DeviceAccessDenied" xml:space="preserve">
+    <value>Pääsy InpOut-laitteeseen evätään, vaikka ZenTimings suoritetaan järjestelmänvalvojana. Toinen sovellus tai anti-cheat on rajoittanut laitetta.</value>
+  </data>
+  <data name="IODriver.DllBadImage" xml:space="preserve">
+    <value>{0} on vahingoittunut tai sitä ei ole tehty tälle Windows-versiolle.</value>
+  </data>
+  <data name="IODriver.DllBlockedByAntivirus" xml:space="preserve">
+    <value>Virustorjunta esti tiedoston {0}.</value>
+  </data>
+  <data name="IODriver.DllBlockedByPolicy" xml:space="preserve">
+    <value>Windows esti tiedoston {0} käytännön perusteella (Smart App Control, AppLocker tai ryhmäkäytäntö).</value>
+  </data>
+  <data name="IODriver.DllDependencyMissing" xml:space="preserve">
+    <value>Tiedostoa {0} ei voitu ladata, koska sen tarvitsema kirjasto puuttuu.</value>
+  </data>
+  <data name="IODriver.DllLoadFailed" xml:space="preserve">
+    <value>Tiedostoa {0} ei voitu ladata: {1}.</value>
+  </data>
+  <data name="IODriver.DllMissing" xml:space="preserve">
+    <value>Tiedostoa {0} ei löytynyt ZenTimings-kansiosta.</value>
+  </data>
+  <data name="IODriver.DriverBlockedByBlocklist" xml:space="preserve">
+    <value>Windows esti InpOut-ajurin lataamisen. Ajuri on luultavasti Microsoftin haavoittuvien ajurien estoluettelossa, joka on käytössä.</value>
+  </data>
+  <data name="IODriver.DriverBlockedByHvci" xml:space="preserve">
+    <value>Windows esti InpOut-ajurin lataamisen. Muistin eheys (HVCI) on käytössä eikä salli sen kanssa yhteensopimattomia ajureita.</value>
+  </data>
+  <data name="IODriver.DriverBlockedByPolicy" xml:space="preserve">
+    <value>Windows esti InpOut-ajurin lataamisen. Syynä voi olla muistin eheys, haavoittuvien ajurien estoluettelo tai koodin eheyskäytäntö.</value>
+  </data>
+  <data name="IODriver.DriverFileDeleted" xml:space="preserve">
+    <value>InpOut-ajuritiedosto puuttuu: se on poistettu, luultavasti virustorjunnan toimesta.</value>
+  </data>
+  <data name="IODriver.DriverFileNotFound" xml:space="preserve">
+    <value>InpOut-ajuritiedostoa, johon palvelu viittaa, ei löytynyt.</value>
+  </data>
+  <data name="IODriver.DriverSignatureRejected" xml:space="preserve">
+    <value>Windows hylkäsi InpOut-ajuritiedoston allekirjoituksen (se on allekirjoittamaton, sitä on muutettu tai sen allekirjoitusvarmennetta ei enää hyväksytä).</value>
+  </data>
+  <data name="IODriver.DriverStartFailed" xml:space="preserve">
+    <value>InpOut-ajuripalvelua ei voitu käynnistää: {0}.</value>
+  </data>
+  <data name="IODriver.FixAntiCheatActive" xml:space="preserve">
+    <value>Sulje peli ja sen anti-cheat (tai pysäytä sen palvelu) ja käynnistä ZenTimings uudelleen. Jotkin anti-cheatit pysyvät aktiivisina, kunnes tietokone käynnistetään uudelleen.</value>
+  </data>
+  <data name="IODriver.FixDeviceAccessDenied" xml:space="preserve">
+    <value>Sulje muut laitteistonvalvontatyökalut ja anti-cheat-ohjelmat ja käynnistä tietokone uudelleen.</value>
+  </data>
+  <data name="IODriver.FixDllBadImage" xml:space="preserve">
+    <value>Lataa ZenTimings uudelleen ja korvaa koko kansio.</value>
+  </data>
+  <data name="IODriver.FixDllBlockedByAntivirus" xml:space="preserve">
+    <value>Lisää ZenTimings-kansio virustorjunnan poikkeuksiin, palauta tiedosto karanteenista ja käynnistä ZenTimings uudelleen.</value>
+  </data>
+  <data name="IODriver.FixDllBlockedByPolicy" xml:space="preserve">
+    <value>Poista Smart App Control käytöstä (Windowsin suojaus &gt; Sovellusten ja selaimen hallinta) tai salli ZenTimings käytännössä ja käynnistä se uudelleen.</value>
+  </data>
+  <data name="IODriver.FixDllDependencyMissing" xml:space="preserve">
+    <value>Asenna uusin Microsoft Visual C++ Redistributable (x64) ja varmista, että ZenTimings-kansio on purettu kokonaan.</value>
+  </data>
+  <data name="IODriver.FixDllLoadFailed" xml:space="preserve">
+    <value>Lataa ZenTimings uudelleen, pura se omaan kansioonsa ja käynnistä se järjestelmänvalvojana.</value>
+  </data>
+  <data name="IODriver.FixDllMissing" xml:space="preserve">
+    <value>Asenna tai pura ZenTimings uudelleen. Jos tiedosto katoaa jatkuvasti, virustorjunta luultavasti poistaa sen: lisää ZenTimings-kansio sen poikkeuksiin ja palauta tiedosto.</value>
+  </data>
+  <data name="IODriver.FixDriverBlocked" xml:space="preserve">
+    <value>Salli ajuri poistamalla käytöstä muistin eheys (Windowsin suojaus &gt; Laitteen suojaus &gt; Ytimen eristys) ja/tai Microsoftin haavoittuvien ajurien estoluettelo ja käynnistä tietokone uudelleen. Huomaa, että nämä suojaukset poistuvat käytöstä koko järjestelmästä, ei vain ZenTimingsilta.</value>
+  </data>
+  <data name="IODriver.FixDriverFileDeleted" xml:space="preserve">
+    <value>Palauta tiedosto virustorjunnan karanteenista tai käynnistä ZenTimings uudelleen, jotta ajuri puretaan uudelleen, ja lisää ZenTimings-kansio virustorjunnan poikkeuksiin.</value>
+  </data>
+  <data name="IODriver.FixDriverFileNotFound" xml:space="preserve">
+    <value>Käynnistä ZenTimings uudelleen, jotta ajuri puretaan uudelleen. Jos tiedosto katoaa, virustorjunta luultavasti poistaa sen.</value>
+  </data>
+  <data name="IODriver.FixDriverSignatureRejected" xml:space="preserve">
+    <value>Lataa ZenTimings uudelleen saadaksesi muuttamattoman ajurin. Jos ongelma jatkuu, Smart App Control tai muistin eheys saattaa estää sen (katso tiedot).</value>
+  </data>
+  <data name="IODriver.FixDriverStartFailed" xml:space="preserve">
+    <value>Käynnistä tietokone uudelleen ja käynnistä ZenTimings järjestelmänvalvojana.</value>
+  </data>
+  <data name="IODriver.FixNotDetermined" xml:space="preserve">
+    <value>Sulje muut InpOut- tai WinIo-ajuria käyttävät työkalut (HWiNFO, OpenHardwareMonitor, pelien anti-cheat), käynnistä tietokone uudelleen ja suorita ZenTimings järjestelmänvalvojana.</value>
+  </data>
+  <data name="IODriver.FixRecovered" xml:space="preserve">
+    <value>Käynnistä ZenTimings uudelleen käyttääksesi sitä.</value>
+  </data>
+  <data name="IODriver.FixRunAsAdministrator" xml:space="preserve">
+    <value>Sulje ZenTimings ja käynnistä se uudelleen valinnalla "Suorita järjestelmänvalvojana".</value>
+  </data>
+  <data name="IODriver.FixRunningButNotAvailableAtStart" xml:space="preserve">
+    <value>Käynnistä ZenTimings uudelleen. Jos tämä toistuu, tarkista palvelun käynnistystyyppi (katso tiedot) ja mikä muu käynnistää tai pysäyttää ajurin.</value>
+  </data>
+  <data name="IODriver.FixRunningButNotResponding" xml:space="preserve">
+    <value>Toinen sovellus saattaa pitää ajuria yksinomaisessa tilassa, tai se voi olla merkitty poistettavaksi. Sulje muut laitteistonvalvontatyökalut; tietokoneen uudelleenkäynnistys myös korjaa tilanteen, mutta se ei ole välttämätöntä.</value>
+  </data>
+  <data name="IODriver.FixServiceAccessDenied" xml:space="preserve">
+    <value>Sulje muut tietoturva- tai anti-cheat-ohjelmat ja käynnistä tietokone uudelleen.</value>
+  </data>
+  <data name="IODriver.FixServiceConfigChanged" xml:space="preserve">
+    <value>Palauta se komennolla "sc config inpoutx64 start= demand" järjestelmänvalvojan komentokehotteessa ja käynnistä ZenTimings uudelleen. Jos tämä evätään, suorita uninstall_inpoutx64_driver.bat ZenTimings-kansiosta järjestelmänvalvojana ajuripalvelun poistamiseksi.</value>
+  </data>
+  <data name="IODriver.FixServiceConfigChangedManaged" xml:space="preserve">
+    <value>Palauta se komennolla "sc config inpoutx64 start= demand" järjestelmänvalvojan komentokehotteessa ja käynnistä ZenTimings uudelleen. Jos tämä evätään, ota yhteyttä IT-ylläpitoon (tämä tietokone näyttää olevan organisaation hallinnoima) sen sijaan, että poistaisit palvelun itse.</value>
+  </data>
+  <data name="IODriver.FixServiceDisabled" xml:space="preserve">
+    <value>Jos et poistanut sitä käytöstä itse, Windows-päivitys tai tietoturvatyökalu luultavasti teki sen tämän ajurin tunnettujen tietoturvaongelmien vuoksi. Voit ottaa ohjaimen takaisin käyttöön suorittamalla järjestelmänvalvojana tiedoston uninstall_inpoutx64_driver.bat ZenTimings-kansiosta tai ottamalla käyttöön asetuksen "Poista inpoutx64-ajuri suljettaessa" kohdassa Asetukset ja sulkemalla ZenTimingsin (se kysyy ennen kuin poistaa käytöstä poistetun palvelun). ZenTimings asentaa ohjaimen uudelleen seuraavalla käynnistyskerralla. Tee tämä vain, jos luotat ohjaimeen, koska se kumoaa suojauksen.</value>
+  </data>
+  <data name="IODriver.FixServiceDisabledManaged" xml:space="preserve">
+    <value>Ota yhteyttä IT-ylläpitoon ennen muutoksia: se on todennäköisesti poistettu käytöstä tarkoituksella, ja sen uudelleen käyttöönotto tai poistaminen ohittaisi organisaatiosi asetukset.</value>
+  </data>
+  <data name="IODriver.FixServiceNotCreated" xml:space="preserve">
+    <value>Käynnistä tietokone uudelleen ja käynnistä ZenTimings järjestelmänvalvojana. Jos se epäonnistuu edelleen, tarkista, etteivät muistin eheys ja Microsoftin haavoittuvien ajurien estoluettelo estä ajuria (katso tiedot).</value>
+  </data>
+  <data name="IODriver.FixServiceStartDenied" xml:space="preserve">
+    <value>Sulje tietoturva- tai anti-cheat-ohjelmat ja käynnistä ZenTimings uudelleen.</value>
+  </data>
+  <data name="IODriver.FixWaitForDriverUser" xml:space="preserve">
+    <value>Sulje {0}: sillä on ajuri auki. Palvelu palautuu itsestään, kun kaikki sitä käyttävät ohjelmat on suljettu; käynnistä sitten ZenTimings uudelleen. Tietokoneen uudelleenkäynnistys myös korjaa tilanteen, mutta se ei ole välttämätöntä. Jos se on yhä jumissa ohjelmien sulkemisen jälkeen, suorita uninstall_inpoutx64_driver.bat ZenTimings-kansiosta järjestelmänvalvojana ajuripalvelun poistamiseksi.</value>
+  </data>
+  <data name="IODriver.FixWaitForDriverUserManaged" xml:space="preserve">
+    <value>Sulje {0}: sillä on ajuri auki. Palvelu palautuu itsestään, kun kaikki sitä käyttävät ohjelmat on suljettu; käynnistä sitten ZenTimings uudelleen. Tietokoneen uudelleenkäynnistys myös korjaa tilanteen, mutta se ei ole välttämätöntä. Jos se on yhä jumissa ohjelmien sulkemisen jälkeen, ota yhteyttä IT-ylläpitoon (tämä tietokone näyttää olevan organisaation hallinnoima) sen sijaan, että poistaisit palvelun itse.</value>
+  </data>
+  <data name="IODriver.FixWaitForDriverUsers" xml:space="preserve">
+    <value>Sulje I/O-ajureita käyttävät ohjelmat (HWiNFO, muut laitteistonvalvontaohjelmat, muut ZenTimings-ikkunat, pelien anti-cheat). Palvelu palautuu itsestään, kun ne on suljettu; käynnistä sitten ZenTimings uudelleen. Tietokoneen uudelleenkäynnistys myös korjaa tilanteen, mutta se ei ole välttämätöntä. Jos se on yhä jumissa ohjelmien sulkemisen jälkeen, suorita uninstall_inpoutx64_driver.bat ZenTimings-kansiosta järjestelmänvalvojana ajuripalvelun poistamiseksi.</value>
+  </data>
+  <data name="IODriver.FixWaitForDriverUsersManaged" xml:space="preserve">
+    <value>Sulje I/O-ajureita käyttävät ohjelmat (HWiNFO, muut laitteistonvalvontaohjelmat, muut ZenTimings-ikkunat, pelien anti-cheat). Palvelu palautuu itsestään, kun ne on suljettu; käynnistä sitten ZenTimings uudelleen. Tietokoneen uudelleenkäynnistys myös korjaa tilanteen, mutta se ei ole välttämätöntä. Jos se on yhä jumissa ohjelmien sulkemisen jälkeen, ota yhteyttä IT-ylläpitoon (tämä tietokone näyttää olevan organisaation hallinnoima) sen sijaan, että poistaisit palvelun itse.</value>
+  </data>
+  <data name="IODriver.NotAdministrator" xml:space="preserve">
+    <value>ZenTimingsia ei suoriteta järjestelmänvalvojana, joten I/O-ajuria ei voi asentaa tai avata.</value>
+  </data>
+  <data name="IODriver.NotDetermined" xml:space="preserve">
+    <value>I/O-ajuria ei ole ladattu, eikä tarkkaa syytä voitu selvittää.</value>
+  </data>
+  <data name="IODriver.Recovered" xml:space="preserve">
+    <value>InpOut-ajuripalvelu oli pysäytetty. Sen voi nyt käynnistää.</value>
+  </data>
+  <data name="IODriver.RunningButNotAvailableAtStart" xml:space="preserve">
+    <value>InpOut-ajuri on käynnissä ja sen voi nyt avata, mutta se ei ollut käytettävissä ZenTimingsin käynnistyessä. Se oli todennäköisesti pysäytetty tai estetty sillä hetkellä ja käynnistyi myöhemmin.</value>
+  </data>
+  <data name="IODriver.RunningButNotResponding" xml:space="preserve">
+    <value>InpOut-ajuripalvelu on käynnissä, mutta ZenTimings ei saanut siihen yhteyttä.</value>
+  </data>
+  <data name="IODriver.ServiceAccessDenied" xml:space="preserve">
+    <value>Pääsy InpOut-ajuripalveluun evättiin, vaikka ZenTimings suoritetaan järjestelmänvalvojana. Tietoturvatuote tai anti-cheat luultavasti suojaa sitä.</value>
+  </data>
+  <data name="IODriver.ServiceConfigChanged" xml:space="preserve">
+    <value>InpOut-ajuripalvelu on pysäytetty eikä sitä voi käynnistää: sen käynnistystyyppi on "{0}", mutta ajuri on asennettu käynnistymään tarvittaessa. Toinen ohjelma tai säätö muutti palvelun asetuksia.</value>
+  </data>
+  <data name="IODriver.ServiceDisabled" xml:space="preserve">
+    <value>InpOut-ajuripalvelu on poistettu käytöstä (käynnistystyypiksi on asetettu 4), joten Windows ei lataa sitä. Tämä on luultavasti tarkoituksellista: Windowsin tai Microsoftin tätä ajuria koskeva tietoturvatoimi, tietoturvatyökalu tai järjestelmänvalvoja voi poistaa ajureita käytöstä tällä tavalla.</value>
+  </data>
+  <data name="IODriver.ServiceMarkedForDeletion" xml:space="preserve">
+    <value>InpOut-ajuripalvelu on merkitty poistettavaksi, joten sitä ei voi käynnistää. Toinen sovellus poisti sen, kun jokin ohjelma piti ajuria vielä auki.</value>
+  </data>
+  <data name="IODriver.ServiceNotCreated" xml:space="preserve">
+    <value>InpOut-ajuripalvelua ei luotu. Toinen sovellus on voinut poistaa sen, tai Windows tai tietoturvatuote kieltäytyi asentamasta ajuria.</value>
+  </data>
+  <data name="IODriver.ServiceStartDenied" xml:space="preserve">
+    <value>Windows esti InpOut-ajuripalvelun käynnistämisen. Tietoturvaohjelmisto tai anti-cheat luultavasti suojaa palvelunhallintaa.</value>
+  </data>
+  <data name="IODriver.ServiceStopPending" xml:space="preserve">
+    <value>InpOut-ajuripalvelu on tilassa "pysähtymässä", joten sitä ei voi käyttää juuri nyt. Windows ei voi viimeistellä pysäytystä, kun jokin ohjelma pitää ajuria vielä auki, esimerkiksi kun toinen sovellus yritti poistaa sen.</value>
+  </data>
+  <data name="IODriverDetailLine" xml:space="preserve">
+    <value>- {0}</value>
+  </data>
+  <data name="IODriverFeature.BclkDetection" xml:space="preserve">
+    <value>BCLK-tunnistus ei ole käytettävissä</value>
+  </data>
+  <data name="IODriverFeature.MemoryImpedance" xml:space="preserve">
+    <value>muistin impedanssiarvot (ProcODT, RTT, ajovoimakkuudet) eivät ole käytettävissä</value>
+  </data>
+  <data name="IODriverFeature.MemoryImpedanceBclkDetection" xml:space="preserve">
+    <value>muistin impedanssiarvot (ProcODT, RTT, ajovoimakkuudet) ja BCLK-tunnistus eivät ole käytettävissä</value>
+  </data>
+  <data name="IODriverHeadlineAndFix" xml:space="preserve">
+    <value>{0}
+
+{1}</value>
+  </data>
+  <data name="IODriverStartType.Automatic" xml:space="preserve">
+    <value>automaattinen</value>
+  </data>
+  <data name="IODriverStartType.Boot" xml:space="preserve">
+    <value>käynnistys</value>
+  </data>
+  <data name="IODriverStartType.Disabled" xml:space="preserve">
+    <value>POISSA KÄYTÖSTÄ</value>
+  </data>
+  <data name="IODriverStartType.Manual" xml:space="preserve">
+    <value>manuaalinen</value>
+  </data>
+  <data name="IODriverStartType.System" xml:space="preserve">
+    <value>järjestelmä</value>
+  </data>
+  <data name="IODriverStartType.Unknown" xml:space="preserve">
+    <value>tuntematon ({0})</value>
+  </data>
+  <data name="IODriverTextAndDetails" xml:space="preserve">
+    <value>{0}
+
+Tiedot:
+{1}</value>
+  </data>
+  <data name="JedecBase" xml:space="preserve">
+    <value>JEDEC-perus</value>
+  </data>
+  <data name="JsonFileFilter" xml:space="preserve">
+    <value>JSON-tiedostot (*.json)|*.json|Kaikki tiedostot (*.*)|*.*</value>
+  </data>
+  <data name="KnownTokens" xml:space="preserve">
+    <value>{0} tunnettua tunnusta (AM5 / Phoenix / Strix CBS ja AOD)</value>
+  </data>
+  <data name="Language" xml:space="preserve">
+    <value>Kieli</value>
+  </data>
+  <data name="LanguageName" xml:space="preserve">
+    <value>Suomi</value>
+  </data>
+  <data name="LanguageRestartHint" xml:space="preserve">
+    <value>Käynnistä ZenTimings uudelleen kielen vaihtamiseksi.</value>
+  </data>
+  <data name="LastMemoryTraining" xml:space="preserve">
+    <value>Viimeisin muistikoulutus</value>
+  </data>
+  <data name="Later" xml:space="preserve">
+    <value>Myöhemmin</value>
+  </data>
+  <data name="LayoutProfile" xml:space="preserve">
+    <value>Asetteluprofiili</value>
+  </data>
+  <data name="LeaveServiceAsIs" xml:space="preserve">
+    <value>Jätä ennalleen</value>
+  </data>
+  <data name="LegacyDriver" xml:space="preserve">
+    <value>Vanha</value>
+  </data>
+  <data name="LiveSnapshot" xml:space="preserve">
+    <value>Reaaliaikainen tilannekuva</value>
+  </data>
+  <data name="LiveSnapshotActiveHint" xml:space="preserve">
+    <value>Reaaliaikainen tilannekuva on käytössä, muuta napsauttamalla
+{0}
+Kirjoitetaan automaattisen päivityksen yhteydessä, enintään {1:0.#} s:n välein</value>
+  </data>
+  <data name="LiveSnapshotDescription" xml:space="preserve">
+    <value>Oletuksena pois. Kun se on käytössä, tiedosto kirjoitetaan uudelleen pääikkunan päivityksen yhteydessä (automaattinen päivitys lisätilassa), eikä ylimääräisiä laitteistolukuja tehdä. Poista se käytöstä tästä ja paina OK lopettaaksesi kirjoittamisen ja poistaaksesi tiedoston.</value>
+  </data>
+  <data name="LiveSnapshotFile" xml:space="preserve">
+    <value>Reaaliaikainen tilannekuvatiedosto</value>
+  </data>
+  <data name="LiveSnapshotFileCollision" xml:space="preserve">
+    <value>{0} on jo olemassa eikä ole ZenTimings-tilannekuva, valitse toinen tiedostonimi.</value>
+  </data>
+  <data name="LiveSnapshotFolder" xml:space="preserve">
+    <value>Tilannekuvatiedoston kansio</value>
+  </data>
+  <data name="LiveSnapshotInterval" xml:space="preserve">
+    <value>Kirjoita enintään</value>
+  </data>
+  <data name="LiveSnapshotIntervalRange" xml:space="preserve">
+    <value>Välin on oltava {0}–{1} sekuntia.</value>
+  </data>
+  <data name="LiveSnapshotInvalidName" xml:space="preserve">
+    <value>Tätä tiedostonimeä ei voi käyttää, kokeile "{0}".</value>
+  </data>
+  <data name="LiveSnapshotLinkedFolder" xml:space="preserve">
+    <value>{0} on linkki, siihen ei kirjoiteta.</value>
+  </data>
+  <data name="LiveSnapshotMenu" xml:space="preserve">
+    <value>Reaaliaikainen tilannekuvatiedosto...</value>
+  </data>
+  <data name="LiveSnapshotPrivacyHint" xml:space="preserve">
+    <value>Sarjanumeroita ei koskaan kirjoiteta tiedostoon. Kuka tahansa, jolla on kirjoitusoikeus valittuun kansioon, voi korvata tiedoston; pidä se luotetussa kansiossa, jos muut ohjelmat käyttävät sitä.</value>
+  </data>
+  <data name="LiveSnapshotUseAppFolder" xml:space="preserve">
+    <value>Kirjoita tiedosto ZenTimingsin viereen</value>
+  </data>
+  <data name="LiveSnapshotWriteFailed" xml:space="preserve">
+    <value>Reaaliaikaista tilannekuvatiedostoa ei voitu kirjoittaa.
+{0}</value>
+  </data>
+  <data name="LoadAdvancedTimingsError" xml:space="preserve">
+    <value>Lisäajoitusten lataus epäonnistui:
+{0}</value>
+  </data>
+  <data name="LoadAdvancedTimingsFailed" xml:space="preserve">
+    <value>Lisäajoitusten lataus epäonnistui.</value>
+  </data>
+  <data name="Loading" xml:space="preserve">
+    <value>Ladataan...</value>
+  </data>
+  <data name="LoadModuleDataFailed" xml:space="preserve">
+    <value>Virhe moduulitietojen latauksessa:
+{0}</value>
+  </data>
+  <data name="LoadModulesFailed" xml:space="preserve">
+    <value>Virhe moduulien latauksessa: {0}</value>
+  </data>
+  <data name="Location" xml:space="preserve">
+    <value>Sijainti</value>
+  </data>
+  <data name="Logical" xml:space="preserve">
+    <value>Looginen</value>
+  </data>
+  <data name="LogicalCore" xml:space="preserve">
+    <value>Looginen ydin</value>
+  </data>
+  <data name="MainWindowContents" xml:space="preserve">
+    <value>Mitä pääikkuna näyttää</value>
+  </data>
+  <data name="ManageSensors" xml:space="preserve">
+    <value>Hallitse antureita</value>
+  </data>
+  <data name="Manufactured" xml:space="preserve">
+    <value>Valmistettu</value>
+  </data>
+  <data name="Manufacturer" xml:space="preserve">
+    <value>Valmistaja</value>
+  </data>
+  <data name="Max" xml:space="preserve">
+    <value>Maks.</value>
+  </data>
+  <data name="Maximize" xml:space="preserve">
+    <value>Suurenna</value>
+  </data>
+  <data name="MbistResult" xml:space="preserve">
+    <value>MBIST-tulos</value>
+  </data>
+  <data name="MemoryBoost" xml:space="preserve">
+    <value>Memory boost</value>
+  </data>
+  <data name="MemoryConfiguration" xml:space="preserve">
+    <value>Muistin määritys</value>
+  </data>
+  <data name="MemoryController" xml:space="preserve">
+    <value>Muistiohjain</value>
+  </data>
+  <data name="MemoryControllerReadFailed" xml:space="preserve">
+    <value>Muistiohjaimen määritystä ei voitu lukea.</value>
+  </data>
+  <data name="MemoryMap" xml:space="preserve">
+    <value>Muistikartta</value>
+  </data>
+  <data name="MemoryModule" xml:space="preserve">
+    <value>Moduuli</value>
+  </data>
+  <data name="MemoryModules" xml:space="preserve">
+    <value>Muistimoduulit</value>
+  </data>
+  <data name="MemoryProfileExpo" xml:space="preserve">
+    <value>Muistiprofiili (EXPO)</value>
+  </data>
+  <data name="MemoryPstateHint" xml:space="preserve">
+    <value>Muistiohjaimen käyttämä muistin P-state (P0 = täysi nopeus); APU:t vaihtavat alempiin tyhjäkäynnillä</value>
+  </data>
+  <data name="MemorySettings" xml:space="preserve">
+    <value>Muistiasetukset</value>
+  </data>
+  <data name="MemorySpeed" xml:space="preserve">
+    <value>Nopeus</value>
+  </data>
+  <data name="MemoryTimings" xml:space="preserve">
+    <value>Muistin ajoitukset</value>
+  </data>
+  <data name="MemoryType" xml:space="preserve">
+    <value>Muistityyppi</value>
+  </data>
+  <data name="MemoryTypeEccCapable" xml:space="preserve">
+    <value>{0}, ECC-yhteensopiva</value>
+  </data>
+  <data name="Min" xml:space="preserve">
+    <value>Min.</value>
+  </data>
+  <data name="Minimize" xml:space="preserve">
+    <value>Pienennä</value>
+  </data>
+  <data name="MinimizeToTray" xml:space="preserve">
+    <value>Pienennä ilmaisinalueelle</value>
+  </data>
+  <data name="Missing" xml:space="preserve">
+    <value>puuttuu</value>
+  </data>
+  <data name="Mode" xml:space="preserve">
+    <value>Tila</value>
+  </data>
+  <data name="ModuleManufacturer" xml:space="preserve">
+    <value>Moduulin valmistaja</value>
+  </data>
+  <data name="Modules" xml:space="preserve">
+    <value>Moduulit</value>
+  </data>
+  <data name="ModulesAndThermalSensorsLoaded" xml:space="preserve">
+    <value>Ladattu {0} moduulia - {1} lämpöanturia</value>
+  </data>
+  <data name="ModulesLoaded" xml:space="preserve">
+    <value>Ladattu {0} moduulia</value>
+  </data>
+  <data name="ModulesLoadedLimitedInfo" xml:space="preserve">
+    <value>Ladattu {0} moduulia - rajoitetut tiedot (ei SPD/PMIC-tietoja)</value>
+  </data>
+  <data name="ModuleType" xml:space="preserve">
+    <value>Moduulityyppi</value>
+  </data>
+  <data name="MotherboardSensors" xml:space="preserve">
+    <value>Emolevyn anturit</value>
+  </data>
+  <data name="MotherboardUnavailable" xml:space="preserve">
+    <value>Emolevy: ei saatavilla</value>
+  </data>
+  <data name="Name" xml:space="preserve">
+    <value>Nimi</value>
+  </data>
+  <data name="Names" xml:space="preserve">
+    <value>Nimet</value>
+  </data>
+  <data name="NewVersionAvailable" xml:space="preserve">
+    <value>Uusi versio {0} on saatavilla.
+Käytät versiota {1}.</value>
+  </data>
+  <data name="No" xml:space="preserve">
+    <value>Ei</value>
+  </data>
+  <data name="NoApcbOptions" xml:space="preserve">
+    <value>Käynnistetty APCB ei sisällä asetustunnuksia (kaikki asetukset ovat Auto).</value>
+  </data>
+  <data name="NoBackupApcb" xml:space="preserve">
+    <value>ei varmuuskopio-APCB:tä</value>
+  </data>
+  <data name="NoData" xml:space="preserve">
+    <value>Ei tietoja</value>
+  </data>
+  <data name="NoDimmSlotSelected" xml:space="preserve">
+    <value>DIMM-paikkaa ei ole valittu.</value>
+  </data>
+  <data name="NoEvents" xml:space="preserve">
+    <value>Ei tapahtumia</value>
+  </data>
+  <data name="NoMemoryTimings" xml:space="preserve">
+    <value>Muistin ajoituksia ei ole saatavilla.</value>
+  </data>
+  <data name="NoModulesDetected" xml:space="preserve">
+    <value>Muistimoduuleja ei havaittu</value>
+  </data>
+  <data name="NoModuleTelemetry" xml:space="preserve">
+    <value>Tälle moduulille ei ole telemetriatietoja</value>
+  </data>
+  <data name="None" xml:space="preserve">
+    <value>Ei mitään</value>
+  </data>
+  <data name="NonZeroByteCount" xml:space="preserve">
+    <value>{0} nollasta poikkeavaa tavua</value>
+  </data>
+  <data name="NoRadius" xml:space="preserve">
+    <value>Ei pyöristystä</value>
+  </data>
+  <data name="NoSectionsSelected" xml:space="preserve">
+    <value>Mitään ei ole valittu.</value>
+  </data>
+  <data name="NoSensorsAvailable" xml:space="preserve">
+    <value>Tässä järjestelmässä ei ole antureita</value>
+  </data>
+  <data name="NoSpdData" xml:space="preserve">
+    <value>SPD-tietoja ei ole saatavilla.</value>
+  </data>
+  <data name="NotAvailable" xml:space="preserve">
+    <value>Ei saatavilla</value>
+  </data>
+  <data name="NotAvailableShort" xml:space="preserve">
+    <value>–</value>
+  </data>
+  <data name="NoTimingProfiles" xml:space="preserve">
+    <value>Ajoitusprofiileja ei ole saatavilla.</value>
+  </data>
+  <data name="NotInApob" xml:space="preserve">
+    <value>ei APOB:ssa</value>
+  </data>
+  <data name="NotNow" xml:space="preserve">
+    <value>Ei nyt</value>
+  </data>
+  <data name="NotSet" xml:space="preserve">
+    <value>Ei asetettu</value>
+  </data>
+  <data name="NoUpdateData" xml:space="preserve">
+    <value>Tietoja ei vastaanotettu.</value>
+  </data>
+  <data name="OdtDriveStrength" xml:space="preserve">
+    <value>ODT ja ajovoimakkuus</value>
+  </data>
+  <data name="OdtDriveStrengthByBlock" xml:space="preserve">
+    <value>ODT ja ajovoimakkuus ajoituslohkoittain</value>
+  </data>
+  <data name="Off" xml:space="preserve">
+    <value>Pois</value>
+  </data>
+  <data name="OfferCrashReport" xml:space="preserve">
+    <value>ZenTimings sulkeutui odottamatta {0}.
+
+Haluatko lähettää vianmääritysraportin kehittäjälle?</value>
+  </data>
+  <data name="OfferErrorReport" xml:space="preserve">
+    <value>{0}
+
+Voit lähettää vianmääritysraportin kehittäjälle ongelman korjaamiseksi.</value>
+  </data>
+  <data name="Offset" xml:space="preserve">
+    <value>Siirtymä</value>
+  </data>
+  <data name="OK" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="OpenApcbFailed" xml:space="preserve">
+    <value>Virhe APCB:n avaamisessa:
+{0}</value>
+  </data>
+  <data name="OpenApobFailed" xml:space="preserve">
+    <value>Virhe APOB:n avaamisessa:
+{0}</value>
+  </data>
+  <data name="OpenChangelogFailed" xml:space="preserve">
+    <value>Muutoslokin avaus epäonnistui: {0}</value>
+  </data>
+  <data name="OpenDebugReport" xml:space="preserve">
+    <value>Avaa ZenTimings-vianmääritysraportti</value>
+  </data>
+  <data name="OpenDebugReportFailed" xml:space="preserve">
+    <value>Virhe vianmääritysraportin avaamisessa:
+{0}</value>
+  </data>
+  <data name="OpenDebugReportMenu" xml:space="preserve">
+    <value>_Avaa vianmääritysraportti (beeta)...</value>
+  </data>
+  <data name="OpenFolder" xml:space="preserve">
+    <value>Avaa kansio</value>
+  </data>
+  <data name="OpenGitHub" xml:space="preserve">
+    <value>Avaa GitHub-sivu</value>
+  </data>
+  <data name="OpenLinkFailed" xml:space="preserve">
+    <value>Ei voitu avata: {0} {1}</value>
+  </data>
+  <data name="OpenSensorsFailed" xml:space="preserve">
+    <value>Virhe Anturit-ikkunan avaamisessa:
+{0}</value>
+  </data>
+  <data name="OpenSpdFailed" xml:space="preserve">
+    <value>Virhe SPD-tietojen avaamisessa:
+{0}</value>
+  </data>
+  <data name="Option" xml:space="preserve">
+    <value>Asetus</value>
+  </data>
+  <data name="OptionalEmail" xml:space="preserve">
+    <value>Sähköposti (valinnainen)</value>
+  </data>
+  <data name="Options" xml:space="preserve">
+    <value>Asetukset</value>
+  </data>
+  <data name="OptionsMenu" xml:space="preserve">
+    <value>_Asetukset</value>
+  </data>
+  <data name="Overview" xml:space="preserve">
+    <value>Yleiskatsaus</value>
+  </data>
+  <data name="Package" xml:space="preserve">
+    <value>Paketti</value>
+  </data>
+  <data name="PartNumber" xml:space="preserve">
+    <value>Osanumero</value>
+  </data>
+  <data name="PawnIoInstallerExitCode" xml:space="preserve">
+    <value>PawnIO-asennusohjelma päättyi koodilla {0}.</value>
+  </data>
+  <data name="PawnIoInstallerStartFailed" xml:space="preserve">
+    <value>PawnIO-asennusohjelmaa ei voitu käynnistää.</value>
+  </data>
+  <data name="PawnIoInstallFailed" xml:space="preserve">
+    <value>PawnIO:ta ei voitu asentaa.
+{0}</value>
+  </data>
+  <data name="PawnIoInstallPrompt" xml:space="preserve">
+    <value>ZenTimings lukee muistin ajoitukset ja anturit PawnIO-ajurin kautta, jota ei ole asennettu tähän järjestelmään.
+
+Asennetaanko mukana toimitettu PawnIO{0} nyt? PawnIO-asennusohjelma avautuu, ja ZenTimings käynnistyy uudelleen, kun se on valmis.
+
+Ilman ajuria ZenTimings ei voi toimia ja sulkeutuu.
+
+PawnIO on avointa lähdekoodia: {1}</value>
+  </data>
+  <data name="PawnIoRequired" xml:space="preserve">
+    <value>PawnIO-ajuri vaaditaan</value>
+  </data>
+  <data name="Physical" xml:space="preserve">
+    <value>Fyysinen</value>
+  </data>
+  <data name="Plugins" xml:space="preserve">
+    <value>Laajennukset</value>
+  </data>
+  <data name="PmicHighTemperature" xml:space="preserve">
+    <value>PMIC korkea lämp.</value>
+  </data>
+  <data name="PmicTemperature" xml:space="preserve">
+    <value>PMIC-lämp.</value>
+  </data>
+  <data name="PmicVendorRevision" xml:space="preserve">
+    <value>{0} rev {1}</value>
+  </data>
+  <data name="PmuTrainingFailure" xml:space="preserve">
+    <value>PMU-koulutusvirhe</value>
+  </data>
+  <data name="PngFileFilter" xml:space="preserve">
+    <value>png-tiedostot (*.png)|*.png|Kaikki tiedostot (*.*)|*.*</value>
+  </data>
+  <data name="PowerTableError" xml:space="preserve">
+    <value>Tehotaulukon virhe!</value>
+  </data>
+  <data name="PowerTableInitFailed" xml:space="preserve">
+    <value>Tehotaulukkoa ei voitu alustaa.
+
+Sulje sovellus ja yritä uudelleen. Jos ongelma jatkuu, kokeile järjestelmän uudelleenkäynnistystä.</value>
+  </data>
+  <data name="PowerTableSkipped" xml:space="preserve">
+    <value>Tehotaulukkoa ei saatu.
+Ohitetaan.</value>
+  </data>
+  <data name="PreparingUpdate" xml:space="preserve">
+    <value>Valmistellaan päivitystä...</value>
+  </data>
+  <data name="PrintSerialNumbers" xml:space="preserve">
+    <value>Tulosta sarjanumerot</value>
+  </data>
+  <data name="ProcessorOdtPullDownHint" xml:space="preserve">
+    <value>Prosessorin ODT-impedanssi, pull-down</value>
+  </data>
+  <data name="ProcessorOdtPullUpHint" xml:space="preserve">
+    <value>Prosessorin ODT-impedanssi, pull-up</value>
+  </data>
+  <data name="Profiles" xml:space="preserve">
+    <value>Profiilit</value>
+  </data>
+  <data name="Rank" xml:space="preserve">
+    <value>Rank</value>
+  </data>
+  <data name="RawCard" xml:space="preserve">
+    <value>Raw card</value>
+  </data>
+  <data name="ReadingApcb" xml:space="preserve">
+    <value>Luetaan APCB:tä SPI-flashista...</value>
+  </data>
+  <data name="ReadingPowerTable" xml:space="preserve">
+    <value>Luetaan tehotaulukkoa</value>
+  </data>
+  <data name="ReadingPowerTableElapsed" xml:space="preserve">
+    <value>Luetaan tehotaulukkoa ({0} s)</value>
+  </data>
+  <data name="ReadingSpd" xml:space="preserve">
+    <value>Luetaan SPD-tietoja…</value>
+  </data>
+  <data name="ReadSpdFailed" xml:space="preserve">
+    <value>Virhe SPD:n luvussa: {0}</value>
+  </data>
+  <data name="ReadSpdWarning" xml:space="preserve">
+    <value>Varoitus: SPD-tietoja ei voitu lukea - {0}</value>
+  </data>
+  <data name="Ready" xml:space="preserve">
+    <value>Valmis</value>
+  </data>
+  <data name="ReferenceId" xml:space="preserve">
+    <value>Viitetunnus</value>
+  </data>
+  <data name="ReferenceIdHint" xml:space="preserve">
+    <value>Mainitse tämä tunnus, jos otat yhteyttä ongelmasta GitHubissa tai foorumeilla.</value>
+  </data>
+  <data name="RefreshingPartialSpd" xml:space="preserve">
+    <value>Osittainen SPD havaittu, päivitetään…</value>
+  </data>
+  <data name="RefreshMode" xml:space="preserve">
+    <value>Refresh</value>
+  </data>
+  <data name="RefreshSensorsFailed" xml:space="preserve">
+    <value>Virhe antureiden päivityksessä: {0}</value>
+  </data>
+  <data name="RefreshTelemetryFailed" xml:space="preserve">
+    <value>Virhe telemetrian päivityksessä: {0}</value>
+  </data>
+  <data name="Register" xml:space="preserve">
+    <value>Rekisteri</value>
+  </data>
+  <data name="ReleaseChannel" xml:space="preserve">
+    <value>Julkaisukanava</value>
+  </data>
+  <data name="RemoveService" xml:space="preserve">
+    <value>Poista palvelu</value>
+  </data>
+  <data name="ReportAdvancedModeOff" xml:space="preserve">
+    <value>Lisätila on pois päältä, joten tehotaulukko, APOB, AOD ja AGESA-tiedot eivät ole raportissa.</value>
+  </data>
+  <data name="ReportCopyFailed" xml:space="preserve">
+    <value>Raportti lähetettiin, mutta kopiota ei voitu tallentaa</value>
+  </data>
+  <data name="ReportCopySaved" xml:space="preserve">
+    <value>Raportista tallennettiin kopio</value>
+  </data>
+  <data name="ReportCopySaveFailed" xml:space="preserve">
+    <value>Lähetettyä raporttia ei voitu tallentaa: {0}</value>
+  </data>
+  <data name="ReportErrorDetailsHint" xml:space="preserve">
+    <value>Virheilmoitus ja vastaavat kaatumislokin rivit raportin loppuun lisättyinä.</value>
+  </data>
+  <data name="ReportFileFilter" xml:space="preserve">
+    <value>Tekstitiedostot (*.txt;*.log)|*.txt;*.log|Kaikki tiedostot (*.*)|*.*</value>
+  </data>
+  <data name="ReportIntro" xml:space="preserve">
+    <value>Raportti menee suoraan ZenTimingsin kehittäjälle ja auttaa selvittämään ongelmasi.</value>
+  </data>
+  <data name="ReportPrivacyHint" xml:space="preserve">
+    <value>Vain yllä näkyvä lähetetään. Sarjanumerot sisällytetään vain, jos 'Tulosta sarjanumerot' oli käytössä raporttia luotaessa.</value>
+  </data>
+  <data name="ReportProblem" xml:space="preserve">
+    <value>Ilmoita ongelmasta...</value>
+  </data>
+  <data name="ReportProblemMenu" xml:space="preserve">
+    <value>_Ilmoita ongelmasta...</value>
+  </data>
+  <data name="ReportRateLimit" xml:space="preserve">
+    <value>Yhteydestäsi on lähetetty liian monta raporttia. Yritä myöhemmin uudelleen.</value>
+  </data>
+  <data name="ReportScreenshotFailed" xml:space="preserve">
+    <value>Pääikkunaa ei voitu kaapata.</value>
+  </data>
+  <data name="ReportScreenshotHint" xml:space="preserve">
+    <value>Kuva pääikkunasta, jotta kehittäjä näkee saman kuin sinä.</value>
+  </data>
+  <data name="ReportSendFailed" xml:space="preserve">
+    <value>Raporttia ei voitu lähettää: {0}</value>
+  </data>
+  <data name="ReportSent" xml:space="preserve">
+    <value>Raportti lähetetty</value>
+  </data>
+  <data name="ReportServerError" xml:space="preserve">
+    <value>Palvelin palautti virheen ({0}).</value>
+  </data>
+  <data name="ReportServerTimeout" xml:space="preserve">
+    <value>Palvelin ei vastannut ajoissa. Yritä myöhemmin uudelleen.</value>
+  </data>
+  <data name="ReportServerUnavailable" xml:space="preserve">
+    <value>Palvelimeen ei saatu yhteyttä. Tarkista internetyhteys ja yritä uudelleen.</value>
+  </data>
+  <data name="ReportTextSize" xml:space="preserve">
+    <value>{0} tekstiä</value>
+  </data>
+  <data name="ReportThankYou" xml:space="preserve">
+    <value>Kiitos! Kehittäjä tutkii asiaa.</value>
+  </data>
+  <data name="ReportThankYouWithEmail" xml:space="preserve">
+    <value>Kiitos! Kehittäjä tutkii asiaa ja voi ottaa sinuun yhteyttä sähköpostitse.</value>
+  </data>
+  <data name="ReportUnexpectedResponse" xml:space="preserve">
+    <value>Palvelin lähetti odottamattoman vastauksen.</value>
+  </data>
+  <data name="RequiresWindows11" xml:space="preserve">
+    <value>Vaatii Windows 11:n</value>
+  </data>
+  <data name="ResetSettings" xml:space="preserve">
+    <value>Palauta</value>
+  </data>
+  <data name="ResetStats" xml:space="preserve">
+    <value>Nollaa tilastot</value>
+  </data>
+  <data name="ResizeWindowHint" xml:space="preserve">
+    <value>Automaattinen sovitus kaksoisnapsauttamalla, koon muutos vetämällä</value>
+  </data>
+  <data name="Resources" xml:space="preserve">
+    <value>Resurssit</value>
+  </data>
+  <data name="Restart" xml:space="preserve">
+    <value>Käynnistä uudelleen</value>
+  </data>
+  <data name="RestartFailed" xml:space="preserve">
+    <value>Ei voitu käynnistää uudelleen: {0}.
+{1}</value>
+  </data>
+  <data name="RestoreWindow" xml:space="preserve">
+    <value>Palauta</value>
+  </data>
+  <data name="RowColumnAddressBits" xml:space="preserve">
+    <value>{0} rivi- / {1} sarakebittiä</value>
+  </data>
+  <data name="Save" xml:space="preserve">
+    <value>Tallenna</value>
+  </data>
+  <data name="SaveAs" xml:space="preserve">
+    <value>Tallenna nimellä</value>
+  </data>
+  <data name="SaveAsMenu" xml:space="preserve">
+    <value>Tallenna nimellä...</value>
+  </data>
+  <data name="SaveEllipsis" xml:space="preserve">
+    <value>Tallenna...</value>
+  </data>
+  <data name="SaveFailed" xml:space="preserve">
+    <value>Tallennus epäonnistui: {0}</value>
+  </data>
+  <data name="SaveScreenshotFailed" xml:space="preserve">
+    <value>Kuvakaappauksen tallennus epäonnistui: {0}</value>
+  </data>
+  <data name="SaveSettingsFailed" xml:space="preserve">
+    <value>Asetuksia ei voitu tallentaa tiedostoon!</value>
+  </data>
+  <data name="SaveWindowPosition" xml:space="preserve">
+    <value>Tallenna sijainti sovellusta suljettaessa</value>
+  </data>
+  <data name="Screenshot" xml:space="preserve">
+    <value>Kuvakaappaus</value>
+  </data>
+  <data name="ScreenshotCopied" xml:space="preserve">
+    <value>Kuvakaappaus kopioitu leikepöydälle.</value>
+  </data>
+  <data name="ScreenshotTitle" xml:space="preserve">
+    <value>ZenTimings-kuvakaappaus</value>
+  </data>
+  <data name="SdramWidth" xml:space="preserve">
+    <value>SDRAM-leveys</value>
+  </data>
+  <data name="SearchTimings" xml:space="preserve">
+    <value>Hae ajoituksia...</value>
+  </data>
+  <data name="Second" xml:space="preserve">
+    <value>s</value>
+  </data>
+  <data name="Seconds" xml:space="preserve">
+    <value>sekuntia</value>
+  </data>
+  <data name="SelectScreenshotFolder" xml:space="preserve">
+    <value>Valitse kansio kuvakaappauksille</value>
+  </data>
+  <data name="Send" xml:space="preserve">
+    <value>Lähetä</value>
+  </data>
+  <data name="SendDebugReport" xml:space="preserve">
+    <value>Lähetä vianmääritysraportti</value>
+  </data>
+  <data name="SendEllipsis" xml:space="preserve">
+    <value>Lähetä...</value>
+  </data>
+  <data name="Sending" xml:space="preserve">
+    <value>Lähetetään...</value>
+  </data>
+  <data name="SendReportEllipsis" xml:space="preserve">
+    <value>Lähetä raportti...</value>
+  </data>
+  <data name="SendToDeveloper" xml:space="preserve">
+    <value>Lähetä kehittäjälle</value>
+  </data>
+  <data name="Sensor" xml:space="preserve">
+    <value>Anturi</value>
+  </data>
+  <data name="Sensors" xml:space="preserve">
+    <value>Anturit</value>
+  </data>
+  <data name="SensorsMenu" xml:space="preserve">
+    <value>_Anturit</value>
+  </data>
+  <data name="SensorSources" xml:space="preserve">
+    <value>Anturilähteet</value>
+  </data>
+  <data name="SensorsRunningTime" xml:space="preserve">
+    <value>Käynnissä: {0}</value>
+  </data>
+  <data name="SerialNumber" xml:space="preserve">
+    <value>Sarjanumero</value>
+  </data>
+  <data name="SerialNumberShort" xml:space="preserve">
+    <value>Sarjanro</value>
+  </data>
+  <data name="Setting" xml:space="preserve">
+    <value>Asetus</value>
+  </data>
+  <data name="SettingsApplyOnRestart" xml:space="preserve">
+    <value>Jotkin asetukset otetaan käyttöön seuraavalla käynnistyskerralla.</value>
+  </data>
+  <data name="SettingsSaved" xml:space="preserve">
+    <value>Asetukset tallennettu.</value>
+  </data>
+  <data name="SettingStatus" xml:space="preserve">
+    <value>{0} (tila 0x{1:X4})</value>
+  </data>
+  <data name="Show" xml:space="preserve">
+    <value>Näytä</value>
+  </data>
+  <data name="ShowDriverError" xml:space="preserve">
+    <value>Näytä virhe, kun ajuria ei ole ladattu</value>
+  </data>
+  <data name="ShowingSpd" xml:space="preserve">
+    <value>Näytetään SPD: {0}</value>
+  </data>
+  <data name="SignatureDownloadFailed" xml:space="preserve">
+    <value>Allekirjoitustiedostoa ei voitu ladata.
+Päivitys on peruttu tietoturvasyistä.</value>
+  </data>
+  <data name="SingleInstance" xml:space="preserve">
+    <value>Yksi instanssi</value>
+  </data>
+  <data name="Size" xml:space="preserve">
+    <value>Koko</value>
+  </data>
+  <data name="Skip" xml:space="preserve">
+    <value>Ohita</value>
+  </data>
+  <data name="SkipAppUpdateVersion" xml:space="preserve">
+    <value>Älä kysy tätä päivitystä uudelleen</value>
+  </data>
+  <data name="SkipDriverUpdateVersion" xml:space="preserve">
+    <value>Älä muistuta tästä versiosta uudelleen</value>
+  </data>
+  <data name="Slot" xml:space="preserve">
+    <value>Paikka</value>
+  </data>
+  <data name="SmallRadius" xml:space="preserve">
+    <value>Pieni pyöristys</value>
+  </data>
+  <data name="SmbiosHandle" xml:space="preserve">
+    <value>SMBIOS-kahva</value>
+  </data>
+  <data name="SmuDriverMissing" xml:space="preserve">
+    <value>Ryzen SMU -moduulia ei ole ladattu.
+Varmista, että PawnIO-ajuri on asennettu oikein.</value>
+  </data>
+  <data name="SnapWindows" xml:space="preserve">
+    <value>Kiinnitä ikkunat toisiinsa</value>
+  </data>
+  <data name="SocOdtHint" xml:space="preserve">
+    <value>SoC ODT, josta DRAM:lle kerrotaan (MR17)</value>
+  </data>
+  <data name="Source" xml:space="preserve">
+    <value>Lähde</value>
+  </data>
+  <data name="SpdBankGroups.one" xml:space="preserve">
+    <value>{0} ryhmä x {1} = {2} pankkia</value>
+  </data>
+  <data name="SpdBankGroups.other" xml:space="preserve">
+    <value>{0} ryhmää x {1} = {2} pankkia</value>
+  </data>
+  <data name="SpdBusWidth" xml:space="preserve">
+    <value>{0}-bittinen</value>
+  </data>
+  <data name="SpdBusWidthEcc" xml:space="preserve">
+    <value>{0}-bittinen + {1}-bittinen ECC</value>
+  </data>
+  <data name="SpdBusWidthEccPerSubChannel" xml:space="preserve">
+    <value>{0}-bittinen + {1}-bittinen ECC alikanavaa kohden</value>
+  </data>
+  <data name="SpdBusWidthSubChannels" xml:space="preserve">
+    <value>{0}-bittinen ({1}x {2}-bittinen alikanava)</value>
+  </data>
+  <data name="SpdBusWidthSubChannelsEcc" xml:space="preserve">
+    <value>{0}-bittinen ({1}x {2}-bittinen alikanava) + {3}-bittinen ECC alikanavaa kohden</value>
+  </data>
+  <data name="SpdDataUnavailable" xml:space="preserve">
+    <value>Ei saatavilla (ei SPD-tietoja)</value>
+  </data>
+  <data name="SpdDieDensityDies" xml:space="preserve">
+    <value>{0}, {1} sirua pakkausta kohden</value>
+  </data>
+  <data name="SpdDieDensityDiesOddRanks" xml:space="preserve">
+    <value>{0}, {1} sirua pakkausta kohden (parittomat rankit {2})</value>
+  </data>
+  <data name="SpdDieDensityOddRanks" xml:space="preserve">
+    <value>{0} (parittomat rankit {1})</value>
+  </data>
+  <data name="SpdDumpError" xml:space="preserve">
+    <value>SPD:n vedostus epäonnistui: {0}</value>
+  </data>
+  <data name="SpdDumpFailed" xml:space="preserve">
+    <value>Vedostus epäonnistui.</value>
+  </data>
+  <data name="SpdDumpReturnedFalse" xml:space="preserve">
+    <value>SPD:n vedostus epäonnistui. Toiminto palautti arvon false.</value>
+  </data>
+  <data name="SpdDumpSaved" xml:space="preserve">
+    <value>SPD vedostettu kohteeseen {0}</value>
+  </data>
+  <data name="SpdFileFilter" xml:space="preserve">
+    <value>SPD-tiedostot (*.spd)|*.spd|Binääritiedostot (*.bin)|*.bin|Kaikki tiedostot (*.*)|*.*</value>
+  </data>
+  <data name="SpdHub" xml:space="preserve">
+    <value>SPD-keskitin</value>
+  </data>
+  <data name="SpdHubTemperature" xml:space="preserve">
+    <value>SPD Hub -lämp.</value>
+  </data>
+  <data name="SpdInformation" xml:space="preserve">
+    <value>SPD-tiedot</value>
+  </data>
+  <data name="SpdModulesLoaded" xml:space="preserve">
+    <value>Ladattu {0} SPD-moduulia</value>
+  </data>
+  <data name="SpdNoProfiles" xml:space="preserve">
+    <value>ei mitään</value>
+  </data>
+  <data name="SpdNotDetected" xml:space="preserve">
+    <value>SPD-tietoja ei havaittu</value>
+  </data>
+  <data name="SpdProfileList.one" xml:space="preserve">
+    <value>profiili {1}</value>
+  </data>
+  <data name="SpdProfileList.other" xml:space="preserve">
+    <value>profiilit {1}</value>
+  </data>
+  <data name="SpdRanks.one" xml:space="preserve">
+    <value>{0} rank</value>
+  </data>
+  <data name="SpdRanks.other" xml:space="preserve">
+    <value>{0} rankia</value>
+  </data>
+  <data name="SpdRanksLogical.one" xml:space="preserve">
+    <value>{0} rank, {1} loogista</value>
+  </data>
+  <data name="SpdRanksLogical.other" xml:space="preserve">
+    <value>{0} rankia, {1} loogista</value>
+  </data>
+  <data name="SpdRegisterRevision" xml:space="preserve">
+    <value>{0} (rev 0x{1:X2})</value>
+  </data>
+  <data name="SpdRevision" xml:space="preserve">
+    <value>SPD-revisio</value>
+  </data>
+  <data name="SpdTimingMinimum" xml:space="preserve">
+    <value>{0} ps, min. {1} nCK</value>
+  </data>
+  <data name="Speed" xml:space="preserve">
+    <value>Nopeus</value>
+  </data>
+  <data name="Stable" xml:space="preserve">
+    <value>Vakaa</value>
+  </data>
+  <data name="StableOnly" xml:space="preserve">
+    <value>Vain vakaat versiot</value>
+  </data>
+  <data name="StableUpdateAvailable" xml:space="preserve">
+    <value>Vakaa päivitys saatavilla</value>
+  </data>
+  <data name="StartMinimized" xml:space="preserve">
+    <value>Käynnistä pienennettynä</value>
+  </data>
+  <data name="StartupAndWindow" xml:space="preserve">
+    <value>Käynnistys ja ikkuna</value>
+  </data>
+  <data name="StartupTask" xml:space="preserve">
+    <value>Käynnistystehtävä</value>
+  </data>
+  <data name="SupportedCl" xml:space="preserve">
+    <value>Tuetut CL-arvot</value>
+  </data>
+  <data name="Svi2Plugin" xml:space="preserve">
+    <value>SVI2-laajennus</value>
+  </data>
+  <data name="System" xml:space="preserve">
+    <value>Järjestelmä</value>
+  </data>
+  <data name="SystemDefaultLanguage" xml:space="preserve">
+    <value>Järjestelmän oletus</value>
+  </data>
+  <data name="SystemInfo" xml:space="preserve">
+    <value>Järjestelmätiedot</value>
+  </data>
+  <data name="SystemInfoWindowTitle" xml:space="preserve">
+    <value>Järjestelmätiedot</value>
+  </data>
+  <data name="TableSize" xml:space="preserve">
+    <value>Taulukon koko</value>
+  </data>
+  <data name="Temperature" xml:space="preserve">
+    <value>Lämpötila</value>
+  </data>
+  <data name="TextExportFormat" xml:space="preserve">
+    <value>Teksti (polku = arvo)</value>
+  </data>
+  <data name="TextFileFilter" xml:space="preserve">
+    <value>Tekstitiedostot (*.txt)|*.txt|Kaikki tiedostot (*.*)|*.*</value>
+  </data>
+  <data name="TextFileFilterLower" xml:space="preserve">
+    <value>tekstitiedostot (*.txt)|*.txt|Kaikki tiedostot (*.*)|*.*</value>
+  </data>
+  <data name="Theme" xml:space="preserve">
+    <value>Teema</value>
+  </data>
+  <data name="ThemeBlack" xml:space="preserve">
+    <value>Black</value>
+  </data>
+  <data name="ThemeBurntOrange" xml:space="preserve">
+    <value>Burnt Orange</value>
+  </data>
+  <data name="ThemeDark" xml:space="preserve">
+    <value>Dark</value>
+  </data>
+  <data name="ThemeDarkMint" xml:space="preserve">
+    <value>Dark Mint</value>
+  </data>
+  <data name="ThemeDarkMintGradient" xml:space="preserve">
+    <value>Dark Mint Gradient</value>
+  </data>
+  <data name="ThemeLight" xml:space="preserve">
+    <value>Light</value>
+  </data>
+  <data name="ThemeRetroWave" xml:space="preserve">
+    <value>Retro Wave</value>
+  </data>
+  <data name="ThermalSensor" xml:space="preserve">
+    <value>Lämpöanturi</value>
+  </data>
+  <data name="ThermalSensors" xml:space="preserve">
+    <value>Lämpöanturit</value>
+  </data>
+  <data name="Thickness" xml:space="preserve">
+    <value>Paksuus</value>
+  </data>
+  <data name="Threads" xml:space="preserve">
+    <value>Säikeet</value>
+  </data>
+  <data name="Timing" xml:space="preserve">
+    <value>Ajoitus</value>
+  </data>
+  <data name="TimingBlockCount" xml:space="preserve">
+    <value>{0} ajoituslohkoa</value>
+  </data>
+  <data name="Timings" xml:space="preserve">
+    <value>Ajoitukset</value>
+  </data>
+  <data name="TimingsPanelUnavailable" xml:space="preserve">
+    <value>Tälle muistityypille ei ole ajoituspaneelia.</value>
+  </data>
+  <data name="TimingsShown" xml:space="preserve">
+    <value>{0} ajoitusta näytetty {1} kanavalla.</value>
+  </data>
+  <data name="ToggleModuleInfo" xml:space="preserve">
+    <value>Näytä/piilota moduulin tiedot</value>
+  </data>
+  <data name="ToggleSection" xml:space="preserve">
+    <value>Kutista / laajenna osio</value>
+  </data>
+  <data name="Token" xml:space="preserve">
+    <value>Tunnus</value>
+  </data>
+  <data name="TokensAndStatus" xml:space="preserve">
+    <value>Tunnukset / tila</value>
+  </data>
+  <data name="ToolsMenu" xml:space="preserve">
+    <value>_Työkalut</value>
+  </data>
+  <data name="TopOfSystemMemory" xml:space="preserve">
+    <value>Muistin yläraja</value>
+  </data>
+  <data name="TotalPower" xml:space="preserve">
+    <value>Kokonaisteho</value>
+  </data>
+  <data name="TrademarkNotice" xml:space="preserve">
+    <value>ASUS, G.Skill, MSI, Colorful, OriginCode, Biwin -logot ja muut tavaramerkit ovat omistajiensa omaisuutta.</value>
+  </data>
+  <data name="TrainedApob" xml:space="preserve">
+    <value>Koulutettu (APOB)</value>
+  </data>
+  <data name="Type" xml:space="preserve">
+    <value>Tyyppi</value>
+  </data>
+  <data name="UclkRatio" xml:space="preserve">
+    <value>UCLK-suhde</value>
+  </data>
+  <data name="UnexpectedError" xml:space="preserve">
+    <value>Tapahtui odottamaton virhe: {0}</value>
+  </data>
+  <data name="UnexpectedErrorWithLog" xml:space="preserve">
+    <value>Tapahtui odottamaton virhe: {0}
+
+Tiedot kirjoitettiin kohteeseen {1}</value>
+  </data>
+  <data name="UninstallInpOutOnExit" xml:space="preserve">
+    <value>Poista inpoutx64-ajuri suljettaessa</value>
+  </data>
+  <data name="UninstallNotifications" xml:space="preserve">
+    <value>Asennuksen poiston ilmoitukset</value>
+  </data>
+  <data name="Unknown" xml:space="preserve">
+    <value>Tuntematon</value>
+  </data>
+  <data name="UnknownCpu" xml:space="preserve">
+    <value>Tuntematon CPU</value>
+  </data>
+  <data name="UnknownDieStepping" xml:space="preserve">
+    <value>(Tuntematon 0x{0:X2})</value>
+  </data>
+  <data name="UnknownError" xml:space="preserve">
+    <value>tuntematon virhe</value>
+  </data>
+  <data name="UnknownToken" xml:space="preserve">
+    <value>Tuntematon tunnus</value>
+  </data>
+  <data name="UnreadableSettings" xml:space="preserve">
+    <value>Virheellinen tai vanhentunut asetustiedosto!
+Asetukset palautetaan oletuksiin, ja kaikki mukautetut asetukset menetetään.</value>
+  </data>
+  <data name="UnreadableSettingsBackup" xml:space="preserve">
+    <value>Virheellinen tai vanhentunut asetustiedosto!
+Asetukset palautetaan oletuksiin, ja kaikki mukautetut asetukset menetetään.
+
+Vanha tiedosto säilytettiin nimellä {0}</value>
+  </data>
+  <data name="Unsupported" xml:space="preserve">
+    <value>Ei tuettu</value>
+  </data>
+  <data name="UnsupportedCpu" xml:space="preserve">
+    <value>Ei-tuettu CPU</value>
+  </data>
+  <data name="UnsupportedCpuFamily" xml:space="preserve">
+    <value>CPU-perhettä ei tueta.</value>
+  </data>
+  <data name="UnsupportedCpuModel" xml:space="preserve">
+    <value>CPU-mallia ei tueta.</value>
+  </data>
+  <data name="UnsupportedCpuModelTitle" xml:space="preserve">
+    <value>Ei-tuettu CPU-malli</value>
+  </data>
+  <data name="UnsupportedSpd" xml:space="preserve">
+    <value>Virheellinen tai ei-tuettu SPD (laitetyyppi 0x{0:X2})</value>
+  </data>
+  <data name="Update" xml:space="preserve">
+    <value>Päivitä</value>
+  </data>
+  <data name="UpdateAvailable" xml:space="preserve">
+    <value>Päivitys saatavilla</value>
+  </data>
+  <data name="UpdateCheckError" xml:space="preserve">
+    <value>Päivitysten tarkistuksessa tapahtui virhe:
+{0}</value>
+  </data>
+  <data name="UpdateCheckFailed" xml:space="preserve">
+    <value>Päivitysten tarkistus epäonnistui</value>
+  </data>
+  <data name="UpdateCheckFailedWithHint" xml:space="preserve">
+    <value>{0}
+
+Käynnistyksen tarkistuksen voi poistaa käytöstä tästä ja ottaa uudelleen käyttöön Asetuksista.</value>
+  </data>
+  <data name="UpdateChecksumMismatch" xml:space="preserve">
+    <value>Päivityksen tarkistus epäonnistui. Ladatun tiedoston tarkistussumma ei vastaa odotettua arvoa.
+Päivitys on peruttu tietoturvasyistä.</value>
+  </data>
+  <data name="UpdateDownloadFailed" xml:space="preserve">
+    <value>Päivityksen lataus epäonnistui:
+{0}</value>
+  </data>
+  <data name="UpdateExeMissing" xml:space="preserve">
+    <value>Ladattu päivitys ei sisällä tiedostoa ZenTimings.exe.
+Päivitys on peruttu.</value>
+  </data>
+  <data name="UpdateFailed" xml:space="preserve">
+    <value>Päivitys epäonnistui</value>
+  </data>
+  <data name="UpdateMetadataSignatureInvalid" xml:space="preserve">
+    <value>Päivityksen metatietojen allekirjoituksen tarkistus epäonnistui. Päivityksen XML:ää on saatettu muuttaa. Päivitys on peruttu tietoturvasyistä.</value>
+  </data>
+  <data name="UpdateNotNewer" xml:space="preserve">
+    <value>Ladattu versio ({0}) ei ole uudempi kuin asennettu versio ({1}).
+Päivitys on peruttu tietoturvasyistä.</value>
+  </data>
+  <data name="UpdateNow" xml:space="preserve">
+    <value>Päivitä nyt</value>
+  </data>
+  <data name="UpdateServerUnavailable" xml:space="preserve">
+    <value>Päivityspalvelimeen ei saada yhteyttä. Tarkista internetyhteys ja yritä myöhemmin uudelleen.</value>
+  </data>
+  <data name="UpdateSignatureInvalid" xml:space="preserve">
+    <value>Päivityksen allekirjoituksen tarkistus epäonnistui. Ladattua tiedostoa on saatettu muuttaa.
+Päivitys on peruttu tietoturvasyistä.</value>
+  </data>
+  <data name="UpdateStartupTaskFailed" xml:space="preserve">
+    <value>Windowsin käynnistystehtävää ei voitu päivittää.</value>
+  </data>
+  <data name="UpdateTitle" xml:space="preserve">
+    <value>ZenTimings-päivitys</value>
+  </data>
+  <data name="Value" xml:space="preserve">
+    <value>Arvo</value>
+  </data>
+  <data name="VerifyingChecksum" xml:space="preserve">
+    <value>Tarkistetaan tarkistussummaa...</value>
+  </data>
+  <data name="VerifyingSignature" xml:space="preserve">
+    <value>Tarkistetaan digitaalista allekirjoitusta...</value>
+  </data>
+  <data name="VerifyingUpdate" xml:space="preserve">
+    <value>Tarkistetaan päivitystä...</value>
+  </data>
+  <data name="Version" xml:space="preserve">
+    <value>Versio</value>
+  </data>
+  <data name="VersionNumber" xml:space="preserve">
+    <value>Versio {0}</value>
+  </data>
+  <data name="ViewFullScreenshot" xml:space="preserve">
+    <value>Näytä koko kuvakaappaus</value>
+  </data>
+  <data name="VisitMotherboardPage" xml:space="preserve">
+    <value>Siirry sivulle {0} napsauttamalla</value>
+  </data>
+  <data name="Voltage" xml:space="preserve">
+    <value>Jännite</value>
+  </data>
+  <data name="Voltages" xml:space="preserve">
+    <value>Jännitteet</value>
+  </data>
+  <data name="WaitingForDriverCleanup" xml:space="preserve">
+    <value>Odotetaan ajurin siivousta...</value>
+  </data>
+  <data name="Warning" xml:space="preserve">
+    <value>Varoitus</value>
+  </data>
+  <data name="WckCkRatioHint" xml:space="preserve">
+    <value>WCK:n ja CK:n suhde, data kulkee WCK:lla</value>
+  </data>
+  <data name="WhatHappened" xml:space="preserve">
+    <value>Mitä tapahtui?</value>
+  </data>
+  <data name="WhatsNew" xml:space="preserve">
+    <value>Uutta</value>
+  </data>
+  <data name="WheaErrorsSinceBoot" xml:space="preserve">
+    <value>Virheet käynnistyksen jälkeen</value>
+  </data>
+  <data name="Win32ErrorDescription" xml:space="preserve">
+    <value>{0} (virhe {1})</value>
+  </data>
+  <data name="Yes" xml:space="preserve">
+    <value>Kyllä</value>
+  </data>
+  <data name="Copyright" xml:space="preserve">
+    <value>Tekijänoikeus {0}</value>
+  </data>
+  <data name="Author" xml:space="preserve">
+    <value>Tekijä: {0}</value>
+  </data>
+</root>

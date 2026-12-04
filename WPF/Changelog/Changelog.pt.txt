@@ -1,0 +1,7 @@
+# v143.764 beta Nov 30, 2026
+ - Interface traduzida para 24 idiomas, com uma nova opção de Idioma
+ - Os erros do driver de E/S na inicialização agora explicam a causa e como corrigir
+ - A remoção automática pergunta antes de apagar um serviço de driver desativado
+ - O relatório de depuração explica por que o driver de E/S não está disponível, em vez de falhar
+ - Inicialização mais rápida porque as medições de BCLK agora rodam em segundo plano
+ - Janela de Opções reorganizada para comportar traduções mais longas

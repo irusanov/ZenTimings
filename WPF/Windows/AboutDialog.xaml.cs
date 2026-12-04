@@ -5,6 +5,7 @@ using System.Reflection;
 using System.Windows;
 using System.Windows.Threading;
 using ZenTimings.Helpers;
+using ZenTimings.Localization;
 
 namespace ZenTimings.Windows
 {
@@ -42,29 +43,29 @@ namespace ZenTimings.Windows
 
             var AssemblyInformationalVersion = Assembly.GetExecutingAssembly()
                 .GetCustomAttribute<AssemblyInformationalVersionAttribute>()?
-                .InformationalVersion ?? "Unknown";
+                .InformationalVersion ?? UiText.Get("Unknown");
 
 
             InitializeComponent();
 
             //this.Title = string.Format("About {0}", AssemblyTitle);
             this.labelProductName.Content = AssemblyProduct;
-            this.labelVersion.Text = $"Version {AssemblyInformationalVersion}";
-            this.labelCopyright.Text = AssemblyCopyright;
-            this.labelCompanyName.Text = AssemblyDescription;
+            this.labelVersion.Text = UiText.Format("VersionNumber", AssemblyInformationalVersion);
+            this.labelCopyright.Text = UiText.Format("Copyright", AssemblyCopyright);
+            this.labelCompanyName.Text = UiText.Format("Author", AssemblyDescription);
 
             // List of all modules, there might be more DLL files in the directory
             string[] files =
             {
                 "inpoutx64.dll",
-                "WinIo32.dll",
+                //"WinIo32.dll",
                 "ZenStates-Core.dll",
             };
             var appModules = new List<KeyValuePair<string, string>>();
 
             foreach (var file in files)
             {
-                var version = "missing";
+                var version = UiText.Get("Missing");
 
                 try
                 {
@@ -105,7 +106,7 @@ namespace ZenTimings.Windows
             checkingUpdate = true;
             object content = CheckUpdateBtn.Content;
             CheckUpdateBtn.MinWidth = CheckUpdateBtn.ActualWidth;
-            CheckUpdateBtn.Content = "Checking...";
+            CheckUpdateBtn.Content = UiText.Get("Checking");
             CheckUpdateBtn.IsEnabled = false;
 
             try

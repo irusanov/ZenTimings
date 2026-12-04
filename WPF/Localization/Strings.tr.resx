@@ -1,0 +1,2465 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Machine translation, not reviewed by a native speaker.
+  User interface texts in Türkçe (tr). See LOCALIZATION.md: same keys and {0}, {1}... placeholders as Strings.resx.
+-->
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="About" xml:space="preserve">
+    <value>Hakkında</value>
+  </data>
+  <data name="AboutMenu" xml:space="preserve">
+    <value>_Hakkında</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>Etkin</value>
+  </data>
+  <data name="ActiveApcbInstance" xml:space="preserve">
+    <value>Etkin APCB örneği</value>
+  </data>
+  <data name="ActiveMemoryClock" xml:space="preserve">
+    <value>Etkin MemClk</value>
+  </data>
+  <data name="Address" xml:space="preserve">
+    <value>Adres</value>
+  </data>
+  <data name="Addressing" xml:space="preserve">
+    <value>Adresleme</value>
+  </data>
+  <data name="AddressRange" xml:space="preserve">
+    <value>Adres aralığı</value>
+  </data>
+  <data name="AddressUnavailableFromFile" xml:space="preserve">
+    <value>kullanılamıyor (dosyadan yüklendi)</value>
+  </data>
+  <data name="AdvancedInfo" xml:space="preserve">
+    <value>Gelişmiş bilgi</value>
+  </data>
+  <data name="AdvancedMode" xml:space="preserve">
+    <value>Gelişmiş mod</value>
+  </data>
+  <data name="AdvancedTimings" xml:space="preserve">
+    <value>Gelişmiş zamanlamalar</value>
+  </data>
+  <data name="All" xml:space="preserve">
+    <value>Tümü</value>
+  </data>
+  <data name="AllChannelsSideBySide" xml:space="preserve">
+    <value>Tüm kanallar yan yana</value>
+  </data>
+  <data name="AllDimmsSnapshot" xml:space="preserve">
+    <value>Tüm DIMM'ler (anlık görüntü)</value>
+  </data>
+  <data name="AllDimmsTitle" xml:space="preserve">
+    <value>{0} - Tüm DIMM'ler</value>
+  </data>
+  <data name="Am5BiosList" xml:space="preserve">
+    <value>AM5 AGESA/UEFI/BIOS listesi (Reous)</value>
+  </data>
+  <data name="AnotherProgram" xml:space="preserve">
+    <value>başka bir program</value>
+  </data>
+  <data name="AnyReleaseChannel" xml:space="preserve">
+    <value>Herhangi biri</value>
+  </data>
+  <data name="AnyReleaseChannelHint" xml:space="preserve">
+    <value>Kararlı ve beta sürümler, hangisi daha yeniyse</value>
+  </data>
+  <data name="AodTable" xml:space="preserve">
+    <value>AOD tablosu</value>
+  </data>
+  <data name="ApcbAutoValueTooltip" xml:space="preserve">
+    <value>{0}
+APCB'de saklanmıyor (Auto)</value>
+  </data>
+  <data name="ApcbDisplayFailed" xml:space="preserve">
+    <value>APCB görüntülenemedi: {0}</value>
+  </data>
+  <data name="ApcbEntryBackup" xml:space="preserve">
+    <value>0x{0:X2} yedek</value>
+  </data>
+  <data name="ApcbEntryWritable" xml:space="preserve">
+    <value>0x{0:X2} yazılabilir</value>
+  </data>
+  <data name="ApcbImageError" xml:space="preserve">
+    <value>hata: {0}</value>
+  </data>
+  <data name="ApcbImages" xml:space="preserve">
+    <value>APCB görüntüleri (SPI flash)</value>
+  </data>
+  <data name="ApcbImageTokensChecksumBad.one" xml:space="preserve">
+    <value>{0} token, sağlama toplamı HATALI</value>
+  </data>
+  <data name="ApcbImageTokensChecksumBad.other" xml:space="preserve">
+    <value>{0} token, sağlama toplamı HATALI</value>
+  </data>
+  <data name="ApcbImageTokensChecksumBadBooted.one" xml:space="preserve">
+    <value>{0} token, sağlama toplamı HATALI, önyüklenen</value>
+  </data>
+  <data name="ApcbImageTokensChecksumBadBooted.other" xml:space="preserve">
+    <value>{0} token, sağlama toplamı HATALI, önyüklenen</value>
+  </data>
+  <data name="ApcbImageTokensChecksumOk.one" xml:space="preserve">
+    <value>{0} token, sağlama toplamı OK</value>
+  </data>
+  <data name="ApcbImageTokensChecksumOk.other" xml:space="preserve">
+    <value>{0} token, sağlama toplamı OK</value>
+  </data>
+  <data name="ApcbImageTokensChecksumOkBooted.one" xml:space="preserve">
+    <value>{0} token, sağlama toplamı OK, önyüklenen</value>
+  </data>
+  <data name="ApcbImageTokensChecksumOkBooted.other" xml:space="preserve">
+    <value>{0} token, sağlama toplamı OK, önyüklenen</value>
+  </data>
+  <data name="ApcbInfo" xml:space="preserve">
+    <value>APCB bilgisi</value>
+  </data>
+  <data name="ApcbLiveSystemOnly" xml:space="preserve">
+    <value>APCB yalnızca çalışan sistemden okunur (hata ayıklama raporundan veya döküm dosyasından okunmaz).</value>
+  </data>
+  <data name="ApcbNamedOptionsCount" xml:space="preserve">
+    <value>{0} ({1} adlı)</value>
+  </data>
+  <data name="ApcbNeedsApob" xml:space="preserve">
+    <value>APOB tablosu bu sistemde kullanılamadığından APCB bulunamıyor.</value>
+  </data>
+  <data name="ApcbNotFound" xml:space="preserve">
+    <value>BIOS dizinlerinde APCB bulunamadı.</value>
+  </data>
+  <data name="ApcbOptionsHint" xml:space="preserve">
+    <value>Auto'da bırakılan seçenekler APCB'de saklanmaz, bu nedenle liste yalnızca BIOS'ta (veya anakart ön ayarlarıyla) belirlenen değerleri içerir.</value>
+  </data>
+  <data name="ApcbReadFailed" xml:space="preserve">
+    <value>APCB okunamadı: {0}</value>
+  </data>
+  <data name="ApcbSetOptions" xml:space="preserve">
+    <value>Ayarlanan seçenekler</value>
+  </data>
+  <data name="ApcbTokenDescription" xml:space="preserve">
+    <value>Token 0x{0:X8}, {1}, örnek {2}, öncelik 0x{3:X2}</value>
+  </data>
+  <data name="ApobBiosCopy" xml:space="preserve">
+    <value>APOB (BIOS kopyası)</value>
+  </data>
+  <data name="ApobDump" xml:space="preserve">
+    <value>APOB dökümü</value>
+  </data>
+  <data name="ApobDumpError" xml:space="preserve">
+    <value>APOB döküm hatası</value>
+  </data>
+  <data name="ApobDumpFailed" xml:space="preserve">
+    <value>APOB dökümü sırasında hata:
+{0}</value>
+  </data>
+  <data name="ApobDumpSaved" xml:space="preserve">
+    <value>APOB tablosu başarıyla şuraya aktarıldı:
+{0}</value>
+  </data>
+  <data name="ApobEncryptedEntry" xml:space="preserve">
+    <value>{0} (şifreli)</value>
+  </data>
+  <data name="ApobEntries" xml:space="preserve">
+    <value>APOB girdileri</value>
+  </data>
+  <data name="ApobEntriesCount" xml:space="preserve">
+    <value>{0} ({1} şifreli)</value>
+  </data>
+  <data name="ApobEntryCount" xml:space="preserve">
+    <value>{0} girdi</value>
+  </data>
+  <data name="ApobFileFilter" xml:space="preserve">
+    <value>İkili dosyalar (*.bin)|*.bin|APOB dosyaları (*.apob)|*.apob|Tüm dosyalar (*.*)|*.*</value>
+  </data>
+  <data name="ApobInfo" xml:space="preserve">
+    <value>APOB bilgisi</value>
+  </data>
+  <data name="ApobTable" xml:space="preserve">
+    <value>APOB tablosu</value>
+  </data>
+  <data name="ApobTableUnavailable" xml:space="preserve">
+    <value>APOB tablosu bu sistemde kullanılamıyor.</value>
+  </data>
+  <data name="ApobUnavailable" xml:space="preserve">
+    <value>APOB tablosu bu sistemde kullanılamıyor.</value>
+  </data>
+  <data name="Appearance" xml:space="preserve">
+    <value>Görünüm</value>
+  </data>
+  <data name="Apply" xml:space="preserve">
+    <value>Uygula</value>
+  </data>
+  <data name="ApplyingUpdate" xml:space="preserve">
+    <value>Güncelleme uygulanıyor...</value>
+  </data>
+  <data name="AppUpToDate" xml:space="preserve">
+    <value>ZenTimings güncel.</value>
+  </data>
+  <data name="AppWindow" xml:space="preserve">
+    <value>Uygulama penceresi</value>
+  </data>
+  <data name="AsusWmiSensors" xml:space="preserve">
+    <value>ASUS WMI sensörleri</value>
+  </data>
+  <data name="AtLeastTwoDfeTaps" xml:space="preserve">
+    <value>2 veya daha fazla (tap 2 eğitildi)</value>
+  </data>
+  <data name="AutoFit" xml:space="preserve">
+    <value>Otomatik sığdır</value>
+  </data>
+  <data name="AutoFitTimingsHint" xml:space="preserve">
+    <value>Pencereyi, gösterilen tüm zamanlamalar kaydırmadan görünecek şekilde yeniden boyutlandırır. Pencere önce ekran yüksekliğine kadar uzar ve yalnızca tek sütuna sığmadığında yan yana sütun ekler. Aramayı ve "Yalnızca farklar" filtresini dikkate alır.</value>
+  </data>
+  <data name="Automatic" xml:space="preserve">
+    <value>Auto</value>
+  </data>
+  <data name="AutomaticWithValue" xml:space="preserve">
+    <value>Auto ({0})</value>
+  </data>
+  <data name="AutoOpen" xml:space="preserve">
+    <value>Otomatik aç</value>
+  </data>
+  <data name="AutoOption" xml:space="preserve">
+    <value>Otomatik</value>
+  </data>
+  <data name="AutoRefresh" xml:space="preserve">
+    <value>Otomatik yenileme</value>
+  </data>
+  <data name="AutoRefreshOff" xml:space="preserve">
+    <value>Otomatik yenileme kapalı</value>
+  </data>
+  <data name="AutostartOnLogon" xml:space="preserve">
+    <value>Oturum açılınca otomatik başlat</value>
+  </data>
+  <data name="AutostartWritablePathWarning" xml:space="preserve">
+    <value>Başlangıç görevi ZenTimings'i her oturum açılışında yönetici haklarıyla çalıştırır ve {0} bu haklar olmadan değiştirilebilir. Hesabınızla çalışan bir program ZenTimings'i değiştirip bir sonraki oturum açılışında yönetici hakları elde edebilir.
+
+Bunu önlemek için ZenTimings'i yalnızca yöneticilerin yazabildiği bir klasöre (örneğin Program Files) taşıyın.
+
+Otomatik başlatma yine de açılsın mı?</value>
+  </data>
+  <data name="AvailableVersion" xml:space="preserve">
+    <value>Mevcut sürüm:</value>
+  </data>
+  <data name="Average" xml:space="preserve">
+    <value>Ortalama</value>
+  </data>
+  <data name="BackupApcbDefaults" xml:space="preserve">
+    <value>Varsayılanlar (yedek APCB)</value>
+  </data>
+  <data name="Banks" xml:space="preserve">
+    <value>Bank'lar</value>
+  </data>
+  <data name="BaseAddress" xml:space="preserve">
+    <value>Başlangıç</value>
+  </data>
+  <data name="BclkStatus.Failed" xml:space="preserve">
+    <value>Başarısız</value>
+  </data>
+  <data name="BclkStatus.Ok" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="BclkStatus.Unavailable" xml:space="preserve">
+    <value>Kullanılamıyor</value>
+  </data>
+  <data name="Beta" xml:space="preserve">
+    <value>Beta</value>
+  </data>
+  <data name="BetaBadge" xml:space="preserve">
+    <value>BETA</value>
+  </data>
+  <data name="BetaChannelSkipped" xml:space="preserve">
+    <value>Beta kanalı atlandı, yalnızca kararlı kanal denetleniyor.</value>
+  </data>
+  <data name="BetaOnly" xml:space="preserve">
+    <value>Yalnızca beta sürümler</value>
+  </data>
+  <data name="BetaUpdateAvailable" xml:space="preserve">
+    <value>BETA güncellemesi mevcut</value>
+  </data>
+  <data name="BetaUpdateCheckFailed" xml:space="preserve">
+    <value>Beta güncelleme denetimi başarısız</value>
+  </data>
+  <data name="BetaVersionNumber" xml:space="preserve">
+    <value>Sürüm {0} - beta</value>
+  </data>
+  <data name="BiosApcb" xml:space="preserve">
+    <value>BIOS (APCB)</value>
+  </data>
+  <data name="BiosOptions" xml:space="preserve">
+    <value>BIOS seçenekleri (önyüklenen APCB)</value>
+  </data>
+  <data name="BootedApcbInstance" xml:space="preserve">
+    <value>Önyüklenen APCB örneği</value>
+  </data>
+  <data name="BootedApcbNotFound" xml:space="preserve">
+    <value>0x{0:X} (flash'ta bulunamadı, tüm yazılabilir APCB'ler listeleniyor)</value>
+  </data>
+  <data name="BootedApcbUnknown" xml:space="preserve">
+    <value>bilinmiyor (tüm yazılabilir APCB'ler listeleniyor)</value>
+  </data>
+  <data name="Browse" xml:space="preserve">
+    <value>Gözat</value>
+  </data>
+  <data name="BrowseEllipsis" xml:space="preserve">
+    <value>Gözat...</value>
+  </data>
+  <data name="BundledPawnIoMissing" xml:space="preserve">
+    <value>Paketle gelen PawnIO yükleyicisi eksik.</value>
+  </data>
+  <data name="Burst" xml:space="preserve">
+    <value>Burst</value>
+  </data>
+  <data name="BusWidth" xml:space="preserve">
+    <value>Veri yolu genişliği</value>
+  </data>
+  <data name="ByteCount" xml:space="preserve">
+    <value>{0} bayt</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>İptal</value>
+  </data>
+  <data name="Capacity" xml:space="preserve">
+    <value>Kapasite</value>
+  </data>
+  <data name="ChangedFromDefault" xml:space="preserve">
+    <value>Varsayılandan değiştirildi</value>
+  </data>
+  <data name="Changelog" xml:space="preserve">
+    <value>Değişiklik günlüğü</value>
+  </data>
+  <data name="ChangelogNotFound" xml:space="preserve">
+    <value>Değişiklik günlüğü bulunamadı: {0}</value>
+  </data>
+  <data name="ChannelInterleave" xml:space="preserve">
+    <value>Kanal serpiştirme</value>
+  </data>
+  <data name="ChannelShort" xml:space="preserve">
+    <value>Kn. {0}</value>
+  </data>
+  <data name="ChannelShortPState" xml:space="preserve">
+    <value>Kn. {0} P{1}</value>
+  </data>
+  <data name="ChannelTimings" xml:space="preserve">
+    <value>Kanal zamanlamaları</value>
+  </data>
+  <data name="CheckForUpdate" xml:space="preserve">
+    <value>Güncellemeyi denetle</value>
+  </data>
+  <data name="CheckForUpdates" xml:space="preserve">
+    <value>Güncellemeleri denetle</value>
+  </data>
+  <data name="Checking" xml:space="preserve">
+    <value>Denetleniyor...</value>
+  </data>
+  <data name="CheckingForUpdates" xml:space="preserve">
+    <value>Güncellemeler denetleniyor...</value>
+  </data>
+  <data name="Checksum" xml:space="preserve">
+    <value>Sağlama toplamı</value>
+  </data>
+  <data name="ChecksumBad" xml:space="preserve">
+    <value>Hatalı</value>
+  </data>
+  <data name="ChecksumDownloadFailed" xml:space="preserve">
+    <value>Sağlama toplamı dosyası indirilemedi.
+Güncelleme güvenlik nedeniyle iptal edildi.</value>
+  </data>
+  <data name="ChecksumOk" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="ChooseExportSections" xml:space="preserve">
+    <value>Eklenecek bölümleri seçin</value>
+  </data>
+  <data name="ChooseVisibleSensors" xml:space="preserve">
+    <value>Görünür sensörleri seçin</value>
+  </data>
+  <data name="Class" xml:space="preserve">
+    <value>Sınıf</value>
+  </data>
+  <data name="Clipboard" xml:space="preserve">
+    <value>Pano</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>Kapat</value>
+  </data>
+  <data name="CodeContributors" xml:space="preserve">
+    <value>Kod katkıda bulunanlar: mann1x, Erruar, tsg2k2, deadfellow34, b1zya</value>
+  </data>
+  <data name="Collecting" xml:space="preserve">
+    <value>Toplanıyor...</value>
+  </data>
+  <data name="CollectingSystemInfo" xml:space="preserve">
+    <value>Sistem bilgisi toplanıyor...</value>
+  </data>
+  <data name="Components" xml:space="preserve">
+    <value>Bileşenler</value>
+  </data>
+  <data name="ConfiguredSpeed" xml:space="preserve">
+    <value>Yapılandırılan hız</value>
+  </data>
+  <data name="ConfiguredVoltage" xml:space="preserve">
+    <value>Yapılandırılan voltaj</value>
+  </data>
+  <data name="ConfirmAppUpdate" xml:space="preserve">
+    <value>Uygulamayı şimdi güncellemek istiyor musunuz?</value>
+  </data>
+  <data name="ConfirmResetSettings" xml:space="preserve">
+    <value>Tüm uygulama ayarları varsayılanlara sıfırlansın mı?</value>
+  </data>
+  <data name="ConfirmResetTitle" xml:space="preserve">
+    <value>Sıfırlamayı onayla</value>
+  </data>
+  <data name="Connecting" xml:space="preserve">
+    <value>Bağlanıyor...</value>
+  </data>
+  <data name="Continue" xml:space="preserve">
+    <value>Devam</value>
+  </data>
+  <data name="CopiedCharacterCount" xml:space="preserve">
+    <value>Panoya kopyalandı ({0} karakter).</value>
+  </data>
+  <data name="Copy" xml:space="preserve">
+    <value>Kopyala</value>
+  </data>
+  <data name="CopyFailed" xml:space="preserve">
+    <value>Kopyalama başarısız: {0}</value>
+  </data>
+  <data name="CopyReferenceId" xml:space="preserve">
+    <value>Başvuru kimliğini kopyala</value>
+  </data>
+  <data name="CopyScreenshotFailed" xml:space="preserve">
+    <value>Ekran görüntüsü panoya kopyalanamadı: {0}</value>
+  </data>
+  <data name="CopySelectedTab" xml:space="preserve">
+    <value>Seçili sekmeyi panoya kopyala</value>
+  </data>
+  <data name="CopyToClipboard" xml:space="preserve">
+    <value>Panoya kopyala</value>
+  </data>
+  <data name="CopyVisibleTimings" xml:space="preserve">
+    <value>Gösterilen zamanlamaları panoya kopyala</value>
+  </data>
+  <data name="Core" xml:space="preserve">
+    <value>Çekirdek</value>
+  </data>
+  <data name="Core.AcpiRsdpChecksumFailed" xml:space="preserve">
+    <value>ACPI: RSDP sağlama toplamı doğrulaması başarısız</value>
+  </data>
+  <data name="Core.AcpiRsdpNotFound" xml:space="preserve">
+    <value>ACPI: RSDP imzası bulunamadı</value>
+  </data>
+  <data name="Core.AcpiRsdpReadFailed" xml:space="preserve">
+    <value>ACPI: RSDP bölgesi okunamadı</value>
+  </data>
+  <data name="Core.AcpiRsdpTruncated" xml:space="preserve">
+    <value>ACPI: RSDP bölgenin sonunda kesik</value>
+  </data>
+  <data name="Core.ApcbFlashReadFailed" xml:space="preserve">
+    <value>flash okuması başarısız</value>
+  </data>
+  <data name="Core.ApcbGroupHeaderInvalid" xml:space="preserve">
+    <value>+0x{0:X} konumunda geçersiz grup başlığı</value>
+  </data>
+  <data name="Core.ApcbHeaderSizeInvalid" xml:space="preserve">
+    <value>geçersiz başlık boyutu</value>
+  </data>
+  <data name="Core.ApcbInvalidSignature" xml:space="preserve">
+    <value>APCB değil</value>
+  </data>
+  <data name="Core.ApcbSizeMismatch" xml:space="preserve">
+    <value>0x{0:X} boyutundaki APCB, 0x{1:X} boyutundaki yuvasına sığmıyor</value>
+  </data>
+  <data name="Core.ApcbTypeHeaderInvalid" xml:space="preserve">
+    <value>+0x{0:X} konumunda geçersiz tür başlığı</value>
+  </data>
+  <data name="Core.ApcbVersionUnsupported" xml:space="preserve">
+    <value>APCB sürümü 0x{0:X} çözümlenmiyor</value>
+  </data>
+  <data name="Core.ApobDriverUnavailable" xml:space="preserve">
+    <value>APOB sürücüsü {0} kullanılamıyor.</value>
+  </data>
+  <data name="Core.ApobHeaderInvalid" xml:space="preserve">
+    <value>0x{0:X8} adresindeki APOB başlığı ayrıştırılamadı.</value>
+  </data>
+  <data name="Core.ApobMainConfigMissing" xml:space="preserve">
+    <value>Birincil APOB yapılandırma bloğu bulunamadı veya doğrulanamadı.</value>
+  </data>
+  <data name="Core.ApobNoDriver" xml:space="preserve">
+    <value>Kullanılabilir APOB sürücüsü yok: ne PawnIO AMDAPOB modülü ne de G/Ç sürücüsü yüklenebildi.</value>
+  </data>
+  <data name="Core.ApobNoEntries" xml:space="preserve">
+    <value>APOB tablosunda geçerli girdi bulunamadı.</value>
+  </data>
+  <data name="Core.ApobNotFound" xml:space="preserve">
+    <value>APOB tablosu {0} sürücüsü üzerinden bulunamadı.</value>
+  </data>
+  <data name="Core.ApobRawHeaderSizeInvalid" xml:space="preserve">
+    <value>Ham tablo başlık boyutu geçersiz.</value>
+  </data>
+  <data name="Core.ApobRawSignatureMissing" xml:space="preserve">
+    <value>Ham tablo APOB imzasıyla başlamıyor.</value>
+  </data>
+  <data name="Core.ApobReadFailed" xml:space="preserve">
+    <value>0x{1:X8} adresindeki APOB tablosu ({0} bayt) {2} sürücüsü üzerinden okunamadı.</value>
+  </data>
+  <data name="Core.ApobReportBufferTooLarge" xml:space="preserve">
+    <value>APOB veri ofsetleri ve boyutları desteklenen arabellek uzunluğunu aşıyor.</value>
+  </data>
+  <data name="Core.ApobReportOffsetsOutOfRange" xml:space="preserve">
+    <value>APOB veri ofsetleri desteklenen aralığı aşıyor.</value>
+  </data>
+  <data name="Core.ApobReportRawDataMissing" xml:space="preserve">
+    <value>Verilen hata ayıklama raporunda APOB 'Raw Data' bölümü bulunamadı.</value>
+  </data>
+  <data name="Core.ApobUnsupportedFamily" xml:space="preserve">
+    <value>CPU ailesi ({0}) APOB ayrıştırmasında desteklenmiyor; ofset düzeni tahmin edilmeyecek.</value>
+  </data>
+  <data name="Core.CpuInitFailed" xml:space="preserve">
+    <value>CPU modülü başlatılamadı.</value>
+  </data>
+  <data name="Core.DllLoadFailed" xml:space="preserve">
+    <value>{0} yüklenemiyor</value>
+  </data>
+  <data name="Core.IoModuleInitFailed" xml:space="preserve">
+    <value>IO modülü başlatılırken hata.</value>
+  </data>
+  <data name="Core.IsaBusTimeout" xml:space="preserve">
+    <value>{0} ms sonra ISA veri yolu kilidi beklenirken zaman aşımı.</value>
+  </data>
+  <data name="Core.NoDdr5Modules" xml:space="preserve">
+    <value>DDR5 modülü bulunamadı.</value>
+  </data>
+  <data name="Core.None" xml:space="preserve">
+    <value>Hata yok.</value>
+  </data>
+  <data name="Core.NotAmdCpu" xml:space="preserve">
+    <value>AMD işlemci değil</value>
+  </data>
+  <data name="Core.PawnIoAmdModuleInitFailed" xml:space="preserve">
+    <value>PawnIO AMD modülü başlatılırken hata.</value>
+  </data>
+  <data name="Core.PawnIoModuleFileNotFound" xml:space="preserve">
+    <value>PawnIO modülü bulunamadı: {0}</value>
+  </data>
+  <data name="Core.PawnIoNotInstalled" xml:space="preserve">
+    <value>PawnIO yüklü değil.</value>
+  </data>
+  <data name="Core.PawnIoResourceNotFound" xml:space="preserve">
+    <value>Gömülü kaynak '{0}' bulunamadı.</value>
+  </data>
+  <data name="Core.PawnIoSmnModuleNotLoaded" xml:space="preserve">
+    <value>PawnIO Ryzen SMN modülü yüklenemedi. PawnIO sürücüsünün yüklü ve çalışır olduğundan ve uygulamanın yönetici olarak çalıştırıldığından emin olun.</value>
+  </data>
+  <data name="Core.PawnIoSmuModuleNotLoaded" xml:space="preserve">
+    <value>PawnIO Ryzen SMU modülü yüklenemedi. PawnIO sürücüsünün yüklü ve çalışır olduğundan ve uygulamanın yönetici olarak çalıştırıldığından emin olun.</value>
+  </data>
+  <data name="Core.PciBusTimeout" xml:space="preserve">
+    <value>{0} ms sonra PCI veri yolu kilidi beklenirken zaman aşımı.</value>
+  </data>
+  <data name="Core.PmTableReadFailed" xml:space="preserve">
+    <value>PM tablosu okunamadı (0x{0:X8}).</value>
+  </data>
+  <data name="Core.PmTableResolveFailed" xml:space="preserve">
+    <value>PM tablosu belirlenemedi (0x{0:X8}, dönen değerler: {1}).</value>
+  </data>
+  <data name="Core.PowerTableInvalidSize" xml:space="preserve">
+    <value>Geçersiz tablo boyutu.</value>
+  </data>
+  <data name="Core.SmbusTimeout" xml:space="preserve">
+    <value>{0} ms sonra SMBus kilidi beklenirken zaman aşımı.</value>
+  </data>
+  <data name="Core.SpdReadFailed" xml:space="preserve">
+    <value>0x{0:X2} adresindeki DIMM'in SPD'si okunamadı.</value>
+  </data>
+  <data name="Core.SpdReadIncomplete" xml:space="preserve">
+    <value>0x{0:X2} adresindeki DIMM'in SPD'sinin tamamı okunamadı.</value>
+  </data>
+  <data name="Core.WmiConnectFailed" xml:space="preserve">
+    <value>{0} ile bağlantı kurulamadı</value>
+  </data>
+  <data name="Core.WmiServiceNotRunning" xml:space="preserve">
+    <value>Windows Yönetim Araçları hizmeti çalışmıyor</value>
+  </data>
+  <data name="CoreLoading" xml:space="preserve">
+    <value>Çekirdek: {0}</value>
+  </data>
+  <data name="CoreMap" xml:space="preserve">
+    <value>Çekirdek haritası</value>
+  </data>
+  <data name="CoreStage.Aod" xml:space="preserve">
+    <value>AOD</value>
+  </data>
+  <data name="CoreStage.Apob" xml:space="preserve">
+    <value>APOB</value>
+  </data>
+  <data name="CoreStage.AsusWmi" xml:space="preserve">
+    <value>ASUS WMI</value>
+  </data>
+  <data name="CoreStage.Bclk" xml:space="preserve">
+    <value>BCLK</value>
+  </data>
+  <data name="CoreStage.Cpuid" xml:space="preserve">
+    <value>CPUID</value>
+  </data>
+  <data name="CoreStage.CpuTopology" xml:space="preserve">
+    <value>CPU topolojisi</value>
+  </data>
+  <data name="CoreStage.MemoryConfiguration" xml:space="preserve">
+    <value>Bellek yapılandırması</value>
+  </data>
+  <data name="CoreStage.PawnIoModules" xml:space="preserve">
+    <value>PawnIO modülleri</value>
+  </data>
+  <data name="CoreStage.PowerTable" xml:space="preserve">
+    <value>Güç tablosu</value>
+  </data>
+  <data name="CoreStage.Smu" xml:space="preserve">
+    <value>SMU</value>
+  </data>
+  <data name="CoreStage.SmuTest" xml:space="preserve">
+    <value>SMU testi</value>
+  </data>
+  <data name="CoreStage.SystemInfo" xml:space="preserve">
+    <value>Sistem bilgisi</value>
+  </data>
+  <data name="CornerRadius" xml:space="preserve">
+    <value>Köşe yuvarlaklığı (Win 11)</value>
+  </data>
+  <data name="CpuNameError" xml:space="preserve">
+    <value>CPU adı alınırken hata</value>
+  </data>
+  <data name="CreateDebugReportMenu" xml:space="preserve">
+    <value>Hata ayıklama raporu _oluştur, kaydet veya gönder...</value>
+  </data>
+  <data name="Current" xml:space="preserve">
+    <value>Geçerli</value>
+  </data>
+  <data name="CurrentReadings" xml:space="preserve">
+    <value>Geçerli değerler</value>
+  </data>
+  <data name="CurrentVersion" xml:space="preserve">
+    <value>Geçerli sürüm:</value>
+  </data>
+  <data name="Cycles" xml:space="preserve">
+    <value>Döngü</value>
+  </data>
+  <data name="DataA" xml:space="preserve">
+    <value>Veri A</value>
+  </data>
+  <data name="DataB" xml:space="preserve">
+    <value>Veri B</value>
+  </data>
+  <data name="DataRate" xml:space="preserve">
+    <value>Veri hızı</value>
+  </data>
+  <data name="Debug" xml:space="preserve">
+    <value>Debug</value>
+  </data>
+  <data name="DebugMenu" xml:space="preserve">
+    <value>_Debug</value>
+  </data>
+  <data name="DebugReport" xml:space="preserve">
+    <value>Hata ayıklama raporu</value>
+  </data>
+  <data name="DebugReportGenerationFailed" xml:space="preserve">
+    <value>Hata ayıklama raporu oluşturulurken hata oluştu:
+{0}</value>
+  </data>
+  <data name="DebugReportInstructions" xml:space="preserve">
+    <value>Rapor oluşturmak için Debug düğmesine tıklayın.</value>
+  </data>
+  <data name="DebugReportSaved" xml:space="preserve">
+    <value>Hata ayıklama raporu {0} olarak kaydedildi</value>
+  </data>
+  <data name="DebugReportSaveFailed" xml:space="preserve">
+    <value>Hata ayıklama raporu {0} konumuna kaydedilemedi:
+{1}</value>
+  </data>
+  <data name="DebugReportTimedOut" xml:space="preserve">
+    <value>Hata ayıklama raporu zamanında tamamlanmadı; toplanabilen verileri gösteriyor.</value>
+  </data>
+  <data name="DebugReportVersion" xml:space="preserve">
+    <value>Hata ayıklama raporu v{0}</value>
+  </data>
+  <data name="DebugReportWindow" xml:space="preserve">
+    <value>Rapor penceresi</value>
+  </data>
+  <data name="Decrease" xml:space="preserve">
+    <value>Azalt</value>
+  </data>
+  <data name="Default" xml:space="preserve">
+    <value>Varsayılan</value>
+  </data>
+  <data name="DefaultRadius" xml:space="preserve">
+    <value>Varsayılan yuvarlaklık</value>
+  </data>
+  <data name="DefaultTokens" xml:space="preserve">
+    <value>Varsayılan token'lar</value>
+  </data>
+  <data name="DeleteLiveFileOnExit" xml:space="preserve">
+    <value>ZenTimings kapanınca dosyayı sil</value>
+  </data>
+  <data name="DeleteLiveSnapshot" xml:space="preserve">
+    <value>Canlı anlık görüntü artık kapalı.
+
+Yazılan dosya silinsin mi?
+{0}</value>
+  </data>
+  <data name="DerivedByAmdOverclocking" xml:space="preserve">
+    <value>AMD Overclocking tarafından diğer seçeneklerden türetildi</value>
+  </data>
+  <data name="DescribeProblem" xml:space="preserve">
+    <value>Sorunu açıklayın: ne yaptınız, ne bekliyordunuz ve bunun yerine ne oldu.</value>
+  </data>
+  <data name="DfeTraining" xml:space="preserve">
+    <value>DFE ve 2D eğitimi</value>
+  </data>
+  <data name="DfeTrainingDescription" xml:space="preserve">
+    <value>RX/TX DFE ve RX2D/TX2D ayarları: BIOS seçeneği (önyüklenen APCB), APOB'un eğitim hakkında gösterdikleriyle yan yana</value>
+  </data>
+  <data name="DieDensity" xml:space="preserve">
+    <value>Kalıp yoğunluğu</value>
+  </data>
+  <data name="DifferencesOnly" xml:space="preserve">
+    <value>Yalnızca farklar</value>
+  </data>
+  <data name="Dimms" xml:space="preserve">
+    <value>DIMM'ler</value>
+  </data>
+  <data name="DimmSlot" xml:space="preserve">
+    <value>DIMM yuvası</value>
+  </data>
+  <data name="DimmsPerChannel" xml:space="preserve">
+    <value>DIMM/kanal</value>
+  </data>
+  <data name="DimmTemperature" xml:space="preserve">
+    <value>DIMM sıc.</value>
+  </data>
+  <data name="DisabledZero" xml:space="preserve">
+    <value>Devre dışı (0)</value>
+  </data>
+  <data name="DismissScreenshot" xml:space="preserve">
+    <value>Kapatmak için tıklayın veya Esc'ye basın</value>
+  </data>
+  <data name="DonatePayPal" xml:space="preserve">
+    <value>_PayPal ile bağış yap</value>
+  </data>
+  <data name="DonateRevolut" xml:space="preserve">
+    <value>_Revolut ile bağış yap</value>
+  </data>
+  <data name="Done" xml:space="preserve">
+    <value>Bitti</value>
+  </data>
+  <data name="DontCheckOnStartup" xml:space="preserve">
+    <value>Başlangıçta denetleme</value>
+  </data>
+  <data name="DontShowAgain" xml:space="preserve">
+    <value>Bir daha gösterme</value>
+  </data>
+  <data name="DownloadingUpdate" xml:space="preserve">
+    <value>Güncelleme indiriliyor...</value>
+  </data>
+  <data name="DownloadingVerificationFiles" xml:space="preserve">
+    <value>Doğrulama dosyaları indiriliyor...</value>
+  </data>
+  <data name="DramCaOdtHint" xml:space="preserve">
+    <value>DRAM CA ODT (MR11)</value>
+  </data>
+  <data name="DramCkCsOdtHint" xml:space="preserve">
+    <value>DRAM CK / CS ODT etkin (MR17 ODTD-CK / ODTD-CS)</value>
+  </data>
+  <data name="DramDqOdtHint" xml:space="preserve">
+    <value>DRAM DQ ODT (MR11)</value>
+  </data>
+  <data name="DramMaker" xml:space="preserve">
+    <value>DRAM üreticisi</value>
+  </data>
+  <data name="DramManufacturer" xml:space="preserve">
+    <value>DRAM üreticisi</value>
+  </data>
+  <data name="DramNonTargetDqOdtHint" xml:space="preserve">
+    <value>DRAM non-target DQ ODT (MR11 / MR41)</value>
+  </data>
+  <data name="DramPullDownStrengthHint" xml:space="preserve">
+    <value>DRAM pull-down sürücü gücü (MR3)</value>
+  </data>
+  <data name="DramStepping" xml:space="preserve">
+    <value>DRAM stepping</value>
+  </data>
+  <data name="DramVrefCaHint" xml:space="preserve">
+    <value>Eğitimin başladığı DRAM VrefCA (MR12)</value>
+  </data>
+  <data name="DramVrefDqHint" xml:space="preserve">
+    <value>Eğitimin başladığı DRAM VrefDQ (MR14 / MR15)</value>
+  </data>
+  <data name="DramWckOdtHint" xml:space="preserve">
+    <value>DRAM WCK ODT (MR18)</value>
+  </data>
+  <data name="Driver" xml:space="preserve">
+    <value>Sürücü</value>
+  </data>
+  <data name="DriverCleanupBusy" xml:space="preserve">
+    <value>inpoutx64 sürücüsü zaten durduruluyor veya şu anda kullanımda. Temizleme iptal edildi.</value>
+  </data>
+  <data name="DriverCleanupDisabledService" xml:space="preserve">
+    <value>inpoutx64 sürücü hizmeti devre dışı.
+
+Büyük olasılıkla bilerek devre dışı bırakıldı: bu sürücü için bir Windows güvenlik önlemiyle veya bir yönetici tarafından. Kaldırmak bunu geri alır ve ZenTimings bir sonraki başlatmada sürücüyü yeniden yükler.
+
+Hizmet yine de kaldırılsın mı?</value>
+  </data>
+  <data name="DriverCleanupDisabledServiceYesNo" xml:space="preserve">
+    <value>inpoutx64 sürücü hizmeti devre dışı.
+
+Büyük olasılıkla bilerek devre dışı bırakıldı: bu sürücü için bir Windows güvenlik önlemiyle veya bir yönetici tarafından. Kaldırmak bunu geri alır ve ZenTimings bir sonraki başlatmada sürücüyü yeniden yükler.
+
+Hizmet yine de kaldırılsın mı?
+
+Evet: sürücüyü ve hizmetini kaldır.
+Hayır: olduğu gibi bırak.</value>
+  </data>
+  <data name="DriverCleanupFileKept" xml:space="preserve">
+    <value>Hizmet kaldırıldı ancak sürücü dosyası silinemedi.</value>
+  </data>
+  <data name="DriverCleanupInUse" xml:space="preserve">
+    <value>inpoutx64 sürücüsü yüklü bırakıldı çünkü {0} onu kullanıyor.</value>
+  </data>
+  <data name="DriverCleanupRemoved" xml:space="preserve">
+    <value>inpoutx64 sürücüsü başarıyla kaldırıldı.</value>
+  </data>
+  <data name="DriverCleanupScmOpenFailed" xml:space="preserve">
+    <value>Hizmet Denetim Yöneticisi açılamadı. Hata: {0}</value>
+  </data>
+  <data name="DriverCleanupServiceDeleteFailed" xml:space="preserve">
+    <value>inpoutx64 sürücüsü durdu ancak hizmet silinemedi.</value>
+  </data>
+  <data name="DriverCleanupServiceOpenFailed" xml:space="preserve">
+    <value>inpoutx64 hizmeti açılamadı. Hata: {0}</value>
+  </data>
+  <data name="DriverCleanupServiceQueryFailed" xml:space="preserve">
+    <value>inpoutx64 hizmeti sorgulanamadı. Hata: {0}</value>
+  </data>
+  <data name="DriverCleanupServiceRemovedFileKept" xml:space="preserve">
+    <value>inpoutx64 hizmeti kaldırıldı ancak sürücü dosyası silinemedi.</value>
+  </data>
+  <data name="DriverCleanupStopFailed" xml:space="preserve">
+    <value>inpoutx64 sürücüsü durdurulamadı. Hata: {0}</value>
+  </data>
+  <data name="DriverCleanupStopTimeout" xml:space="preserve">
+    <value>inpoutx64 sürücüsü durdurulamadı. Başka bir uygulama kullanıyor olabilir. Temizleme iptal edildi.</value>
+  </data>
+  <data name="DriverError" xml:space="preserve">
+    <value>Sürücü hatası</value>
+  </data>
+  <data name="DriverUpdateDescription" xml:space="preserve">
+    <value>Yeni bir PawnIO sürücü sürümü mevcut. Güncelleme en iyi performansı, kararlılığı ve uyumluluğu sağlar.</value>
+  </data>
+  <data name="DriverUpdateRestartHint" xml:space="preserve">
+    <value>Güncelleme sistemin yeniden başlatılmasını gerektirebilir, ancak 'Daha sonra yeniden başlat'ı seçerek erteleyebilirsiniz. Uygulama, yeni sürümü yüklemeden önce önceki sürücüyü kaldırır.</value>
+  </data>
+  <data name="DriverUpdateTitle" xml:space="preserve">
+    <value>PawnIO sürücü güncellemesi mevcut</value>
+  </data>
+  <data name="DumpApobMenu" xml:space="preserve">
+    <value>_APOB tablosunu dök</value>
+  </data>
+  <data name="DumpingSpd" xml:space="preserve">
+    <value>{0} için SPD dökülüyor…</value>
+  </data>
+  <data name="DumpSpd" xml:space="preserve">
+    <value>SPD'yi dök</value>
+  </data>
+  <data name="EccDetected" xml:space="preserve">
+    <value>Hata düzeltmeli (ECC) bellek algılandı</value>
+  </data>
+  <data name="EccEnabled" xml:space="preserve">
+    <value>ECC etkin</value>
+  </data>
+  <data name="EmailHint" xml:space="preserve">
+    <value>Yalnızca yanıt istiyorsanız gerekli</value>
+  </data>
+  <data name="EnableAdvancedForDebug" xml:space="preserve">
+    <value>Hata ayıklama işlevleri gelişmiş mod gerektirir.
+
+Şimdi açmak ister misiniz (uygulama otomatik olarak yeniden başlar)?</value>
+  </data>
+  <data name="EnabledOne" xml:space="preserve">
+    <value>Etkin (1)</value>
+  </data>
+  <data name="EnableLiveSnapshot" xml:space="preserve">
+    <value>Canlı anlık görüntü dosyasını etkinleştir</value>
+  </data>
+  <data name="EndAddress" xml:space="preserve">
+    <value>Bitiş</value>
+  </data>
+  <data name="Entries" xml:space="preserve">
+    <value>Girdiler</value>
+  </data>
+  <data name="Error" xml:space="preserve">
+    <value>Hata</value>
+  </data>
+  <data name="ErrorsOnly" xml:space="preserve">
+    <value>Yalnızca hatalar</value>
+  </data>
+  <data name="Event" xml:space="preserve">
+    <value>Olay</value>
+  </data>
+  <data name="EventCount" xml:space="preserve">
+    <value>{0} olay</value>
+  </data>
+  <data name="EventLog" xml:space="preserve">
+    <value>Olay günlüğü</value>
+  </data>
+  <data name="EventLogSentence" xml:space="preserve">
+    <value>Olay günlüğü</value>
+  </data>
+  <data name="Exit" xml:space="preserve">
+    <value>Çıkış</value>
+  </data>
+  <data name="ExitMenu" xml:space="preserve">
+    <value>_Çıkış</value>
+  </data>
+  <data name="ExpoBadChecksum" xml:space="preserve">
+    <value>{0} (hatalı sağlama toplamı)</value>
+  </data>
+  <data name="ExpoProfileOneTaa" xml:space="preserve">
+    <value>Profil 1 tAA</value>
+  </data>
+  <data name="ExpoProfileOneTck" xml:space="preserve">
+    <value>Profil 1 tCK</value>
+  </data>
+  <data name="ExpoProfiles" xml:space="preserve">
+    <value>EXPO profilleri</value>
+  </data>
+  <data name="ExpoRevision" xml:space="preserve">
+    <value>EXPO revizyonu</value>
+  </data>
+  <data name="Export" xml:space="preserve">
+    <value>Dışa aktar</value>
+  </data>
+  <data name="ExportAllTimings" xml:space="preserve">
+    <value>Zamanlamalar, tüm kanallar</value>
+  </data>
+  <data name="ExportAod" xml:space="preserve">
+    <value>AOD tablosu (DDR5 / LPDDR5)</value>
+  </data>
+  <data name="ExportApob" xml:space="preserve">
+    <value>APOB tablosu (DDR5 / LPDDR5)</value>
+  </data>
+  <data name="ExportBiosMemoryController" xml:space="preserve">
+    <value>BIOS bellek denetleyicisi (DDR4 / LPDDR4)</value>
+  </data>
+  <data name="ExportDimmReadings" xml:space="preserve">
+    <value>DIMM voltajları ve sıcaklıkları (DDR5 / LPDDR5)</value>
+  </data>
+  <data name="ExportMemoryRegisters" xml:space="preserve">
+    <value>Bellek denetleyicisi yazmaçları (düşük seviye, DDR5 / LPDDR5)</value>
+  </data>
+  <data name="ExportMenu" xml:space="preserve">
+    <value>Dışa aktar...</value>
+  </data>
+  <data name="ExportPowerTable" xml:space="preserve">
+    <value>Güç tablosu (saatler, SoC voltajları)</value>
+  </data>
+  <data name="ExportSaved" xml:space="preserve">
+    <value>{0} olarak kaydedildi</value>
+  </data>
+  <data name="ExportSpd" xml:space="preserve">
+    <value>SPD, XMP/EXPO profilleri, PMIC ayarı (DDR5 / LPDDR5)</value>
+  </data>
+  <data name="ExportSystem" xml:space="preserve">
+    <value>Sistem (CPU, anakart, BIOS, SMU)</value>
+  </data>
+  <data name="ExpoVersion" xml:space="preserve">
+    <value>EXPO sürümü</value>
+  </data>
+  <data name="ExtendedDriver" xml:space="preserve">
+    <value>Genişletilmiş</value>
+  </data>
+  <data name="ExtractingUpdate" xml:space="preserve">
+    <value>Güncelleme ayıklanıyor...</value>
+  </data>
+  <data name="FewerThanTwoDfeTaps" xml:space="preserve">
+    <value>1 veya kapalı (tap 2 kullanılmıyor)</value>
+  </data>
+  <data name="FileMenu" xml:space="preserve">
+    <value>_Dosya</value>
+  </data>
+  <data name="FileName" xml:space="preserve">
+    <value>Dosya adı</value>
+  </data>
+  <data name="FileNotFound" xml:space="preserve">
+    <value>Dosya bulunamadı</value>
+  </data>
+  <data name="FileWriteFailed" xml:space="preserve">
+    <value>Dosya yazılırken hata:
+{0}</value>
+  </data>
+  <data name="Format" xml:space="preserve">
+    <value>Biçim:</value>
+  </data>
+  <data name="FromAmdCbs" xml:space="preserve">
+    <value>AMD CBS menüsünden ayarlandı</value>
+  </data>
+  <data name="FromAmdOverclocking" xml:space="preserve">
+    <value>AMD Overclocking menüsünden ayarlandı</value>
+  </data>
+  <data name="FromOxideApcb" xml:space="preserve">
+    <value>Oxide'ın amd-apcb projesinden alınan ad</value>
+  </data>
+  <data name="FullDesktop" xml:space="preserve">
+    <value>Tüm masaüstü</value>
+  </data>
+  <data name="General" xml:space="preserve">
+    <value>Genel</value>
+  </data>
+  <data name="Group" xml:space="preserve">
+    <value>Grup</value>
+  </data>
+  <data name="Hardware" xml:space="preserve">
+    <value>Donanım</value>
+  </data>
+  <data name="Height" xml:space="preserve">
+    <value>Yükseklik</value>
+  </data>
+  <data name="HeightWithHeatSpreader" xml:space="preserve">
+    <value>{0}, soğutuculu</value>
+  </data>
+  <data name="HelpMenu" xml:space="preserve">
+    <value>_Yardım</value>
+  </data>
+  <data name="HiddenValue" xml:space="preserve">
+    <value>(gizli)</value>
+  </data>
+  <data name="Hide" xml:space="preserve">
+    <value>Gizle</value>
+  </data>
+  <data name="HideAllFans" xml:space="preserve">
+    <value>Tüm fanları gizle</value>
+  </data>
+  <data name="HideAllTemperatures" xml:space="preserve">
+    <value>Tüm sıcaklıkları gizle</value>
+  </data>
+  <data name="HideAllVoltages" xml:space="preserve">
+    <value>Tüm voltajları gizle</value>
+  </data>
+  <data name="HideAllZeroSensors" xml:space="preserve">
+    <value>Sıfır değerli tüm sensörleri gizle</value>
+  </data>
+  <data name="HideSelected" xml:space="preserve">
+    <value>Seçilenleri gizle</value>
+  </data>
+  <data name="HtmlFileFilter" xml:space="preserve">
+    <value>HTML dosyaları (*.html)|*.html|Tüm dosyalar (*.*)|*.*</value>
+  </data>
+  <data name="ImpedanceTable" xml:space="preserve">
+    <value>Empedans tablosu</value>
+  </data>
+  <data name="IncludeErrorDetails" xml:space="preserve">
+    <value>Hata ayrıntılarını ekle</value>
+  </data>
+  <data name="IncludeLegend" xml:space="preserve">
+    <value>Kısa bir açıklama ekle (yapay zekâ asistanlarının dosyayı okumasına yardımcı olur)</value>
+  </data>
+  <data name="IncludeScreenshot" xml:space="preserve">
+    <value>Ekran görüntüsü ekle</value>
+  </data>
+  <data name="IncludeSerialNumbers" xml:space="preserve">
+    <value>Bellek modülü seri numaralarını ekle</value>
+  </data>
+  <data name="Increase" xml:space="preserve">
+    <value>Artır</value>
+  </data>
+  <data name="Info" xml:space="preserve">
+    <value>Bilgi</value>
+  </data>
+  <data name="Initializing" xml:space="preserve">
+    <value>Başlatılıyor...</value>
+  </data>
+  <data name="InpOutDriverNotResponding" xml:space="preserve">
+    <value>G/Ç sürücüsü yanıt vermiyor veya yüklü değil.</value>
+  </data>
+  <data name="InpOutDriverUnavailable" xml:space="preserve">
+    <value>{0}
+
+Sürücü olmadan {1}. ZenTimings'in geri kalanı her zamanki gibi çalışır. Bu mesajı Seçenekler'den yeniden açabilirsiniz.</value>
+  </data>
+  <data name="InstallPawnIo" xml:space="preserve">
+    <value>PawnIO'yu yükle</value>
+  </data>
+  <data name="Instance" xml:space="preserve">
+    <value>Örnek</value>
+  </data>
+  <data name="Interleaved" xml:space="preserve">
+    <value>Serpiştirilmiş</value>
+  </data>
+  <data name="InterleaveMode" xml:space="preserve">
+    <value>Serpiştirme modu</value>
+  </data>
+  <data name="InterleaveModeDetails" xml:space="preserve">
+    <value>0x{0:X} (yetenek 0x{1:X}, boyut 0x{2:X})</value>
+  </data>
+  <data name="InvalidEmail" xml:space="preserve">
+    <value>Bu e-posta adresi doğru görünmüyor. Düzeltin veya alanı boş bırakın.</value>
+  </data>
+  <data name="IoDriver" xml:space="preserve">
+    <value>IO sürücüsü</value>
+  </data>
+  <data name="IODriver.AntiCheatActive" xml:space="preserve">
+    <value>Bir anti-cheat sürücüsü çalışıyor ve büyük olasılıkla G/Ç sürücüsünü engelliyor: {0}.</value>
+  </data>
+  <data name="IODriver.DeviceAccessDenied" xml:space="preserve">
+    <value>ZenTimings yönetici olarak çalışmasına rağmen InpOut aygıtına erişim reddedildi. Başka bir uygulama veya bir anti-cheat aygıtı kısıtlamış.</value>
+  </data>
+  <data name="IODriver.DllBadImage" xml:space="preserve">
+    <value>{0} bozuk veya bu Windows sürümü için oluşturulmamış.</value>
+  </data>
+  <data name="IODriver.DllBlockedByAntivirus" xml:space="preserve">
+    <value>Virüsten koruma yazılımınız {0} dosyasını engelledi.</value>
+  </data>
+  <data name="IODriver.DllBlockedByPolicy" xml:space="preserve">
+    <value>Windows {0} dosyasını ilkeyle engelledi (Smart App Control, AppLocker veya Grup İlkesi).</value>
+  </data>
+  <data name="IODriver.DllDependencyMissing" xml:space="preserve">
+    <value>{0} yüklenemedi çünkü ihtiyaç duyduğu bir kitaplık eksik.</value>
+  </data>
+  <data name="IODriver.DllLoadFailed" xml:space="preserve">
+    <value>{0} yüklenemedi: {1}.</value>
+  </data>
+  <data name="IODriver.DllMissing" xml:space="preserve">
+    <value>{0} ZenTimings klasöründe bulunamadı.</value>
+  </data>
+  <data name="IODriver.DriverBlockedByBlocklist" xml:space="preserve">
+    <value>Windows InpOut sürücüsünün yüklenmesini engelledi. Sürücü büyük olasılıkla açık olan Microsoft Güvenlik Açığı Bulunan Sürücü Engelleme Listesi'nde.</value>
+  </data>
+  <data name="IODriver.DriverBlockedByHvci" xml:space="preserve">
+    <value>Windows InpOut sürücüsünün yüklenmesini engelledi. Bellek Bütünlüğü (HVCI) açık ve onunla uyumlu olmayan sürücülere izin vermiyor.</value>
+  </data>
+  <data name="IODriver.DriverBlockedByPolicy" xml:space="preserve">
+    <value>Windows InpOut sürücüsünün yüklenmesini engelledi. Nedeni Bellek Bütünlüğü, Güvenlik Açığı Bulunan Sürücü Engelleme Listesi veya bir kod bütünlüğü ilkesi olabilir.</value>
+  </data>
+  <data name="IODriver.DriverFileDeleted" xml:space="preserve">
+    <value>InpOut sürücü dosyası eksik: büyük olasılıkla bir virüsten koruma yazılımı tarafından silindi.</value>
+  </data>
+  <data name="IODriver.DriverFileNotFound" xml:space="preserve">
+    <value>Hizmetin işaret ettiği InpOut sürücü dosyası bulunamadı.</value>
+  </data>
+  <data name="IODriver.DriverSignatureRejected" xml:space="preserve">
+    <value>Windows InpOut sürücü dosyasının imzasını reddetti (imzasız, kurcalanmış veya imzalama sertifikası artık kabul edilmiyor).</value>
+  </data>
+  <data name="IODriver.DriverStartFailed" xml:space="preserve">
+    <value>InpOut sürücü hizmeti başlatılamadı: {0}.</value>
+  </data>
+  <data name="IODriver.FixAntiCheatActive" xml:space="preserve">
+    <value>Oyunu ve anti-cheat'ini kapatın (veya hizmetini durdurun), ardından ZenTimings'i yeniden başlatın. Bazı anti-cheat'ler bilgisayar yeniden başlatılana kadar etkin kalır.</value>
+  </data>
+  <data name="IODriver.FixDeviceAccessDenied" xml:space="preserve">
+    <value>Diğer donanım izleme araçlarını ve anti-cheat yazılımlarını kapatın, ardından bilgisayarı yeniden başlatın.</value>
+  </data>
+  <data name="IODriver.FixDllBadImage" xml:space="preserve">
+    <value>ZenTimings'i yeniden indirin ve tüm klasörü değiştirin.</value>
+  </data>
+  <data name="IODriver.FixDllBlockedByAntivirus" xml:space="preserve">
+    <value>ZenTimings klasörünü virüsten koruma istisnalarına ekleyin, dosyayı karantinadan geri yükleyin ve ZenTimings'i yeniden başlatın.</value>
+  </data>
+  <data name="IODriver.FixDllBlockedByPolicy" xml:space="preserve">
+    <value>Smart App Control'ü kapatın (Windows Güvenliği &gt; Uygulama ve tarayıcı denetimi) veya ilkede ZenTimings'e izin verin, ardından yeniden başlatın.</value>
+  </data>
+  <data name="IODriver.FixDllDependencyMissing" xml:space="preserve">
+    <value>En son Microsoft Visual C++ Redistributable (x64) paketini yükleyin ve ZenTimings klasörünün tamamen ayıklandığından emin olun.</value>
+  </data>
+  <data name="IODriver.FixDllLoadFailed" xml:space="preserve">
+    <value>ZenTimings'i yeniden indirin, kendi klasörüne ayıklayın ve yönetici olarak başlatın.</value>
+  </data>
+  <data name="IODriver.FixDllMissing" xml:space="preserve">
+    <value>ZenTimings'i yeniden yükleyin veya yeniden ayıklayın. Dosya kaybolmaya devam ederse büyük olasılıkla virüsten koruma yazılımınız siliyor: ZenTimings klasörünü istisnalarına ekleyin ve dosyayı geri yükleyin.</value>
+  </data>
+  <data name="IODriver.FixDriverBlocked" xml:space="preserve">
+    <value>Sürücüye izin vermek için Bellek Bütünlüğü'nü (Windows Güvenliği &gt; Cihaz güvenliği &gt; Çekirdek yalıtımı) ve/veya Microsoft Güvenlik Açığı Bulunan Sürücü Engelleme Listesi'ni kapatın, ardından bilgisayarı yeniden başlatın. Bu korumaların yalnızca ZenTimings için değil, tüm sistem için kapatıldığını unutmayın.</value>
+  </data>
+  <data name="IODriver.FixDriverFileDeleted" xml:space="preserve">
+    <value>Dosyayı virüsten koruma karantinasından geri yükleyin veya sürücünün yeniden ayıklanması için ZenTimings'i yeniden başlatın ve ZenTimings klasörünü virüsten koruma istisnalarına ekleyin.</value>
+  </data>
+  <data name="IODriver.FixDriverFileNotFound" xml:space="preserve">
+    <value>Sürücünün yeniden ayıklanması için ZenTimings'i yeniden başlatın. Dosya kaybolursa büyük olasılıkla bir virüsten koruma yazılımı siliyor.</value>
+  </data>
+  <data name="IODriver.FixDriverSignatureRejected" xml:space="preserve">
+    <value>Değiştirilmemiş bir sürücü için ZenTimings'i yeniden indirin. Sorun devam ederse Smart App Control veya Bellek Bütünlüğü engelliyor olabilir (ayrıntılara bakın).</value>
+  </data>
+  <data name="IODriver.FixDriverStartFailed" xml:space="preserve">
+    <value>Bilgisayarı yeniden başlatın ve ZenTimings'i yönetici olarak başlatın.</value>
+  </data>
+  <data name="IODriver.FixNotDetermined" xml:space="preserve">
+    <value>InpOut veya WinIo sürücüsünü kullanan diğer araçları (HWiNFO, OpenHardwareMonitor, oyun anti-cheat'leri) kapatın, bilgisayarı yeniden başlatın ve ZenTimings'i yönetici olarak çalıştırın.</value>
+  </data>
+  <data name="IODriver.FixRecovered" xml:space="preserve">
+    <value>Kullanmak için ZenTimings'i yeniden başlatın.</value>
+  </data>
+  <data name="IODriver.FixRunAsAdministrator" xml:space="preserve">
+    <value>ZenTimings'i kapatın ve "Yönetici olarak çalıştır" ile yeniden başlatın.</value>
+  </data>
+  <data name="IODriver.FixRunningButNotAvailableAtStart" xml:space="preserve">
+    <value>ZenTimings'i yeniden başlatın. Bu tekrarlanırsa hizmet başlangıç türünü (ayrıntılara bakın) ve sürücüyü başka neyin başlatıp durdurduğunu denetleyin.</value>
+  </data>
+  <data name="IODriver.FixRunningButNotResponding" xml:space="preserve">
+    <value>Başka bir uygulama sürücüyü özel bir durumda tutuyor veya sürücü silinmek üzere işaretlenmiş olabilir. Diğer donanım izleme araçlarını kapatın; bilgisayarı yeniden başlatmak da sorunu giderir ancak gerekli değildir.</value>
+  </data>
+  <data name="IODriver.FixServiceAccessDenied" xml:space="preserve">
+    <value>Diğer güvenlik veya anti-cheat yazılımlarını kapatın ve bilgisayarı yeniden başlatın.</value>
+  </data>
+  <data name="IODriver.FixServiceConfigChanged" xml:space="preserve">
+    <value>Yönetici komut isteminde "sc config inpoutx64 start= demand" ile geri ayarlayın, ardından ZenTimings'i yeniden başlatın. Bu reddedilirse sürücü hizmetini kaldırmak için ZenTimings klasöründeki uninstall_inpoutx64_driver.bat dosyasını yönetici olarak çalıştırın.</value>
+  </data>
+  <data name="IODriver.FixServiceConfigChangedManaged" xml:space="preserve">
+    <value>Yönetici komut isteminde "sc config inpoutx64 start= demand" ile geri ayarlayın, ardından ZenTimings'i yeniden başlatın. Bu reddedilirse hizmeti kendiniz kaldırmak yerine BT yöneticinize başvurun (bu bilgisayar bir kuruluş tarafından yönetiliyor gibi görünüyor).</value>
+  </data>
+  <data name="IODriver.FixServiceDisabled" xml:space="preserve">
+    <value>Siz devre dışı bırakmadıysanız, büyük olasılıkla bu sürücünün bilinen güvenlik sorunları nedeniyle bir Windows güncellemesi veya güvenlik aracı yaptı. Sürücüyü yeniden kullanmak için uninstall_inpoutx64_driver.bat dosyasını ZenTimings klasöründen yönetici olarak çalıştırın veya Seçenekler bölümünde “Kapanışta inpoutx64 sürücüsünü kaldır” seçeneğini açıp ZenTimings’i kapatın (devre dışı bir hizmeti kaldırmadan önce sorar). ZenTimings, bir sonraki başlatılışında sürücüyü yeniden yükler. Korumayı kaldırdığı için bunu yalnızca sürücüye güveniyorsanız yapın.</value>
+  </data>
+  <data name="IODriver.FixServiceDisabledManaged" xml:space="preserve">
+    <value>Değiştirmeden önce BT yöneticinize başvurun: büyük olasılıkla bilerek devre dışı bırakıldı ve yeniden etkinleştirmek veya kaldırmak kuruluşunuzun ayarlarını atlatır.</value>
+  </data>
+  <data name="IODriver.FixServiceNotCreated" xml:space="preserve">
+    <value>Bilgisayarı yeniden başlatın ve ZenTimings'i yönetici olarak başlatın. Hâlâ başarısız olursa Bellek Bütünlüğü ve Microsoft Güvenlik Açığı Bulunan Sürücü Engelleme Listesi'nin sürücüyü engellemediğini denetleyin (ayrıntılara bakın).</value>
+  </data>
+  <data name="IODriver.FixServiceStartDenied" xml:space="preserve">
+    <value>Güvenlik veya anti-cheat yazılımlarını kapatın ve ZenTimings'i yeniden başlatın.</value>
+  </data>
+  <data name="IODriver.FixWaitForDriverUser" xml:space="preserve">
+    <value>{0} programını kapatın: sürücüyü açık tutuyor. Hizmet, onu kullanan tüm programlar kapandığında kendiliğinden düzelir; ardından ZenTimings'i yeniden başlatın. Bilgisayarı yeniden başlatmak da sorunu giderir ancak gerekli değildir. Programlar kapandıktan sonra da takılı kalırsa sürücü hizmetini kaldırmak için ZenTimings klasöründeki uninstall_inpoutx64_driver.bat dosyasını yönetici olarak çalıştırın.</value>
+  </data>
+  <data name="IODriver.FixWaitForDriverUserManaged" xml:space="preserve">
+    <value>{0} programını kapatın: sürücüyü açık tutuyor. Hizmet, onu kullanan tüm programlar kapandığında kendiliğinden düzelir; ardından ZenTimings'i yeniden başlatın. Bilgisayarı yeniden başlatmak da sorunu giderir ancak gerekli değildir. Programlar kapandıktan sonra da takılı kalırsa hizmeti kendiniz kaldırmak yerine BT yöneticinize başvurun (bu bilgisayar bir kuruluş tarafından yönetiliyor gibi görünüyor).</value>
+  </data>
+  <data name="IODriver.FixWaitForDriverUsers" xml:space="preserve">
+    <value>G/Ç sürücülerini kullanan programları (HWiNFO, diğer donanım izleyicileri, diğer ZenTimings pencereleri, oyun anti-cheat'leri) kapatın. Hizmet, bunlar kapandığında kendiliğinden düzelir; ardından ZenTimings'i yeniden başlatın. Bilgisayarı yeniden başlatmak da sorunu giderir ancak gerekli değildir. Programlar kapandıktan sonra da takılı kalırsa sürücü hizmetini kaldırmak için ZenTimings klasöründeki uninstall_inpoutx64_driver.bat dosyasını yönetici olarak çalıştırın.</value>
+  </data>
+  <data name="IODriver.FixWaitForDriverUsersManaged" xml:space="preserve">
+    <value>G/Ç sürücülerini kullanan programları (HWiNFO, diğer donanım izleyicileri, diğer ZenTimings pencereleri, oyun anti-cheat'leri) kapatın. Hizmet, bunlar kapandığında kendiliğinden düzelir; ardından ZenTimings'i yeniden başlatın. Bilgisayarı yeniden başlatmak da sorunu giderir ancak gerekli değildir. Programlar kapandıktan sonra da takılı kalırsa hizmeti kendiniz kaldırmak yerine BT yöneticinize başvurun (bu bilgisayar bir kuruluş tarafından yönetiliyor gibi görünüyor).</value>
+  </data>
+  <data name="IODriver.NotAdministrator" xml:space="preserve">
+    <value>ZenTimings yönetici olarak çalışmıyor, bu nedenle G/Ç sürücüsü yüklenemiyor veya açılamıyor.</value>
+  </data>
+  <data name="IODriver.NotDetermined" xml:space="preserve">
+    <value>G/Ç sürücüsü yüklü değil ve kesin neden belirlenemedi.</value>
+  </data>
+  <data name="IODriver.Recovered" xml:space="preserve">
+    <value>InpOut sürücü hizmeti durdurulmuştu. Şimdi başlatılabilir.</value>
+  </data>
+  <data name="IODriver.RunningButNotAvailableAtStart" xml:space="preserve">
+    <value>InpOut sürücüsü çalışıyor ve şimdi açılabilir, ancak ZenTimings başladığında kullanılamıyordu. Büyük olasılıkla o anda durdurulmuş veya engellenmişti ve sonradan başladı.</value>
+  </data>
+  <data name="IODriver.RunningButNotResponding" xml:space="preserve">
+    <value>InpOut sürücü hizmeti çalışıyor ancak ZenTimings onunla iletişim kuramadı.</value>
+  </data>
+  <data name="IODriver.ServiceAccessDenied" xml:space="preserve">
+    <value>ZenTimings yönetici olarak çalışmasına rağmen InpOut sürücü hizmetine erişim reddedildi. Büyük olasılıkla bir güvenlik ürünü veya anti-cheat onu koruyor.</value>
+  </data>
+  <data name="IODriver.ServiceConfigChanged" xml:space="preserve">
+    <value>InpOut sürücü hizmeti durdurulmuş ve başlatılamıyor: başlangıç türü "{0}", ancak sürücü isteğe bağlı olarak yüklenmiş. Başka bir program veya bir ince ayar hizmet ayarlarını değiştirdi.</value>
+  </data>
+  <data name="IODriver.ServiceDisabled" xml:space="preserve">
+    <value>InpOut sürücü hizmeti devre dışı (başlangıç türü 4 olarak ayarlı), bu nedenle Windows onu yüklemez. Bu büyük olasılıkla kasıtlıdır: bu sürücü için bir Windows veya Microsoft güvenlik önlemi, bir güvenlik aracı veya bir yönetici sürücüleri bu şekilde kapatabilir.</value>
+  </data>
+  <data name="IODriver.ServiceMarkedForDeletion" xml:space="preserve">
+    <value>InpOut sürücü hizmeti silinmek üzere işaretlenmiş, bu nedenle başlatılamıyor. Bir program sürücüyü hâlâ açık tutarken başka bir uygulama onu kaldırdı.</value>
+  </data>
+  <data name="IODriver.ServiceNotCreated" xml:space="preserve">
+    <value>InpOut sürücü hizmeti oluşturulmadı. Başka bir uygulama kaldırmış olabilir ya da Windows veya bir güvenlik ürünü sürücüyü yüklemeyi reddetti.</value>
+  </data>
+  <data name="IODriver.ServiceStartDenied" xml:space="preserve">
+    <value>Windows InpOut sürücü hizmetinin başlatılmasını reddetti. Büyük olasılıkla bir güvenlik yazılımı veya anti-cheat hizmet denetim yöneticisini koruyor.</value>
+  </data>
+  <data name="IODriver.ServiceStopPending" xml:space="preserve">
+    <value>InpOut sürücü hizmeti "durduruluyor" durumunda, bu nedenle şu anda kullanılamıyor. Bir program sürücüyü açık tuttuğu sürece Windows durdurmayı tamamlayamaz; örneğin başka bir uygulama onu kaldırmaya çalıştıktan sonra.</value>
+  </data>
+  <data name="IODriverDetailLine" xml:space="preserve">
+    <value>- {0}</value>
+  </data>
+  <data name="IODriverFeature.BclkDetection" xml:space="preserve">
+    <value>BCLK algılama kullanılamıyor</value>
+  </data>
+  <data name="IODriverFeature.MemoryImpedance" xml:space="preserve">
+    <value>bellek empedans değerleri (ProcODT, RTT, sürücü güçleri) kullanılamıyor</value>
+  </data>
+  <data name="IODriverFeature.MemoryImpedanceBclkDetection" xml:space="preserve">
+    <value>bellek empedans değerleri (ProcODT, RTT, sürücü güçleri) ve BCLK algılama kullanılamıyor</value>
+  </data>
+  <data name="IODriverHeadlineAndFix" xml:space="preserve">
+    <value>{0}
+
+{1}</value>
+  </data>
+  <data name="IODriverStartType.Automatic" xml:space="preserve">
+    <value>otomatik</value>
+  </data>
+  <data name="IODriverStartType.Boot" xml:space="preserve">
+    <value>önyükleme</value>
+  </data>
+  <data name="IODriverStartType.Disabled" xml:space="preserve">
+    <value>DEVRE DIŞI</value>
+  </data>
+  <data name="IODriverStartType.Manual" xml:space="preserve">
+    <value>el ile</value>
+  </data>
+  <data name="IODriverStartType.System" xml:space="preserve">
+    <value>sistem</value>
+  </data>
+  <data name="IODriverStartType.Unknown" xml:space="preserve">
+    <value>bilinmiyor ({0})</value>
+  </data>
+  <data name="IODriverTextAndDetails" xml:space="preserve">
+    <value>{0}
+
+Ayrıntılar:
+{1}</value>
+  </data>
+  <data name="JedecBase" xml:space="preserve">
+    <value>JEDEC temel</value>
+  </data>
+  <data name="JsonFileFilter" xml:space="preserve">
+    <value>JSON dosyaları (*.json)|*.json|Tüm dosyalar (*.*)|*.*</value>
+  </data>
+  <data name="KnownTokens" xml:space="preserve">
+    <value>{0} bilinen token (AM5 / Phoenix / Strix CBS ve AOD)</value>
+  </data>
+  <data name="Language" xml:space="preserve">
+    <value>Dil</value>
+  </data>
+  <data name="LanguageName" xml:space="preserve">
+    <value>Türkçe</value>
+  </data>
+  <data name="LanguageRestartHint" xml:space="preserve">
+    <value>Dil değişikliğini uygulamak için ZenTimings'i yeniden başlatın.</value>
+  </data>
+  <data name="LastMemoryTraining" xml:space="preserve">
+    <value>Son bellek eğitimi</value>
+  </data>
+  <data name="Later" xml:space="preserve">
+    <value>Daha sonra</value>
+  </data>
+  <data name="LayoutProfile" xml:space="preserve">
+    <value>Düzen profili</value>
+  </data>
+  <data name="LeaveServiceAsIs" xml:space="preserve">
+    <value>Olduğu gibi bırak</value>
+  </data>
+  <data name="LegacyDriver" xml:space="preserve">
+    <value>Eski</value>
+  </data>
+  <data name="LiveSnapshot" xml:space="preserve">
+    <value>Canlı anlık görüntü</value>
+  </data>
+  <data name="LiveSnapshotActiveHint" xml:space="preserve">
+    <value>Canlı anlık görüntü açık, değiştirmek için tıklayın
+{0}
+Otomatik yenilemeyle, en fazla {1:0.#} sn'de bir yazılır</value>
+  </data>
+  <data name="LiveSnapshotDescription" xml:space="preserve">
+    <value>Varsayılan olarak kapalı. Açıkken dosya, ana pencere yenilemesiyle birlikte (gelişmiş modda otomatik yenileme) yeniden yazılır, ek donanım okuması yapılmaz. Yazmayı durdurmak ve dosyayı kaldırmak için burada kapatıp Tamam'a basın.</value>
+  </data>
+  <data name="LiveSnapshotFile" xml:space="preserve">
+    <value>Canlı anlık görüntü dosyası</value>
+  </data>
+  <data name="LiveSnapshotFileCollision" xml:space="preserve">
+    <value>{0} zaten var ve bir ZenTimings anlık görüntüsü değil, başka bir dosya adı seçin.</value>
+  </data>
+  <data name="LiveSnapshotFolder" xml:space="preserve">
+    <value>Canlı anlık görüntü dosyası klasörü</value>
+  </data>
+  <data name="LiveSnapshotInterval" xml:space="preserve">
+    <value>En fazla şu aralıkla yaz</value>
+  </data>
+  <data name="LiveSnapshotIntervalRange" xml:space="preserve">
+    <value>Aralık {0} ile {1} saniye arasında olmalıdır.</value>
+  </data>
+  <data name="LiveSnapshotInvalidName" xml:space="preserve">
+    <value>Bu dosya adı kullanılamaz, "{0}" deneyin.</value>
+  </data>
+  <data name="LiveSnapshotLinkedFolder" xml:space="preserve">
+    <value>{0} bir bağlantı, içine yazılmıyor.</value>
+  </data>
+  <data name="LiveSnapshotMenu" xml:space="preserve">
+    <value>Canlı anlık görüntü dosyası...</value>
+  </data>
+  <data name="LiveSnapshotPrivacyHint" xml:space="preserve">
+    <value>Seri numaraları dosyaya asla yazılmaz. Seçilen klasöre yazabilen herkes dosyayı değiştirebilir; başka programlar dosyaya güveniyorsa onu güvendiğiniz bir klasörde tutun.</value>
+  </data>
+  <data name="LiveSnapshotUseAppFolder" xml:space="preserve">
+    <value>Dosyayı ZenTimings'in yanına yaz</value>
+  </data>
+  <data name="LiveSnapshotWriteFailed" xml:space="preserve">
+    <value>Canlı anlık görüntü dosyası yazılamadı.
+{0}</value>
+  </data>
+  <data name="LoadAdvancedTimingsError" xml:space="preserve">
+    <value>Gelişmiş zamanlamalar yüklenemedi:
+{0}</value>
+  </data>
+  <data name="LoadAdvancedTimingsFailed" xml:space="preserve">
+    <value>Gelişmiş zamanlamalar yüklenemedi.</value>
+  </data>
+  <data name="Loading" xml:space="preserve">
+    <value>Yükleniyor...</value>
+  </data>
+  <data name="LoadModuleDataFailed" xml:space="preserve">
+    <value>Modül verileri yüklenirken hata:
+{0}</value>
+  </data>
+  <data name="LoadModulesFailed" xml:space="preserve">
+    <value>Modüller yüklenirken hata: {0}</value>
+  </data>
+  <data name="Location" xml:space="preserve">
+    <value>Konum</value>
+  </data>
+  <data name="Logical" xml:space="preserve">
+    <value>Mantıksal</value>
+  </data>
+  <data name="LogicalCore" xml:space="preserve">
+    <value>Mantıksal çekirdek</value>
+  </data>
+  <data name="MainWindowContents" xml:space="preserve">
+    <value>Ana pencerenin gösterdikleri</value>
+  </data>
+  <data name="ManageSensors" xml:space="preserve">
+    <value>Sensörleri yönet</value>
+  </data>
+  <data name="Manufactured" xml:space="preserve">
+    <value>Üretim</value>
+  </data>
+  <data name="Manufacturer" xml:space="preserve">
+    <value>Üretici</value>
+  </data>
+  <data name="Max" xml:space="preserve">
+    <value>Maks.</value>
+  </data>
+  <data name="Maximize" xml:space="preserve">
+    <value>Ekranı kapla</value>
+  </data>
+  <data name="MbistResult" xml:space="preserve">
+    <value>MBIST sonucu</value>
+  </data>
+  <data name="MemoryBoost" xml:space="preserve">
+    <value>Memory boost</value>
+  </data>
+  <data name="MemoryConfiguration" xml:space="preserve">
+    <value>Bellek yapılandırması</value>
+  </data>
+  <data name="MemoryController" xml:space="preserve">
+    <value>Bellek denetleyicisi</value>
+  </data>
+  <data name="MemoryControllerReadFailed" xml:space="preserve">
+    <value>Bellek denetleyicisi yapılandırması okunamadı.</value>
+  </data>
+  <data name="MemoryMap" xml:space="preserve">
+    <value>Bellek haritası</value>
+  </data>
+  <data name="MemoryModule" xml:space="preserve">
+    <value>Modül</value>
+  </data>
+  <data name="MemoryModules" xml:space="preserve">
+    <value>Bellek modülleri</value>
+  </data>
+  <data name="MemoryProfileExpo" xml:space="preserve">
+    <value>Bellek profili (EXPO)</value>
+  </data>
+  <data name="MemoryPstateHint" xml:space="preserve">
+    <value>Bellek denetleyicisinin çalıştığı bellek P-state'i (P0 = tam hız); APU'lar boştayken daha düşüklere geçer</value>
+  </data>
+  <data name="MemorySettings" xml:space="preserve">
+    <value>Bellek ayarları</value>
+  </data>
+  <data name="MemorySpeed" xml:space="preserve">
+    <value>Hız</value>
+  </data>
+  <data name="MemoryTimings" xml:space="preserve">
+    <value>Bellek zamanlamaları</value>
+  </data>
+  <data name="MemoryType" xml:space="preserve">
+    <value>Bellek türü</value>
+  </data>
+  <data name="MemoryTypeEccCapable" xml:space="preserve">
+    <value>{0}, ECC destekli</value>
+  </data>
+  <data name="Min" xml:space="preserve">
+    <value>Min.</value>
+  </data>
+  <data name="Minimize" xml:space="preserve">
+    <value>Simge durumuna küçült</value>
+  </data>
+  <data name="MinimizeToTray" xml:space="preserve">
+    <value>Sistem tepsisine küçült</value>
+  </data>
+  <data name="Missing" xml:space="preserve">
+    <value>eksik</value>
+  </data>
+  <data name="Mode" xml:space="preserve">
+    <value>Mod</value>
+  </data>
+  <data name="ModuleManufacturer" xml:space="preserve">
+    <value>Modül üreticisi</value>
+  </data>
+  <data name="Modules" xml:space="preserve">
+    <value>Modüller</value>
+  </data>
+  <data name="ModulesAndThermalSensorsLoaded" xml:space="preserve">
+    <value>{0} modül yüklendi - {1} sıcaklık sensörü</value>
+  </data>
+  <data name="ModulesLoaded" xml:space="preserve">
+    <value>{0} modül yüklendi</value>
+  </data>
+  <data name="ModulesLoadedLimitedInfo" xml:space="preserve">
+    <value>{0} modül yüklendi - Sınırlı bilgi (SPD/PMIC verisi yok)</value>
+  </data>
+  <data name="ModuleType" xml:space="preserve">
+    <value>Modül türü</value>
+  </data>
+  <data name="MotherboardSensors" xml:space="preserve">
+    <value>Anakart sensörleri</value>
+  </data>
+  <data name="MotherboardUnavailable" xml:space="preserve">
+    <value>Anakart: Yok</value>
+  </data>
+  <data name="Name" xml:space="preserve">
+    <value>Ad</value>
+  </data>
+  <data name="Names" xml:space="preserve">
+    <value>Adlar</value>
+  </data>
+  <data name="NewVersionAvailable" xml:space="preserve">
+    <value>Yeni sürüm {0} mevcut.
+Kullandığınız sürüm: {1}.</value>
+  </data>
+  <data name="No" xml:space="preserve">
+    <value>Hayır</value>
+  </data>
+  <data name="NoApcbOptions" xml:space="preserve">
+    <value>Önyüklenen APCB hiç seçenek token'ı içermiyor (tüm seçenekler Auto).</value>
+  </data>
+  <data name="NoBackupApcb" xml:space="preserve">
+    <value>yedek APCB yok</value>
+  </data>
+  <data name="NoData" xml:space="preserve">
+    <value>Veri yok</value>
+  </data>
+  <data name="NoDimmSlotSelected" xml:space="preserve">
+    <value>DIMM yuvası seçilmedi.</value>
+  </data>
+  <data name="NoEvents" xml:space="preserve">
+    <value>Olay yok</value>
+  </data>
+  <data name="NoMemoryTimings" xml:space="preserve">
+    <value>Bellek zamanlaması yok.</value>
+  </data>
+  <data name="NoModulesDetected" xml:space="preserve">
+    <value>Bellek modülü algılanmadı</value>
+  </data>
+  <data name="NoModuleTelemetry" xml:space="preserve">
+    <value>Bu modül için telemetri verisi yok</value>
+  </data>
+  <data name="None" xml:space="preserve">
+    <value>Yok</value>
+  </data>
+  <data name="NonZeroByteCount" xml:space="preserve">
+    <value>{0} sıfır olmayan bayt</value>
+  </data>
+  <data name="NoRadius" xml:space="preserve">
+    <value>Yuvarlaklık yok</value>
+  </data>
+  <data name="NoSectionsSelected" xml:space="preserve">
+    <value>Hiçbir şey seçilmedi.</value>
+  </data>
+  <data name="NoSensorsAvailable" xml:space="preserve">
+    <value>Bu sistemde kullanılabilir sensör yok</value>
+  </data>
+  <data name="NoSpdData" xml:space="preserve">
+    <value>SPD verisi yok.</value>
+  </data>
+  <data name="NotAvailable" xml:space="preserve">
+    <value>Kullanılamıyor</value>
+  </data>
+  <data name="NotAvailableShort" xml:space="preserve">
+    <value>Yok</value>
+  </data>
+  <data name="NoTimingProfiles" xml:space="preserve">
+    <value>Zamanlama profili yok.</value>
+  </data>
+  <data name="NotInApob" xml:space="preserve">
+    <value>APOB'da yok</value>
+  </data>
+  <data name="NotNow" xml:space="preserve">
+    <value>Şimdi değil</value>
+  </data>
+  <data name="NotSet" xml:space="preserve">
+    <value>Ayarlanmadı</value>
+  </data>
+  <data name="NoUpdateData" xml:space="preserve">
+    <value>Veri alınmadı.</value>
+  </data>
+  <data name="OdtDriveStrength" xml:space="preserve">
+    <value>ODT ve sürücü gücü</value>
+  </data>
+  <data name="OdtDriveStrengthByBlock" xml:space="preserve">
+    <value>Zamanlama bloğuna göre ODT ve sürücü gücü</value>
+  </data>
+  <data name="Off" xml:space="preserve">
+    <value>Kapalı</value>
+  </data>
+  <data name="OfferCrashReport" xml:space="preserve">
+    <value>ZenTimings {0} tarihinde beklenmedik şekilde kapandı.
+
+Geliştiriciye hata ayıklama raporu göndermek ister misiniz?</value>
+  </data>
+  <data name="OfferErrorReport" xml:space="preserve">
+    <value>{0}
+
+Bunun düzeltilmesine yardımcı olmak için geliştiriciye hata ayıklama raporu gönderebilirsiniz.</value>
+  </data>
+  <data name="Offset" xml:space="preserve">
+    <value>Ofset</value>
+  </data>
+  <data name="OK" xml:space="preserve">
+    <value>Tamam</value>
+  </data>
+  <data name="OpenApcbFailed" xml:space="preserve">
+    <value>APCB açılırken hata:
+{0}</value>
+  </data>
+  <data name="OpenApobFailed" xml:space="preserve">
+    <value>APOB açılırken hata:
+{0}</value>
+  </data>
+  <data name="OpenChangelogFailed" xml:space="preserve">
+    <value>Değişiklik günlüğü açılamadı: {0}</value>
+  </data>
+  <data name="OpenDebugReport" xml:space="preserve">
+    <value>ZenTimings hata ayıklama raporunu aç</value>
+  </data>
+  <data name="OpenDebugReportFailed" xml:space="preserve">
+    <value>Hata ayıklama raporu açılırken hata:
+{0}</value>
+  </data>
+  <data name="OpenDebugReportMenu" xml:space="preserve">
+    <value>Hata ayıklama raporu _aç (beta)...</value>
+  </data>
+  <data name="OpenFolder" xml:space="preserve">
+    <value>Klasörü aç</value>
+  </data>
+  <data name="OpenGitHub" xml:space="preserve">
+    <value>GitHub sayfasını aç</value>
+  </data>
+  <data name="OpenLinkFailed" xml:space="preserve">
+    <value>Açılamadı: {0} {1}</value>
+  </data>
+  <data name="OpenSensorsFailed" xml:space="preserve">
+    <value>Sensörler penceresi açılırken hata:
+{0}</value>
+  </data>
+  <data name="OpenSpdFailed" xml:space="preserve">
+    <value>SPD bilgisi açılırken hata:
+{0}</value>
+  </data>
+  <data name="Option" xml:space="preserve">
+    <value>Seçenek</value>
+  </data>
+  <data name="OptionalEmail" xml:space="preserve">
+    <value>E-posta (isteğe bağlı)</value>
+  </data>
+  <data name="Options" xml:space="preserve">
+    <value>Seçenekler</value>
+  </data>
+  <data name="OptionsMenu" xml:space="preserve">
+    <value>_Seçenekler</value>
+  </data>
+  <data name="Overview" xml:space="preserve">
+    <value>Genel bakış</value>
+  </data>
+  <data name="Package" xml:space="preserve">
+    <value>Paket</value>
+  </data>
+  <data name="PartNumber" xml:space="preserve">
+    <value>Parça numarası</value>
+  </data>
+  <data name="PawnIoInstallerExitCode" xml:space="preserve">
+    <value>PawnIO yükleyicisi {0} koduyla çıktı.</value>
+  </data>
+  <data name="PawnIoInstallerStartFailed" xml:space="preserve">
+    <value>PawnIO yükleyicisi başlatılamadı.</value>
+  </data>
+  <data name="PawnIoInstallFailed" xml:space="preserve">
+    <value>PawnIO yüklenemedi.
+{0}</value>
+  </data>
+  <data name="PawnIoInstallPrompt" xml:space="preserve">
+    <value>ZenTimings bellek zamanlamalarını ve sensörleri, bu sistemde yüklü olmayan PawnIO sürücüsü aracılığıyla okur.
+
+Paketle gelen PawnIO{0} şimdi yüklensin mi? PawnIO yükleyicisi açılır ve ZenTimings yükleme bitince yeniden başlar.
+
+Sürücü olmadan ZenTimings çalışamaz ve kapanır.
+
+PawnIO açık kaynaklıdır: {1}</value>
+  </data>
+  <data name="PawnIoRequired" xml:space="preserve">
+    <value>PawnIO sürücüsü gerekli</value>
+  </data>
+  <data name="Physical" xml:space="preserve">
+    <value>Fiziksel</value>
+  </data>
+  <data name="Plugins" xml:space="preserve">
+    <value>Eklentiler</value>
+  </data>
+  <data name="PmicHighTemperature" xml:space="preserve">
+    <value>PMIC yüksek sıc.</value>
+  </data>
+  <data name="PmicTemperature" xml:space="preserve">
+    <value>PMIC sıc.</value>
+  </data>
+  <data name="PmicVendorRevision" xml:space="preserve">
+    <value>{0} rev {1}</value>
+  </data>
+  <data name="PmuTrainingFailure" xml:space="preserve">
+    <value>PMU eğitim hatası</value>
+  </data>
+  <data name="PngFileFilter" xml:space="preserve">
+    <value>png dosyaları (*.png)|*.png|Tüm dosyalar (*.*)|*.*</value>
+  </data>
+  <data name="PowerTableError" xml:space="preserve">
+    <value>Güç tablosu hatası!</value>
+  </data>
+  <data name="PowerTableInitFailed" xml:space="preserve">
+    <value>Güç tablosu başlatılamadı.
+
+Uygulamayı kapatıp yeniden deneyin. Sorun devam ederse sistemi yeniden başlatmayı deneyin.</value>
+  </data>
+  <data name="PowerTableSkipped" xml:space="preserve">
+    <value>Güç tablosu alınamadı.
+Atlanıyor.</value>
+  </data>
+  <data name="PreparingUpdate" xml:space="preserve">
+    <value>Güncelleme hazırlanıyor...</value>
+  </data>
+  <data name="PrintSerialNumbers" xml:space="preserve">
+    <value>Seri numaralarını göster</value>
+  </data>
+  <data name="ProcessorOdtPullDownHint" xml:space="preserve">
+    <value>İşlemci ODT empedansı, pull-down</value>
+  </data>
+  <data name="ProcessorOdtPullUpHint" xml:space="preserve">
+    <value>İşlemci ODT empedansı, pull-up</value>
+  </data>
+  <data name="Profiles" xml:space="preserve">
+    <value>Profiller</value>
+  </data>
+  <data name="Rank" xml:space="preserve">
+    <value>Rank</value>
+  </data>
+  <data name="RawCard" xml:space="preserve">
+    <value>Raw card</value>
+  </data>
+  <data name="ReadingApcb" xml:space="preserve">
+    <value>APCB, SPI flash'tan okunuyor...</value>
+  </data>
+  <data name="ReadingPowerTable" xml:space="preserve">
+    <value>Güç tablosu okunuyor</value>
+  </data>
+  <data name="ReadingPowerTableElapsed" xml:space="preserve">
+    <value>Güç tablosu okunuyor ({0} sn)</value>
+  </data>
+  <data name="ReadingSpd" xml:space="preserve">
+    <value>SPD verileri okunuyor…</value>
+  </data>
+  <data name="ReadSpdFailed" xml:space="preserve">
+    <value>SPD okunurken hata: {0}</value>
+  </data>
+  <data name="ReadSpdWarning" xml:space="preserve">
+    <value>Uyarı: SPD verileri okunamadı - {0}</value>
+  </data>
+  <data name="Ready" xml:space="preserve">
+    <value>Hazır</value>
+  </data>
+  <data name="ReferenceId" xml:space="preserve">
+    <value>Başvuru kimliği</value>
+  </data>
+  <data name="ReferenceIdHint" xml:space="preserve">
+    <value>Sorunla ilgili GitHub'da veya forumlarda iletişime geçerseniz bu kimliği belirtin.</value>
+  </data>
+  <data name="RefreshingPartialSpd" xml:space="preserve">
+    <value>Kısmi SPD algılandı, yenileniyor…</value>
+  </data>
+  <data name="RefreshMode" xml:space="preserve">
+    <value>Mod</value>
+  </data>
+  <data name="RefreshSensorsFailed" xml:space="preserve">
+    <value>Sensörler yenilenirken hata: {0}</value>
+  </data>
+  <data name="RefreshTelemetryFailed" xml:space="preserve">
+    <value>Telemetri yenilenirken hata: {0}</value>
+  </data>
+  <data name="Register" xml:space="preserve">
+    <value>Yazmaç</value>
+  </data>
+  <data name="ReleaseChannel" xml:space="preserve">
+    <value>Sürüm kanalı</value>
+  </data>
+  <data name="RemoveService" xml:space="preserve">
+    <value>Hizmeti kaldır</value>
+  </data>
+  <data name="ReportAdvancedModeOff" xml:space="preserve">
+    <value>Gelişmiş mod kapalı, bu nedenle güç tablosu, APOB, AOD ve AGESA verileri raporda yok.</value>
+  </data>
+  <data name="ReportCopyFailed" xml:space="preserve">
+    <value>Rapor gönderildi ancak kopyası kaydedilemedi</value>
+  </data>
+  <data name="ReportCopySaved" xml:space="preserve">
+    <value>Raporun bir kopyası kaydedildi</value>
+  </data>
+  <data name="ReportCopySaveFailed" xml:space="preserve">
+    <value>Gönderilen rapor kaydedilemedi: {0}</value>
+  </data>
+  <data name="ReportErrorDetailsHint" xml:space="preserve">
+    <value>Hata mesajı ve ilgili çökme günlüğü satırları, raporun sonuna eklenir.</value>
+  </data>
+  <data name="ReportFileFilter" xml:space="preserve">
+    <value>Metin dosyaları (*.txt;*.log)|*.txt;*.log|Tüm dosyalar (*.*)|*.*</value>
+  </data>
+  <data name="ReportIntro" xml:space="preserve">
+    <value>Rapor doğrudan ZenTimings geliştiricisine gider ve sorununuzun kaynağını bulmaya yardımcı olur.</value>
+  </data>
+  <data name="ReportPrivacyHint" xml:space="preserve">
+    <value>Yalnızca yukarıda gösterilenler gönderilir. Seri numaraları yalnızca rapor oluşturulurken 'Seri numaralarını göster' açıksa eklenir.</value>
+  </data>
+  <data name="ReportProblem" xml:space="preserve">
+    <value>Sorun bildir...</value>
+  </data>
+  <data name="ReportProblemMenu" xml:space="preserve">
+    <value>Sorun _bildir...</value>
+  </data>
+  <data name="ReportRateLimit" xml:space="preserve">
+    <value>Bağlantınızdan çok fazla rapor gönderildi. Lütfen daha sonra yeniden deneyin.</value>
+  </data>
+  <data name="ReportScreenshotFailed" xml:space="preserve">
+    <value>Ana pencere yakalanamadı.</value>
+  </data>
+  <data name="ReportScreenshotHint" xml:space="preserve">
+    <value>Geliştiricinin sizin gördüğünüzü görmesi için ana pencerenin bir resmi.</value>
+  </data>
+  <data name="ReportSendFailed" xml:space="preserve">
+    <value>Rapor gönderilemedi: {0}</value>
+  </data>
+  <data name="ReportSent" xml:space="preserve">
+    <value>Rapor gönderildi</value>
+  </data>
+  <data name="ReportServerError" xml:space="preserve">
+    <value>Sunucu bir hata döndürdü ({0}).</value>
+  </data>
+  <data name="ReportServerTimeout" xml:space="preserve">
+    <value>Sunucu zamanında yanıt vermedi. Lütfen daha sonra yeniden deneyin.</value>
+  </data>
+  <data name="ReportServerUnavailable" xml:space="preserve">
+    <value>Sunucuya ulaşılamadı. İnternet bağlantınızı denetleyip yeniden deneyin.</value>
+  </data>
+  <data name="ReportTextSize" xml:space="preserve">
+    <value>{0} metin</value>
+  </data>
+  <data name="ReportThankYou" xml:space="preserve">
+    <value>Teşekkürler! Geliştirici inceleyecek.</value>
+  </data>
+  <data name="ReportThankYouWithEmail" xml:space="preserve">
+    <value>Teşekkürler! Geliştirici inceleyecek ve sizinle e-postayla iletişime geçebilir.</value>
+  </data>
+  <data name="ReportUnexpectedResponse" xml:space="preserve">
+    <value>Sunucu beklenmeyen bir yanıt gönderdi.</value>
+  </data>
+  <data name="RequiresWindows11" xml:space="preserve">
+    <value>Windows 11 gerektirir</value>
+  </data>
+  <data name="ResetSettings" xml:space="preserve">
+    <value>Sıfırla</value>
+  </data>
+  <data name="ResetStats" xml:space="preserve">
+    <value>İstatistikleri sıfırla</value>
+  </data>
+  <data name="ResizeWindowHint" xml:space="preserve">
+    <value>Otomatik sığdırmak için çift tıklayın, yeniden boyutlandırmak için sürükleyin</value>
+  </data>
+  <data name="Resources" xml:space="preserve">
+    <value>Kaynaklar</value>
+  </data>
+  <data name="Restart" xml:space="preserve">
+    <value>Yeniden başlat</value>
+  </data>
+  <data name="RestartFailed" xml:space="preserve">
+    <value>{0} yeniden başlatılamadı.
+{1}</value>
+  </data>
+  <data name="RestoreWindow" xml:space="preserve">
+    <value>Geri yükle</value>
+  </data>
+  <data name="RowColumnAddressBits" xml:space="preserve">
+    <value>{0} satır / {1} sütun biti</value>
+  </data>
+  <data name="Save" xml:space="preserve">
+    <value>Kaydet</value>
+  </data>
+  <data name="SaveAs" xml:space="preserve">
+    <value>Farklı kaydet</value>
+  </data>
+  <data name="SaveAsMenu" xml:space="preserve">
+    <value>Farklı kaydet...</value>
+  </data>
+  <data name="SaveEllipsis" xml:space="preserve">
+    <value>Kaydet...</value>
+  </data>
+  <data name="SaveFailed" xml:space="preserve">
+    <value>Kaydedilemedi: {0}</value>
+  </data>
+  <data name="SaveScreenshotFailed" xml:space="preserve">
+    <value>Ekran görüntüsü kaydedilemedi: {0}</value>
+  </data>
+  <data name="SaveSettingsFailed" xml:space="preserve">
+    <value>Ayarlar dosyaya kaydedilemedi!</value>
+  </data>
+  <data name="SaveWindowPosition" xml:space="preserve">
+    <value>Uygulama kapanırken konumu kaydet</value>
+  </data>
+  <data name="Screenshot" xml:space="preserve">
+    <value>Ekran görüntüsü</value>
+  </data>
+  <data name="ScreenshotCopied" xml:space="preserve">
+    <value>Ekran görüntüsü panoya kopyalandı.</value>
+  </data>
+  <data name="ScreenshotTitle" xml:space="preserve">
+    <value>ZenTimings ekran görüntüsü</value>
+  </data>
+  <data name="SdramWidth" xml:space="preserve">
+    <value>SDRAM genişliği</value>
+  </data>
+  <data name="SearchTimings" xml:space="preserve">
+    <value>Zamanlamalarda ara...</value>
+  </data>
+  <data name="Second" xml:space="preserve">
+    <value>sn</value>
+  </data>
+  <data name="Seconds" xml:space="preserve">
+    <value>saniye</value>
+  </data>
+  <data name="SelectScreenshotFolder" xml:space="preserve">
+    <value>Ekran görüntülerinin kaydedileceği klasörü seçin</value>
+  </data>
+  <data name="Send" xml:space="preserve">
+    <value>Gönder</value>
+  </data>
+  <data name="SendDebugReport" xml:space="preserve">
+    <value>Hata ayıklama raporu gönder</value>
+  </data>
+  <data name="SendEllipsis" xml:space="preserve">
+    <value>Gönder...</value>
+  </data>
+  <data name="Sending" xml:space="preserve">
+    <value>Gönderiliyor...</value>
+  </data>
+  <data name="SendReportEllipsis" xml:space="preserve">
+    <value>Rapor gönder...</value>
+  </data>
+  <data name="SendToDeveloper" xml:space="preserve">
+    <value>Geliştiriciye gönder</value>
+  </data>
+  <data name="Sensor" xml:space="preserve">
+    <value>Sensör</value>
+  </data>
+  <data name="Sensors" xml:space="preserve">
+    <value>Sensörler</value>
+  </data>
+  <data name="SensorsMenu" xml:space="preserve">
+    <value>_Sensörler</value>
+  </data>
+  <data name="SensorSources" xml:space="preserve">
+    <value>Sensör kaynakları</value>
+  </data>
+  <data name="SensorsRunningTime" xml:space="preserve">
+    <value>Çalışma süresi: {0}</value>
+  </data>
+  <data name="SerialNumber" xml:space="preserve">
+    <value>Seri numarası</value>
+  </data>
+  <data name="SerialNumberShort" xml:space="preserve">
+    <value>Seri no.</value>
+  </data>
+  <data name="Setting" xml:space="preserve">
+    <value>Ayar</value>
+  </data>
+  <data name="SettingsApplyOnRestart" xml:space="preserve">
+    <value>Bazı ayarlar bir sonraki başlatmada uygulanacak.</value>
+  </data>
+  <data name="SettingsSaved" xml:space="preserve">
+    <value>Ayarlar kaydedildi.</value>
+  </data>
+  <data name="SettingStatus" xml:space="preserve">
+    <value>{0} (durum 0x{1:X4})</value>
+  </data>
+  <data name="Show" xml:space="preserve">
+    <value>Göster</value>
+  </data>
+  <data name="ShowDriverError" xml:space="preserve">
+    <value>Sürücü yüklenmediğinde hata göster</value>
+  </data>
+  <data name="ShowingSpd" xml:space="preserve">
+    <value>{0} için SPD</value>
+  </data>
+  <data name="SignatureDownloadFailed" xml:space="preserve">
+    <value>İmza dosyası indirilemedi.
+Güncelleme güvenlik nedeniyle iptal edildi.</value>
+  </data>
+  <data name="SingleInstance" xml:space="preserve">
+    <value>Tek örnek</value>
+  </data>
+  <data name="Size" xml:space="preserve">
+    <value>Boyut</value>
+  </data>
+  <data name="Skip" xml:space="preserve">
+    <value>Atla</value>
+  </data>
+  <data name="SkipAppUpdateVersion" xml:space="preserve">
+    <value>Bu güncellemeyi bir daha sorma</value>
+  </data>
+  <data name="SkipDriverUpdateVersion" xml:space="preserve">
+    <value>Bu sürümü bir daha hatırlatma</value>
+  </data>
+  <data name="Slot" xml:space="preserve">
+    <value>Yuva</value>
+  </data>
+  <data name="SmallRadius" xml:space="preserve">
+    <value>Küçük yuvarlaklık</value>
+  </data>
+  <data name="SmbiosHandle" xml:space="preserve">
+    <value>SMBIOS tanıtıcısı</value>
+  </data>
+  <data name="SmuDriverMissing" xml:space="preserve">
+    <value>Ryzen SMU modülü yüklü değil.
+PawnIO sürücüsünün doğru yüklendiğinden emin olun.</value>
+  </data>
+  <data name="SnapWindows" xml:space="preserve">
+    <value>Pencereleri birbirine yapıştır</value>
+  </data>
+  <data name="SocOdtHint" xml:space="preserve">
+    <value>DRAM'e bildirilen SoC ODT (MR17)</value>
+  </data>
+  <data name="Source" xml:space="preserve">
+    <value>Kaynak</value>
+  </data>
+  <data name="SpdBankGroups.one" xml:space="preserve">
+    <value>{0} grup x {1} = {2} bank</value>
+  </data>
+  <data name="SpdBankGroups.other" xml:space="preserve">
+    <value>{0} grup x {1} = {2} bank</value>
+  </data>
+  <data name="SpdBusWidth" xml:space="preserve">
+    <value>{0} bit</value>
+  </data>
+  <data name="SpdBusWidthEcc" xml:space="preserve">
+    <value>{0} bit + {1} bit ECC</value>
+  </data>
+  <data name="SpdBusWidthEccPerSubChannel" xml:space="preserve">
+    <value>{0} bit + alt kanal başına {1} bit ECC</value>
+  </data>
+  <data name="SpdBusWidthSubChannels" xml:space="preserve">
+    <value>{0} bit ({1}x {2} bit alt kanal)</value>
+  </data>
+  <data name="SpdBusWidthSubChannelsEcc" xml:space="preserve">
+    <value>{0} bit ({1}x {2} bit alt kanal) + alt kanal başına {3} bit ECC</value>
+  </data>
+  <data name="SpdDataUnavailable" xml:space="preserve">
+    <value>Yok (SPD verisi yok)</value>
+  </data>
+  <data name="SpdDieDensityDies" xml:space="preserve">
+    <value>{0}, paket başına {1} kalıp</value>
+  </data>
+  <data name="SpdDieDensityDiesOddRanks" xml:space="preserve">
+    <value>{0}, paket başına {1} kalıp (tek rank'lar {2})</value>
+  </data>
+  <data name="SpdDieDensityOddRanks" xml:space="preserve">
+    <value>{0} (tek rank'lar {1})</value>
+  </data>
+  <data name="SpdDumpError" xml:space="preserve">
+    <value>SPD dökülemedi: {0}</value>
+  </data>
+  <data name="SpdDumpFailed" xml:space="preserve">
+    <value>Döküm başarısız.</value>
+  </data>
+  <data name="SpdDumpReturnedFalse" xml:space="preserve">
+    <value>SPD dökülemedi. İşlem false döndürdü.</value>
+  </data>
+  <data name="SpdDumpSaved" xml:space="preserve">
+    <value>SPD şuraya döküldü: {0}</value>
+  </data>
+  <data name="SpdFileFilter" xml:space="preserve">
+    <value>SPD dosyaları (*.spd)|*.spd|İkili dosyalar (*.bin)|*.bin|Tüm dosyalar (*.*)|*.*</value>
+  </data>
+  <data name="SpdHub" xml:space="preserve">
+    <value>SPD hub</value>
+  </data>
+  <data name="SpdHubTemperature" xml:space="preserve">
+    <value>SPD Hub sıc.</value>
+  </data>
+  <data name="SpdInformation" xml:space="preserve">
+    <value>SPD bilgisi</value>
+  </data>
+  <data name="SpdModulesLoaded" xml:space="preserve">
+    <value>{0} SPD modülü yüklendi</value>
+  </data>
+  <data name="SpdNoProfiles" xml:space="preserve">
+    <value>yok</value>
+  </data>
+  <data name="SpdNotDetected" xml:space="preserve">
+    <value>SPD verisi algılanmadı</value>
+  </data>
+  <data name="SpdProfileList.one" xml:space="preserve">
+    <value>profil {1}</value>
+  </data>
+  <data name="SpdProfileList.other" xml:space="preserve">
+    <value>profiller {1}</value>
+  </data>
+  <data name="SpdRanks.one" xml:space="preserve">
+    <value>{0} rank</value>
+  </data>
+  <data name="SpdRanks.other" xml:space="preserve">
+    <value>{0} rank</value>
+  </data>
+  <data name="SpdRanksLogical.one" xml:space="preserve">
+    <value>{0} rank, {1} mantıksal</value>
+  </data>
+  <data name="SpdRanksLogical.other" xml:space="preserve">
+    <value>{0} rank, {1} mantıksal</value>
+  </data>
+  <data name="SpdRegisterRevision" xml:space="preserve">
+    <value>{0} (rev 0x{1:X2})</value>
+  </data>
+  <data name="SpdRevision" xml:space="preserve">
+    <value>SPD revizyonu</value>
+  </data>
+  <data name="SpdTimingMinimum" xml:space="preserve">
+    <value>{0} ps, min {1} nCK</value>
+  </data>
+  <data name="Speed" xml:space="preserve">
+    <value>Hız</value>
+  </data>
+  <data name="Stable" xml:space="preserve">
+    <value>Kararlı</value>
+  </data>
+  <data name="StableOnly" xml:space="preserve">
+    <value>Yalnızca kararlı sürümler</value>
+  </data>
+  <data name="StableUpdateAvailable" xml:space="preserve">
+    <value>Kararlı güncelleme mevcut</value>
+  </data>
+  <data name="StartMinimized" xml:space="preserve">
+    <value>Simge durumunda başlat</value>
+  </data>
+  <data name="StartupAndWindow" xml:space="preserve">
+    <value>Başlangıç ve pencere</value>
+  </data>
+  <data name="StartupTask" xml:space="preserve">
+    <value>Başlangıç görevi</value>
+  </data>
+  <data name="SupportedCl" xml:space="preserve">
+    <value>Desteklenen CL</value>
+  </data>
+  <data name="Svi2Plugin" xml:space="preserve">
+    <value>SVI2 eklentisi</value>
+  </data>
+  <data name="System" xml:space="preserve">
+    <value>Sistem</value>
+  </data>
+  <data name="SystemDefaultLanguage" xml:space="preserve">
+    <value>Sistem varsayılanı</value>
+  </data>
+  <data name="SystemInfo" xml:space="preserve">
+    <value>Sistem bilgisi</value>
+  </data>
+  <data name="SystemInfoWindowTitle" xml:space="preserve">
+    <value>Sistem bilgisi</value>
+  </data>
+  <data name="TableSize" xml:space="preserve">
+    <value>Tablo boyutu</value>
+  </data>
+  <data name="Temperature" xml:space="preserve">
+    <value>Sıcaklık</value>
+  </data>
+  <data name="TextExportFormat" xml:space="preserve">
+    <value>Metin (yol = değer)</value>
+  </data>
+  <data name="TextFileFilter" xml:space="preserve">
+    <value>Metin dosyaları (*.txt)|*.txt|Tüm dosyalar (*.*)|*.*</value>
+  </data>
+  <data name="TextFileFilterLower" xml:space="preserve">
+    <value>metin dosyaları (*.txt)|*.txt|Tüm dosyalar (*.*)|*.*</value>
+  </data>
+  <data name="Theme" xml:space="preserve">
+    <value>Tema</value>
+  </data>
+  <data name="ThemeBlack" xml:space="preserve">
+    <value>Black</value>
+  </data>
+  <data name="ThemeBurntOrange" xml:space="preserve">
+    <value>Burnt Orange</value>
+  </data>
+  <data name="ThemeDark" xml:space="preserve">
+    <value>Dark</value>
+  </data>
+  <data name="ThemeDarkMint" xml:space="preserve">
+    <value>Dark Mint</value>
+  </data>
+  <data name="ThemeDarkMintGradient" xml:space="preserve">
+    <value>Dark Mint Gradient</value>
+  </data>
+  <data name="ThemeLight" xml:space="preserve">
+    <value>Light</value>
+  </data>
+  <data name="ThemeRetroWave" xml:space="preserve">
+    <value>Retro Wave</value>
+  </data>
+  <data name="ThermalSensor" xml:space="preserve">
+    <value>Sıcaklık sensörü</value>
+  </data>
+  <data name="ThermalSensors" xml:space="preserve">
+    <value>Sıcaklık sensörleri</value>
+  </data>
+  <data name="Thickness" xml:space="preserve">
+    <value>Kalınlık</value>
+  </data>
+  <data name="Threads" xml:space="preserve">
+    <value>İş parçacıkları</value>
+  </data>
+  <data name="Timing" xml:space="preserve">
+    <value>Zamanlama</value>
+  </data>
+  <data name="TimingBlockCount" xml:space="preserve">
+    <value>{0} zamanlama bloğu</value>
+  </data>
+  <data name="Timings" xml:space="preserve">
+    <value>Zamanlamalar</value>
+  </data>
+  <data name="TimingsPanelUnavailable" xml:space="preserve">
+    <value>Bu bellek türü için zamanlama paneli yok.</value>
+  </data>
+  <data name="TimingsShown" xml:space="preserve">
+    <value>{1} kanalda {0} zamanlama gösteriliyor.</value>
+  </data>
+  <data name="ToggleModuleInfo" xml:space="preserve">
+    <value>Modül bilgisini göster/gizle</value>
+  </data>
+  <data name="ToggleSection" xml:space="preserve">
+    <value>Bölümü daralt / genişlet</value>
+  </data>
+  <data name="Token" xml:space="preserve">
+    <value>Token</value>
+  </data>
+  <data name="TokensAndStatus" xml:space="preserve">
+    <value>Token'lar / durum</value>
+  </data>
+  <data name="ToolsMenu" xml:space="preserve">
+    <value>_Araçlar</value>
+  </data>
+  <data name="TopOfSystemMemory" xml:space="preserve">
+    <value>Bellek üst sınırı</value>
+  </data>
+  <data name="TotalPower" xml:space="preserve">
+    <value>Toplam güç</value>
+  </data>
+  <data name="TrademarkNotice" xml:space="preserve">
+    <value>ASUS, G.Skill, MSI, Colorful, OriginCode, Biwin logoları ve diğer ticari markalar ilgili sahiplerinin mülkiyetindedir.</value>
+  </data>
+  <data name="TrainedApob" xml:space="preserve">
+    <value>Eğitilmiş (APOB)</value>
+  </data>
+  <data name="Type" xml:space="preserve">
+    <value>Tür</value>
+  </data>
+  <data name="UclkRatio" xml:space="preserve">
+    <value>UCLK oranı</value>
+  </data>
+  <data name="UnexpectedError" xml:space="preserve">
+    <value>Beklenmeyen bir hata oluştu: {0}</value>
+  </data>
+  <data name="UnexpectedErrorWithLog" xml:space="preserve">
+    <value>Beklenmeyen bir hata oluştu: {0}
+
+Ayrıntılar şuraya yazıldı: {1}</value>
+  </data>
+  <data name="UninstallInpOutOnExit" xml:space="preserve">
+    <value>Kapanışta inpoutx64 sürücüsünü kaldır</value>
+  </data>
+  <data name="UninstallNotifications" xml:space="preserve">
+    <value>Kaldırma bildirimleri</value>
+  </data>
+  <data name="Unknown" xml:space="preserve">
+    <value>Bilinmiyor</value>
+  </data>
+  <data name="UnknownCpu" xml:space="preserve">
+    <value>Bilinmeyen CPU</value>
+  </data>
+  <data name="UnknownDieStepping" xml:space="preserve">
+    <value>(Bilinmiyor 0x{0:X2})</value>
+  </data>
+  <data name="UnknownError" xml:space="preserve">
+    <value>bilinmeyen hata</value>
+  </data>
+  <data name="UnknownToken" xml:space="preserve">
+    <value>Bilinmeyen token</value>
+  </data>
+  <data name="UnreadableSettings" xml:space="preserve">
+    <value>Geçersiz veya eski ayar dosyası!
+Ayarlar varsayılanlara sıfırlanacak ve tüm özel ayarlar kaybolacak.</value>
+  </data>
+  <data name="UnreadableSettingsBackup" xml:space="preserve">
+    <value>Geçersiz veya eski ayar dosyası!
+Ayarlar varsayılanlara sıfırlanacak ve tüm özel ayarlar kaybolacak.
+
+Eski dosya {0} olarak saklandı</value>
+  </data>
+  <data name="Unsupported" xml:space="preserve">
+    <value>Desteklenmiyor</value>
+  </data>
+  <data name="UnsupportedCpu" xml:space="preserve">
+    <value>Desteklenmeyen CPU</value>
+  </data>
+  <data name="UnsupportedCpuFamily" xml:space="preserve">
+    <value>CPU ailesi desteklenmiyor.</value>
+  </data>
+  <data name="UnsupportedCpuModel" xml:space="preserve">
+    <value>CPU modeli desteklenmiyor.</value>
+  </data>
+  <data name="UnsupportedCpuModelTitle" xml:space="preserve">
+    <value>Desteklenmeyen CPU modeli</value>
+  </data>
+  <data name="UnsupportedSpd" xml:space="preserve">
+    <value>Geçersiz veya desteklenmeyen SPD (aygıt türü 0x{0:X2})</value>
+  </data>
+  <data name="Update" xml:space="preserve">
+    <value>Güncelle</value>
+  </data>
+  <data name="UpdateAvailable" xml:space="preserve">
+    <value>Güncelleme mevcut</value>
+  </data>
+  <data name="UpdateCheckError" xml:space="preserve">
+    <value>Güncellemeler denetlenirken hata oluştu:
+{0}</value>
+  </data>
+  <data name="UpdateCheckFailed" xml:space="preserve">
+    <value>Güncelleme denetimi başarısız</value>
+  </data>
+  <data name="UpdateCheckFailedWithHint" xml:space="preserve">
+    <value>{0}
+
+Başlangıçtaki denetim buradan kapatılabilir ve Seçenekler'den yeniden açılabilir.</value>
+  </data>
+  <data name="UpdateChecksumMismatch" xml:space="preserve">
+    <value>Güncelleme doğrulaması başarısız. İndirilen dosyanın sağlama toplamı beklenen değerle eşleşmiyor.
+Güncelleme güvenlik nedeniyle iptal edildi.</value>
+  </data>
+  <data name="UpdateDownloadFailed" xml:space="preserve">
+    <value>Güncelleme indirilemedi:
+{0}</value>
+  </data>
+  <data name="UpdateExeMissing" xml:space="preserve">
+    <value>İndirilen güncelleme ZenTimings.exe içermiyor.
+Güncelleme iptal edildi.</value>
+  </data>
+  <data name="UpdateFailed" xml:space="preserve">
+    <value>Güncelleme başarısız</value>
+  </data>
+  <data name="UpdateMetadataSignatureInvalid" xml:space="preserve">
+    <value>Güncelleme meta verisi imza doğrulaması başarısız. Güncelleme XML'i kurcalanmış olabilir. Güncelleme güvenlik nedeniyle iptal edildi.</value>
+  </data>
+  <data name="UpdateNotNewer" xml:space="preserve">
+    <value>İndirilen sürüm ({0}) yüklü sürümden ({1}) daha yeni değil.
+Güncelleme güvenlik nedeniyle iptal edildi.</value>
+  </data>
+  <data name="UpdateNow" xml:space="preserve">
+    <value>Şimdi güncelle</value>
+  </data>
+  <data name="UpdateServerUnavailable" xml:space="preserve">
+    <value>Güncelleme sunucusuna ulaşmada sorun var. İnternet bağlantınızı denetleyip daha sonra yeniden deneyin.</value>
+  </data>
+  <data name="UpdateSignatureInvalid" xml:space="preserve">
+    <value>Güncelleme imza doğrulaması başarısız. İndirilen dosya kurcalanmış olabilir.
+Güncelleme güvenlik nedeniyle iptal edildi.</value>
+  </data>
+  <data name="UpdateStartupTaskFailed" xml:space="preserve">
+    <value>Windows başlangıç görevi güncellenemedi.</value>
+  </data>
+  <data name="UpdateTitle" xml:space="preserve">
+    <value>ZenTimings güncellemesi</value>
+  </data>
+  <data name="Value" xml:space="preserve">
+    <value>Değer</value>
+  </data>
+  <data name="VerifyingChecksum" xml:space="preserve">
+    <value>Sağlama toplamı doğrulanıyor...</value>
+  </data>
+  <data name="VerifyingSignature" xml:space="preserve">
+    <value>Dijital imza doğrulanıyor...</value>
+  </data>
+  <data name="VerifyingUpdate" xml:space="preserve">
+    <value>Güncelleme doğrulanıyor...</value>
+  </data>
+  <data name="Version" xml:space="preserve">
+    <value>Sürüm</value>
+  </data>
+  <data name="VersionNumber" xml:space="preserve">
+    <value>Sürüm {0}</value>
+  </data>
+  <data name="ViewFullScreenshot" xml:space="preserve">
+    <value>Tam ekran görüntüsünü görüntüle</value>
+  </data>
+  <data name="VisitMotherboardPage" xml:space="preserve">
+    <value>{0} sayfasını ziyaret etmek için tıklayın</value>
+  </data>
+  <data name="Voltage" xml:space="preserve">
+    <value>Voltaj</value>
+  </data>
+  <data name="Voltages" xml:space="preserve">
+    <value>Voltajlar</value>
+  </data>
+  <data name="WaitingForDriverCleanup" xml:space="preserve">
+    <value>Sürücü temizliği bekleniyor...</value>
+  </data>
+  <data name="Warning" xml:space="preserve">
+    <value>Uyarı</value>
+  </data>
+  <data name="WckCkRatioHint" xml:space="preserve">
+    <value>WCK / CK oranı, veri WCK üzerinde çalışır</value>
+  </data>
+  <data name="WhatHappened" xml:space="preserve">
+    <value>Ne oldu?</value>
+  </data>
+  <data name="WhatsNew" xml:space="preserve">
+    <value>Yenilikler</value>
+  </data>
+  <data name="WheaErrorsSinceBoot" xml:space="preserve">
+    <value>Önyüklemeden beri hatalar</value>
+  </data>
+  <data name="Win32ErrorDescription" xml:space="preserve">
+    <value>{0} (hata {1})</value>
+  </data>
+  <data name="Yes" xml:space="preserve">
+    <value>Evet</value>
+  </data>
+  <data name="Copyright" xml:space="preserve">
+    <value>Telif hakkı {0}</value>
+  </data>
+  <data name="Author" xml:space="preserve">
+    <value>Yazar: {0}</value>
+  </data>
+</root>

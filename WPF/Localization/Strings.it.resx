@@ -1,0 +1,2465 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Machine translation, not reviewed by a native speaker.
+  User interface texts in Italiano (it). See LOCALIZATION.md: same keys and {0}, {1}... placeholders as Strings.resx.
+-->
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="About" xml:space="preserve">
+    <value>Informazioni</value>
+  </data>
+  <data name="AboutMenu" xml:space="preserve">
+    <value>_Informazioni</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>Attivo</value>
+  </data>
+  <data name="ActiveApcbInstance" xml:space="preserve">
+    <value>Istanza APCB attiva</value>
+  </data>
+  <data name="ActiveMemoryClock" xml:space="preserve">
+    <value>MemClk attiva</value>
+  </data>
+  <data name="Address" xml:space="preserve">
+    <value>Indirizzo</value>
+  </data>
+  <data name="Addressing" xml:space="preserve">
+    <value>Indirizzamento</value>
+  </data>
+  <data name="AddressRange" xml:space="preserve">
+    <value>Intervallo di indirizzi</value>
+  </data>
+  <data name="AddressUnavailableFromFile" xml:space="preserve">
+    <value>n/d (caricato da file)</value>
+  </data>
+  <data name="AdvancedInfo" xml:space="preserve">
+    <value>Info avanzate</value>
+  </data>
+  <data name="AdvancedMode" xml:space="preserve">
+    <value>Modalità avanzata</value>
+  </data>
+  <data name="AdvancedTimings" xml:space="preserve">
+    <value>Timing avanzati</value>
+  </data>
+  <data name="All" xml:space="preserve">
+    <value>Tutti</value>
+  </data>
+  <data name="AllChannelsSideBySide" xml:space="preserve">
+    <value>Tutti i canali affiancati</value>
+  </data>
+  <data name="AllDimmsSnapshot" xml:space="preserve">
+    <value>Tutti i DIMM (istantanea)</value>
+  </data>
+  <data name="AllDimmsTitle" xml:space="preserve">
+    <value>{0} - Tutti i DIMM</value>
+  </data>
+  <data name="Am5BiosList" xml:space="preserve">
+    <value>Elenco AGESA/UEFI/BIOS AM5 di Reous</value>
+  </data>
+  <data name="AnotherProgram" xml:space="preserve">
+    <value>un altro programma</value>
+  </data>
+  <data name="AnyReleaseChannel" xml:space="preserve">
+    <value>Qualsiasi</value>
+  </data>
+  <data name="AnyReleaseChannelHint" xml:space="preserve">
+    <value>Versioni stabili e beta, la più recente</value>
+  </data>
+  <data name="AodTable" xml:space="preserve">
+    <value>Tabella AOD</value>
+  </data>
+  <data name="ApcbAutoValueTooltip" xml:space="preserve">
+    <value>{0}
+Non memorizzato nell'APCB (Auto)</value>
+  </data>
+  <data name="ApcbDisplayFailed" xml:space="preserve">
+    <value>Impossibile mostrare l'APCB: {0}</value>
+  </data>
+  <data name="ApcbEntryBackup" xml:space="preserve">
+    <value>0x{0:X2} backup</value>
+  </data>
+  <data name="ApcbEntryWritable" xml:space="preserve">
+    <value>0x{0:X2} scrivibile</value>
+  </data>
+  <data name="ApcbImageError" xml:space="preserve">
+    <value>errore: {0}</value>
+  </data>
+  <data name="ApcbImages" xml:space="preserve">
+    <value>Immagini APCB (flash SPI)</value>
+  </data>
+  <data name="ApcbImageTokensChecksumBad.one" xml:space="preserve">
+    <value>{0} token, checksum ERRATO</value>
+  </data>
+  <data name="ApcbImageTokensChecksumBad.other" xml:space="preserve">
+    <value>{0} token, checksum ERRATO</value>
+  </data>
+  <data name="ApcbImageTokensChecksumBadBooted.one" xml:space="preserve">
+    <value>{0} token, checksum ERRATO, avviato</value>
+  </data>
+  <data name="ApcbImageTokensChecksumBadBooted.other" xml:space="preserve">
+    <value>{0} token, checksum ERRATO, avviato</value>
+  </data>
+  <data name="ApcbImageTokensChecksumOk.one" xml:space="preserve">
+    <value>{0} token, checksum OK</value>
+  </data>
+  <data name="ApcbImageTokensChecksumOk.other" xml:space="preserve">
+    <value>{0} token, checksum OK</value>
+  </data>
+  <data name="ApcbImageTokensChecksumOkBooted.one" xml:space="preserve">
+    <value>{0} token, checksum OK, avviato</value>
+  </data>
+  <data name="ApcbImageTokensChecksumOkBooted.other" xml:space="preserve">
+    <value>{0} token, checksum OK, avviato</value>
+  </data>
+  <data name="ApcbInfo" xml:space="preserve">
+    <value>Info APCB</value>
+  </data>
+  <data name="ApcbLiveSystemOnly" xml:space="preserve">
+    <value>L'APCB viene letto solo sul sistema in esecuzione (non da un report di debug o da un dump).</value>
+  </data>
+  <data name="ApcbNamedOptionsCount" xml:space="preserve">
+    <value>{0} ({1} con nome)</value>
+  </data>
+  <data name="ApcbNeedsApob" xml:space="preserve">
+    <value>La tabella APOB non è disponibile su questo sistema, quindi l'APCB non può essere trovato.</value>
+  </data>
+  <data name="ApcbNotFound" xml:space="preserve">
+    <value>Nessun APCB trovato nelle directory del BIOS.</value>
+  </data>
+  <data name="ApcbOptionsHint" xml:space="preserve">
+    <value>Le opzioni lasciate su Auto non vengono memorizzate nell'APCB, quindi l'elenco contiene solo ciò che è stato impostato nel BIOS (o dai preset della scheda).</value>
+  </data>
+  <data name="ApcbReadFailed" xml:space="preserve">
+    <value>Impossibile leggere l'APCB: {0}</value>
+  </data>
+  <data name="ApcbSetOptions" xml:space="preserve">
+    <value>Opzioni impostate</value>
+  </data>
+  <data name="ApcbTokenDescription" xml:space="preserve">
+    <value>Token 0x{0:X8}, {1}, istanza {2}, priorità 0x{3:X2}</value>
+  </data>
+  <data name="ApobBiosCopy" xml:space="preserve">
+    <value>APOB (copia del BIOS)</value>
+  </data>
+  <data name="ApobDump" xml:space="preserve">
+    <value>Dump APOB</value>
+  </data>
+  <data name="ApobDumpError" xml:space="preserve">
+    <value>Errore dump APOB</value>
+  </data>
+  <data name="ApobDumpFailed" xml:space="preserve">
+    <value>Errore durante il dump APOB:
+{0}</value>
+  </data>
+  <data name="ApobDumpSaved" xml:space="preserve">
+    <value>Tabella APOB esportata correttamente in:
+{0}</value>
+  </data>
+  <data name="ApobEncryptedEntry" xml:space="preserve">
+    <value>{0} (cifrato)</value>
+  </data>
+  <data name="ApobEntries" xml:space="preserve">
+    <value>Voci APOB</value>
+  </data>
+  <data name="ApobEntriesCount" xml:space="preserve">
+    <value>{0} ({1} cifrate)</value>
+  </data>
+  <data name="ApobEntryCount" xml:space="preserve">
+    <value>{0} voci</value>
+  </data>
+  <data name="ApobFileFilter" xml:space="preserve">
+    <value>File binari (*.bin)|*.bin|File APOB (*.apob)|*.apob|Tutti i file (*.*)|*.*</value>
+  </data>
+  <data name="ApobInfo" xml:space="preserve">
+    <value>Info APOB</value>
+  </data>
+  <data name="ApobTable" xml:space="preserve">
+    <value>Tabella APOB</value>
+  </data>
+  <data name="ApobTableUnavailable" xml:space="preserve">
+    <value>La tabella APOB non è disponibile su questo sistema.</value>
+  </data>
+  <data name="ApobUnavailable" xml:space="preserve">
+    <value>La tabella APOB non è disponibile su questo sistema.</value>
+  </data>
+  <data name="Appearance" xml:space="preserve">
+    <value>Aspetto</value>
+  </data>
+  <data name="Apply" xml:space="preserve">
+    <value>Applica</value>
+  </data>
+  <data name="ApplyingUpdate" xml:space="preserve">
+    <value>Applicazione dell'aggiornamento...</value>
+  </data>
+  <data name="AppUpToDate" xml:space="preserve">
+    <value>ZenTimings è aggiornato.</value>
+  </data>
+  <data name="AppWindow" xml:space="preserve">
+    <value>Finestra dell'app</value>
+  </data>
+  <data name="AsusWmiSensors" xml:space="preserve">
+    <value>Sensori ASUS WMI</value>
+  </data>
+  <data name="AtLeastTwoDfeTaps" xml:space="preserve">
+    <value>2 o più (tap 2 addestrato)</value>
+  </data>
+  <data name="AutoFit" xml:space="preserve">
+    <value>Adatta auto</value>
+  </data>
+  <data name="AutoFitTimingsHint" xml:space="preserve">
+    <value>Ridimensiona la finestra per mostrare tutti i timing visualizzati senza scorrere. Prima cresce in altezza, fino all'altezza dello schermo, e aggiunge colonne affiancate solo quando una colonna non basta a contenerli tutti. Tiene conto della ricerca e del filtro "Solo differenze".</value>
+  </data>
+  <data name="Automatic" xml:space="preserve">
+    <value>Auto</value>
+  </data>
+  <data name="AutomaticWithValue" xml:space="preserve">
+    <value>Auto ({0})</value>
+  </data>
+  <data name="AutoOpen" xml:space="preserve">
+    <value>Apertura auto</value>
+  </data>
+  <data name="AutoOption" xml:space="preserve">
+    <value>Automatico</value>
+  </data>
+  <data name="AutoRefresh" xml:space="preserve">
+    <value>Aggiornamento auto</value>
+  </data>
+  <data name="AutoRefreshOff" xml:space="preserve">
+    <value>Aggiornamento auto disattivato</value>
+  </data>
+  <data name="AutostartOnLogon" xml:space="preserve">
+    <value>Avvio automatico all'accesso</value>
+  </data>
+  <data name="AutostartWritablePathWarning" xml:space="preserve">
+    <value>L'attività di avvio esegue ZenTimings con diritti di amministratore a ogni accesso, e {0} può essere modificato senza tali diritti. Un programma eseguito con il tuo utente potrebbe sostituire ZenTimings e ottenere i diritti di amministratore al prossimo accesso.
+
+Spostare ZenTimings in una cartella in cui possono scrivere solo gli amministratori (ad esempio in Program Files) evita questo rischio.
+
+Attivare comunque l'attività di avvio?</value>
+  </data>
+  <data name="AvailableVersion" xml:space="preserve">
+    <value>Versione disponibile:</value>
+  </data>
+  <data name="Average" xml:space="preserve">
+    <value>Media</value>
+  </data>
+  <data name="BackupApcbDefaults" xml:space="preserve">
+    <value>Predefiniti (APCB di backup)</value>
+  </data>
+  <data name="Banks" xml:space="preserve">
+    <value>Banchi</value>
+  </data>
+  <data name="BaseAddress" xml:space="preserve">
+    <value>Inizio</value>
+  </data>
+  <data name="BclkStatus.Failed" xml:space="preserve">
+    <value>Non riuscito</value>
+  </data>
+  <data name="BclkStatus.Ok" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="BclkStatus.Unavailable" xml:space="preserve">
+    <value>Non disponibile</value>
+  </data>
+  <data name="Beta" xml:space="preserve">
+    <value>Beta</value>
+  </data>
+  <data name="BetaBadge" xml:space="preserve">
+    <value>BETA</value>
+  </data>
+  <data name="BetaChannelSkipped" xml:space="preserve">
+    <value>Il canale beta è stato saltato; viene controllato solo il canale stabile.</value>
+  </data>
+  <data name="BetaOnly" xml:space="preserve">
+    <value>Solo versioni beta</value>
+  </data>
+  <data name="BetaUpdateAvailable" xml:space="preserve">
+    <value>Aggiornamento BETA disponibile</value>
+  </data>
+  <data name="BetaUpdateCheckFailed" xml:space="preserve">
+    <value>Controllo aggiornamenti beta non riuscito</value>
+  </data>
+  <data name="BetaVersionNumber" xml:space="preserve">
+    <value>Versione {0} - beta</value>
+  </data>
+  <data name="BiosApcb" xml:space="preserve">
+    <value>BIOS (APCB)</value>
+  </data>
+  <data name="BiosOptions" xml:space="preserve">
+    <value>Opzioni BIOS (APCB avviato)</value>
+  </data>
+  <data name="BootedApcbInstance" xml:space="preserve">
+    <value>Istanza APCB avviata</value>
+  </data>
+  <data name="BootedApcbNotFound" xml:space="preserve">
+    <value>0x{0:X} (non trovato nella flash, vengono elencati tutti gli APCB scrivibili)</value>
+  </data>
+  <data name="BootedApcbUnknown" xml:space="preserve">
+    <value>sconosciuta (vengono elencati tutti gli APCB scrivibili)</value>
+  </data>
+  <data name="Browse" xml:space="preserve">
+    <value>Sfoglia</value>
+  </data>
+  <data name="BrowseEllipsis" xml:space="preserve">
+    <value>Sfoglia...</value>
+  </data>
+  <data name="BundledPawnIoMissing" xml:space="preserve">
+    <value>Il programma di installazione PawnIO incluso è mancante.</value>
+  </data>
+  <data name="Burst" xml:space="preserve">
+    <value>Burst</value>
+  </data>
+  <data name="BusWidth" xml:space="preserve">
+    <value>Larghezza bus</value>
+  </data>
+  <data name="ByteCount" xml:space="preserve">
+    <value>{0} byte</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Annulla</value>
+  </data>
+  <data name="Capacity" xml:space="preserve">
+    <value>Capacità</value>
+  </data>
+  <data name="ChangedFromDefault" xml:space="preserve">
+    <value>Modificate rispetto al predefinito</value>
+  </data>
+  <data name="Changelog" xml:space="preserve">
+    <value>Novità e modifiche</value>
+  </data>
+  <data name="ChangelogNotFound" xml:space="preserve">
+    <value>File delle modifiche non trovato: {0}</value>
+  </data>
+  <data name="ChannelInterleave" xml:space="preserve">
+    <value>Interleave dei canali</value>
+  </data>
+  <data name="ChannelShort" xml:space="preserve">
+    <value>Can. {0}</value>
+  </data>
+  <data name="ChannelShortPState" xml:space="preserve">
+    <value>Can. {0} P{1}</value>
+  </data>
+  <data name="ChannelTimings" xml:space="preserve">
+    <value>Timing per canale</value>
+  </data>
+  <data name="CheckForUpdate" xml:space="preserve">
+    <value>Cerca aggiornamento</value>
+  </data>
+  <data name="CheckForUpdates" xml:space="preserve">
+    <value>Cerca aggiornamenti</value>
+  </data>
+  <data name="Checking" xml:space="preserve">
+    <value>Controllo...</value>
+  </data>
+  <data name="CheckingForUpdates" xml:space="preserve">
+    <value>Ricerca aggiornamenti...</value>
+  </data>
+  <data name="Checksum" xml:space="preserve">
+    <value>Checksum</value>
+  </data>
+  <data name="ChecksumBad" xml:space="preserve">
+    <value>Errato</value>
+  </data>
+  <data name="ChecksumDownloadFailed" xml:space="preserve">
+    <value>Impossibile scaricare il file del checksum.
+L'aggiornamento è stato annullato per motivi di sicurezza.</value>
+  </data>
+  <data name="ChecksumOk" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="ChooseExportSections" xml:space="preserve">
+    <value>Scegli cosa includere</value>
+  </data>
+  <data name="ChooseVisibleSensors" xml:space="preserve">
+    <value>Scegli quali sensori sono visibili</value>
+  </data>
+  <data name="Class" xml:space="preserve">
+    <value>Classe</value>
+  </data>
+  <data name="Clipboard" xml:space="preserve">
+    <value>Appunti</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>Chiudi</value>
+  </data>
+  <data name="CodeContributors" xml:space="preserve">
+    <value>Contributori al codice: mann1x, Erruar, tsg2k2, deadfellow34, b1zya</value>
+  </data>
+  <data name="Collecting" xml:space="preserve">
+    <value>Raccolta...</value>
+  </data>
+  <data name="CollectingSystemInfo" xml:space="preserve">
+    <value>Raccolta delle informazioni di sistema...</value>
+  </data>
+  <data name="Components" xml:space="preserve">
+    <value>Componenti</value>
+  </data>
+  <data name="ConfiguredSpeed" xml:space="preserve">
+    <value>Velocità configurata</value>
+  </data>
+  <data name="ConfiguredVoltage" xml:space="preserve">
+    <value>Tensione configurata</value>
+  </data>
+  <data name="ConfirmAppUpdate" xml:space="preserve">
+    <value>Vuoi aggiornare l'applicazione ora?</value>
+  </data>
+  <data name="ConfirmResetSettings" xml:space="preserve">
+    <value>Ripristinare tutte le impostazioni dell'applicazione ai valori predefiniti?</value>
+  </data>
+  <data name="ConfirmResetTitle" xml:space="preserve">
+    <value>Conferma ripristino</value>
+  </data>
+  <data name="Connecting" xml:space="preserve">
+    <value>Connessione...</value>
+  </data>
+  <data name="Continue" xml:space="preserve">
+    <value>Continua</value>
+  </data>
+  <data name="CopiedCharacterCount" xml:space="preserve">
+    <value>Copiato negli appunti ({0} caratteri).</value>
+  </data>
+  <data name="Copy" xml:space="preserve">
+    <value>Copia</value>
+  </data>
+  <data name="CopyFailed" xml:space="preserve">
+    <value>Impossibile copiare: {0}</value>
+  </data>
+  <data name="CopyReferenceId" xml:space="preserve">
+    <value>Copia ID di riferimento</value>
+  </data>
+  <data name="CopyScreenshotFailed" xml:space="preserve">
+    <value>Impossibile copiare lo screenshot negli appunti: {0}</value>
+  </data>
+  <data name="CopySelectedTab" xml:space="preserve">
+    <value>Copia la scheda selezionata negli appunti</value>
+  </data>
+  <data name="CopyToClipboard" xml:space="preserve">
+    <value>Copia negli appunti</value>
+  </data>
+  <data name="CopyVisibleTimings" xml:space="preserve">
+    <value>Copia i timing mostrati negli appunti</value>
+  </data>
+  <data name="Core" xml:space="preserve">
+    <value>Core</value>
+  </data>
+  <data name="Core.AcpiRsdpChecksumFailed" xml:space="preserve">
+    <value>ACPI: verifica del checksum dell'RSDP non riuscita</value>
+  </data>
+  <data name="Core.AcpiRsdpNotFound" xml:space="preserve">
+    <value>ACPI: firma RSDP non trovata</value>
+  </data>
+  <data name="Core.AcpiRsdpReadFailed" xml:space="preserve">
+    <value>ACPI: impossibile leggere la regione dell'RSDP</value>
+  </data>
+  <data name="Core.AcpiRsdpTruncated" xml:space="preserve">
+    <value>ACPI: l'RSDP è troncato alla fine della regione</value>
+  </data>
+  <data name="Core.ApcbFlashReadFailed" xml:space="preserve">
+    <value>lettura della flash non riuscita</value>
+  </data>
+  <data name="Core.ApcbGroupHeaderInvalid" xml:space="preserve">
+    <value>intestazione di gruppo non valida a +0x{0:X}</value>
+  </data>
+  <data name="Core.ApcbHeaderSizeInvalid" xml:space="preserve">
+    <value>dimensione dell'intestazione non valida</value>
+  </data>
+  <data name="Core.ApcbInvalidSignature" xml:space="preserve">
+    <value>non è un APCB</value>
+  </data>
+  <data name="Core.ApcbSizeMismatch" xml:space="preserve">
+    <value>la dimensione dell'APCB 0x{0:X} non entra nel suo slot di 0x{1:X}</value>
+  </data>
+  <data name="Core.ApcbTypeHeaderInvalid" xml:space="preserve">
+    <value>intestazione di tipo non valida a +0x{0:X}</value>
+  </data>
+  <data name="Core.ApcbVersionUnsupported" xml:space="preserve">
+    <value>la versione 0x{0:X} dell'APCB non viene decodificata</value>
+  </data>
+  <data name="Core.ApobDriverUnavailable" xml:space="preserve">
+    <value>Il driver APOB {0} non è disponibile.</value>
+  </data>
+  <data name="Core.ApobHeaderInvalid" xml:space="preserve">
+    <value>Impossibile analizzare l'intestazione APOB all'indirizzo 0x{0:X8}.</value>
+  </data>
+  <data name="Core.ApobMainConfigMissing" xml:space="preserve">
+    <value>Impossibile trovare o convalidare il blocco di configurazione APOB principale.</value>
+  </data>
+  <data name="Core.ApobNoDriver" xml:space="preserve">
+    <value>Nessun driver APOB disponibile: non è stato possibile caricare né il modulo PawnIO AMDAPOB né il driver I/O.</value>
+  </data>
+  <data name="Core.ApobNoEntries" xml:space="preserve">
+    <value>Nessuna voce valida nella tabella APOB.</value>
+  </data>
+  <data name="Core.ApobNotFound" xml:space="preserve">
+    <value>La tabella APOB non è stata trovata tramite il driver {0}.</value>
+  </data>
+  <data name="Core.ApobRawHeaderSizeInvalid" xml:space="preserve">
+    <value>La tabella grezza ha una dimensione dell'intestazione non valida.</value>
+  </data>
+  <data name="Core.ApobRawSignatureMissing" xml:space="preserve">
+    <value>La tabella grezza non inizia con la firma APOB.</value>
+  </data>
+  <data name="Core.ApobReadFailed" xml:space="preserve">
+    <value>Impossibile leggere la tabella APOB ({0} byte) all'indirizzo 0x{1:X8} tramite il driver {2}.</value>
+  </data>
+  <data name="Core.ApobReportBufferTooLarge" xml:space="preserve">
+    <value>Gli offset e le dimensioni dei dati APOB superano la lunghezza del buffer supportata.</value>
+  </data>
+  <data name="Core.ApobReportOffsetsOutOfRange" xml:space="preserve">
+    <value>Gli offset dei dati APOB superano l'intervallo supportato.</value>
+  </data>
+  <data name="Core.ApobReportRawDataMissing" xml:space="preserve">
+    <value>Sezione APOB 'Raw Data' non trovata nel report di debug fornito.</value>
+  </data>
+  <data name="Core.ApobUnsupportedFamily" xml:space="preserve">
+    <value>Famiglia di CPU non supportata ({0}) per l'analisi dell'APOB; nessun layout di offset verrà ipotizzato.</value>
+  </data>
+  <data name="Core.CpuInitFailed" xml:space="preserve">
+    <value>Inizializzazione del modulo CPU non riuscita.</value>
+  </data>
+  <data name="Core.DllLoadFailed" xml:space="preserve">
+    <value>Impossibile caricare la DLL {0}</value>
+  </data>
+  <data name="Core.IoModuleInitFailed" xml:space="preserve">
+    <value>Errore durante l'inizializzazione del modulo IO.</value>
+  </data>
+  <data name="Core.IsaBusTimeout" xml:space="preserve">
+    <value>Timeout in attesa del blocco del bus ISA dopo {0} ms.</value>
+  </data>
+  <data name="Core.NoDdr5Modules" xml:space="preserve">
+    <value>Nessun modulo DDR5 trovato.</value>
+  </data>
+  <data name="Core.None" xml:space="preserve">
+    <value>Nessun errore.</value>
+  </data>
+  <data name="Core.NotAmdCpu" xml:space="preserve">
+    <value>Non è una CPU AMD</value>
+  </data>
+  <data name="Core.PawnIoAmdModuleInitFailed" xml:space="preserve">
+    <value>Errore durante l'inizializzazione del modulo AMD di PawnIO.</value>
+  </data>
+  <data name="Core.PawnIoModuleFileNotFound" xml:space="preserve">
+    <value>Modulo PawnIO non trovato: {0}</value>
+  </data>
+  <data name="Core.PawnIoNotInstalled" xml:space="preserve">
+    <value>PawnIO non è installato.</value>
+  </data>
+  <data name="Core.PawnIoResourceNotFound" xml:space="preserve">
+    <value>Risorsa incorporata '{0}' non trovata.</value>
+  </data>
+  <data name="Core.PawnIoSmnModuleNotLoaded" xml:space="preserve">
+    <value>Impossibile caricare il modulo PawnIO Ryzen SMN. Assicurati che il driver PawnIO sia installato e in esecuzione e che l'applicazione venga eseguita come amministratore.</value>
+  </data>
+  <data name="Core.PawnIoSmuModuleNotLoaded" xml:space="preserve">
+    <value>Impossibile caricare il modulo PawnIO Ryzen SMU. Assicurati che il driver PawnIO sia installato e in esecuzione e che l'applicazione venga eseguita come amministratore.</value>
+  </data>
+  <data name="Core.PciBusTimeout" xml:space="preserve">
+    <value>Timeout in attesa del blocco del bus PCI dopo {0} ms.</value>
+  </data>
+  <data name="Core.PmTableReadFailed" xml:space="preserve">
+    <value>Impossibile leggere la PM table (0x{0:X8}).</value>
+  </data>
+  <data name="Core.PmTableResolveFailed" xml:space="preserve">
+    <value>Impossibile risolvere la PM table (0x{0:X8}, {1} valore/i restituito/i).</value>
+  </data>
+  <data name="Core.PowerTableInvalidSize" xml:space="preserve">
+    <value>Dimensione della tabella non valida.</value>
+  </data>
+  <data name="Core.SmbusTimeout" xml:space="preserve">
+    <value>Timeout in attesa del blocco SMBus dopo {0} ms.</value>
+  </data>
+  <data name="Core.SpdReadFailed" xml:space="preserve">
+    <value>Impossibile leggere l'SPD del DIMM all'indirizzo 0x{0:X2}.</value>
+  </data>
+  <data name="Core.SpdReadIncomplete" xml:space="preserve">
+    <value>Impossibile leggere l'intero SPD del DIMM all'indirizzo 0x{0:X2}.</value>
+  </data>
+  <data name="Core.WmiConnectFailed" xml:space="preserve">
+    <value>Connessione a {0} non riuscita</value>
+  </data>
+  <data name="Core.WmiServiceNotRunning" xml:space="preserve">
+    <value>Il servizio Windows Management Instrumentation non è in esecuzione</value>
+  </data>
+  <data name="CoreLoading" xml:space="preserve">
+    <value>Core: {0}</value>
+  </data>
+  <data name="CoreMap" xml:space="preserve">
+    <value>Mappa dei core</value>
+  </data>
+  <data name="CoreStage.Aod" xml:space="preserve">
+    <value>AOD</value>
+  </data>
+  <data name="CoreStage.Apob" xml:space="preserve">
+    <value>APOB</value>
+  </data>
+  <data name="CoreStage.AsusWmi" xml:space="preserve">
+    <value>ASUS WMI</value>
+  </data>
+  <data name="CoreStage.Bclk" xml:space="preserve">
+    <value>BCLK</value>
+  </data>
+  <data name="CoreStage.Cpuid" xml:space="preserve">
+    <value>CPUID</value>
+  </data>
+  <data name="CoreStage.CpuTopology" xml:space="preserve">
+    <value>Topologia CPU</value>
+  </data>
+  <data name="CoreStage.MemoryConfiguration" xml:space="preserve">
+    <value>Configurazione memoria</value>
+  </data>
+  <data name="CoreStage.PawnIoModules" xml:space="preserve">
+    <value>Moduli PawnIO</value>
+  </data>
+  <data name="CoreStage.PowerTable" xml:space="preserve">
+    <value>Power table</value>
+  </data>
+  <data name="CoreStage.Smu" xml:space="preserve">
+    <value>SMU</value>
+  </data>
+  <data name="CoreStage.SmuTest" xml:space="preserve">
+    <value>Test SMU</value>
+  </data>
+  <data name="CoreStage.SystemInfo" xml:space="preserve">
+    <value>Info di sistema</value>
+  </data>
+  <data name="CornerRadius" xml:space="preserve">
+    <value>Raggio angoli (Win 11)</value>
+  </data>
+  <data name="CpuNameError" xml:space="preserve">
+    <value>Errore nel recupero del nome della CPU</value>
+  </data>
+  <data name="CreateDebugReportMenu" xml:space="preserve">
+    <value>_Crea, salva o invia un report di debug...</value>
+  </data>
+  <data name="Current" xml:space="preserve">
+    <value>Attuale</value>
+  </data>
+  <data name="CurrentReadings" xml:space="preserve">
+    <value>Letture attuali</value>
+  </data>
+  <data name="CurrentVersion" xml:space="preserve">
+    <value>Versione attuale:</value>
+  </data>
+  <data name="Cycles" xml:space="preserve">
+    <value>Cicli</value>
+  </data>
+  <data name="DataA" xml:space="preserve">
+    <value>Dati A</value>
+  </data>
+  <data name="DataB" xml:space="preserve">
+    <value>Dati B</value>
+  </data>
+  <data name="DataRate" xml:space="preserve">
+    <value>Velocità dati</value>
+  </data>
+  <data name="Debug" xml:space="preserve">
+    <value>Debug</value>
+  </data>
+  <data name="DebugMenu" xml:space="preserve">
+    <value>_Debug</value>
+  </data>
+  <data name="DebugReport" xml:space="preserve">
+    <value>Report di debug</value>
+  </data>
+  <data name="DebugReportGenerationFailed" xml:space="preserve">
+    <value>Si è verificato un errore durante la generazione del report di debug:
+{0}</value>
+  </data>
+  <data name="DebugReportInstructions" xml:space="preserve">
+    <value>Fai clic sul pulsante Debug per generare un report.</value>
+  </data>
+  <data name="DebugReportSaved" xml:space="preserve">
+    <value>Report di debug salvato come {0}</value>
+  </data>
+  <data name="DebugReportSaveFailed" xml:space="preserve">
+    <value>Impossibile salvare il report di debug in {0}:
+{1}</value>
+  </data>
+  <data name="DebugReportTimedOut" xml:space="preserve">
+    <value>Il report di debug non è stato completato in tempo; mostra ciò che è stato raccolto.</value>
+  </data>
+  <data name="DebugReportVersion" xml:space="preserve">
+    <value>Report di debug v{0}</value>
+  </data>
+  <data name="DebugReportWindow" xml:space="preserve">
+    <value>Finestra del report</value>
+  </data>
+  <data name="Decrease" xml:space="preserve">
+    <value>Diminuisci</value>
+  </data>
+  <data name="Default" xml:space="preserve">
+    <value>Predefinito</value>
+  </data>
+  <data name="DefaultRadius" xml:space="preserve">
+    <value>Raggio predefinito</value>
+  </data>
+  <data name="DefaultTokens" xml:space="preserve">
+    <value>Token predefiniti</value>
+  </data>
+  <data name="DeleteLiveFileOnExit" xml:space="preserve">
+    <value>Elimina il file all'uscita da ZenTimings</value>
+  </data>
+  <data name="DeleteLiveSnapshot" xml:space="preserve">
+    <value>L'istantanea dal vivo è ora disattivata.
+
+Eliminare il file che veniva scritto?
+{0}</value>
+  </data>
+  <data name="DerivedByAmdOverclocking" xml:space="preserve">
+    <value>Calcolato da AMD Overclocking da altre opzioni</value>
+  </data>
+  <data name="DescribeProblem" xml:space="preserve">
+    <value>Descrivi il problema: cosa hai fatto, cosa ti aspettavi e cosa è successo invece.</value>
+  </data>
+  <data name="DfeTraining" xml:space="preserve">
+    <value>Training DFE e 2D</value>
+  </data>
+  <data name="DfeTrainingDescription" xml:space="preserve">
+    <value>Opzioni RX/TX DFE e RX2D/TX2D: l'impostazione del BIOS (APCB avviato) accanto a ciò che l'APOB mostra del training</value>
+  </data>
+  <data name="DieDensity" xml:space="preserve">
+    <value>Densità del die</value>
+  </data>
+  <data name="DifferencesOnly" xml:space="preserve">
+    <value>Solo differenze</value>
+  </data>
+  <data name="Dimms" xml:space="preserve">
+    <value>DIMM</value>
+  </data>
+  <data name="DimmSlot" xml:space="preserve">
+    <value>Slot DIMM</value>
+  </data>
+  <data name="DimmsPerChannel" xml:space="preserve">
+    <value>DIMM/canale</value>
+  </data>
+  <data name="DimmTemperature" xml:space="preserve">
+    <value>Temp. DIMM</value>
+  </data>
+  <data name="DisabledZero" xml:space="preserve">
+    <value>Disattivato (0)</value>
+  </data>
+  <data name="DismissScreenshot" xml:space="preserve">
+    <value>Fai clic o premi Esc per chiudere</value>
+  </data>
+  <data name="DonatePayPal" xml:space="preserve">
+    <value>Dona con _PayPal</value>
+  </data>
+  <data name="DonateRevolut" xml:space="preserve">
+    <value>Dona con _Revolut</value>
+  </data>
+  <data name="Done" xml:space="preserve">
+    <value>Fatto</value>
+  </data>
+  <data name="DontCheckOnStartup" xml:space="preserve">
+    <value>Non controllare all'avvio</value>
+  </data>
+  <data name="DontShowAgain" xml:space="preserve">
+    <value>Non mostrare più</value>
+  </data>
+  <data name="DownloadingUpdate" xml:space="preserve">
+    <value>Download dell'aggiornamento...</value>
+  </data>
+  <data name="DownloadingVerificationFiles" xml:space="preserve">
+    <value>Download dei file di verifica...</value>
+  </data>
+  <data name="DramCaOdtHint" xml:space="preserve">
+    <value>DRAM CA ODT (MR11)</value>
+  </data>
+  <data name="DramCkCsOdtHint" xml:space="preserve">
+    <value>DRAM CK / CS ODT attivo (MR17 ODTD-CK / ODTD-CS)</value>
+  </data>
+  <data name="DramDqOdtHint" xml:space="preserve">
+    <value>DRAM DQ ODT (MR11)</value>
+  </data>
+  <data name="DramMaker" xml:space="preserve">
+    <value>Produttore DRAM</value>
+  </data>
+  <data name="DramManufacturer" xml:space="preserve">
+    <value>Produttore della DRAM</value>
+  </data>
+  <data name="DramNonTargetDqOdtHint" xml:space="preserve">
+    <value>DRAM DQ ODT non-target (MR11 / MR41)</value>
+  </data>
+  <data name="DramPullDownStrengthHint" xml:space="preserve">
+    <value>Forza di pull-down della DRAM (MR3)</value>
+  </data>
+  <data name="DramStepping" xml:space="preserve">
+    <value>Stepping DRAM</value>
+  </data>
+  <data name="DramVrefCaHint" xml:space="preserve">
+    <value>VrefCA della DRAM da cui parte il training (MR12)</value>
+  </data>
+  <data name="DramVrefDqHint" xml:space="preserve">
+    <value>VrefDQ della DRAM da cui parte il training (MR14 / MR15)</value>
+  </data>
+  <data name="DramWckOdtHint" xml:space="preserve">
+    <value>DRAM WCK ODT (MR18)</value>
+  </data>
+  <data name="Driver" xml:space="preserve">
+    <value>Driver</value>
+  </data>
+  <data name="DriverCleanupBusy" xml:space="preserve">
+    <value>Il driver inpoutx64 è già in arresto o è attualmente in uso. Pulizia interrotta.</value>
+  </data>
+  <data name="DriverCleanupDisabledService" xml:space="preserve">
+    <value>Il servizio del driver inpoutx64 è disattivato.
+
+Probabilmente è stato disattivato di proposito, da una misura di sicurezza di Windows per questo driver o da un amministratore. Rimuoverlo annulla questa scelta e ZenTimings reinstallerà il driver al prossimo avvio.
+
+Rimuovere comunque il servizio?</value>
+  </data>
+  <data name="DriverCleanupDisabledServiceYesNo" xml:space="preserve">
+    <value>Il servizio del driver inpoutx64 è disattivato.
+
+Probabilmente è stato disattivato di proposito, da una misura di sicurezza di Windows per questo driver o da un amministratore. Rimuoverlo annulla questa scelta e ZenTimings reinstallerà il driver al prossimo avvio.
+
+Rimuovere comunque il servizio?
+
+Sì: rimuovi il driver e il suo servizio.
+No: lascialo com'è.</value>
+  </data>
+  <data name="DriverCleanupFileKept" xml:space="preserve">
+    <value>Il servizio è stato rimosso, ma il file del driver non è stato eliminato.</value>
+  </data>
+  <data name="DriverCleanupInUse" xml:space="preserve">
+    <value>Il driver inpoutx64 è rimasto installato perché {0} lo sta usando.</value>
+  </data>
+  <data name="DriverCleanupRemoved" xml:space="preserve">
+    <value>Il driver inpoutx64 è stato rimosso correttamente.</value>
+  </data>
+  <data name="DriverCleanupScmOpenFailed" xml:space="preserve">
+    <value>Impossibile aprire il Service Control Manager. Errore: {0}</value>
+  </data>
+  <data name="DriverCleanupServiceDeleteFailed" xml:space="preserve">
+    <value>Il driver inpoutx64 è stato arrestato, ma il servizio non è stato eliminato.</value>
+  </data>
+  <data name="DriverCleanupServiceOpenFailed" xml:space="preserve">
+    <value>Impossibile aprire il servizio inpoutx64. Errore: {0}</value>
+  </data>
+  <data name="DriverCleanupServiceQueryFailed" xml:space="preserve">
+    <value>Impossibile interrogare il servizio inpoutx64. Errore: {0}</value>
+  </data>
+  <data name="DriverCleanupServiceRemovedFileKept" xml:space="preserve">
+    <value>Il servizio inpoutx64 è stato rimosso, ma il file del driver non è stato eliminato.</value>
+  </data>
+  <data name="DriverCleanupStopFailed" xml:space="preserve">
+    <value>Impossibile arrestare il driver inpoutx64. Errore: {0}</value>
+  </data>
+  <data name="DriverCleanupStopTimeout" xml:space="preserve">
+    <value>Il driver inpoutx64 non può essere arrestato. Potrebbe essere in uso da un'altra applicazione. Pulizia interrotta.</value>
+  </data>
+  <data name="DriverError" xml:space="preserve">
+    <value>Errore del driver</value>
+  </data>
+  <data name="DriverUpdateDescription" xml:space="preserve">
+    <value>È disponibile una nuova versione del driver PawnIO. L'aggiornamento garantisce le migliori prestazioni, stabilità e compatibilità.</value>
+  </data>
+  <data name="DriverUpdateRestartHint" xml:space="preserve">
+    <value>L'aggiornamento potrebbe richiedere un riavvio del sistema, ma puoi rimandarlo scegliendo 'Riavvia più tardi'. L'applicazione disinstallerà prima il driver precedente e poi installerà la nuova versione.</value>
+  </data>
+  <data name="DriverUpdateTitle" xml:space="preserve">
+    <value>Aggiornamento del driver PawnIO disponibile</value>
+  </data>
+  <data name="DumpApobMenu" xml:space="preserve">
+    <value>Dump della tabella _APOB</value>
+  </data>
+  <data name="DumpingSpd" xml:space="preserve">
+    <value>Dump dell'SPD di {0}…</value>
+  </data>
+  <data name="DumpSpd" xml:space="preserve">
+    <value>Dump SPD</value>
+  </data>
+  <data name="EccDetected" xml:space="preserve">
+    <value>Rilevata memoria con codice di correzione degli errori (ECC)</value>
+  </data>
+  <data name="EccEnabled" xml:space="preserve">
+    <value>ECC attivo</value>
+  </data>
+  <data name="EmailHint" xml:space="preserve">
+    <value>Solo se desideri una risposta</value>
+  </data>
+  <data name="EnableAdvancedForDebug" xml:space="preserve">
+    <value>Le funzioni di debug richiedono la modalità avanzata.
+
+Attivarla ora (l'applicazione si riavvierà automaticamente)?</value>
+  </data>
+  <data name="EnabledOne" xml:space="preserve">
+    <value>Attivato (1)</value>
+  </data>
+  <data name="EnableLiveSnapshot" xml:space="preserve">
+    <value>Attiva il file di istantanea dal vivo</value>
+  </data>
+  <data name="EndAddress" xml:space="preserve">
+    <value>Fine</value>
+  </data>
+  <data name="Entries" xml:space="preserve">
+    <value>Voci</value>
+  </data>
+  <data name="Error" xml:space="preserve">
+    <value>Errore</value>
+  </data>
+  <data name="ErrorsOnly" xml:space="preserve">
+    <value>Solo errori</value>
+  </data>
+  <data name="Event" xml:space="preserve">
+    <value>Evento</value>
+  </data>
+  <data name="EventCount" xml:space="preserve">
+    <value>{0} evento/i</value>
+  </data>
+  <data name="EventLog" xml:space="preserve">
+    <value>Registro eventi</value>
+  </data>
+  <data name="EventLogSentence" xml:space="preserve">
+    <value>Registro eventi</value>
+  </data>
+  <data name="Exit" xml:space="preserve">
+    <value>Esci</value>
+  </data>
+  <data name="ExitMenu" xml:space="preserve">
+    <value>_Esci</value>
+  </data>
+  <data name="ExpoBadChecksum" xml:space="preserve">
+    <value>{0} (checksum errato)</value>
+  </data>
+  <data name="ExpoProfileOneTaa" xml:space="preserve">
+    <value>Profilo 1 tAA</value>
+  </data>
+  <data name="ExpoProfileOneTck" xml:space="preserve">
+    <value>Profilo 1 tCK</value>
+  </data>
+  <data name="ExpoProfiles" xml:space="preserve">
+    <value>Profili EXPO</value>
+  </data>
+  <data name="ExpoRevision" xml:space="preserve">
+    <value>Revisione EXPO</value>
+  </data>
+  <data name="Export" xml:space="preserve">
+    <value>Esporta</value>
+  </data>
+  <data name="ExportAllTimings" xml:space="preserve">
+    <value>Timing, tutti i canali</value>
+  </data>
+  <data name="ExportAod" xml:space="preserve">
+    <value>Tabella AOD (DDR5 / LPDDR5)</value>
+  </data>
+  <data name="ExportApob" xml:space="preserve">
+    <value>Tabella APOB (DDR5 / LPDDR5)</value>
+  </data>
+  <data name="ExportBiosMemoryController" xml:space="preserve">
+    <value>Controller di memoria del BIOS (DDR4 / LPDDR4)</value>
+  </data>
+  <data name="ExportDimmReadings" xml:space="preserve">
+    <value>Tensioni e temperature dei DIMM (DDR5 / LPDDR5)</value>
+  </data>
+  <data name="ExportMemoryRegisters" xml:space="preserve">
+    <value>Registri del controller di memoria (basso livello, DDR5 / LPDDR5)</value>
+  </data>
+  <data name="ExportMenu" xml:space="preserve">
+    <value>Esporta...</value>
+  </data>
+  <data name="ExportPowerTable" xml:space="preserve">
+    <value>Power table (frequenze, tensioni SoC)</value>
+  </data>
+  <data name="ExportSaved" xml:space="preserve">
+    <value>Salvato come {0}</value>
+  </data>
+  <data name="ExportSpd" xml:space="preserve">
+    <value>SPD, profili XMP/EXPO, configurazione PMIC (DDR5 / LPDDR5)</value>
+  </data>
+  <data name="ExportSystem" xml:space="preserve">
+    <value>Sistema (CPU, scheda madre, BIOS, SMU)</value>
+  </data>
+  <data name="ExpoVersion" xml:space="preserve">
+    <value>Versione EXPO</value>
+  </data>
+  <data name="ExtendedDriver" xml:space="preserve">
+    <value>Esteso</value>
+  </data>
+  <data name="ExtractingUpdate" xml:space="preserve">
+    <value>Estrazione dell'aggiornamento...</value>
+  </data>
+  <data name="FewerThanTwoDfeTaps" xml:space="preserve">
+    <value>1 o disattivato (tap 2 non usato)</value>
+  </data>
+  <data name="FileMenu" xml:space="preserve">
+    <value>_File</value>
+  </data>
+  <data name="FileName" xml:space="preserve">
+    <value>Nome file</value>
+  </data>
+  <data name="FileNotFound" xml:space="preserve">
+    <value>File non trovato</value>
+  </data>
+  <data name="FileWriteFailed" xml:space="preserve">
+    <value>Errore di scrittura del file:
+{0}</value>
+  </data>
+  <data name="Format" xml:space="preserve">
+    <value>Formato:</value>
+  </data>
+  <data name="FromAmdCbs" xml:space="preserve">
+    <value>Impostato dal menu AMD CBS</value>
+  </data>
+  <data name="FromAmdOverclocking" xml:space="preserve">
+    <value>Impostato dal menu AMD Overclocking</value>
+  </data>
+  <data name="FromOxideApcb" xml:space="preserve">
+    <value>Nome da amd-apcb di Oxide</value>
+  </data>
+  <data name="FullDesktop" xml:space="preserve">
+    <value>Intero desktop</value>
+  </data>
+  <data name="General" xml:space="preserve">
+    <value>Generale</value>
+  </data>
+  <data name="Group" xml:space="preserve">
+    <value>Gruppo</value>
+  </data>
+  <data name="Hardware" xml:space="preserve">
+    <value>Hardware</value>
+  </data>
+  <data name="Height" xml:space="preserve">
+    <value>Altezza</value>
+  </data>
+  <data name="HeightWithHeatSpreader" xml:space="preserve">
+    <value>{0}, con dissipatore</value>
+  </data>
+  <data name="HelpMenu" xml:space="preserve">
+    <value>_Aiuto</value>
+  </data>
+  <data name="HiddenValue" xml:space="preserve">
+    <value>(nascosto)</value>
+  </data>
+  <data name="Hide" xml:space="preserve">
+    <value>Nascondi</value>
+  </data>
+  <data name="HideAllFans" xml:space="preserve">
+    <value>Nascondi tutte le ventole</value>
+  </data>
+  <data name="HideAllTemperatures" xml:space="preserve">
+    <value>Nascondi tutte le temperature</value>
+  </data>
+  <data name="HideAllVoltages" xml:space="preserve">
+    <value>Nascondi tutte le tensioni</value>
+  </data>
+  <data name="HideAllZeroSensors" xml:space="preserve">
+    <value>Nascondi tutti i sensori a zero</value>
+  </data>
+  <data name="HideSelected" xml:space="preserve">
+    <value>Nascondi selezionati</value>
+  </data>
+  <data name="HtmlFileFilter" xml:space="preserve">
+    <value>File HTML (*.html)|*.html|Tutti i file (*.*)|*.*</value>
+  </data>
+  <data name="ImpedanceTable" xml:space="preserve">
+    <value>Tabella delle impedenze</value>
+  </data>
+  <data name="IncludeErrorDetails" xml:space="preserve">
+    <value>Includi i dettagli dell'errore</value>
+  </data>
+  <data name="IncludeLegend" xml:space="preserve">
+    <value>Includi una breve legenda (aiuta gli assistenti IA a leggere il file)</value>
+  </data>
+  <data name="IncludeScreenshot" xml:space="preserve">
+    <value>Includi screenshot</value>
+  </data>
+  <data name="IncludeSerialNumbers" xml:space="preserve">
+    <value>Includi i numeri di serie dei moduli di memoria</value>
+  </data>
+  <data name="Increase" xml:space="preserve">
+    <value>Aumenta</value>
+  </data>
+  <data name="Info" xml:space="preserve">
+    <value>Info</value>
+  </data>
+  <data name="Initializing" xml:space="preserve">
+    <value>Inizializzazione...</value>
+  </data>
+  <data name="InpOutDriverNotResponding" xml:space="preserve">
+    <value>Il driver I/O non risponde o non è caricato.</value>
+  </data>
+  <data name="InpOutDriverUnavailable" xml:space="preserve">
+    <value>{0}
+
+Senza il driver, {1}. Il resto di ZenTimings funziona normalmente. Puoi riattivare questo messaggio nelle Opzioni.</value>
+  </data>
+  <data name="InstallPawnIo" xml:space="preserve">
+    <value>Installa PawnIO</value>
+  </data>
+  <data name="Instance" xml:space="preserve">
+    <value>Istanza</value>
+  </data>
+  <data name="Interleaved" xml:space="preserve">
+    <value>Interleaved</value>
+  </data>
+  <data name="InterleaveMode" xml:space="preserve">
+    <value>Modalità interleave</value>
+  </data>
+  <data name="InterleaveModeDetails" xml:space="preserve">
+    <value>0x{0:X} (capacità 0x{1:X}, dimensione 0x{2:X})</value>
+  </data>
+  <data name="InvalidEmail" xml:space="preserve">
+    <value>L'indirizzo email non sembra corretto. Correggilo o lascia il campo vuoto.</value>
+  </data>
+  <data name="IoDriver" xml:space="preserve">
+    <value>Driver IO</value>
+  </data>
+  <data name="IODriver.AntiCheatActive" xml:space="preserve">
+    <value>È in esecuzione un driver anti-cheat che probabilmente blocca il driver I/O: {0}.</value>
+  </data>
+  <data name="IODriver.DeviceAccessDenied" xml:space="preserve">
+    <value>L'accesso al dispositivo InpOut è negato, anche se ZenTimings è in esecuzione come amministratore. Un'altra applicazione o un anti-cheat ha limitato il dispositivo.</value>
+  </data>
+  <data name="IODriver.DllBadImage" xml:space="preserve">
+    <value>{0} è danneggiato o non è compilato per questa versione di Windows.</value>
+  </data>
+  <data name="IODriver.DllBlockedByAntivirus" xml:space="preserve">
+    <value>Il tuo antivirus ha bloccato {0}.</value>
+  </data>
+  <data name="IODriver.DllBlockedByPolicy" xml:space="preserve">
+    <value>Windows ha bloccato {0} tramite criteri (Smart App Control, AppLocker o un Criterio di gruppo).</value>
+  </data>
+  <data name="IODriver.DllDependencyMissing" xml:space="preserve">
+    <value>Impossibile caricare {0} perché manca una libreria necessaria.</value>
+  </data>
+  <data name="IODriver.DllLoadFailed" xml:space="preserve">
+    <value>Impossibile caricare {0}: {1}.</value>
+  </data>
+  <data name="IODriver.DllMissing" xml:space="preserve">
+    <value>{0} non è stato trovato nella cartella di ZenTimings.</value>
+  </data>
+  <data name="IODriver.DriverBlockedByBlocklist" xml:space="preserve">
+    <value>Windows ha bloccato il caricamento del driver InpOut. Il driver è probabilmente nella Microsoft Vulnerable Driver Blocklist, che è attiva.</value>
+  </data>
+  <data name="IODriver.DriverBlockedByHvci" xml:space="preserve">
+    <value>Windows ha bloccato il caricamento del driver InpOut. L'integrità della memoria (HVCI) è attiva e non consente driver non compatibili con essa.</value>
+  </data>
+  <data name="IODriver.DriverBlockedByPolicy" xml:space="preserve">
+    <value>Windows ha bloccato il caricamento del driver InpOut. La causa può essere l'integrità della memoria, la Vulnerable Driver Blocklist o un criterio di integrità del codice.</value>
+  </data>
+  <data name="IODriver.DriverFileDeleted" xml:space="preserve">
+    <value>Il file del driver InpOut è mancante: è stato eliminato, probabilmente da un antivirus.</value>
+  </data>
+  <data name="IODriver.DriverFileNotFound" xml:space="preserve">
+    <value>Il file del driver InpOut a cui punta il servizio non è stato trovato.</value>
+  </data>
+  <data name="IODriver.DriverSignatureRejected" xml:space="preserve">
+    <value>Windows ha rifiutato la firma del file del driver InpOut (non è firmato, è stato manomesso o il suo certificato di firma non è più accettato).</value>
+  </data>
+  <data name="IODriver.DriverStartFailed" xml:space="preserve">
+    <value>Impossibile avviare il servizio del driver InpOut: {0}.</value>
+  </data>
+  <data name="IODriver.FixAntiCheatActive" xml:space="preserve">
+    <value>Chiudi il gioco e il suo anti-cheat (o arresta il suo servizio), quindi riavvia ZenTimings. Alcuni anti-cheat restano attivi finché il computer non viene riavviato.</value>
+  </data>
+  <data name="IODriver.FixDeviceAccessDenied" xml:space="preserve">
+    <value>Chiudi gli altri strumenti di monitoraggio hardware e il software anti-cheat, quindi riavvia il computer.</value>
+  </data>
+  <data name="IODriver.FixDllBadImage" xml:space="preserve">
+    <value>Scarica di nuovo ZenTimings e sostituisci l'intera cartella.</value>
+  </data>
+  <data name="IODriver.FixDllBlockedByAntivirus" xml:space="preserve">
+    <value>Aggiungi la cartella di ZenTimings alle esclusioni dell'antivirus, ripristina il file dalla quarantena e avvia di nuovo ZenTimings.</value>
+  </data>
+  <data name="IODriver.FixDllBlockedByPolicy" xml:space="preserve">
+    <value>Disattiva Smart App Control (Sicurezza di Windows &gt; Controllo app e browser) o consenti ZenTimings nel criterio, quindi avvialo di nuovo.</value>
+  </data>
+  <data name="IODriver.FixDllDependencyMissing" xml:space="preserve">
+    <value>Installa l'ultimo Microsoft Visual C++ Redistributable (x64) e verifica che la cartella di ZenTimings sia stata estratta completamente.</value>
+  </data>
+  <data name="IODriver.FixDllLoadFailed" xml:space="preserve">
+    <value>Scarica di nuovo ZenTimings, estrailo in una cartella dedicata e avvialo come amministratore.</value>
+  </data>
+  <data name="IODriver.FixDllMissing" xml:space="preserve">
+    <value>Reinstalla o estrai di nuovo ZenTimings. Se il file continua a sparire, probabilmente l'antivirus lo elimina: aggiungi la cartella di ZenTimings alle sue esclusioni e ripristina il file.</value>
+  </data>
+  <data name="IODriver.FixDriverBlocked" xml:space="preserve">
+    <value>Per consentire il driver, disattiva l'integrità della memoria (Sicurezza di Windows &gt; Sicurezza dispositivi &gt; Isolamento core) e/o la Microsoft Vulnerable Driver Blocklist, quindi riavvia il computer. Tieni presente che queste protezioni vengono disattivate per l'intero sistema, non solo per ZenTimings.</value>
+  </data>
+  <data name="IODriver.FixDriverFileDeleted" xml:space="preserve">
+    <value>Ripristina il file dalla quarantena dell'antivirus o riavvia ZenTimings per estrarre di nuovo il driver, e aggiungi la cartella di ZenTimings alle esclusioni dell'antivirus.</value>
+  </data>
+  <data name="IODriver.FixDriverFileNotFound" xml:space="preserve">
+    <value>Riavvia ZenTimings per estrarre di nuovo il driver. Se il file sparisce, probabilmente un antivirus lo elimina.</value>
+  </data>
+  <data name="IODriver.FixDriverSignatureRejected" xml:space="preserve">
+    <value>Scarica di nuovo ZenTimings per ottenere un driver non modificato. Se il problema persiste, potrebbe bloccarlo Smart App Control o l'integrità della memoria (vedi i dettagli).</value>
+  </data>
+  <data name="IODriver.FixDriverStartFailed" xml:space="preserve">
+    <value>Riavvia il computer e avvia ZenTimings come amministratore.</value>
+  </data>
+  <data name="IODriver.FixNotDetermined" xml:space="preserve">
+    <value>Chiudi gli altri strumenti che usano il driver InpOut o WinIo (HWiNFO, OpenHardwareMonitor, anti-cheat dei giochi), riavvia il computer ed esegui ZenTimings come amministratore.</value>
+  </data>
+  <data name="IODriver.FixRecovered" xml:space="preserve">
+    <value>Riavvia ZenTimings per usarlo.</value>
+  </data>
+  <data name="IODriver.FixRunAsAdministrator" xml:space="preserve">
+    <value>Chiudi ZenTimings e avvialo di nuovo con "Esegui come amministratore".</value>
+  </data>
+  <data name="IODriver.FixRunningButNotAvailableAtStart" xml:space="preserve">
+    <value>Riavvia ZenTimings. Se succede di nuovo, controlla il tipo di avvio del servizio (vedi i dettagli) e cos'altro avvia o arresta il driver.</value>
+  </data>
+  <data name="IODriver.FixRunningButNotResponding" xml:space="preserve">
+    <value>Un'altra applicazione potrebbe tenere il driver in uso esclusivo, oppure potrebbe essere contrassegnato per l'eliminazione. Chiudi gli altri strumenti di monitoraggio hardware; anche il riavvio del computer risolve, ma non è necessario.</value>
+  </data>
+  <data name="IODriver.FixServiceAccessDenied" xml:space="preserve">
+    <value>Chiudi gli altri software di sicurezza o anti-cheat e riavvia il computer.</value>
+  </data>
+  <data name="IODriver.FixServiceConfigChanged" xml:space="preserve">
+    <value>Ripristinalo con "sc config inpoutx64 start= demand" in un prompt dei comandi da amministratore, quindi avvia di nuovo ZenTimings. Se viene rifiutato, esegui uninstall_inpoutx64_driver.bat dalla cartella di ZenTimings come amministratore per rimuovere il servizio del driver.</value>
+  </data>
+  <data name="IODriver.FixServiceConfigChangedManaged" xml:space="preserve">
+    <value>Ripristinalo con "sc config inpoutx64 start= demand" in un prompt dei comandi da amministratore, quindi avvia di nuovo ZenTimings. Se viene rifiutato, contatta il tuo amministratore IT (questo PC sembra gestito da un'organizzazione) invece di rimuovere tu il servizio.</value>
+  </data>
+  <data name="IODriver.FixServiceDisabled" xml:space="preserve">
+    <value>Se non l'hai disattivato tu, probabilmente l'ha fatto un aggiornamento di Windows o uno strumento di sicurezza, a causa di noti problemi di sicurezza di questo driver. Per usare di nuovo il driver, esegui uninstall_inpoutx64_driver.bat dalla cartella di ZenTimings come amministratore, oppure attiva «Disinstalla il driver inpoutx64 alla chiusura» in Opzioni e chiudi ZenTimings (chiede conferma prima di rimuovere un servizio disabilitato). ZenTimings installa di nuovo il driver al prossimo avvio. Fallo solo se ti fidi del driver, perché annulla la protezione.</value>
+  </data>
+  <data name="IODriver.FixServiceDisabledManaged" xml:space="preserve">
+    <value>Contatta il tuo amministratore IT prima di modificarlo: molto probabilmente è stato disattivato di proposito, e riattivarlo o rimuoverlo aggirerebbe le impostazioni della tua organizzazione.</value>
+  </data>
+  <data name="IODriver.FixServiceNotCreated" xml:space="preserve">
+    <value>Riavvia il computer e avvia ZenTimings come amministratore. Se non funziona ancora, verifica che l'integrità della memoria e la Microsoft Vulnerable Driver Blocklist non blocchino il driver (vedi i dettagli).</value>
+  </data>
+  <data name="IODriver.FixServiceStartDenied" xml:space="preserve">
+    <value>Chiudi il software di sicurezza o anti-cheat e avvia di nuovo ZenTimings.</value>
+  </data>
+  <data name="IODriver.FixWaitForDriverUser" xml:space="preserve">
+    <value>Chiudi {0}: tiene aperto il driver. Il servizio si ripristina da solo quando tutti i programmi che lo usano sono stati chiusi; poi avvia di nuovo ZenTimings. Anche il riavvio del computer risolve, ma non è necessario. Se resta bloccato dopo la loro chiusura, esegui uninstall_inpoutx64_driver.bat dalla cartella di ZenTimings come amministratore per rimuovere il servizio del driver.</value>
+  </data>
+  <data name="IODriver.FixWaitForDriverUserManaged" xml:space="preserve">
+    <value>Chiudi {0}: tiene aperto il driver. Il servizio si ripristina da solo quando tutti i programmi che lo usano sono stati chiusi; poi avvia di nuovo ZenTimings. Anche il riavvio del computer risolve, ma non è necessario. Se resta bloccato dopo la loro chiusura, contatta il tuo amministratore IT (questo PC sembra gestito da un'organizzazione) invece di rimuovere tu il servizio.</value>
+  </data>
+  <data name="IODriver.FixWaitForDriverUsers" xml:space="preserve">
+    <value>Chiudi i programmi che usano driver I/O (HWiNFO, altri strumenti di monitoraggio hardware, altre finestre di ZenTimings, anti-cheat dei giochi). Il servizio si ripristina da solo quando sono stati chiusi; poi avvia di nuovo ZenTimings. Anche il riavvio del computer risolve, ma non è necessario. Se resta bloccato dopo la loro chiusura, esegui uninstall_inpoutx64_driver.bat dalla cartella di ZenTimings come amministratore per rimuovere il servizio del driver.</value>
+  </data>
+  <data name="IODriver.FixWaitForDriverUsersManaged" xml:space="preserve">
+    <value>Chiudi i programmi che usano driver I/O (HWiNFO, altri strumenti di monitoraggio hardware, altre finestre di ZenTimings, anti-cheat dei giochi). Il servizio si ripristina da solo quando sono stati chiusi; poi avvia di nuovo ZenTimings. Anche il riavvio del computer risolve, ma non è necessario. Se resta bloccato dopo la loro chiusura, contatta il tuo amministratore IT (questo PC sembra gestito da un'organizzazione) invece di rimuovere tu il servizio.</value>
+  </data>
+  <data name="IODriver.NotAdministrator" xml:space="preserve">
+    <value>ZenTimings non è in esecuzione come amministratore, quindi il driver I/O non può essere installato né aperto.</value>
+  </data>
+  <data name="IODriver.NotDetermined" xml:space="preserve">
+    <value>Il driver I/O non è caricato e non è stato possibile determinarne il motivo esatto.</value>
+  </data>
+  <data name="IODriver.Recovered" xml:space="preserve">
+    <value>Il servizio del driver InpOut era arrestato. Ora è stato possibile avviarlo.</value>
+  </data>
+  <data name="IODriver.RunningButNotAvailableAtStart" xml:space="preserve">
+    <value>Il driver InpOut è in esecuzione e ora può essere aperto, ma non era disponibile all'avvio di ZenTimings. Molto probabilmente in quel momento era arrestato o bloccato ed è stato avviato dopo.</value>
+  </data>
+  <data name="IODriver.RunningButNotResponding" xml:space="preserve">
+    <value>Il servizio del driver InpOut è in esecuzione, ma ZenTimings non riesce a comunicare con esso.</value>
+  </data>
+  <data name="IODriver.ServiceAccessDenied" xml:space="preserve">
+    <value>L'accesso al servizio del driver InpOut è stato negato, anche se ZenTimings è in esecuzione come amministratore. Probabilmente lo protegge un prodotto di sicurezza o un anti-cheat.</value>
+  </data>
+  <data name="IODriver.ServiceConfigChanged" xml:space="preserve">
+    <value>Il servizio del driver InpOut è arrestato e non può essere avviato: il suo tipo di avvio è "{0}", ma il driver viene installato con avvio su richiesta. Un altro programma o una modifica ha cambiato le impostazioni del servizio.</value>
+  </data>
+  <data name="IODriver.ServiceDisabled" xml:space="preserve">
+    <value>Il servizio del driver InpOut è disattivato (tipo di avvio impostato su 4), quindi Windows non lo caricherà. Probabilmente è voluto: una misura di sicurezza di Windows o di Microsoft per questo driver, uno strumento di sicurezza o un amministratore può disattivare i driver in questo modo.</value>
+  </data>
+  <data name="IODriver.ServiceMarkedForDeletion" xml:space="preserve">
+    <value>Il servizio del driver InpOut è contrassegnato per l'eliminazione, quindi non può essere avviato. Un'altra applicazione l'ha rimosso mentre un programma teneva ancora aperto il driver.</value>
+  </data>
+  <data name="IODriver.ServiceNotCreated" xml:space="preserve">
+    <value>Il servizio del driver InpOut non è stato creato. Un'altra applicazione potrebbe averlo rimosso, oppure Windows o un prodotto di sicurezza ha rifiutato di installare il driver.</value>
+  </data>
+  <data name="IODriver.ServiceStartDenied" xml:space="preserve">
+    <value>Windows ha negato l'avvio del servizio del driver InpOut. Probabilmente un software di sicurezza o un anti-cheat protegge il Service Control Manager.</value>
+  </data>
+  <data name="IODriver.ServiceStopPending" xml:space="preserve">
+    <value>Il servizio del driver InpOut è nello stato "in arresto", quindi al momento non può essere usato. Windows non può completarne l'arresto finché un programma tiene aperto il driver, ad esempio dopo che un'altra applicazione ha tentato di rimuoverlo.</value>
+  </data>
+  <data name="IODriverDetailLine" xml:space="preserve">
+    <value>- {0}</value>
+  </data>
+  <data name="IODriverFeature.BclkDetection" xml:space="preserve">
+    <value>il rilevamento del BCLK non è disponibile</value>
+  </data>
+  <data name="IODriverFeature.MemoryImpedance" xml:space="preserve">
+    <value>i valori di impedenza della memoria (ProcODT, RTT, forze di pilotaggio) non sono disponibili</value>
+  </data>
+  <data name="IODriverFeature.MemoryImpedanceBclkDetection" xml:space="preserve">
+    <value>i valori di impedenza della memoria (ProcODT, RTT, forze di pilotaggio) e il rilevamento del BCLK non sono disponibili</value>
+  </data>
+  <data name="IODriverHeadlineAndFix" xml:space="preserve">
+    <value>{0}
+
+{1}</value>
+  </data>
+  <data name="IODriverStartType.Automatic" xml:space="preserve">
+    <value>automatico</value>
+  </data>
+  <data name="IODriverStartType.Boot" xml:space="preserve">
+    <value>boot</value>
+  </data>
+  <data name="IODriverStartType.Disabled" xml:space="preserve">
+    <value>DISATTIVATO</value>
+  </data>
+  <data name="IODriverStartType.Manual" xml:space="preserve">
+    <value>manuale</value>
+  </data>
+  <data name="IODriverStartType.System" xml:space="preserve">
+    <value>sistema</value>
+  </data>
+  <data name="IODriverStartType.Unknown" xml:space="preserve">
+    <value>sconosciuto ({0})</value>
+  </data>
+  <data name="IODriverTextAndDetails" xml:space="preserve">
+    <value>{0}
+
+Dettagli:
+{1}</value>
+  </data>
+  <data name="JedecBase" xml:space="preserve">
+    <value>Base JEDEC</value>
+  </data>
+  <data name="JsonFileFilter" xml:space="preserve">
+    <value>File JSON (*.json)|*.json|Tutti i file (*.*)|*.*</value>
+  </data>
+  <data name="KnownTokens" xml:space="preserve">
+    <value>{0} token noti (AM5 / Phoenix / Strix CBS e AOD)</value>
+  </data>
+  <data name="Language" xml:space="preserve">
+    <value>Lingua</value>
+  </data>
+  <data name="LanguageName" xml:space="preserve">
+    <value>Italiano</value>
+  </data>
+  <data name="LanguageRestartHint" xml:space="preserve">
+    <value>Riavvia ZenTimings per applicare il cambio di lingua.</value>
+  </data>
+  <data name="LastMemoryTraining" xml:space="preserve">
+    <value>Ultimo training della memoria</value>
+  </data>
+  <data name="Later" xml:space="preserve">
+    <value>Più tardi</value>
+  </data>
+  <data name="LayoutProfile" xml:space="preserve">
+    <value>Profilo di layout</value>
+  </data>
+  <data name="LeaveServiceAsIs" xml:space="preserve">
+    <value>Lascia com'è</value>
+  </data>
+  <data name="LegacyDriver" xml:space="preserve">
+    <value>Legacy</value>
+  </data>
+  <data name="LiveSnapshot" xml:space="preserve">
+    <value>Istantanea dal vivo</value>
+  </data>
+  <data name="LiveSnapshotActiveHint" xml:space="preserve">
+    <value>L'istantanea dal vivo è attiva, fai clic per modificarla
+{0}
+Scritta con l'aggiornamento auto, al massimo ogni {1:0.#} s</value>
+  </data>
+  <data name="LiveSnapshotDescription" xml:space="preserve">
+    <value>Disattivata per impostazione predefinita. Quando è attiva, il file viene riscritto insieme all'aggiornamento della finestra principale (aggiornamento auto in modalità avanzata), senza letture hardware aggiuntive. Disattivala qui e premi OK per interrompere la scrittura e rimuovere il file.</value>
+  </data>
+  <data name="LiveSnapshotFile" xml:space="preserve">
+    <value>File di istantanea dal vivo</value>
+  </data>
+  <data name="LiveSnapshotFileCollision" xml:space="preserve">
+    <value>{0} esiste già e non è un'istantanea di ZenTimings, scegli un altro nome file.</value>
+  </data>
+  <data name="LiveSnapshotFolder" xml:space="preserve">
+    <value>Cartella per il file di istantanea dal vivo</value>
+  </data>
+  <data name="LiveSnapshotInterval" xml:space="preserve">
+    <value>Scrivi al massimo ogni</value>
+  </data>
+  <data name="LiveSnapshotIntervalRange" xml:space="preserve">
+    <value>L'intervallo deve essere compreso tra {0} e {1} secondi.</value>
+  </data>
+  <data name="LiveSnapshotInvalidName" xml:space="preserve">
+    <value>Questo nome file non può essere usato, prova "{0}".</value>
+  </data>
+  <data name="LiveSnapshotLinkedFolder" xml:space="preserve">
+    <value>{0} è un collegamento, la scrittura viene rifiutata.</value>
+  </data>
+  <data name="LiveSnapshotMenu" xml:space="preserve">
+    <value>File di istantanea dal vivo...</value>
+  </data>
+  <data name="LiveSnapshotPrivacyHint" xml:space="preserve">
+    <value>I numeri di serie non vengono mai scritti nel file. Chiunque possa scrivere nella cartella scelta può sostituire il file; tienilo in una cartella attendibile se altri programmi lo usano.</value>
+  </data>
+  <data name="LiveSnapshotUseAppFolder" xml:space="preserve">
+    <value>Scrivi il file accanto a ZenTimings</value>
+  </data>
+  <data name="LiveSnapshotWriteFailed" xml:space="preserve">
+    <value>Impossibile scrivere il file di istantanea dal vivo.
+{0}</value>
+  </data>
+  <data name="LoadAdvancedTimingsError" xml:space="preserve">
+    <value>Impossibile caricare i timing avanzati:
+{0}</value>
+  </data>
+  <data name="LoadAdvancedTimingsFailed" xml:space="preserve">
+    <value>Impossibile caricare i timing avanzati.</value>
+  </data>
+  <data name="Loading" xml:space="preserve">
+    <value>Caricamento...</value>
+  </data>
+  <data name="LoadModuleDataFailed" xml:space="preserve">
+    <value>Errore durante il caricamento dei dati dei moduli:
+{0}</value>
+  </data>
+  <data name="LoadModulesFailed" xml:space="preserve">
+    <value>Errore durante il caricamento dei moduli: {0}</value>
+  </data>
+  <data name="Location" xml:space="preserve">
+    <value>Percorso</value>
+  </data>
+  <data name="Logical" xml:space="preserve">
+    <value>Logico</value>
+  </data>
+  <data name="LogicalCore" xml:space="preserve">
+    <value>Core logico</value>
+  </data>
+  <data name="MainWindowContents" xml:space="preserve">
+    <value>Cosa mostra la finestra principale</value>
+  </data>
+  <data name="ManageSensors" xml:space="preserve">
+    <value>Gestisci sensori</value>
+  </data>
+  <data name="Manufactured" xml:space="preserve">
+    <value>Prodotto</value>
+  </data>
+  <data name="Manufacturer" xml:space="preserve">
+    <value>Produttore</value>
+  </data>
+  <data name="Max" xml:space="preserve">
+    <value>Max</value>
+  </data>
+  <data name="Maximize" xml:space="preserve">
+    <value>Ingrandisci</value>
+  </data>
+  <data name="MbistResult" xml:space="preserve">
+    <value>Risultato MBIST</value>
+  </data>
+  <data name="MemoryBoost" xml:space="preserve">
+    <value>Memory boost</value>
+  </data>
+  <data name="MemoryConfiguration" xml:space="preserve">
+    <value>Configurazione memoria</value>
+  </data>
+  <data name="MemoryController" xml:space="preserve">
+    <value>Controller di memoria</value>
+  </data>
+  <data name="MemoryControllerReadFailed" xml:space="preserve">
+    <value>Impossibile leggere la configurazione del controller di memoria.</value>
+  </data>
+  <data name="MemoryMap" xml:space="preserve">
+    <value>Mappa della memoria</value>
+  </data>
+  <data name="MemoryModule" xml:space="preserve">
+    <value>Modulo</value>
+  </data>
+  <data name="MemoryModules" xml:space="preserve">
+    <value>Moduli di memoria</value>
+  </data>
+  <data name="MemoryProfileExpo" xml:space="preserve">
+    <value>Profilo di memoria (EXPO)</value>
+  </data>
+  <data name="MemoryPstateHint" xml:space="preserve">
+    <value>P-state della memoria in cui lavora il controller (P0 = piena velocità); le APU passano a quelli inferiori in idle</value>
+  </data>
+  <data name="MemorySettings" xml:space="preserve">
+    <value>Impostazioni memoria</value>
+  </data>
+  <data name="MemorySpeed" xml:space="preserve">
+    <value>Velocità</value>
+  </data>
+  <data name="MemoryTimings" xml:space="preserve">
+    <value>Timing della memoria</value>
+  </data>
+  <data name="MemoryType" xml:space="preserve">
+    <value>Tipo di memoria</value>
+  </data>
+  <data name="MemoryTypeEccCapable" xml:space="preserve">
+    <value>{0}, compatibile ECC</value>
+  </data>
+  <data name="Min" xml:space="preserve">
+    <value>Min</value>
+  </data>
+  <data name="Minimize" xml:space="preserve">
+    <value>Riduci a icona</value>
+  </data>
+  <data name="MinimizeToTray" xml:space="preserve">
+    <value>Riduci nell'area di notifica</value>
+  </data>
+  <data name="Missing" xml:space="preserve">
+    <value>mancante</value>
+  </data>
+  <data name="Mode" xml:space="preserve">
+    <value>Modalità</value>
+  </data>
+  <data name="ModuleManufacturer" xml:space="preserve">
+    <value>Produttore del modulo</value>
+  </data>
+  <data name="Modules" xml:space="preserve">
+    <value>Moduli</value>
+  </data>
+  <data name="ModulesAndThermalSensorsLoaded" xml:space="preserve">
+    <value>Caricati {0} modulo/i - {1} sensore/i termico/i</value>
+  </data>
+  <data name="ModulesLoaded" xml:space="preserve">
+    <value>Caricati {0} modulo/i</value>
+  </data>
+  <data name="ModulesLoadedLimitedInfo" xml:space="preserve">
+    <value>Caricati {0} modulo/i - informazioni limitate (nessun dato SPD/PMIC)</value>
+  </data>
+  <data name="ModuleType" xml:space="preserve">
+    <value>Tipo di modulo</value>
+  </data>
+  <data name="MotherboardSensors" xml:space="preserve">
+    <value>Sensori della scheda madre</value>
+  </data>
+  <data name="MotherboardUnavailable" xml:space="preserve">
+    <value>Scheda madre: n/d</value>
+  </data>
+  <data name="Name" xml:space="preserve">
+    <value>Nome</value>
+  </data>
+  <data name="Names" xml:space="preserve">
+    <value>Nomi</value>
+  </data>
+  <data name="NewVersionAvailable" xml:space="preserve">
+    <value>È disponibile la nuova versione {0}.
+Stai usando la versione {1}.</value>
+  </data>
+  <data name="No" xml:space="preserve">
+    <value>No</value>
+  </data>
+  <data name="NoApcbOptions" xml:space="preserve">
+    <value>L'APCB avviato non contiene token di opzioni (tutte le opzioni sono su Auto).</value>
+  </data>
+  <data name="NoBackupApcb" xml:space="preserve">
+    <value>nessun APCB di backup</value>
+  </data>
+  <data name="NoData" xml:space="preserve">
+    <value>Nessun dato</value>
+  </data>
+  <data name="NoDimmSlotSelected" xml:space="preserve">
+    <value>Nessuno slot DIMM selezionato.</value>
+  </data>
+  <data name="NoEvents" xml:space="preserve">
+    <value>Nessun evento</value>
+  </data>
+  <data name="NoMemoryTimings" xml:space="preserve">
+    <value>Nessun timing di memoria disponibile.</value>
+  </data>
+  <data name="NoModulesDetected" xml:space="preserve">
+    <value>Nessun modulo di memoria rilevato</value>
+  </data>
+  <data name="NoModuleTelemetry" xml:space="preserve">
+    <value>Nessun dato di telemetria disponibile per questo modulo</value>
+  </data>
+  <data name="None" xml:space="preserve">
+    <value>Nessuno</value>
+  </data>
+  <data name="NonZeroByteCount" xml:space="preserve">
+    <value>{0} byte diversi da zero</value>
+  </data>
+  <data name="NoRadius" xml:space="preserve">
+    <value>Nessun raggio</value>
+  </data>
+  <data name="NoSectionsSelected" xml:space="preserve">
+    <value>Nessuna selezione.</value>
+  </data>
+  <data name="NoSensorsAvailable" xml:space="preserve">
+    <value>Nessun sensore disponibile su questo sistema</value>
+  </data>
+  <data name="NoSpdData" xml:space="preserve">
+    <value>Nessun dato SPD disponibile.</value>
+  </data>
+  <data name="NotAvailable" xml:space="preserve">
+    <value>Non disponibile</value>
+  </data>
+  <data name="NotAvailableShort" xml:space="preserve">
+    <value>n/d</value>
+  </data>
+  <data name="NoTimingProfiles" xml:space="preserve">
+    <value>Nessun profilo di timing disponibile.</value>
+  </data>
+  <data name="NotInApob" xml:space="preserve">
+    <value>non nell'APOB</value>
+  </data>
+  <data name="NotNow" xml:space="preserve">
+    <value>Non ora</value>
+  </data>
+  <data name="NotSet" xml:space="preserve">
+    <value>Non impostato</value>
+  </data>
+  <data name="NoUpdateData" xml:space="preserve">
+    <value>Nessun dato ricevuto.</value>
+  </data>
+  <data name="OdtDriveStrength" xml:space="preserve">
+    <value>ODT e forza di pilotaggio</value>
+  </data>
+  <data name="OdtDriveStrengthByBlock" xml:space="preserve">
+    <value>ODT e forza di pilotaggio per blocco di timing</value>
+  </data>
+  <data name="Off" xml:space="preserve">
+    <value>Off</value>
+  </data>
+  <data name="OfferCrashReport" xml:space="preserve">
+    <value>ZenTimings si è chiuso in modo imprevisto il {0}.
+
+Vuoi inviare un report di debug allo sviluppatore?</value>
+  </data>
+  <data name="OfferErrorReport" xml:space="preserve">
+    <value>{0}
+
+Puoi inviare un report di debug allo sviluppatore per aiutare a risolvere il problema.</value>
+  </data>
+  <data name="Offset" xml:space="preserve">
+    <value>Offset</value>
+  </data>
+  <data name="OK" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="OpenApcbFailed" xml:space="preserve">
+    <value>Errore nell'apertura dell'APCB:
+{0}</value>
+  </data>
+  <data name="OpenApobFailed" xml:space="preserve">
+    <value>Errore nell'apertura dell'APOB:
+{0}</value>
+  </data>
+  <data name="OpenChangelogFailed" xml:space="preserve">
+    <value>Impossibile aprire il file delle modifiche: {0}</value>
+  </data>
+  <data name="OpenDebugReport" xml:space="preserve">
+    <value>Apri report di debug di ZenTimings</value>
+  </data>
+  <data name="OpenDebugReportFailed" xml:space="preserve">
+    <value>Errore nell'apertura del report di debug:
+{0}</value>
+  </data>
+  <data name="OpenDebugReportMenu" xml:space="preserve">
+    <value>_Apri un report di debug (beta)...</value>
+  </data>
+  <data name="OpenFolder" xml:space="preserve">
+    <value>Apri cartella</value>
+  </data>
+  <data name="OpenGitHub" xml:space="preserve">
+    <value>Apri la pagina GitHub</value>
+  </data>
+  <data name="OpenLinkFailed" xml:space="preserve">
+    <value>Impossibile aprire {0}: {1}</value>
+  </data>
+  <data name="OpenSensorsFailed" xml:space="preserve">
+    <value>Errore nell'apertura della finestra Sensori:
+{0}</value>
+  </data>
+  <data name="OpenSpdFailed" xml:space="preserve">
+    <value>Errore nell'apertura delle info SPD:
+{0}</value>
+  </data>
+  <data name="Option" xml:space="preserve">
+    <value>Opzione</value>
+  </data>
+  <data name="OptionalEmail" xml:space="preserve">
+    <value>Email (facoltativa)</value>
+  </data>
+  <data name="Options" xml:space="preserve">
+    <value>Opzioni</value>
+  </data>
+  <data name="OptionsMenu" xml:space="preserve">
+    <value>_Opzioni</value>
+  </data>
+  <data name="Overview" xml:space="preserve">
+    <value>Panoramica</value>
+  </data>
+  <data name="Package" xml:space="preserve">
+    <value>Package</value>
+  </data>
+  <data name="PartNumber" xml:space="preserve">
+    <value>Codice prodotto</value>
+  </data>
+  <data name="PawnIoInstallerExitCode" xml:space="preserve">
+    <value>Il programma di installazione PawnIO è terminato con il codice {0}.</value>
+  </data>
+  <data name="PawnIoInstallerStartFailed" xml:space="preserve">
+    <value>Impossibile avviare il programma di installazione PawnIO.</value>
+  </data>
+  <data name="PawnIoInstallFailed" xml:space="preserve">
+    <value>Impossibile installare PawnIO.
+{0}</value>
+  </data>
+  <data name="PawnIoInstallPrompt" xml:space="preserve">
+    <value>ZenTimings legge i timing della memoria e i sensori tramite il driver PawnIO, che non è installato su questo sistema.
+
+Installare ora il PawnIO{0} incluso? Si aprirà il programma di installazione di PawnIO e ZenTimings si riavvierà al termine.
+
+Senza il driver ZenTimings non può funzionare e verrà chiuso.
+
+PawnIO è open source: {1}</value>
+  </data>
+  <data name="PawnIoRequired" xml:space="preserve">
+    <value>Driver PawnIO necessario</value>
+  </data>
+  <data name="Physical" xml:space="preserve">
+    <value>Fisico</value>
+  </data>
+  <data name="Plugins" xml:space="preserve">
+    <value>Plugin</value>
+  </data>
+  <data name="PmicHighTemperature" xml:space="preserve">
+    <value>Temp. max PMIC</value>
+  </data>
+  <data name="PmicTemperature" xml:space="preserve">
+    <value>Temp. PMIC</value>
+  </data>
+  <data name="PmicVendorRevision" xml:space="preserve">
+    <value>{0} rev. {1}</value>
+  </data>
+  <data name="PmuTrainingFailure" xml:space="preserve">
+    <value>Errore di training PMU</value>
+  </data>
+  <data name="PngFileFilter" xml:space="preserve">
+    <value>File PNG (*.png)|*.png|Tutti i file (*.*)|*.*</value>
+  </data>
+  <data name="PowerTableError" xml:space="preserve">
+    <value>Errore della power table!</value>
+  </data>
+  <data name="PowerTableInitFailed" xml:space="preserve">
+    <value>Impossibile inizializzare la power table.
+
+Chiudi l'applicazione e riprova. Se il problema persiste, prova a riavviare il sistema.</value>
+  </data>
+  <data name="PowerTableSkipped" xml:space="preserve">
+    <value>Impossibile ottenere la power table.
+Operazione saltata.</value>
+  </data>
+  <data name="PreparingUpdate" xml:space="preserve">
+    <value>Preparazione dell'aggiornamento...</value>
+  </data>
+  <data name="PrintSerialNumbers" xml:space="preserve">
+    <value>Mostra i numeri di serie</value>
+  </data>
+  <data name="ProcessorOdtPullDownHint" xml:space="preserve">
+    <value>Impedenza ODT del processore, pull-down</value>
+  </data>
+  <data name="ProcessorOdtPullUpHint" xml:space="preserve">
+    <value>Impedenza ODT del processore, pull-up</value>
+  </data>
+  <data name="Profiles" xml:space="preserve">
+    <value>Profili</value>
+  </data>
+  <data name="Rank" xml:space="preserve">
+    <value>Rank</value>
+  </data>
+  <data name="RawCard" xml:space="preserve">
+    <value>Raw card</value>
+  </data>
+  <data name="ReadingApcb" xml:space="preserve">
+    <value>Lettura dell'APCB dalla flash SPI...</value>
+  </data>
+  <data name="ReadingPowerTable" xml:space="preserve">
+    <value>Lettura della power table</value>
+  </data>
+  <data name="ReadingPowerTableElapsed" xml:space="preserve">
+    <value>Lettura della power table ({0} s)</value>
+  </data>
+  <data name="ReadingSpd" xml:space="preserve">
+    <value>Lettura dei dati SPD…</value>
+  </data>
+  <data name="ReadSpdFailed" xml:space="preserve">
+    <value>Errore nella lettura dell'SPD: {0}</value>
+  </data>
+  <data name="ReadSpdWarning" xml:space="preserve">
+    <value>Avviso: impossibile leggere i dati SPD - {0}</value>
+  </data>
+  <data name="Ready" xml:space="preserve">
+    <value>Pronto</value>
+  </data>
+  <data name="ReferenceId" xml:space="preserve">
+    <value>ID di riferimento</value>
+  </data>
+  <data name="ReferenceIdHint" xml:space="preserve">
+    <value>Indica questo ID se segnali il problema su GitHub o sui forum.</value>
+  </data>
+  <data name="RefreshingPartialSpd" xml:space="preserve">
+    <value>Rilevato SPD parziale, aggiornamento…</value>
+  </data>
+  <data name="RefreshMode" xml:space="preserve">
+    <value>Refresh</value>
+  </data>
+  <data name="RefreshSensorsFailed" xml:space="preserve">
+    <value>Errore nell'aggiornamento dei sensori: {0}</value>
+  </data>
+  <data name="RefreshTelemetryFailed" xml:space="preserve">
+    <value>Errore nell'aggiornamento della telemetria: {0}</value>
+  </data>
+  <data name="Register" xml:space="preserve">
+    <value>Registro</value>
+  </data>
+  <data name="ReleaseChannel" xml:space="preserve">
+    <value>Canale di rilascio</value>
+  </data>
+  <data name="RemoveService" xml:space="preserve">
+    <value>Rimuovi il servizio</value>
+  </data>
+  <data name="ReportAdvancedModeOff" xml:space="preserve">
+    <value>La modalità avanzata è disattivata, quindi power table, APOB, AOD e dati AGESA non sono nel report.</value>
+  </data>
+  <data name="ReportCopyFailed" xml:space="preserve">
+    <value>Il report è stato inviato, ma non è stato possibile salvarne una copia</value>
+  </data>
+  <data name="ReportCopySaved" xml:space="preserve">
+    <value>Una copia del report è stata salvata</value>
+  </data>
+  <data name="ReportCopySaveFailed" xml:space="preserve">
+    <value>Impossibile salvare il report inviato: {0}</value>
+  </data>
+  <data name="ReportErrorDetailsHint" xml:space="preserve">
+    <value>Il messaggio di errore e le righe corrispondenti del log degli arresti anomali, aggiunti alla fine del report.</value>
+  </data>
+  <data name="ReportFileFilter" xml:space="preserve">
+    <value>File di testo (*.txt;*.log)|*.txt;*.log|Tutti i file (*.*)|*.*</value>
+  </data>
+  <data name="ReportIntro" xml:space="preserve">
+    <value>Il report arriva direttamente allo sviluppatore di ZenTimings e aiuta a individuare il tuo problema.</value>
+  </data>
+  <data name="ReportPrivacyHint" xml:space="preserve">
+    <value>Viene inviato solo ciò che è mostrato sopra. I numeri di serie sono inclusi solo se 'Mostra i numeri di serie' era attivo quando il report è stato generato.</value>
+  </data>
+  <data name="ReportProblem" xml:space="preserve">
+    <value>Segnala un problema...</value>
+  </data>
+  <data name="ReportProblemMenu" xml:space="preserve">
+    <value>_Segnala un problema...</value>
+  </data>
+  <data name="ReportRateLimit" xml:space="preserve">
+    <value>Dalla tua connessione sono stati inviati troppi report. Riprova più tardi.</value>
+  </data>
+  <data name="ReportScreenshotFailed" xml:space="preserve">
+    <value>Impossibile acquisire la finestra principale.</value>
+  </data>
+  <data name="ReportScreenshotHint" xml:space="preserve">
+    <value>Un'immagine della finestra principale, così lo sviluppatore vede ciò che vedi tu.</value>
+  </data>
+  <data name="ReportSendFailed" xml:space="preserve">
+    <value>Impossibile inviare il report: {0}</value>
+  </data>
+  <data name="ReportSent" xml:space="preserve">
+    <value>Report inviato</value>
+  </data>
+  <data name="ReportServerError" xml:space="preserve">
+    <value>Il server ha restituito un errore ({0}).</value>
+  </data>
+  <data name="ReportServerTimeout" xml:space="preserve">
+    <value>Il server non ha risposto in tempo. Riprova più tardi.</value>
+  </data>
+  <data name="ReportServerUnavailable" xml:space="preserve">
+    <value>Impossibile raggiungere il server. Controlla la connessione a Internet e riprova.</value>
+  </data>
+  <data name="ReportTextSize" xml:space="preserve">
+    <value>{0} di testo</value>
+  </data>
+  <data name="ReportThankYou" xml:space="preserve">
+    <value>Grazie! Lo sviluppatore esaminerà il problema.</value>
+  </data>
+  <data name="ReportThankYouWithEmail" xml:space="preserve">
+    <value>Grazie! Lo sviluppatore esaminerà il problema e potrebbe contattarti via email.</value>
+  </data>
+  <data name="ReportUnexpectedResponse" xml:space="preserve">
+    <value>Il server ha inviato una risposta imprevista.</value>
+  </data>
+  <data name="RequiresWindows11" xml:space="preserve">
+    <value>Richiede Windows 11</value>
+  </data>
+  <data name="ResetSettings" xml:space="preserve">
+    <value>Ripristina</value>
+  </data>
+  <data name="ResetStats" xml:space="preserve">
+    <value>Azzera statistiche</value>
+  </data>
+  <data name="ResizeWindowHint" xml:space="preserve">
+    <value>Doppio clic per adattare, trascina per ridimensionare</value>
+  </data>
+  <data name="Resources" xml:space="preserve">
+    <value>Risorse</value>
+  </data>
+  <data name="Restart" xml:space="preserve">
+    <value>Riavvia</value>
+  </data>
+  <data name="RestartFailed" xml:space="preserve">
+    <value>Impossibile riavviare {0}.
+{1}</value>
+  </data>
+  <data name="RestoreWindow" xml:space="preserve">
+    <value>Ripristina</value>
+  </data>
+  <data name="RowColumnAddressBits" xml:space="preserve">
+    <value>{0} bit di riga / {1} bit di colonna</value>
+  </data>
+  <data name="Save" xml:space="preserve">
+    <value>Salva</value>
+  </data>
+  <data name="SaveAs" xml:space="preserve">
+    <value>Salva con nome</value>
+  </data>
+  <data name="SaveAsMenu" xml:space="preserve">
+    <value>Salva con nome...</value>
+  </data>
+  <data name="SaveEllipsis" xml:space="preserve">
+    <value>Salva...</value>
+  </data>
+  <data name="SaveFailed" xml:space="preserve">
+    <value>Impossibile salvare: {0}</value>
+  </data>
+  <data name="SaveScreenshotFailed" xml:space="preserve">
+    <value>Impossibile salvare lo screenshot: {0}</value>
+  </data>
+  <data name="SaveSettingsFailed" xml:space="preserve">
+    <value>Impossibile salvare le impostazioni nel file!</value>
+  </data>
+  <data name="SaveWindowPosition" xml:space="preserve">
+    <value>Salva la posizione alla chiusura</value>
+  </data>
+  <data name="Screenshot" xml:space="preserve">
+    <value>Screenshot</value>
+  </data>
+  <data name="ScreenshotCopied" xml:space="preserve">
+    <value>Screenshot copiato negli appunti.</value>
+  </data>
+  <data name="ScreenshotTitle" xml:space="preserve">
+    <value>Screenshot di ZenTimings</value>
+  </data>
+  <data name="SdramWidth" xml:space="preserve">
+    <value>Larghezza SDRAM</value>
+  </data>
+  <data name="SearchTimings" xml:space="preserve">
+    <value>Cerca timing...</value>
+  </data>
+  <data name="Second" xml:space="preserve">
+    <value>s</value>
+  </data>
+  <data name="Seconds" xml:space="preserve">
+    <value>secondi</value>
+  </data>
+  <data name="SelectScreenshotFolder" xml:space="preserve">
+    <value>Seleziona la cartella in cui salvare gli screenshot</value>
+  </data>
+  <data name="Send" xml:space="preserve">
+    <value>Invia</value>
+  </data>
+  <data name="SendDebugReport" xml:space="preserve">
+    <value>Invia report di debug</value>
+  </data>
+  <data name="SendEllipsis" xml:space="preserve">
+    <value>Invia...</value>
+  </data>
+  <data name="Sending" xml:space="preserve">
+    <value>Invio...</value>
+  </data>
+  <data name="SendReportEllipsis" xml:space="preserve">
+    <value>Invia report...</value>
+  </data>
+  <data name="SendToDeveloper" xml:space="preserve">
+    <value>Invia allo sviluppatore</value>
+  </data>
+  <data name="Sensor" xml:space="preserve">
+    <value>Sensore</value>
+  </data>
+  <data name="Sensors" xml:space="preserve">
+    <value>Sensori</value>
+  </data>
+  <data name="SensorsMenu" xml:space="preserve">
+    <value>_Sensori</value>
+  </data>
+  <data name="SensorSources" xml:space="preserve">
+    <value>Fonti dei sensori</value>
+  </data>
+  <data name="SensorsRunningTime" xml:space="preserve">
+    <value>In esecuzione da: {0}</value>
+  </data>
+  <data name="SerialNumber" xml:space="preserve">
+    <value>Numero di serie</value>
+  </data>
+  <data name="SerialNumberShort" xml:space="preserve">
+    <value>N. serie</value>
+  </data>
+  <data name="Setting" xml:space="preserve">
+    <value>Impostazione</value>
+  </data>
+  <data name="SettingsApplyOnRestart" xml:space="preserve">
+    <value>Alcune impostazioni verranno applicate al prossimo avvio.</value>
+  </data>
+  <data name="SettingsSaved" xml:space="preserve">
+    <value>Impostazioni salvate.</value>
+  </data>
+  <data name="SettingStatus" xml:space="preserve">
+    <value>{0} (stato 0x{1:X4})</value>
+  </data>
+  <data name="Show" xml:space="preserve">
+    <value>Mostra</value>
+  </data>
+  <data name="ShowDriverError" xml:space="preserve">
+    <value>Mostra un errore quando il driver non è caricato</value>
+  </data>
+  <data name="ShowingSpd" xml:space="preserve">
+    <value>SPD di {0}</value>
+  </data>
+  <data name="SignatureDownloadFailed" xml:space="preserve">
+    <value>Impossibile scaricare il file della firma.
+L'aggiornamento è stato annullato per motivi di sicurezza.</value>
+  </data>
+  <data name="SingleInstance" xml:space="preserve">
+    <value>Istanza singola</value>
+  </data>
+  <data name="Size" xml:space="preserve">
+    <value>Dimensione</value>
+  </data>
+  <data name="Skip" xml:space="preserve">
+    <value>Salta</value>
+  </data>
+  <data name="SkipAppUpdateVersion" xml:space="preserve">
+    <value>Non chiedere più per questo aggiornamento</value>
+  </data>
+  <data name="SkipDriverUpdateVersion" xml:space="preserve">
+    <value>Non ricordarmi più questa versione</value>
+  </data>
+  <data name="Slot" xml:space="preserve">
+    <value>Slot</value>
+  </data>
+  <data name="SmallRadius" xml:space="preserve">
+    <value>Raggio piccolo</value>
+  </data>
+  <data name="SmbiosHandle" xml:space="preserve">
+    <value>Handle SMBIOS</value>
+  </data>
+  <data name="SmuDriverMissing" xml:space="preserve">
+    <value>Il modulo Ryzen SMU non è caricato.
+Assicurati che il driver PawnIO sia installato correttamente.</value>
+  </data>
+  <data name="SnapWindows" xml:space="preserve">
+    <value>Aggancia le finestre tra loro</value>
+  </data>
+  <data name="SocOdtHint" xml:space="preserve">
+    <value>ODT del SoC comunicato alla DRAM (MR17)</value>
+  </data>
+  <data name="Source" xml:space="preserve">
+    <value>Origine</value>
+  </data>
+  <data name="SpdBankGroups.one" xml:space="preserve">
+    <value>{0} gruppo x {1} = {2} banchi</value>
+  </data>
+  <data name="SpdBankGroups.other" xml:space="preserve">
+    <value>{0} gruppi x {1} = {2} banchi</value>
+  </data>
+  <data name="SpdBusWidth" xml:space="preserve">
+    <value>{0} bit</value>
+  </data>
+  <data name="SpdBusWidthEcc" xml:space="preserve">
+    <value>{0} bit + {1} bit ECC</value>
+  </data>
+  <data name="SpdBusWidthEccPerSubChannel" xml:space="preserve">
+    <value>{0} bit + {1} bit ECC per sottocanale</value>
+  </data>
+  <data name="SpdBusWidthSubChannels" xml:space="preserve">
+    <value>{0} bit ({1}x sottocanali da {2} bit)</value>
+  </data>
+  <data name="SpdBusWidthSubChannelsEcc" xml:space="preserve">
+    <value>{0} bit ({1}x sottocanali da {2} bit) + {3} bit ECC per sottocanale</value>
+  </data>
+  <data name="SpdDataUnavailable" xml:space="preserve">
+    <value>n/d (nessun dato SPD)</value>
+  </data>
+  <data name="SpdDieDensityDies" xml:space="preserve">
+    <value>{0}, {1} die per package</value>
+  </data>
+  <data name="SpdDieDensityDiesOddRanks" xml:space="preserve">
+    <value>{0}, {1} die per package (rank dispari {2})</value>
+  </data>
+  <data name="SpdDieDensityOddRanks" xml:space="preserve">
+    <value>{0} (rank dispari {1})</value>
+  </data>
+  <data name="SpdDumpError" xml:space="preserve">
+    <value>Dump SPD non riuscito: {0}</value>
+  </data>
+  <data name="SpdDumpFailed" xml:space="preserve">
+    <value>Dump non riuscito.</value>
+  </data>
+  <data name="SpdDumpReturnedFalse" xml:space="preserve">
+    <value>Dump SPD non riuscito. L'operazione ha restituito false.</value>
+  </data>
+  <data name="SpdDumpSaved" xml:space="preserve">
+    <value>SPD salvato in {0}</value>
+  </data>
+  <data name="SpdFileFilter" xml:space="preserve">
+    <value>File SPD (*.spd)|*.spd|File binari (*.bin)|*.bin|Tutti i file (*.*)|*.*</value>
+  </data>
+  <data name="SpdHub" xml:space="preserve">
+    <value>Hub SPD</value>
+  </data>
+  <data name="SpdHubTemperature" xml:space="preserve">
+    <value>Temp. hub SPD</value>
+  </data>
+  <data name="SpdInformation" xml:space="preserve">
+    <value>Informazioni SPD</value>
+  </data>
+  <data name="SpdModulesLoaded" xml:space="preserve">
+    <value>Caricati {0} modulo/i SPD</value>
+  </data>
+  <data name="SpdNoProfiles" xml:space="preserve">
+    <value>nessuno</value>
+  </data>
+  <data name="SpdNotDetected" xml:space="preserve">
+    <value>Nessun dato SPD rilevato</value>
+  </data>
+  <data name="SpdProfileList.one" xml:space="preserve">
+    <value>profilo {1}</value>
+  </data>
+  <data name="SpdProfileList.other" xml:space="preserve">
+    <value>profili {1}</value>
+  </data>
+  <data name="SpdRanks.one" xml:space="preserve">
+    <value>{0} rank</value>
+  </data>
+  <data name="SpdRanks.other" xml:space="preserve">
+    <value>{0} rank</value>
+  </data>
+  <data name="SpdRanksLogical.one" xml:space="preserve">
+    <value>{0} rank, {1} logici</value>
+  </data>
+  <data name="SpdRanksLogical.other" xml:space="preserve">
+    <value>{0} rank, {1} logici</value>
+  </data>
+  <data name="SpdRegisterRevision" xml:space="preserve">
+    <value>{0} (rev. 0x{1:X2})</value>
+  </data>
+  <data name="SpdRevision" xml:space="preserve">
+    <value>Revisione SPD</value>
+  </data>
+  <data name="SpdTimingMinimum" xml:space="preserve">
+    <value>{0} ps, min {1} nCK</value>
+  </data>
+  <data name="Speed" xml:space="preserve">
+    <value>Velocità</value>
+  </data>
+  <data name="Stable" xml:space="preserve">
+    <value>Stabile</value>
+  </data>
+  <data name="StableOnly" xml:space="preserve">
+    <value>Solo versioni stabili</value>
+  </data>
+  <data name="StableUpdateAvailable" xml:space="preserve">
+    <value>Aggiornamento stabile disponibile</value>
+  </data>
+  <data name="StartMinimized" xml:space="preserve">
+    <value>Avvia ridotto a icona</value>
+  </data>
+  <data name="StartupAndWindow" xml:space="preserve">
+    <value>Avvio e finestra</value>
+  </data>
+  <data name="StartupTask" xml:space="preserve">
+    <value>Attività di avvio</value>
+  </data>
+  <data name="SupportedCl" xml:space="preserve">
+    <value>CL supportati</value>
+  </data>
+  <data name="Svi2Plugin" xml:space="preserve">
+    <value>Plugin SVI2</value>
+  </data>
+  <data name="System" xml:space="preserve">
+    <value>Sistema</value>
+  </data>
+  <data name="SystemDefaultLanguage" xml:space="preserve">
+    <value>Predefinita di sistema</value>
+  </data>
+  <data name="SystemInfo" xml:space="preserve">
+    <value>Info di sistema</value>
+  </data>
+  <data name="SystemInfoWindowTitle" xml:space="preserve">
+    <value>Info di sistema</value>
+  </data>
+  <data name="TableSize" xml:space="preserve">
+    <value>Dimensione tabella</value>
+  </data>
+  <data name="Temperature" xml:space="preserve">
+    <value>Temperatura</value>
+  </data>
+  <data name="TextExportFormat" xml:space="preserve">
+    <value>Testo (percorso = valore)</value>
+  </data>
+  <data name="TextFileFilter" xml:space="preserve">
+    <value>File di testo (*.txt)|*.txt|Tutti i file (*.*)|*.*</value>
+  </data>
+  <data name="TextFileFilterLower" xml:space="preserve">
+    <value>file di testo (*.txt)|*.txt|Tutti i file (*.*)|*.*</value>
+  </data>
+  <data name="Theme" xml:space="preserve">
+    <value>Tema</value>
+  </data>
+  <data name="ThemeBlack" xml:space="preserve">
+    <value>Black</value>
+  </data>
+  <data name="ThemeBurntOrange" xml:space="preserve">
+    <value>Burnt Orange</value>
+  </data>
+  <data name="ThemeDark" xml:space="preserve">
+    <value>Dark</value>
+  </data>
+  <data name="ThemeDarkMint" xml:space="preserve">
+    <value>Dark Mint</value>
+  </data>
+  <data name="ThemeDarkMintGradient" xml:space="preserve">
+    <value>Dark Mint Gradient</value>
+  </data>
+  <data name="ThemeLight" xml:space="preserve">
+    <value>Light</value>
+  </data>
+  <data name="ThemeRetroWave" xml:space="preserve">
+    <value>Retro Wave</value>
+  </data>
+  <data name="ThermalSensor" xml:space="preserve">
+    <value>Sensore termico</value>
+  </data>
+  <data name="ThermalSensors" xml:space="preserve">
+    <value>Sensori termici</value>
+  </data>
+  <data name="Thickness" xml:space="preserve">
+    <value>Spessore</value>
+  </data>
+  <data name="Threads" xml:space="preserve">
+    <value>Thread</value>
+  </data>
+  <data name="Timing" xml:space="preserve">
+    <value>Timing</value>
+  </data>
+  <data name="TimingBlockCount" xml:space="preserve">
+    <value>{0} blocchi di timing</value>
+  </data>
+  <data name="Timings" xml:space="preserve">
+    <value>Timing</value>
+  </data>
+  <data name="TimingsPanelUnavailable" xml:space="preserve">
+    <value>Nessun pannello dei timing per questo tipo di memoria.</value>
+  </data>
+  <data name="TimingsShown" xml:space="preserve">
+    <value>{0} timing mostrati su {1} canale/i.</value>
+  </data>
+  <data name="ToggleModuleInfo" xml:space="preserve">
+    <value>Mostra/nascondi info modulo</value>
+  </data>
+  <data name="ToggleSection" xml:space="preserve">
+    <value>Comprimi / espandi sezione</value>
+  </data>
+  <data name="Token" xml:space="preserve">
+    <value>Token</value>
+  </data>
+  <data name="TokensAndStatus" xml:space="preserve">
+    <value>Token / stato</value>
+  </data>
+  <data name="ToolsMenu" xml:space="preserve">
+    <value>S_trumenti</value>
+  </data>
+  <data name="TopOfSystemMemory" xml:space="preserve">
+    <value>Limite superiore della memoria</value>
+  </data>
+  <data name="TotalPower" xml:space="preserve">
+    <value>Potenza totale</value>
+  </data>
+  <data name="TrademarkNotice" xml:space="preserve">
+    <value>I loghi ASUS, G.Skill, MSI, Colorful, OriginCode, Biwin e gli altri marchi sono di proprietà dei rispettivi titolari.</value>
+  </data>
+  <data name="TrainedApob" xml:space="preserve">
+    <value>Addestrato (APOB)</value>
+  </data>
+  <data name="Type" xml:space="preserve">
+    <value>Tipo</value>
+  </data>
+  <data name="UclkRatio" xml:space="preserve">
+    <value>Rapporto UCLK</value>
+  </data>
+  <data name="UnexpectedError" xml:space="preserve">
+    <value>Si è verificato un errore imprevisto: {0}</value>
+  </data>
+  <data name="UnexpectedErrorWithLog" xml:space="preserve">
+    <value>Si è verificato un errore imprevisto: {0}
+
+I dettagli sono stati scritti in {1}</value>
+  </data>
+  <data name="UninstallInpOutOnExit" xml:space="preserve">
+    <value>Disinstalla il driver inpoutx64 alla chiusura</value>
+  </data>
+  <data name="UninstallNotifications" xml:space="preserve">
+    <value>Notifiche di disinstallazione</value>
+  </data>
+  <data name="Unknown" xml:space="preserve">
+    <value>Sconosciuto</value>
+  </data>
+  <data name="UnknownCpu" xml:space="preserve">
+    <value>CPU sconosciuta</value>
+  </data>
+  <data name="UnknownDieStepping" xml:space="preserve">
+    <value>(Sconosciuto 0x{0:X2})</value>
+  </data>
+  <data name="UnknownError" xml:space="preserve">
+    <value>errore sconosciuto</value>
+  </data>
+  <data name="UnknownToken" xml:space="preserve">
+    <value>Token sconosciuto</value>
+  </data>
+  <data name="UnreadableSettings" xml:space="preserve">
+    <value>File delle impostazioni non valido o obsoleto!
+Le impostazioni verranno ripristinate ai valori predefiniti e tutte le personalizzazioni andranno perse.</value>
+  </data>
+  <data name="UnreadableSettingsBackup" xml:space="preserve">
+    <value>File delle impostazioni non valido o obsoleto!
+Le impostazioni verranno ripristinate ai valori predefiniti e tutte le personalizzazioni andranno perse.
+
+Il vecchio file è stato conservato come {0}</value>
+  </data>
+  <data name="Unsupported" xml:space="preserve">
+    <value>Non supportato</value>
+  </data>
+  <data name="UnsupportedCpu" xml:space="preserve">
+    <value>CPU non supportata</value>
+  </data>
+  <data name="UnsupportedCpuFamily" xml:space="preserve">
+    <value>La famiglia di CPU non è supportata.</value>
+  </data>
+  <data name="UnsupportedCpuModel" xml:space="preserve">
+    <value>Il modello di CPU non è supportato.</value>
+  </data>
+  <data name="UnsupportedCpuModelTitle" xml:space="preserve">
+    <value>Modello di CPU non supportato</value>
+  </data>
+  <data name="UnsupportedSpd" xml:space="preserve">
+    <value>SPD non valido o non supportato (tipo di dispositivo 0x{0:X2})</value>
+  </data>
+  <data name="Update" xml:space="preserve">
+    <value>Aggiorna</value>
+  </data>
+  <data name="UpdateAvailable" xml:space="preserve">
+    <value>Aggiornamento disponibile</value>
+  </data>
+  <data name="UpdateCheckError" xml:space="preserve">
+    <value>Si è verificato un errore durante la ricerca di aggiornamenti:
+{0}</value>
+  </data>
+  <data name="UpdateCheckFailed" xml:space="preserve">
+    <value>Ricerca aggiornamenti non riuscita</value>
+  </data>
+  <data name="UpdateCheckFailedWithHint" xml:space="preserve">
+    <value>{0}
+
+Il controllo all'avvio può essere disattivato qui e riattivato nelle Opzioni.</value>
+  </data>
+  <data name="UpdateChecksumMismatch" xml:space="preserve">
+    <value>Verifica dell'aggiornamento non riuscita. Il checksum del file scaricato non corrisponde al valore atteso.
+L'aggiornamento è stato annullato per motivi di sicurezza.</value>
+  </data>
+  <data name="UpdateDownloadFailed" xml:space="preserve">
+    <value>Impossibile scaricare l'aggiornamento:
+{0}</value>
+  </data>
+  <data name="UpdateExeMissing" xml:space="preserve">
+    <value>L'aggiornamento scaricato non contiene ZenTimings.exe.
+L'aggiornamento è stato annullato.</value>
+  </data>
+  <data name="UpdateFailed" xml:space="preserve">
+    <value>Aggiornamento non riuscito</value>
+  </data>
+  <data name="UpdateMetadataSignatureInvalid" xml:space="preserve">
+    <value>Verifica della firma dei metadati dell'aggiornamento non riuscita. L'XML dell'aggiornamento potrebbe essere stato manomesso. L'aggiornamento è stato annullato per motivi di sicurezza.</value>
+  </data>
+  <data name="UpdateNotNewer" xml:space="preserve">
+    <value>La versione scaricata ({0}) non è più recente di quella installata ({1}).
+L'aggiornamento è stato annullato per motivi di sicurezza.</value>
+  </data>
+  <data name="UpdateNow" xml:space="preserve">
+    <value>Aggiorna ora</value>
+  </data>
+  <data name="UpdateServerUnavailable" xml:space="preserve">
+    <value>Impossibile raggiungere il server degli aggiornamenti. Controlla la connessione a Internet e riprova più tardi.</value>
+  </data>
+  <data name="UpdateSignatureInvalid" xml:space="preserve">
+    <value>Verifica della firma dell'aggiornamento non riuscita. Il file scaricato potrebbe essere stato manomesso.
+L'aggiornamento è stato annullato per motivi di sicurezza.</value>
+  </data>
+  <data name="UpdateStartupTaskFailed" xml:space="preserve">
+    <value>Impossibile aggiornare l'attività di avvio di Windows.</value>
+  </data>
+  <data name="UpdateTitle" xml:space="preserve">
+    <value>Aggiornamento di ZenTimings</value>
+  </data>
+  <data name="Value" xml:space="preserve">
+    <value>Valore</value>
+  </data>
+  <data name="VerifyingChecksum" xml:space="preserve">
+    <value>Verifica del checksum...</value>
+  </data>
+  <data name="VerifyingSignature" xml:space="preserve">
+    <value>Verifica della firma digitale...</value>
+  </data>
+  <data name="VerifyingUpdate" xml:space="preserve">
+    <value>Verifica dell'aggiornamento...</value>
+  </data>
+  <data name="Version" xml:space="preserve">
+    <value>Versione</value>
+  </data>
+  <data name="VersionNumber" xml:space="preserve">
+    <value>Versione {0}</value>
+  </data>
+  <data name="ViewFullScreenshot" xml:space="preserve">
+    <value>Visualizza lo screenshot completo</value>
+  </data>
+  <data name="VisitMotherboardPage" xml:space="preserve">
+    <value>Fai clic per visitare la pagina di {0}</value>
+  </data>
+  <data name="Voltage" xml:space="preserve">
+    <value>Tensione</value>
+  </data>
+  <data name="Voltages" xml:space="preserve">
+    <value>Tensioni</value>
+  </data>
+  <data name="WaitingForDriverCleanup" xml:space="preserve">
+    <value>In attesa della pulizia del driver...</value>
+  </data>
+  <data name="Warning" xml:space="preserve">
+    <value>Avviso</value>
+  </data>
+  <data name="WckCkRatioHint" xml:space="preserve">
+    <value>Rapporto WCK/CK, i dati viaggiano su WCK</value>
+  </data>
+  <data name="WhatHappened" xml:space="preserve">
+    <value>Cosa è successo?</value>
+  </data>
+  <data name="WhatsNew" xml:space="preserve">
+    <value>Novità</value>
+  </data>
+  <data name="WheaErrorsSinceBoot" xml:space="preserve">
+    <value>Errori dall'avvio</value>
+  </data>
+  <data name="Win32ErrorDescription" xml:space="preserve">
+    <value>{0} (errore {1})</value>
+  </data>
+  <data name="Yes" xml:space="preserve">
+    <value>Sì</value>
+  </data>
+  <data name="Copyright" xml:space="preserve">
+    <value>Copyright {0}</value>
+  </data>
+  <data name="Author" xml:space="preserve">
+    <value>Autore: {0}</value>
+  </data>
+</root>

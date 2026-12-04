@@ -8,6 +8,7 @@ using System.Windows.Threading;
 using ZenStates.Core.Hardware;
 using ZenTimings.Common;
 using ZenTimings.Helpers;
+using ZenTimings.Localization;
 using ZenTimings.Settings;
 using ZenTimings.ViewModels;
 using static ZenTimings.Settings.AppSettings;
@@ -40,7 +41,78 @@ namespace ZenTimings.Windows
 
             InitializeComponent();
 
+            FillLanguages();
             LoadSettingsToUi();
+        }
+
+        /// <summary>The system default entry (tag ""), then each language there are texts for (tag: its culture name).</summary>
+        private void FillLanguages()
+        {
+            comboBoxLanguage.Items.Clear();
+            comboBoxLanguage.Items.Add(new System.Windows.Controls.ComboBoxItem
+            {
+                Content = UiText.Get("SystemDefaultLanguage"),
+                Tag = "",
+            });
+
+            foreach (LanguageInfo language in UiText.AvailableLanguages)
+            {
+                comboBoxLanguage.Items.Add(new System.Windows.Controls.ComboBoxItem
+                {
+                    Content = language.DisplayName,
+                    Tag = language.CultureName,
+                });
+            }
+        }
+
+        // A saved language without texts runs as the system default, so it is shown as that
+        private void SelectLanguage(string language)
+        {
+            comboBoxLanguage.SelectedIndex = 0;
+            for (int i = 1; i < comboBoxLanguage.Items.Count; i++)
+            {
+                if (comboBoxLanguage.Items[i] is System.Windows.Controls.ComboBoxItem item &&
+                    string.Equals(item.Tag as string, language, StringComparison.OrdinalIgnoreCase))
+                {
+                    comboBoxLanguage.SelectedIndex = i;
+                    break;
+                }
+            }
+
+            UpdateLanguageRestartHint();
+        }
+
+        private string GetSelectedLanguage()
+        {
+            return (comboBoxLanguage.SelectedItem as System.Windows.Controls.ComboBoxItem)?.Tag as string ?? "";
+        }
+
+        // Compared as the list shows them: a setting without texts is the system default
+        private static bool IsLanguageChange(string language)
+        {
+            return !string.Equals(AsListed(language), AsListed(UiText.ConfiguredLanguage), StringComparison.OrdinalIgnoreCase);
+        }
+
+        private static string AsListed(string language)
+        {
+            foreach (LanguageInfo info in UiText.AvailableLanguages)
+            {
+                if (string.Equals(info.CultureName, language, StringComparison.OrdinalIgnoreCase))
+                    return info.CultureName;
+            }
+
+            return "";
+        }
+
+        private void UpdateLanguageRestartHint()
+        {
+            if (labelLanguageRestart != null && comboBoxLanguage != null)
+                labelLanguageRestart.Visibility = IsLanguageChange(GetSelectedLanguage()) ? Visibility.Visible : Visibility.Collapsed;
+        }
+
+        private void ComboBoxLanguage_SelectionChanged(object sender, System.Windows.Controls.SelectionChangedEventArgs e)
+        {
+            UpdateLanguageRestartHint();
         }
 
         private void LoadSettingsToUi(AppSettings sourceSettings = null)
@@ -60,12 +132,13 @@ namespace ZenTimings.Windows
             numericUpDownAutostartDelay.Text = settings.AutostartDelaySeconds.ToString();
             checkBoxStartMinimized.IsChecked = settings.StartMinimized;
             checkBoxSingleInstance.IsChecked = settings.SingleInstance;
+            SelectLanguage(settings.Language);
             comboBoxCornerRadius.SelectedIndex = settings.CornerRadius;
             // Rounded corners are a DWM feature of Windows 11; keep the saved value but grey the option out elsewhere.
             bool cornersSupported = ZenTimings.Utils.WindowUtils.SupportsCornerPreference;
             labelCornerRadius.IsEnabled = cornersSupported;
             comboBoxCornerRadius.IsEnabled = cornersSupported;
-            comboBoxCornerRadius.ToolTip = cornersSupported ? null : "Requires Windows 11";
+            comboBoxCornerRadius.ToolTip = cornersSupported ? null : UiText.Get("RequiresWindows11");
             System.Windows.Controls.ToolTipService.SetShowOnDisabled(comboBoxCornerRadius, true);
             numericUpDownRefreshInterval.IsEnabled = settings.AutoRefresh && settings.AdvancedMode;
             numericUpDownRefreshInterval.Text = settings.AutoRefreshInterval.ToString();
@@ -110,7 +183,7 @@ namespace ZenTimings.Windows
                 string displayText;
                 if (source == VoltageSensorSource.Auto)
                 {
-                    displayText = "Auto";
+                    displayText = UiText.Get("AutoOption");
                 }
                 else if (source == VoltageSensorSource.SuperIo)
                 {
@@ -163,12 +236,8 @@ namespace ZenTimings.Windows
                 if (writable != null)
                 {
                     var answer = ZenTimings.Theming.MessageBox.Show(
-                        "The startup task runs ZenTimings with administrator rights at every logon, and " + writable +
-                        " can be changed without them. A program running as your user could replace ZenTimings and " +
-                        "get administrator rights at the next logon.\n\n" +
-                        "Moving ZenTimings to a folder only administrators can write to (for example under Program Files) avoids this.\n\n" +
-                        "Enable the startup task anyway?",
-                        "Startup task",
+                        UiText.Format("AutostartWritablePathWarning", writable),
+                        UiText.Get("StartupTask"),
                         ZenTimings.Theming.MessageBoxButton.YesNo,
                         ZenTimings.Theming.MessageBoxImage.Warning);
 
@@ -188,12 +257,13 @@ namespace ZenTimings.Windows
                 checkBoxAutostart.IsChecked = appSettings.AutostartWithWindows;
                 numericUpDownAutostartDelay.IsEnabled = appSettings.AutostartWithWindows;
                 ZenTimings.Theming.MessageBox.Show(
-                    "Could not update the Windows startup task.",
-                    "Error",
+                    UiText.Get("UpdateStartupTaskFailed"),
+                    UiText.Get("Error"),
                     ZenTimings.Theming.MessageBoxButton.OK,
                     ZenTimings.Theming.MessageBoxImage.Error);
             }
             appSettings.SingleInstance = (bool)checkBoxSingleInstance.IsChecked;
+            appSettings.Language = GetSelectedLanguage();
             appSettings.CornerRadius = comboBoxCornerRadius.SelectedIndex;
             appSettings.ScreenshotMode = (ScreenshotType)comboBoxScreenshot.SelectedIndex;
             appSettings.ScreenshotSaveLocation = textBoxScreenshotPath.Text.Trim();
@@ -255,13 +325,14 @@ namespace ZenTimings.Windows
 
             var restartRequired = _AdvancedMode != appSettings.AdvancedMode ||
                                    _ImpedanceTableSource != appSettings.ImpedanceTableSrc ||
-                                   _CornerRadius != appSettings.CornerRadius;
+                                   _CornerRadius != appSettings.CornerRadius ||
+                                   IsLanguageChange(appSettings.Language);
 
             if (restartRequired)
             {
                 buttonSettingsRestart.Visibility = Visibility.Visible;
                 appSettings.Save();
-                OptionsPopupText.Text = "Some settings will be applied on next launch.";
+                OptionsPopupText.Text = UiText.Get("SettingsApplyOnRestart");
             }
 
             ShowSavedNotification();
@@ -270,8 +341,8 @@ namespace ZenTimings.Windows
         private void ButtonSettingsReset_Click(object sender, RoutedEventArgs e)
         {
             var result = ZenTimings.Theming.MessageBox.Show(
-                "Reset all application settings to default values?",
-                "Confirm Reset",
+                UiText.Get("ConfirmResetSettings"),
+                UiText.Get("ConfirmResetTitle"),
                 ZenTimings.Theming.MessageBoxButton.YesNo,
                 ZenTimings.Theming.MessageBoxImage.Warning);
 
@@ -367,7 +438,7 @@ namespace ZenTimings.Windows
         {
             var folderDialog = new System.Windows.Forms.FolderBrowserDialog
             {
-                Description = "Select folder to save screenshots"
+                Description = UiText.Get("SelectScreenshotFolder")
             };
 
             // Set initial path to current screenshot path if valid

@@ -1,0 +1,7 @@
+# v143.764 beta Nov 30, 2026
+ - Preklad rozhrania do 24 jazykov s novou voľbou Jazyk
+ - Chyby ovládača I/O pri spustení teraz vysvetľujú príčinu a ako ju opraviť
+ - Automatické odstránenie sa pred odstránením zakázanej služby ovládača opýta
+ - Ladiaca správa vysvetľuje, prečo ovládač I/O nie je dostupný, namiesto zlyhania
+ - Spustenie je rýchlejšie, pretože merania BCLK teraz bežia na pozadí
+ - Dialóg Možnosti bol preusporiadaný, aby sa zmestili dlhšie preklady

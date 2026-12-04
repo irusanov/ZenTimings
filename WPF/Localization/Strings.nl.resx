@@ -1,0 +1,2465 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Machine translation, not reviewed by a native speaker.
+  User interface texts in Nederlands (nl). See LOCALIZATION.md: same keys and {0}, {1}... placeholders as Strings.resx.
+-->
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="About" xml:space="preserve">
+    <value>Over</value>
+  </data>
+  <data name="AboutMenu" xml:space="preserve">
+    <value>_Over</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>Actief</value>
+  </data>
+  <data name="ActiveApcbInstance" xml:space="preserve">
+    <value>Actieve APCB-instantie</value>
+  </data>
+  <data name="ActiveMemoryClock" xml:space="preserve">
+    <value>Actieve MemClk</value>
+  </data>
+  <data name="Address" xml:space="preserve">
+    <value>Adres</value>
+  </data>
+  <data name="Addressing" xml:space="preserve">
+    <value>Adressering</value>
+  </data>
+  <data name="AddressRange" xml:space="preserve">
+    <value>Adresbereik</value>
+  </data>
+  <data name="AddressUnavailableFromFile" xml:space="preserve">
+    <value>n.v.t. (geladen uit een bestand)</value>
+  </data>
+  <data name="AdvancedInfo" xml:space="preserve">
+    <value>Geavanceerde info</value>
+  </data>
+  <data name="AdvancedMode" xml:space="preserve">
+    <value>Geavanceerde modus</value>
+  </data>
+  <data name="AdvancedTimings" xml:space="preserve">
+    <value>Geavanceerde timings</value>
+  </data>
+  <data name="All" xml:space="preserve">
+    <value>Alle</value>
+  </data>
+  <data name="AllChannelsSideBySide" xml:space="preserve">
+    <value>Alle kanalen naast elkaar</value>
+  </data>
+  <data name="AllDimmsSnapshot" xml:space="preserve">
+    <value>Alle DIMM's (momentopname)</value>
+  </data>
+  <data name="AllDimmsTitle" xml:space="preserve">
+    <value>{0} - Alle DIMM's</value>
+  </data>
+  <data name="Am5BiosList" xml:space="preserve">
+    <value>AM5 AGESA/UEFI/BIOS-lijst van Reous</value>
+  </data>
+  <data name="AnotherProgram" xml:space="preserve">
+    <value>een ander programma</value>
+  </data>
+  <data name="AnyReleaseChannel" xml:space="preserve">
+    <value>Alle</value>
+  </data>
+  <data name="AnyReleaseChannelHint" xml:space="preserve">
+    <value>Stabiele en bètaversies, welke het nieuwst is</value>
+  </data>
+  <data name="AodTable" xml:space="preserve">
+    <value>AOD-tabel</value>
+  </data>
+  <data name="ApcbAutoValueTooltip" xml:space="preserve">
+    <value>{0}
+Niet opgeslagen in de APCB (Auto)</value>
+  </data>
+  <data name="ApcbDisplayFailed" xml:space="preserve">
+    <value>Kan de APCB niet weergeven: {0}</value>
+  </data>
+  <data name="ApcbEntryBackup" xml:space="preserve">
+    <value>0x{0:X2} back-up</value>
+  </data>
+  <data name="ApcbEntryWritable" xml:space="preserve">
+    <value>0x{0:X2} schrijfbaar</value>
+  </data>
+  <data name="ApcbImageError" xml:space="preserve">
+    <value>fout: {0}</value>
+  </data>
+  <data name="ApcbImages" xml:space="preserve">
+    <value>APCB-images (SPI-flash)</value>
+  </data>
+  <data name="ApcbImageTokensChecksumBad.one" xml:space="preserve">
+    <value>{0} token, checksum ONJUIST</value>
+  </data>
+  <data name="ApcbImageTokensChecksumBad.other" xml:space="preserve">
+    <value>{0} tokens, checksum ONJUIST</value>
+  </data>
+  <data name="ApcbImageTokensChecksumBadBooted.one" xml:space="preserve">
+    <value>{0} token, checksum ONJUIST, opgestart</value>
+  </data>
+  <data name="ApcbImageTokensChecksumBadBooted.other" xml:space="preserve">
+    <value>{0} tokens, checksum ONJUIST, opgestart</value>
+  </data>
+  <data name="ApcbImageTokensChecksumOk.one" xml:space="preserve">
+    <value>{0} token, checksum OK</value>
+  </data>
+  <data name="ApcbImageTokensChecksumOk.other" xml:space="preserve">
+    <value>{0} tokens, checksum OK</value>
+  </data>
+  <data name="ApcbImageTokensChecksumOkBooted.one" xml:space="preserve">
+    <value>{0} token, checksum OK, opgestart</value>
+  </data>
+  <data name="ApcbImageTokensChecksumOkBooted.other" xml:space="preserve">
+    <value>{0} tokens, checksum OK, opgestart</value>
+  </data>
+  <data name="ApcbInfo" xml:space="preserve">
+    <value>APCB-info</value>
+  </data>
+  <data name="ApcbLiveSystemOnly" xml:space="preserve">
+    <value>De APCB wordt alleen op het actieve systeem gelezen (niet uit een debugrapport of een dump).</value>
+  </data>
+  <data name="ApcbNamedOptionsCount" xml:space="preserve">
+    <value>{0} ({1} met naam)</value>
+  </data>
+  <data name="ApcbNeedsApob" xml:space="preserve">
+    <value>De APOB-tabel is niet beschikbaar op dit systeem, dus de APCB kan niet worden gevonden.</value>
+  </data>
+  <data name="ApcbNotFound" xml:space="preserve">
+    <value>Er is geen APCB gevonden in de BIOS-mappen.</value>
+  </data>
+  <data name="ApcbOptionsHint" xml:space="preserve">
+    <value>Opties die op Auto staan, worden niet in de APCB opgeslagen, dus de lijst bevat alleen wat in het BIOS (of door de voorinstellingen van het moederbord) is ingesteld.</value>
+  </data>
+  <data name="ApcbReadFailed" xml:space="preserve">
+    <value>Kan de APCB niet lezen: {0}</value>
+  </data>
+  <data name="ApcbSetOptions" xml:space="preserve">
+    <value>Ingestelde opties</value>
+  </data>
+  <data name="ApcbTokenDescription" xml:space="preserve">
+    <value>Token 0x{0:X8}, {1}, instantie {2}, prioriteit 0x{3:X2}</value>
+  </data>
+  <data name="ApobBiosCopy" xml:space="preserve">
+    <value>APOB (BIOS-kopie)</value>
+  </data>
+  <data name="ApobDump" xml:space="preserve">
+    <value>APOB-dump</value>
+  </data>
+  <data name="ApobDumpError" xml:space="preserve">
+    <value>Fout bij APOB-dump</value>
+  </data>
+  <data name="ApobDumpFailed" xml:space="preserve">
+    <value>Fout tijdens de APOB-dump:
+{0}</value>
+  </data>
+  <data name="ApobDumpSaved" xml:space="preserve">
+    <value>APOB-tabel geëxporteerd naar:
+{0}</value>
+  </data>
+  <data name="ApobEncryptedEntry" xml:space="preserve">
+    <value>{0} (versleuteld)</value>
+  </data>
+  <data name="ApobEntries" xml:space="preserve">
+    <value>APOB-items</value>
+  </data>
+  <data name="ApobEntriesCount" xml:space="preserve">
+    <value>{0} ({1} versleuteld)</value>
+  </data>
+  <data name="ApobEntryCount" xml:space="preserve">
+    <value>{0} items</value>
+  </data>
+  <data name="ApobFileFilter" xml:space="preserve">
+    <value>Binaire bestanden (*.bin)|*.bin|APOB-bestanden (*.apob)|*.apob|Alle bestanden (*.*)|*.*</value>
+  </data>
+  <data name="ApobInfo" xml:space="preserve">
+    <value>APOB-info</value>
+  </data>
+  <data name="ApobTable" xml:space="preserve">
+    <value>APOB-tabel</value>
+  </data>
+  <data name="ApobTableUnavailable" xml:space="preserve">
+    <value>De APOB-tabel is niet beschikbaar op dit systeem.</value>
+  </data>
+  <data name="ApobUnavailable" xml:space="preserve">
+    <value>De APOB-tabel is niet beschikbaar op dit systeem.</value>
+  </data>
+  <data name="Appearance" xml:space="preserve">
+    <value>Weergave</value>
+  </data>
+  <data name="Apply" xml:space="preserve">
+    <value>Toepassen</value>
+  </data>
+  <data name="ApplyingUpdate" xml:space="preserve">
+    <value>Update wordt toegepast...</value>
+  </data>
+  <data name="AppUpToDate" xml:space="preserve">
+    <value>ZenTimings is up-to-date.</value>
+  </data>
+  <data name="AppWindow" xml:space="preserve">
+    <value>App-venster</value>
+  </data>
+  <data name="AsusWmiSensors" xml:space="preserve">
+    <value>ASUS WMI-sensoren</value>
+  </data>
+  <data name="AtLeastTwoDfeTaps" xml:space="preserve">
+    <value>2 of meer (tap 2 getraind)</value>
+  </data>
+  <data name="AutoFit" xml:space="preserve">
+    <value>Automatisch passend maken</value>
+  </data>
+  <data name="AutoFitTimingsHint" xml:space="preserve">
+    <value>Past de venstergrootte aan zodat alle weergegeven timings zonder scrollen zichtbaar zijn. Het venster wordt eerst hoger, tot de hoogte van het scherm, en voegt pas kolommen naast elkaar toe als één kolom ze niet allemaal kan bevatten. Houdt rekening met de zoekopdracht en het filter "Alleen verschillen".</value>
+  </data>
+  <data name="Automatic" xml:space="preserve">
+    <value>Auto</value>
+  </data>
+  <data name="AutomaticWithValue" xml:space="preserve">
+    <value>Auto ({0})</value>
+  </data>
+  <data name="AutoOpen" xml:space="preserve">
+    <value>Automatisch openen</value>
+  </data>
+  <data name="AutoOption" xml:space="preserve">
+    <value>Automatisch</value>
+  </data>
+  <data name="AutoRefresh" xml:space="preserve">
+    <value>Automatisch vernieuwen</value>
+  </data>
+  <data name="AutoRefreshOff" xml:space="preserve">
+    <value>Automatisch vernieuwen uit</value>
+  </data>
+  <data name="AutostartOnLogon" xml:space="preserve">
+    <value>Automatisch starten bij aanmelden</value>
+  </data>
+  <data name="AutostartWritablePathWarning" xml:space="preserve">
+    <value>De opstarttaak start ZenTimings bij elke aanmelding met beheerdersrechten, en {0} kan zonder die rechten worden gewijzigd. Een programma dat onder uw gebruiker draait, zou ZenTimings kunnen vervangen en bij de volgende aanmelding beheerdersrechten krijgen.
+
+ZenTimings verplaatsen naar een map waarin alleen beheerders kunnen schrijven (bijvoorbeeld onder Program Files) voorkomt dit.
+
+De opstarttaak toch inschakelen?</value>
+  </data>
+  <data name="AvailableVersion" xml:space="preserve">
+    <value>Beschikbare versie:</value>
+  </data>
+  <data name="Average" xml:space="preserve">
+    <value>Gemiddeld</value>
+  </data>
+  <data name="BackupApcbDefaults" xml:space="preserve">
+    <value>Standaardwaarden (back-up-APCB)</value>
+  </data>
+  <data name="Banks" xml:space="preserve">
+    <value>Banken</value>
+  </data>
+  <data name="BaseAddress" xml:space="preserve">
+    <value>Begin</value>
+  </data>
+  <data name="BclkStatus.Failed" xml:space="preserve">
+    <value>Mislukt</value>
+  </data>
+  <data name="BclkStatus.Ok" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="BclkStatus.Unavailable" xml:space="preserve">
+    <value>Niet beschikbaar</value>
+  </data>
+  <data name="Beta" xml:space="preserve">
+    <value>Bèta</value>
+  </data>
+  <data name="BetaBadge" xml:space="preserve">
+    <value>BÈTA</value>
+  </data>
+  <data name="BetaChannelSkipped" xml:space="preserve">
+    <value>Het bètakanaal is overgeslagen; alleen het stabiele kanaal wordt gecontroleerd.</value>
+  </data>
+  <data name="BetaOnly" xml:space="preserve">
+    <value>Alleen bètaversies</value>
+  </data>
+  <data name="BetaUpdateAvailable" xml:space="preserve">
+    <value>BÈTA-update beschikbaar</value>
+  </data>
+  <data name="BetaUpdateCheckFailed" xml:space="preserve">
+    <value>Controle op bèta-updates mislukt</value>
+  </data>
+  <data name="BetaVersionNumber" xml:space="preserve">
+    <value>Versie {0} - bèta</value>
+  </data>
+  <data name="BiosApcb" xml:space="preserve">
+    <value>BIOS (APCB)</value>
+  </data>
+  <data name="BiosOptions" xml:space="preserve">
+    <value>BIOS-opties (opgestarte APCB)</value>
+  </data>
+  <data name="BootedApcbInstance" xml:space="preserve">
+    <value>Opgestarte APCB-instantie</value>
+  </data>
+  <data name="BootedApcbNotFound" xml:space="preserve">
+    <value>0x{0:X} (niet gevonden in de flash, alle schrijfbare APCB's worden weergegeven)</value>
+  </data>
+  <data name="BootedApcbUnknown" xml:space="preserve">
+    <value>onbekend (alle schrijfbare APCB's worden weergegeven)</value>
+  </data>
+  <data name="Browse" xml:space="preserve">
+    <value>Bladeren</value>
+  </data>
+  <data name="BrowseEllipsis" xml:space="preserve">
+    <value>Bladeren...</value>
+  </data>
+  <data name="BundledPawnIoMissing" xml:space="preserve">
+    <value>Het meegeleverde PawnIO-installatieprogramma ontbreekt.</value>
+  </data>
+  <data name="Burst" xml:space="preserve">
+    <value>Burst</value>
+  </data>
+  <data name="BusWidth" xml:space="preserve">
+    <value>Busbreedte</value>
+  </data>
+  <data name="ByteCount" xml:space="preserve">
+    <value>{0} bytes</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Annuleren</value>
+  </data>
+  <data name="Capacity" xml:space="preserve">
+    <value>Capaciteit</value>
+  </data>
+  <data name="ChangedFromDefault" xml:space="preserve">
+    <value>Gewijzigd t.o.v. standaard</value>
+  </data>
+  <data name="Changelog" xml:space="preserve">
+    <value>Wijzigingslog</value>
+  </data>
+  <data name="ChangelogNotFound" xml:space="preserve">
+    <value>Wijzigingslog niet gevonden: {0}</value>
+  </data>
+  <data name="ChannelInterleave" xml:space="preserve">
+    <value>Kanaal-interleave</value>
+  </data>
+  <data name="ChannelShort" xml:space="preserve">
+    <value>Kan. {0}</value>
+  </data>
+  <data name="ChannelShortPState" xml:space="preserve">
+    <value>Kan. {0} P{1}</value>
+  </data>
+  <data name="ChannelTimings" xml:space="preserve">
+    <value>Kanaaltimings</value>
+  </data>
+  <data name="CheckForUpdate" xml:space="preserve">
+    <value>Controleren op update</value>
+  </data>
+  <data name="CheckForUpdates" xml:space="preserve">
+    <value>Controleren op updates</value>
+  </data>
+  <data name="Checking" xml:space="preserve">
+    <value>Controleren...</value>
+  </data>
+  <data name="CheckingForUpdates" xml:space="preserve">
+    <value>Controleren op updates...</value>
+  </data>
+  <data name="Checksum" xml:space="preserve">
+    <value>Checksum</value>
+  </data>
+  <data name="ChecksumBad" xml:space="preserve">
+    <value>Onjuist</value>
+  </data>
+  <data name="ChecksumDownloadFailed" xml:space="preserve">
+    <value>Kan het checksumbestand niet downloaden.
+De update is om veiligheidsredenen geannuleerd.</value>
+  </data>
+  <data name="ChecksumOk" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="ChooseExportSections" xml:space="preserve">
+    <value>Kies wat er wordt opgenomen</value>
+  </data>
+  <data name="ChooseVisibleSensors" xml:space="preserve">
+    <value>Kies welke sensoren zichtbaar zijn</value>
+  </data>
+  <data name="Class" xml:space="preserve">
+    <value>Klasse</value>
+  </data>
+  <data name="Clipboard" xml:space="preserve">
+    <value>Klembord</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>Sluiten</value>
+  </data>
+  <data name="CodeContributors" xml:space="preserve">
+    <value>Codebijdragers: mann1x, Erruar, tsg2k2, deadfellow34, b1zya</value>
+  </data>
+  <data name="Collecting" xml:space="preserve">
+    <value>Verzamelen...</value>
+  </data>
+  <data name="CollectingSystemInfo" xml:space="preserve">
+    <value>Systeeminformatie verzamelen...</value>
+  </data>
+  <data name="Components" xml:space="preserve">
+    <value>Componenten</value>
+  </data>
+  <data name="ConfiguredSpeed" xml:space="preserve">
+    <value>Ingestelde snelheid</value>
+  </data>
+  <data name="ConfiguredVoltage" xml:space="preserve">
+    <value>Ingestelde spanning</value>
+  </data>
+  <data name="ConfirmAppUpdate" xml:space="preserve">
+    <value>Wilt u de toepassing nu bijwerken?</value>
+  </data>
+  <data name="ConfirmResetSettings" xml:space="preserve">
+    <value>Alle instellingen van de toepassing terugzetten naar de standaardwaarden?</value>
+  </data>
+  <data name="ConfirmResetTitle" xml:space="preserve">
+    <value>Terugzetten bevestigen</value>
+  </data>
+  <data name="Connecting" xml:space="preserve">
+    <value>Verbinden...</value>
+  </data>
+  <data name="Continue" xml:space="preserve">
+    <value>Doorgaan</value>
+  </data>
+  <data name="CopiedCharacterCount" xml:space="preserve">
+    <value>Gekopieerd naar het klembord ({0} tekens).</value>
+  </data>
+  <data name="Copy" xml:space="preserve">
+    <value>Kopiëren</value>
+  </data>
+  <data name="CopyFailed" xml:space="preserve">
+    <value>Kopiëren mislukt: {0}</value>
+  </data>
+  <data name="CopyReferenceId" xml:space="preserve">
+    <value>Referentie-ID kopiëren</value>
+  </data>
+  <data name="CopyScreenshotFailed" xml:space="preserve">
+    <value>Kan de schermafbeelding niet naar het klembord kopiëren: {0}</value>
+  </data>
+  <data name="CopySelectedTab" xml:space="preserve">
+    <value>Geselecteerd tabblad naar klembord kopiëren</value>
+  </data>
+  <data name="CopyToClipboard" xml:space="preserve">
+    <value>Kopiëren naar klembord</value>
+  </data>
+  <data name="CopyVisibleTimings" xml:space="preserve">
+    <value>Weergegeven timings naar klembord kopiëren</value>
+  </data>
+  <data name="Core" xml:space="preserve">
+    <value>Core</value>
+  </data>
+  <data name="Core.AcpiRsdpChecksumFailed" xml:space="preserve">
+    <value>ACPI: validatie van de RSDP-checksum mislukt</value>
+  </data>
+  <data name="Core.AcpiRsdpNotFound" xml:space="preserve">
+    <value>ACPI: RSDP-handtekening niet gevonden</value>
+  </data>
+  <data name="Core.AcpiRsdpReadFailed" xml:space="preserve">
+    <value>ACPI: kan de RSDP-regio niet lezen</value>
+  </data>
+  <data name="Core.AcpiRsdpTruncated" xml:space="preserve">
+    <value>ACPI: RSDP is aan het einde van de regio afgekapt</value>
+  </data>
+  <data name="Core.ApcbFlashReadFailed" xml:space="preserve">
+    <value>lezen van flash mislukt</value>
+  </data>
+  <data name="Core.ApcbGroupHeaderInvalid" xml:space="preserve">
+    <value>ongeldige groepsheader bij +0x{0:X}</value>
+  </data>
+  <data name="Core.ApcbHeaderSizeInvalid" xml:space="preserve">
+    <value>ongeldige headergrootte</value>
+  </data>
+  <data name="Core.ApcbInvalidSignature" xml:space="preserve">
+    <value>geen APCB</value>
+  </data>
+  <data name="Core.ApcbSizeMismatch" xml:space="preserve">
+    <value>APCB-grootte 0x{0:X} past niet in het slot van 0x{1:X}</value>
+  </data>
+  <data name="Core.ApcbTypeHeaderInvalid" xml:space="preserve">
+    <value>ongeldige typeheader bij +0x{0:X}</value>
+  </data>
+  <data name="Core.ApcbVersionUnsupported" xml:space="preserve">
+    <value>APCB-versie 0x{0:X} wordt niet gedecodeerd</value>
+  </data>
+  <data name="Core.ApobDriverUnavailable" xml:space="preserve">
+    <value>De APOB-driver {0} is niet beschikbaar.</value>
+  </data>
+  <data name="Core.ApobHeaderInvalid" xml:space="preserve">
+    <value>Kan de APOB-header op adres 0x{0:X8} niet verwerken.</value>
+  </data>
+  <data name="Core.ApobMainConfigMissing" xml:space="preserve">
+    <value>Kan het primaire APOB-configuratieblok niet vinden of valideren.</value>
+  </data>
+  <data name="Core.ApobNoDriver" xml:space="preserve">
+    <value>Geen APOB-driver beschikbaar: noch de PawnIO-module AMDAPOB noch de I/O-driver kon worden geladen.</value>
+  </data>
+  <data name="Core.ApobNoEntries" xml:space="preserve">
+    <value>Geen geldige items gevonden in de APOB-tabel.</value>
+  </data>
+  <data name="Core.ApobNotFound" xml:space="preserve">
+    <value>De APOB-tabel is niet gevonden via de driver {0}.</value>
+  </data>
+  <data name="Core.ApobRawHeaderSizeInvalid" xml:space="preserve">
+    <value>De ruwe tabel heeft een ongeldige headergrootte.</value>
+  </data>
+  <data name="Core.ApobRawSignatureMissing" xml:space="preserve">
+    <value>De ruwe tabel begint niet met de APOB-handtekening.</value>
+  </data>
+  <data name="Core.ApobReadFailed" xml:space="preserve">
+    <value>Kan de APOB-tabel ({0} bytes) op adres 0x{1:X8} niet lezen via de driver {2}.</value>
+  </data>
+  <data name="Core.ApobReportBufferTooLarge" xml:space="preserve">
+    <value>De offsets en groottes van de APOB-gegevens overschrijden de ondersteunde bufferlengte.</value>
+  </data>
+  <data name="Core.ApobReportOffsetsOutOfRange" xml:space="preserve">
+    <value>De offsets van de APOB-gegevens overschrijden het ondersteunde bereik.</value>
+  </data>
+  <data name="Core.ApobReportRawDataMissing" xml:space="preserve">
+    <value>Geen APOB-sectie 'Raw Data' gevonden in het opgegeven debugrapport.</value>
+  </data>
+  <data name="Core.ApobUnsupportedFamily" xml:space="preserve">
+    <value>Niet-ondersteunde CPU-familie ({0}) voor APOB-verwerking; er wordt geen offset-indeling geraden.</value>
+  </data>
+  <data name="Core.CpuInitFailed" xml:space="preserve">
+    <value>Initialisatie van de CPU-module mislukt.</value>
+  </data>
+  <data name="Core.DllLoadFailed" xml:space="preserve">
+    <value>Kan DLL {0} niet laden</value>
+  </data>
+  <data name="Core.IoModuleInitFailed" xml:space="preserve">
+    <value>Fout bij het initialiseren van de IO-module.</value>
+  </data>
+  <data name="Core.IsaBusTimeout" xml:space="preserve">
+    <value>Time-out bij wachten op de ISA-busvergrendeling na {0} ms.</value>
+  </data>
+  <data name="Core.NoDdr5Modules" xml:space="preserve">
+    <value>Geen DDR5-modules gevonden.</value>
+  </data>
+  <data name="Core.None" xml:space="preserve">
+    <value>Geen fout.</value>
+  </data>
+  <data name="Core.NotAmdCpu" xml:space="preserve">
+    <value>Geen AMD-CPU</value>
+  </data>
+  <data name="Core.PawnIoAmdModuleInitFailed" xml:space="preserve">
+    <value>Fout bij het initialiseren van de PawnIO AMD-module.</value>
+  </data>
+  <data name="Core.PawnIoModuleFileNotFound" xml:space="preserve">
+    <value>PawnIO-module niet gevonden: {0}</value>
+  </data>
+  <data name="Core.PawnIoNotInstalled" xml:space="preserve">
+    <value>PawnIO is niet geïnstalleerd.</value>
+  </data>
+  <data name="Core.PawnIoResourceNotFound" xml:space="preserve">
+    <value>Ingesloten resource '{0}' niet gevonden.</value>
+  </data>
+  <data name="Core.PawnIoSmnModuleNotLoaded" xml:space="preserve">
+    <value>De PawnIO Ryzen SMN-module kan niet worden geladen. Controleer of de PawnIO-driver is geïnstalleerd en actief is, en of de toepassing als beheerder draait.</value>
+  </data>
+  <data name="Core.PawnIoSmuModuleNotLoaded" xml:space="preserve">
+    <value>De PawnIO Ryzen SMU-module kan niet worden geladen. Controleer of de PawnIO-driver is geïnstalleerd en actief is, en of de toepassing als beheerder draait.</value>
+  </data>
+  <data name="Core.PciBusTimeout" xml:space="preserve">
+    <value>Time-out bij wachten op de PCI-busvergrendeling na {0} ms.</value>
+  </data>
+  <data name="Core.PmTableReadFailed" xml:space="preserve">
+    <value>De PM-tabel kan niet worden gelezen (0x{0:X8}).</value>
+  </data>
+  <data name="Core.PmTableResolveFailed" xml:space="preserve">
+    <value>De PM-tabel kan niet worden bepaald (0x{0:X8}, {1} waarde(n) teruggegeven).</value>
+  </data>
+  <data name="Core.PowerTableInvalidSize" xml:space="preserve">
+    <value>Ongeldige tabelgrootte.</value>
+  </data>
+  <data name="Core.SmbusTimeout" xml:space="preserve">
+    <value>Time-out bij wachten op de SMBus-vergrendeling na {0} ms.</value>
+  </data>
+  <data name="Core.SpdReadFailed" xml:space="preserve">
+    <value>Kan de SPD van de DIMM op adres 0x{0:X2} niet lezen.</value>
+  </data>
+  <data name="Core.SpdReadIncomplete" xml:space="preserve">
+    <value>Kan de volledige SPD van de DIMM op adres 0x{0:X2} niet lezen.</value>
+  </data>
+  <data name="Core.WmiConnectFailed" xml:space="preserve">
+    <value>Verbinden met {0} mislukt</value>
+  </data>
+  <data name="Core.WmiServiceNotRunning" xml:space="preserve">
+    <value>De service Windows Management Instrumentation draait niet</value>
+  </data>
+  <data name="CoreLoading" xml:space="preserve">
+    <value>Core: {0}</value>
+  </data>
+  <data name="CoreMap" xml:space="preserve">
+    <value>Coreoverzicht</value>
+  </data>
+  <data name="CoreStage.Aod" xml:space="preserve">
+    <value>AOD</value>
+  </data>
+  <data name="CoreStage.Apob" xml:space="preserve">
+    <value>APOB</value>
+  </data>
+  <data name="CoreStage.AsusWmi" xml:space="preserve">
+    <value>ASUS WMI</value>
+  </data>
+  <data name="CoreStage.Bclk" xml:space="preserve">
+    <value>BCLK</value>
+  </data>
+  <data name="CoreStage.Cpuid" xml:space="preserve">
+    <value>CPUID</value>
+  </data>
+  <data name="CoreStage.CpuTopology" xml:space="preserve">
+    <value>CPU-topologie</value>
+  </data>
+  <data name="CoreStage.MemoryConfiguration" xml:space="preserve">
+    <value>Geheugenconfiguratie</value>
+  </data>
+  <data name="CoreStage.PawnIoModules" xml:space="preserve">
+    <value>PawnIO-modules</value>
+  </data>
+  <data name="CoreStage.PowerTable" xml:space="preserve">
+    <value>Powertabel</value>
+  </data>
+  <data name="CoreStage.Smu" xml:space="preserve">
+    <value>SMU</value>
+  </data>
+  <data name="CoreStage.SmuTest" xml:space="preserve">
+    <value>SMU-test</value>
+  </data>
+  <data name="CoreStage.SystemInfo" xml:space="preserve">
+    <value>Systeeminfo</value>
+  </data>
+  <data name="CornerRadius" xml:space="preserve">
+    <value>Hoekradius (Win 11)</value>
+  </data>
+  <data name="CpuNameError" xml:space="preserve">
+    <value>Fout bij ophalen van de CPU-naam</value>
+  </data>
+  <data name="CreateDebugReportMenu" xml:space="preserve">
+    <value>Debugrapport _maken, opslaan of verzenden...</value>
+  </data>
+  <data name="Current" xml:space="preserve">
+    <value>Huidig</value>
+  </data>
+  <data name="CurrentReadings" xml:space="preserve">
+    <value>Huidige metingen</value>
+  </data>
+  <data name="CurrentVersion" xml:space="preserve">
+    <value>Huidige versie:</value>
+  </data>
+  <data name="Cycles" xml:space="preserve">
+    <value>Cycli</value>
+  </data>
+  <data name="DataA" xml:space="preserve">
+    <value>Gegevens A</value>
+  </data>
+  <data name="DataB" xml:space="preserve">
+    <value>Gegevens B</value>
+  </data>
+  <data name="DataRate" xml:space="preserve">
+    <value>Datasnelheid</value>
+  </data>
+  <data name="Debug" xml:space="preserve">
+    <value>Debug</value>
+  </data>
+  <data name="DebugMenu" xml:space="preserve">
+    <value>_Debug</value>
+  </data>
+  <data name="DebugReport" xml:space="preserve">
+    <value>Debugrapport</value>
+  </data>
+  <data name="DebugReportGenerationFailed" xml:space="preserve">
+    <value>Er is een fout opgetreden bij het maken van het debugrapport:
+{0}</value>
+  </data>
+  <data name="DebugReportInstructions" xml:space="preserve">
+    <value>Klik op de knop Debug om een rapport te maken.</value>
+  </data>
+  <data name="DebugReportSaved" xml:space="preserve">
+    <value>Debugrapport opgeslagen als {0}</value>
+  </data>
+  <data name="DebugReportSaveFailed" xml:space="preserve">
+    <value>Kan het debugrapport niet opslaan in {0}:
+{1}</value>
+  </data>
+  <data name="DebugReportTimedOut" xml:space="preserve">
+    <value>Het debugrapport was niet op tijd klaar; het toont wat er is verzameld.</value>
+  </data>
+  <data name="DebugReportVersion" xml:space="preserve">
+    <value>Debugrapport v{0}</value>
+  </data>
+  <data name="DebugReportWindow" xml:space="preserve">
+    <value>Rapportvenster</value>
+  </data>
+  <data name="Decrease" xml:space="preserve">
+    <value>Verlagen</value>
+  </data>
+  <data name="Default" xml:space="preserve">
+    <value>Standaard</value>
+  </data>
+  <data name="DefaultRadius" xml:space="preserve">
+    <value>Standaardradius</value>
+  </data>
+  <data name="DefaultTokens" xml:space="preserve">
+    <value>Standaardtokens</value>
+  </data>
+  <data name="DeleteLiveFileOnExit" xml:space="preserve">
+    <value>Bestand verwijderen wanneer ZenTimings afsluit</value>
+  </data>
+  <data name="DeleteLiveSnapshot" xml:space="preserve">
+    <value>De live momentopname staat nu uit.
+
+Het bestand verwijderen dat werd geschreven?
+{0}</value>
+  </data>
+  <data name="DerivedByAmdOverclocking" xml:space="preserve">
+    <value>Berekend door AMD Overclocking uit andere opties</value>
+  </data>
+  <data name="DescribeProblem" xml:space="preserve">
+    <value>Beschrijf het probleem: wat u deed, wat u verwachtte en wat er in plaats daarvan gebeurde.</value>
+  </data>
+  <data name="DfeTraining" xml:space="preserve">
+    <value>DFE- en 2D-training</value>
+  </data>
+  <data name="DfeTrainingDescription" xml:space="preserve">
+    <value>RX/TX DFE- en RX2D/TX2D-opties: de BIOS-instelling (opgestarte APCB) naast wat de APOB van de training laat zien</value>
+  </data>
+  <data name="DieDensity" xml:space="preserve">
+    <value>Die-dichtheid</value>
+  </data>
+  <data name="DifferencesOnly" xml:space="preserve">
+    <value>Alleen verschillen</value>
+  </data>
+  <data name="Dimms" xml:space="preserve">
+    <value>DIMM's</value>
+  </data>
+  <data name="DimmSlot" xml:space="preserve">
+    <value>DIMM-slot</value>
+  </data>
+  <data name="DimmsPerChannel" xml:space="preserve">
+    <value>DIMM's/kanaal</value>
+  </data>
+  <data name="DimmTemperature" xml:space="preserve">
+    <value>DIMM-temp.</value>
+  </data>
+  <data name="DisabledZero" xml:space="preserve">
+    <value>Uitgeschakeld (0)</value>
+  </data>
+  <data name="DismissScreenshot" xml:space="preserve">
+    <value>Klik of druk op Esc om te sluiten</value>
+  </data>
+  <data name="DonatePayPal" xml:space="preserve">
+    <value>Doneren via _PayPal</value>
+  </data>
+  <data name="DonateRevolut" xml:space="preserve">
+    <value>Doneren via _Revolut</value>
+  </data>
+  <data name="Done" xml:space="preserve">
+    <value>Gereed</value>
+  </data>
+  <data name="DontCheckOnStartup" xml:space="preserve">
+    <value>Niet controleren bij opstarten</value>
+  </data>
+  <data name="DontShowAgain" xml:space="preserve">
+    <value>Niet meer weergeven</value>
+  </data>
+  <data name="DownloadingUpdate" xml:space="preserve">
+    <value>Update downloaden...</value>
+  </data>
+  <data name="DownloadingVerificationFiles" xml:space="preserve">
+    <value>Verificatiebestanden downloaden...</value>
+  </data>
+  <data name="DramCaOdtHint" xml:space="preserve">
+    <value>DRAM CA ODT (MR11)</value>
+  </data>
+  <data name="DramCkCsOdtHint" xml:space="preserve">
+    <value>DRAM CK / CS ODT ingeschakeld (MR17 ODTD-CK / ODTD-CS)</value>
+  </data>
+  <data name="DramDqOdtHint" xml:space="preserve">
+    <value>DRAM DQ ODT (MR11)</value>
+  </data>
+  <data name="DramMaker" xml:space="preserve">
+    <value>DRAM-fabrikant</value>
+  </data>
+  <data name="DramManufacturer" xml:space="preserve">
+    <value>DRAM-fabrikant</value>
+  </data>
+  <data name="DramNonTargetDqOdtHint" xml:space="preserve">
+    <value>DRAM non-target DQ ODT (MR11 / MR41)</value>
+  </data>
+  <data name="DramPullDownStrengthHint" xml:space="preserve">
+    <value>DRAM pull-down-sterkte (MR3)</value>
+  </data>
+  <data name="DramStepping" xml:space="preserve">
+    <value>DRAM-stepping</value>
+  </data>
+  <data name="DramVrefCaHint" xml:space="preserve">
+    <value>DRAM VrefCA waarmee de training begint (MR12)</value>
+  </data>
+  <data name="DramVrefDqHint" xml:space="preserve">
+    <value>DRAM VrefDQ waarmee de training begint (MR14 / MR15)</value>
+  </data>
+  <data name="DramWckOdtHint" xml:space="preserve">
+    <value>DRAM WCK ODT (MR18)</value>
+  </data>
+  <data name="Driver" xml:space="preserve">
+    <value>Driver</value>
+  </data>
+  <data name="DriverCleanupBusy" xml:space="preserve">
+    <value>De inpoutx64-driver wordt al gestopt of is momenteel in gebruik. Opruimen is afgebroken.</value>
+  </data>
+  <data name="DriverCleanupDisabledService" xml:space="preserve">
+    <value>De inpoutx64-driverservice is uitgeschakeld.
+
+Deze is waarschijnlijk bewust uitgeschakeld, door een Windows-beveiligingsmaatregel voor deze driver of door een beheerder. Verwijderen maakt dat ongedaan, en ZenTimings installeert de driver bij de volgende start opnieuw.
+
+De service toch verwijderen?</value>
+  </data>
+  <data name="DriverCleanupDisabledServiceYesNo" xml:space="preserve">
+    <value>De inpoutx64-driverservice is uitgeschakeld.
+
+Deze is waarschijnlijk bewust uitgeschakeld, door een Windows-beveiligingsmaatregel voor deze driver of door een beheerder. Verwijderen maakt dat ongedaan, en ZenTimings installeert de driver bij de volgende start opnieuw.
+
+De service toch verwijderen?
+
+Ja: de driver en de service verwijderen.
+Nee: laten zoals het is.</value>
+  </data>
+  <data name="DriverCleanupFileKept" xml:space="preserve">
+    <value>De service is verwijderd, maar het driverbestand kon niet worden verwijderd.</value>
+  </data>
+  <data name="DriverCleanupInUse" xml:space="preserve">
+    <value>De inpoutx64-driver is geïnstalleerd gelaten omdat {0} hem gebruikt.</value>
+  </data>
+  <data name="DriverCleanupRemoved" xml:space="preserve">
+    <value>De inpoutx64-driver is verwijderd.</value>
+  </data>
+  <data name="DriverCleanupScmOpenFailed" xml:space="preserve">
+    <value>Kan de Service Control Manager niet openen. Fout: {0}</value>
+  </data>
+  <data name="DriverCleanupServiceDeleteFailed" xml:space="preserve">
+    <value>De inpoutx64-driver is gestopt, maar de service kon niet worden verwijderd.</value>
+  </data>
+  <data name="DriverCleanupServiceOpenFailed" xml:space="preserve">
+    <value>Kan de inpoutx64-service niet openen. Fout: {0}</value>
+  </data>
+  <data name="DriverCleanupServiceQueryFailed" xml:space="preserve">
+    <value>Kan de inpoutx64-service niet opvragen. Fout: {0}</value>
+  </data>
+  <data name="DriverCleanupServiceRemovedFileKept" xml:space="preserve">
+    <value>De inpoutx64-service is verwijderd, maar het driverbestand kon niet worden verwijderd.</value>
+  </data>
+  <data name="DriverCleanupStopFailed" xml:space="preserve">
+    <value>Kan de inpoutx64-driver niet stoppen. Fout: {0}</value>
+  </data>
+  <data name="DriverCleanupStopTimeout" xml:space="preserve">
+    <value>De inpoutx64-driver kon niet worden gestopt. Mogelijk gebruikt een andere toepassing hem. Opruimen is afgebroken.</value>
+  </data>
+  <data name="DriverError" xml:space="preserve">
+    <value>Driverfout</value>
+  </data>
+  <data name="DriverUpdateDescription" xml:space="preserve">
+    <value>Er is een nieuwe versie van de PawnIO-driver beschikbaar. Bijwerken zorgt voor de beste prestaties, stabiliteit en compatibiliteit.</value>
+  </data>
+  <data name="DriverUpdateRestartHint" xml:space="preserve">
+    <value>De update kan een herstart van het systeem vereisen, maar u kunt die uitstellen door 'Later opnieuw opstarten' te kiezen. De toepassing verwijdert eerst de vorige driver voordat de nieuwe versie wordt geïnstalleerd.</value>
+  </data>
+  <data name="DriverUpdateTitle" xml:space="preserve">
+    <value>Update voor PawnIO-driver beschikbaar</value>
+  </data>
+  <data name="DumpApobMenu" xml:space="preserve">
+    <value>_APOB-tabel dumpen</value>
+  </data>
+  <data name="DumpingSpd" xml:space="preserve">
+    <value>SPD van {0} dumpen…</value>
+  </data>
+  <data name="DumpSpd" xml:space="preserve">
+    <value>SPD dumpen</value>
+  </data>
+  <data name="EccDetected" xml:space="preserve">
+    <value>Geheugen met foutcorrectie (ECC) gedetecteerd</value>
+  </data>
+  <data name="EccEnabled" xml:space="preserve">
+    <value>ECC ingeschakeld</value>
+  </data>
+  <data name="EmailHint" xml:space="preserve">
+    <value>Alleen nodig als u een antwoord wilt</value>
+  </data>
+  <data name="EnableAdvancedForDebug" xml:space="preserve">
+    <value>Debugfuncties vereisen de geavanceerde modus.
+
+Wilt u deze nu inschakelen (de toepassing start automatisch opnieuw)?</value>
+  </data>
+  <data name="EnabledOne" xml:space="preserve">
+    <value>Ingeschakeld (1)</value>
+  </data>
+  <data name="EnableLiveSnapshot" xml:space="preserve">
+    <value>Live momentopnamebestand inschakelen</value>
+  </data>
+  <data name="EndAddress" xml:space="preserve">
+    <value>Einde</value>
+  </data>
+  <data name="Entries" xml:space="preserve">
+    <value>Items</value>
+  </data>
+  <data name="Error" xml:space="preserve">
+    <value>Fout</value>
+  </data>
+  <data name="ErrorsOnly" xml:space="preserve">
+    <value>Alleen fouten</value>
+  </data>
+  <data name="Event" xml:space="preserve">
+    <value>Gebeurtenis</value>
+  </data>
+  <data name="EventCount" xml:space="preserve">
+    <value>{0} gebeurtenis(sen)</value>
+  </data>
+  <data name="EventLog" xml:space="preserve">
+    <value>Gebeurtenislogboek</value>
+  </data>
+  <data name="EventLogSentence" xml:space="preserve">
+    <value>Gebeurtenislogboek</value>
+  </data>
+  <data name="Exit" xml:space="preserve">
+    <value>Afsluiten</value>
+  </data>
+  <data name="ExitMenu" xml:space="preserve">
+    <value>_Afsluiten</value>
+  </data>
+  <data name="ExpoBadChecksum" xml:space="preserve">
+    <value>{0} (onjuiste checksum)</value>
+  </data>
+  <data name="ExpoProfileOneTaa" xml:space="preserve">
+    <value>Profiel 1 tAA</value>
+  </data>
+  <data name="ExpoProfileOneTck" xml:space="preserve">
+    <value>Profiel 1 tCK</value>
+  </data>
+  <data name="ExpoProfiles" xml:space="preserve">
+    <value>EXPO-profielen</value>
+  </data>
+  <data name="ExpoRevision" xml:space="preserve">
+    <value>EXPO-revisie</value>
+  </data>
+  <data name="Export" xml:space="preserve">
+    <value>Exporteren</value>
+  </data>
+  <data name="ExportAllTimings" xml:space="preserve">
+    <value>Timings, alle kanalen</value>
+  </data>
+  <data name="ExportAod" xml:space="preserve">
+    <value>AOD-tabel (DDR5 / LPDDR5)</value>
+  </data>
+  <data name="ExportApob" xml:space="preserve">
+    <value>APOB-tabel (DDR5 / LPDDR5)</value>
+  </data>
+  <data name="ExportBiosMemoryController" xml:space="preserve">
+    <value>BIOS-geheugencontroller (DDR4 / LPDDR4)</value>
+  </data>
+  <data name="ExportDimmReadings" xml:space="preserve">
+    <value>DIMM-spanningen en -temperaturen (DDR5 / LPDDR5)</value>
+  </data>
+  <data name="ExportMemoryRegisters" xml:space="preserve">
+    <value>Registers van de geheugencontroller (laag niveau, DDR5 / LPDDR5)</value>
+  </data>
+  <data name="ExportMenu" xml:space="preserve">
+    <value>Exporteren...</value>
+  </data>
+  <data name="ExportPowerTable" xml:space="preserve">
+    <value>Powertabel (klokken, SoC-spanningen)</value>
+  </data>
+  <data name="ExportSaved" xml:space="preserve">
+    <value>Opgeslagen als {0}</value>
+  </data>
+  <data name="ExportSpd" xml:space="preserve">
+    <value>SPD, XMP/EXPO-profielen, PMIC-instellingen (DDR5 / LPDDR5)</value>
+  </data>
+  <data name="ExportSystem" xml:space="preserve">
+    <value>Systeem (CPU, moederbord, BIOS, SMU)</value>
+  </data>
+  <data name="ExpoVersion" xml:space="preserve">
+    <value>EXPO-versie</value>
+  </data>
+  <data name="ExtendedDriver" xml:space="preserve">
+    <value>Uitgebreid</value>
+  </data>
+  <data name="ExtractingUpdate" xml:space="preserve">
+    <value>Update uitpakken...</value>
+  </data>
+  <data name="FewerThanTwoDfeTaps" xml:space="preserve">
+    <value>1 of uit (tap 2 ongebruikt)</value>
+  </data>
+  <data name="FileMenu" xml:space="preserve">
+    <value>_Bestand</value>
+  </data>
+  <data name="FileName" xml:space="preserve">
+    <value>Bestandsnaam</value>
+  </data>
+  <data name="FileNotFound" xml:space="preserve">
+    <value>Bestand niet gevonden</value>
+  </data>
+  <data name="FileWriteFailed" xml:space="preserve">
+    <value>Fout bij het schrijven van het bestand:
+{0}</value>
+  </data>
+  <data name="Format" xml:space="preserve">
+    <value>Indeling:</value>
+  </data>
+  <data name="FromAmdCbs" xml:space="preserve">
+    <value>Ingesteld in het menu AMD CBS</value>
+  </data>
+  <data name="FromAmdOverclocking" xml:space="preserve">
+    <value>Ingesteld in het menu AMD Overclocking</value>
+  </data>
+  <data name="FromOxideApcb" xml:space="preserve">
+    <value>Naam uit amd-apcb van Oxide</value>
+  </data>
+  <data name="FullDesktop" xml:space="preserve">
+    <value>Volledig bureaublad</value>
+  </data>
+  <data name="General" xml:space="preserve">
+    <value>Algemeen</value>
+  </data>
+  <data name="Group" xml:space="preserve">
+    <value>Groep</value>
+  </data>
+  <data name="Hardware" xml:space="preserve">
+    <value>Hardware</value>
+  </data>
+  <data name="Height" xml:space="preserve">
+    <value>Hoogte</value>
+  </data>
+  <data name="HeightWithHeatSpreader" xml:space="preserve">
+    <value>{0}, heatspreader</value>
+  </data>
+  <data name="HelpMenu" xml:space="preserve">
+    <value>_Help</value>
+  </data>
+  <data name="HiddenValue" xml:space="preserve">
+    <value>(verborgen)</value>
+  </data>
+  <data name="Hide" xml:space="preserve">
+    <value>Verbergen</value>
+  </data>
+  <data name="HideAllFans" xml:space="preserve">
+    <value>Alle ventilatoren verbergen</value>
+  </data>
+  <data name="HideAllTemperatures" xml:space="preserve">
+    <value>Alle temperaturen verbergen</value>
+  </data>
+  <data name="HideAllVoltages" xml:space="preserve">
+    <value>Alle spanningen verbergen</value>
+  </data>
+  <data name="HideAllZeroSensors" xml:space="preserve">
+    <value>Alle sensoren met waarde nul verbergen</value>
+  </data>
+  <data name="HideSelected" xml:space="preserve">
+    <value>Selectie verbergen</value>
+  </data>
+  <data name="HtmlFileFilter" xml:space="preserve">
+    <value>HTML-bestanden (*.html)|*.html|Alle bestanden (*.*)|*.*</value>
+  </data>
+  <data name="ImpedanceTable" xml:space="preserve">
+    <value>Impedantietabel</value>
+  </data>
+  <data name="IncludeErrorDetails" xml:space="preserve">
+    <value>Foutdetails opnemen</value>
+  </data>
+  <data name="IncludeLegend" xml:space="preserve">
+    <value>Korte legenda opnemen (helpt AI-assistenten het bestand te lezen)</value>
+  </data>
+  <data name="IncludeScreenshot" xml:space="preserve">
+    <value>Schermafbeelding opnemen</value>
+  </data>
+  <data name="IncludeSerialNumbers" xml:space="preserve">
+    <value>Serienummers van geheugenmodules opnemen</value>
+  </data>
+  <data name="Increase" xml:space="preserve">
+    <value>Verhogen</value>
+  </data>
+  <data name="Info" xml:space="preserve">
+    <value>Info</value>
+  </data>
+  <data name="Initializing" xml:space="preserve">
+    <value>Initialiseren...</value>
+  </data>
+  <data name="InpOutDriverNotResponding" xml:space="preserve">
+    <value>De I/O-driver reageert niet of is niet geladen.</value>
+  </data>
+  <data name="InpOutDriverUnavailable" xml:space="preserve">
+    <value>{0}
+
+Zonder de driver geldt: {1}. De rest van ZenTimings werkt zoals gewoonlijk. U kunt dit bericht in Opties weer inschakelen.</value>
+  </data>
+  <data name="InstallPawnIo" xml:space="preserve">
+    <value>PawnIO installeren</value>
+  </data>
+  <data name="Instance" xml:space="preserve">
+    <value>Instantie</value>
+  </data>
+  <data name="Interleaved" xml:space="preserve">
+    <value>Interleaved</value>
+  </data>
+  <data name="InterleaveMode" xml:space="preserve">
+    <value>Interleave-modus</value>
+  </data>
+  <data name="InterleaveModeDetails" xml:space="preserve">
+    <value>0x{0:X} (mogelijkheid 0x{1:X}, grootte 0x{2:X})</value>
+  </data>
+  <data name="InvalidEmail" xml:space="preserve">
+    <value>Dat e-mailadres lijkt niet juist. Corrigeer het of laat het veld leeg.</value>
+  </data>
+  <data name="IoDriver" xml:space="preserve">
+    <value>IO-driver</value>
+  </data>
+  <data name="IODriver.AntiCheatActive" xml:space="preserve">
+    <value>Er draait een anti-cheatdriver die de I/O-driver waarschijnlijk blokkeert: {0}.</value>
+  </data>
+  <data name="IODriver.DeviceAccessDenied" xml:space="preserve">
+    <value>Toegang tot het InpOut-apparaat wordt geweigerd, hoewel ZenTimings als beheerder draait. Een andere toepassing of een anti-cheat heeft het apparaat beperkt.</value>
+  </data>
+  <data name="IODriver.DllBadImage" xml:space="preserve">
+    <value>{0} is beschadigd of niet gemaakt voor deze versie van Windows.</value>
+  </data>
+  <data name="IODriver.DllBlockedByAntivirus" xml:space="preserve">
+    <value>Uw antivirus heeft {0} geblokkeerd.</value>
+  </data>
+  <data name="IODriver.DllBlockedByPolicy" xml:space="preserve">
+    <value>Windows heeft {0} via beleid geblokkeerd (Smart App Control, AppLocker of een groepsbeleid).</value>
+  </data>
+  <data name="IODriver.DllDependencyMissing" xml:space="preserve">
+    <value>{0} kan niet worden geladen omdat een benodigde bibliotheek ontbreekt.</value>
+  </data>
+  <data name="IODriver.DllLoadFailed" xml:space="preserve">
+    <value>{0} kan niet worden geladen: {1}.</value>
+  </data>
+  <data name="IODriver.DllMissing" xml:space="preserve">
+    <value>{0} is niet gevonden in de ZenTimings-map.</value>
+  </data>
+  <data name="IODriver.DriverBlockedByBlocklist" xml:space="preserve">
+    <value>Windows heeft het laden van de InpOut-driver geblokkeerd. De driver staat waarschijnlijk op de Microsoft Vulnerable Driver Blocklist, die is ingeschakeld.</value>
+  </data>
+  <data name="IODriver.DriverBlockedByHvci" xml:space="preserve">
+    <value>Windows heeft het laden van de InpOut-driver geblokkeerd. Geheugenintegriteit (HVCI) is ingeschakeld en staat geen drivers toe die er niet compatibel mee zijn.</value>
+  </data>
+  <data name="IODriver.DriverBlockedByPolicy" xml:space="preserve">
+    <value>Windows heeft het laden van de InpOut-driver geblokkeerd. Geheugenintegriteit, de Vulnerable Driver Blocklist of een code-integriteitsbeleid kan de oorzaak zijn.</value>
+  </data>
+  <data name="IODriver.DriverFileDeleted" xml:space="preserve">
+    <value>Het InpOut-driverbestand ontbreekt: het is verwijderd, waarschijnlijk door een antivirus.</value>
+  </data>
+  <data name="IODriver.DriverFileNotFound" xml:space="preserve">
+    <value>Het InpOut-driverbestand waarnaar de service verwijst, is niet gevonden.</value>
+  </data>
+  <data name="IODriver.DriverSignatureRejected" xml:space="preserve">
+    <value>Windows heeft de handtekening van het InpOut-driverbestand geweigerd (het is niet ondertekend, is gewijzigd of het ondertekeningscertificaat wordt niet meer geaccepteerd).</value>
+  </data>
+  <data name="IODriver.DriverStartFailed" xml:space="preserve">
+    <value>De InpOut-driverservice kan niet worden gestart: {0}.</value>
+  </data>
+  <data name="IODriver.FixAntiCheatActive" xml:space="preserve">
+    <value>Sluit het spel en de anti-cheat (of stop de service ervan) en start ZenTimings daarna opnieuw. Sommige anti-cheats blijven actief tot de computer opnieuw wordt opgestart.</value>
+  </data>
+  <data name="IODriver.FixDeviceAccessDenied" xml:space="preserve">
+    <value>Sluit andere hardwaremonitoringprogramma's en anti-cheatsoftware en start de computer daarna opnieuw op.</value>
+  </data>
+  <data name="IODriver.FixDllBadImage" xml:space="preserve">
+    <value>Download ZenTimings opnieuw en vervang de hele map.</value>
+  </data>
+  <data name="IODriver.FixDllBlockedByAntivirus" xml:space="preserve">
+    <value>Voeg de ZenTimings-map toe aan de uitzonderingen van de antivirus, zet het bestand terug uit quarantaine en start ZenTimings opnieuw.</value>
+  </data>
+  <data name="IODriver.FixDllBlockedByPolicy" xml:space="preserve">
+    <value>Schakel Smart App Control uit (Windows-beveiliging &gt; App- en browserbeheer) of sta ZenTimings toe in het beleid, en start het daarna opnieuw.</value>
+  </data>
+  <data name="IODriver.FixDllDependencyMissing" xml:space="preserve">
+    <value>Installeer de nieuwste Microsoft Visual C++ Redistributable (x64) en controleer of de ZenTimings-map volledig is uitgepakt.</value>
+  </data>
+  <data name="IODriver.FixDllLoadFailed" xml:space="preserve">
+    <value>Download ZenTimings opnieuw, pak het uit in een eigen map en start het als beheerder.</value>
+  </data>
+  <data name="IODriver.FixDllMissing" xml:space="preserve">
+    <value>Installeer of pak ZenTimings opnieuw uit. Als het bestand steeds verdwijnt, verwijdert uw antivirus het waarschijnlijk: voeg de ZenTimings-map toe aan de uitzonderingen en zet het bestand terug.</value>
+  </data>
+  <data name="IODriver.FixDriverBlocked" xml:space="preserve">
+    <value>Om de driver toe te staan, schakelt u Geheugenintegriteit (Windows-beveiliging &gt; Apparaatbeveiliging &gt; Kernisolatie) en/of de Microsoft Vulnerable Driver Blocklist uit en start u de computer opnieuw op. Let op: deze beveiligingen worden voor het hele systeem uitgeschakeld, niet alleen voor ZenTimings.</value>
+  </data>
+  <data name="IODriver.FixDriverFileDeleted" xml:space="preserve">
+    <value>Zet het bestand terug uit de quarantaine van de antivirus of start ZenTimings opnieuw zodat de driver opnieuw wordt uitgepakt, en voeg de ZenTimings-map toe aan de uitzonderingen van de antivirus.</value>
+  </data>
+  <data name="IODriver.FixDriverFileNotFound" xml:space="preserve">
+    <value>Start ZenTimings opnieuw zodat de driver opnieuw wordt uitgepakt. Als het bestand verdwijnt, verwijdert een antivirus het waarschijnlijk.</value>
+  </data>
+  <data name="IODriver.FixDriverSignatureRejected" xml:space="preserve">
+    <value>Download ZenTimings opnieuw voor een ongewijzigde driver. Als het probleem blijft, blokkeert Smart App Control of Geheugenintegriteit hem mogelijk (zie de details).</value>
+  </data>
+  <data name="IODriver.FixDriverStartFailed" xml:space="preserve">
+    <value>Start de computer opnieuw op en start ZenTimings als beheerder.</value>
+  </data>
+  <data name="IODriver.FixNotDetermined" xml:space="preserve">
+    <value>Sluit andere programma's die de InpOut- of WinIo-driver gebruiken (HWiNFO, OpenHardwareMonitor, anti-cheat van games), start de computer opnieuw op en voer ZenTimings uit als beheerder.</value>
+  </data>
+  <data name="IODriver.FixRecovered" xml:space="preserve">
+    <value>Start ZenTimings opnieuw om hem te gebruiken.</value>
+  </data>
+  <data name="IODriver.FixRunAsAdministrator" xml:space="preserve">
+    <value>Sluit ZenTimings en start het opnieuw met "Als administrator uitvoeren".</value>
+  </data>
+  <data name="IODriver.FixRunningButNotAvailableAtStart" xml:space="preserve">
+    <value>Start ZenTimings opnieuw. Als dit blijft gebeuren, controleer dan het opstarttype van de service (zie de details) en wat de driver verder nog start of stopt.</value>
+  </data>
+  <data name="IODriver.FixRunningButNotResponding" xml:space="preserve">
+    <value>Mogelijk houdt een andere toepassing de driver exclusief vast, of is hij gemarkeerd voor verwijdering. Sluit andere hardwaremonitoringprogramma's; de computer opnieuw opstarten lost het ook op, maar is niet nodig.</value>
+  </data>
+  <data name="IODriver.FixServiceAccessDenied" xml:space="preserve">
+    <value>Sluit andere beveiligings- of anti-cheatsoftware en start de computer opnieuw op.</value>
+  </data>
+  <data name="IODriver.FixServiceConfigChanged" xml:space="preserve">
+    <value>Zet het terug met "sc config inpoutx64 start= demand" in een opdrachtprompt als beheerder en start ZenTimings daarna opnieuw. Als dat wordt geweigerd, voer dan uninstall_inpoutx64_driver.bat uit de ZenTimings-map uit als beheerder om de driverservice te verwijderen.</value>
+  </data>
+  <data name="IODriver.FixServiceConfigChangedManaged" xml:space="preserve">
+    <value>Zet het terug met "sc config inpoutx64 start= demand" in een opdrachtprompt als beheerder en start ZenTimings daarna opnieuw. Als dat wordt geweigerd, neem dan contact op met uw IT-beheerder (deze pc lijkt door een organisatie te worden beheerd) in plaats van de service zelf te verwijderen.</value>
+  </data>
+  <data name="IODriver.FixServiceDisabled" xml:space="preserve">
+    <value>Als u hem niet zelf hebt uitgeschakeld, heeft een Windows-update of een beveiligingsprogramma dat waarschijnlijk gedaan, vanwege bekende beveiligingsproblemen met deze driver. Om het stuurprogramma weer te gebruiken, voert u uninstall_inpoutx64_driver.bat uit de ZenTimings-map uit als beheerder, of schakelt u “inpoutx64-driver verwijderen bij sluiten” in onder Opties en sluit u ZenTimings af (er wordt gevraagd voordat een uitgeschakelde service wordt verwijderd). ZenTimings installeert het stuurprogramma opnieuw bij de volgende start. Doe dit alleen als u het stuurprogramma vertrouwt, omdat de beveiliging hierdoor wordt opgeheven.</value>
+  </data>
+  <data name="IODriver.FixServiceDisabledManaged" xml:space="preserve">
+    <value>Neem contact op met uw IT-beheerder voordat u iets wijzigt: hij is hoogstwaarschijnlijk bewust uitgeschakeld, en hem opnieuw inschakelen of verwijderen zou de instellingen van uw organisatie omzeilen.</value>
+  </data>
+  <data name="IODriver.FixServiceNotCreated" xml:space="preserve">
+    <value>Start de computer opnieuw op en start ZenTimings als beheerder. Als het nog steeds mislukt, controleer dan of Geheugenintegriteit en de Microsoft Vulnerable Driver Blocklist de driver niet blokkeren (zie de details).</value>
+  </data>
+  <data name="IODriver.FixServiceStartDenied" xml:space="preserve">
+    <value>Sluit beveiligings- of anti-cheatsoftware en start ZenTimings opnieuw.</value>
+  </data>
+  <data name="IODriver.FixWaitForDriverUser" xml:space="preserve">
+    <value>Sluit {0}: dit programma houdt de driver open. De service herstelt zich vanzelf zodra alle programma's die hem gebruiken zijn gesloten; start daarna ZenTimings opnieuw. De computer opnieuw opstarten lost het ook op, maar is niet nodig. Als hij vast blijft zitten nadat ze zijn gesloten, voer dan uninstall_inpoutx64_driver.bat uit de ZenTimings-map uit als beheerder om de driverservice te verwijderen.</value>
+  </data>
+  <data name="IODriver.FixWaitForDriverUserManaged" xml:space="preserve">
+    <value>Sluit {0}: dit programma houdt de driver open. De service herstelt zich vanzelf zodra alle programma's die hem gebruiken zijn gesloten; start daarna ZenTimings opnieuw. De computer opnieuw opstarten lost het ook op, maar is niet nodig. Als hij vast blijft zitten nadat ze zijn gesloten, neem dan contact op met uw IT-beheerder (deze pc lijkt door een organisatie te worden beheerd) in plaats van de service zelf te verwijderen.</value>
+  </data>
+  <data name="IODriver.FixWaitForDriverUsers" xml:space="preserve">
+    <value>Sluit de programma's die I/O-drivers gebruiken (HWiNFO, andere hardwaremonitors, andere ZenTimings-vensters, anti-cheat van games). De service herstelt zich vanzelf zodra ze zijn gesloten; start daarna ZenTimings opnieuw. De computer opnieuw opstarten lost het ook op, maar is niet nodig. Als hij vast blijft zitten nadat ze zijn gesloten, voer dan uninstall_inpoutx64_driver.bat uit de ZenTimings-map uit als beheerder om de driverservice te verwijderen.</value>
+  </data>
+  <data name="IODriver.FixWaitForDriverUsersManaged" xml:space="preserve">
+    <value>Sluit de programma's die I/O-drivers gebruiken (HWiNFO, andere hardwaremonitors, andere ZenTimings-vensters, anti-cheat van games). De service herstelt zich vanzelf zodra ze zijn gesloten; start daarna ZenTimings opnieuw. De computer opnieuw opstarten lost het ook op, maar is niet nodig. Als hij vast blijft zitten nadat ze zijn gesloten, neem dan contact op met uw IT-beheerder (deze pc lijkt door een organisatie te worden beheerd) in plaats van de service zelf te verwijderen.</value>
+  </data>
+  <data name="IODriver.NotAdministrator" xml:space="preserve">
+    <value>ZenTimings draait niet als beheerder, dus de I/O-driver kan niet worden geïnstalleerd of geopend.</value>
+  </data>
+  <data name="IODriver.NotDetermined" xml:space="preserve">
+    <value>De I/O-driver is niet geladen en de precieze reden kon niet worden vastgesteld.</value>
+  </data>
+  <data name="IODriver.Recovered" xml:space="preserve">
+    <value>De InpOut-driverservice was gestopt. Hij kon nu worden gestart.</value>
+  </data>
+  <data name="IODriver.RunningButNotAvailableAtStart" xml:space="preserve">
+    <value>De InpOut-driver draait en kan nu worden geopend, maar was niet beschikbaar toen ZenTimings startte. Hij was op dat moment waarschijnlijk gestopt of geblokkeerd en is daarna gestart.</value>
+  </data>
+  <data name="IODriver.RunningButNotResponding" xml:space="preserve">
+    <value>De InpOut-driverservice draait, maar ZenTimings kan er niet mee communiceren.</value>
+  </data>
+  <data name="IODriver.ServiceAccessDenied" xml:space="preserve">
+    <value>Toegang tot de InpOut-driverservice is geweigerd, hoewel ZenTimings als beheerder draait. Waarschijnlijk beschermt een beveiligingsproduct of anti-cheat de service.</value>
+  </data>
+  <data name="IODriver.ServiceConfigChanged" xml:space="preserve">
+    <value>De InpOut-driverservice is gestopt en kan niet worden gestart: het opstarttype is "{0}", maar de driver wordt geïnstalleerd als opstarten op aanvraag. Een ander programma of een tweak heeft de service-instellingen gewijzigd.</value>
+  </data>
+  <data name="IODriver.ServiceDisabled" xml:space="preserve">
+    <value>De InpOut-driverservice is uitgeschakeld (opstarttype 4), dus Windows laadt hem niet. Dit is waarschijnlijk bewust: een beveiligingsmaatregel van Windows of Microsoft voor deze driver, een beveiligingsprogramma of een beheerder kan drivers op deze manier uitschakelen.</value>
+  </data>
+  <data name="IODriver.ServiceMarkedForDeletion" xml:space="preserve">
+    <value>De InpOut-driverservice is gemarkeerd voor verwijdering en kan daarom niet worden gestart. Een andere toepassing heeft hem verwijderd terwijl een programma de driver nog open had.</value>
+  </data>
+  <data name="IODriver.ServiceNotCreated" xml:space="preserve">
+    <value>De InpOut-driverservice is niet aangemaakt. Mogelijk heeft een andere toepassing hem verwijderd, of heeft Windows of een beveiligingsproduct de installatie van de driver geweigerd.</value>
+  </data>
+  <data name="IODriver.ServiceStartDenied" xml:space="preserve">
+    <value>Windows heeft het starten van de InpOut-driverservice geweigerd. Waarschijnlijk beschermt beveiligingssoftware of een anti-cheat de Service Control Manager.</value>
+  </data>
+  <data name="IODriver.ServiceStopPending" xml:space="preserve">
+    <value>De InpOut-driverservice staat in de status "wordt gestopt" en kan daarom nu niet worden gebruikt. Windows kan het stoppen niet afronden zolang een programma de driver nog open heeft, bijvoorbeeld nadat een andere toepassing heeft geprobeerd hem te verwijderen.</value>
+  </data>
+  <data name="IODriverDetailLine" xml:space="preserve">
+    <value>- {0}</value>
+  </data>
+  <data name="IODriverFeature.BclkDetection" xml:space="preserve">
+    <value>BCLK-detectie is niet beschikbaar</value>
+  </data>
+  <data name="IODriverFeature.MemoryImpedance" xml:space="preserve">
+    <value>de impedantiewaarden van het geheugen (ProcODT, RTT, driversterktes) zijn niet beschikbaar</value>
+  </data>
+  <data name="IODriverFeature.MemoryImpedanceBclkDetection" xml:space="preserve">
+    <value>de impedantiewaarden van het geheugen (ProcODT, RTT, driversterktes) en BCLK-detectie zijn niet beschikbaar</value>
+  </data>
+  <data name="IODriverHeadlineAndFix" xml:space="preserve">
+    <value>{0}
+
+{1}</value>
+  </data>
+  <data name="IODriverStartType.Automatic" xml:space="preserve">
+    <value>automatisch</value>
+  </data>
+  <data name="IODriverStartType.Boot" xml:space="preserve">
+    <value>boot</value>
+  </data>
+  <data name="IODriverStartType.Disabled" xml:space="preserve">
+    <value>UITGESCHAKELD</value>
+  </data>
+  <data name="IODriverStartType.Manual" xml:space="preserve">
+    <value>handmatig</value>
+  </data>
+  <data name="IODriverStartType.System" xml:space="preserve">
+    <value>systeem</value>
+  </data>
+  <data name="IODriverStartType.Unknown" xml:space="preserve">
+    <value>onbekend ({0})</value>
+  </data>
+  <data name="IODriverTextAndDetails" xml:space="preserve">
+    <value>{0}
+
+Details:
+{1}</value>
+  </data>
+  <data name="JedecBase" xml:space="preserve">
+    <value>JEDEC-basis</value>
+  </data>
+  <data name="JsonFileFilter" xml:space="preserve">
+    <value>JSON-bestanden (*.json)|*.json|Alle bestanden (*.*)|*.*</value>
+  </data>
+  <data name="KnownTokens" xml:space="preserve">
+    <value>{0} bekende tokens (AM5 / Phoenix / Strix CBS en AOD)</value>
+  </data>
+  <data name="Language" xml:space="preserve">
+    <value>Taal</value>
+  </data>
+  <data name="LanguageName" xml:space="preserve">
+    <value>Nederlands</value>
+  </data>
+  <data name="LanguageRestartHint" xml:space="preserve">
+    <value>Start ZenTimings opnieuw om de taalwijziging toe te passen.</value>
+  </data>
+  <data name="LastMemoryTraining" xml:space="preserve">
+    <value>Laatste geheugentraining</value>
+  </data>
+  <data name="Later" xml:space="preserve">
+    <value>Later</value>
+  </data>
+  <data name="LayoutProfile" xml:space="preserve">
+    <value>Indelingsprofiel</value>
+  </data>
+  <data name="LeaveServiceAsIs" xml:space="preserve">
+    <value>Laten zoals het is</value>
+  </data>
+  <data name="LegacyDriver" xml:space="preserve">
+    <value>Legacy</value>
+  </data>
+  <data name="LiveSnapshot" xml:space="preserve">
+    <value>Live momentopname</value>
+  </data>
+  <data name="LiveSnapshotActiveHint" xml:space="preserve">
+    <value>Live momentopname staat aan, klik om te wijzigen
+{0}
+Geschreven met automatisch vernieuwen, hoogstens elke {1:0.#} s</value>
+  </data>
+  <data name="LiveSnapshotDescription" xml:space="preserve">
+    <value>Standaard uit. Zolang deze aan staat, wordt het bestand samen met de vernieuwing van het hoofdvenster herschreven (automatisch vernieuwen in geavanceerde modus), zonder extra hardware-uitlezingen. Zet het hier uit en druk op OK om het schrijven te stoppen en het bestand te verwijderen.</value>
+  </data>
+  <data name="LiveSnapshotFile" xml:space="preserve">
+    <value>Live momentopnamebestand</value>
+  </data>
+  <data name="LiveSnapshotFileCollision" xml:space="preserve">
+    <value>{0} bestaat al en is geen momentopname van ZenTimings; kies een andere bestandsnaam.</value>
+  </data>
+  <data name="LiveSnapshotFolder" xml:space="preserve">
+    <value>Map voor het live momentopnamebestand</value>
+  </data>
+  <data name="LiveSnapshotInterval" xml:space="preserve">
+    <value>Hoogstens schrijven elke</value>
+  </data>
+  <data name="LiveSnapshotIntervalRange" xml:space="preserve">
+    <value>Het interval moet tussen {0} en {1} seconden liggen.</value>
+  </data>
+  <data name="LiveSnapshotInvalidName" xml:space="preserve">
+    <value>Deze bestandsnaam kan niet worden gebruikt, probeer "{0}".</value>
+  </data>
+  <data name="LiveSnapshotLinkedFolder" xml:space="preserve">
+    <value>{0} is een koppeling; schrijven wordt geweigerd.</value>
+  </data>
+  <data name="LiveSnapshotMenu" xml:space="preserve">
+    <value>Live momentopnamebestand...</value>
+  </data>
+  <data name="LiveSnapshotPrivacyHint" xml:space="preserve">
+    <value>Serienummers worden nooit naar het bestand geschreven. Iedereen die in de gekozen map kan schrijven, kan het bestand vervangen; bewaar het in een vertrouwde map als andere programma's ervan afhankelijk zijn.</value>
+  </data>
+  <data name="LiveSnapshotUseAppFolder" xml:space="preserve">
+    <value>Het bestand naast ZenTimings schrijven</value>
+  </data>
+  <data name="LiveSnapshotWriteFailed" xml:space="preserve">
+    <value>Kan het live momentopnamebestand niet schrijven.
+{0}</value>
+  </data>
+  <data name="LoadAdvancedTimingsError" xml:space="preserve">
+    <value>Geavanceerde timings laden mislukt:
+{0}</value>
+  </data>
+  <data name="LoadAdvancedTimingsFailed" xml:space="preserve">
+    <value>Geavanceerde timings laden mislukt.</value>
+  </data>
+  <data name="Loading" xml:space="preserve">
+    <value>Laden...</value>
+  </data>
+  <data name="LoadModuleDataFailed" xml:space="preserve">
+    <value>Fout bij het laden van modulegegevens:
+{0}</value>
+  </data>
+  <data name="LoadModulesFailed" xml:space="preserve">
+    <value>Fout bij het laden van modules: {0}</value>
+  </data>
+  <data name="Location" xml:space="preserve">
+    <value>Locatie</value>
+  </data>
+  <data name="Logical" xml:space="preserve">
+    <value>Logisch</value>
+  </data>
+  <data name="LogicalCore" xml:space="preserve">
+    <value>Logische core</value>
+  </data>
+  <data name="MainWindowContents" xml:space="preserve">
+    <value>Wat het hoofdvenster toont</value>
+  </data>
+  <data name="ManageSensors" xml:space="preserve">
+    <value>Sensoren beheren</value>
+  </data>
+  <data name="Manufactured" xml:space="preserve">
+    <value>Geproduceerd</value>
+  </data>
+  <data name="Manufacturer" xml:space="preserve">
+    <value>Fabrikant</value>
+  </data>
+  <data name="Max" xml:space="preserve">
+    <value>Max</value>
+  </data>
+  <data name="Maximize" xml:space="preserve">
+    <value>Maximaliseren</value>
+  </data>
+  <data name="MbistResult" xml:space="preserve">
+    <value>MBIST-resultaat</value>
+  </data>
+  <data name="MemoryBoost" xml:space="preserve">
+    <value>Memory boost</value>
+  </data>
+  <data name="MemoryConfiguration" xml:space="preserve">
+    <value>Geheugenconfiguratie</value>
+  </data>
+  <data name="MemoryController" xml:space="preserve">
+    <value>Geheugencontroller</value>
+  </data>
+  <data name="MemoryControllerReadFailed" xml:space="preserve">
+    <value>Kan de configuratie van de geheugencontroller niet lezen.</value>
+  </data>
+  <data name="MemoryMap" xml:space="preserve">
+    <value>Geheugenoverzicht</value>
+  </data>
+  <data name="MemoryModule" xml:space="preserve">
+    <value>Module</value>
+  </data>
+  <data name="MemoryModules" xml:space="preserve">
+    <value>Geheugenmodules</value>
+  </data>
+  <data name="MemoryProfileExpo" xml:space="preserve">
+    <value>Geheugenprofiel (EXPO)</value>
+  </data>
+  <data name="MemoryPstateHint" xml:space="preserve">
+    <value>Geheugen-P-state waarin de geheugencontroller draait (P0 = volle snelheid); APU's schakelen in rust naar lagere</value>
+  </data>
+  <data name="MemorySettings" xml:space="preserve">
+    <value>Geheugeninstellingen</value>
+  </data>
+  <data name="MemorySpeed" xml:space="preserve">
+    <value>Snelheid</value>
+  </data>
+  <data name="MemoryTimings" xml:space="preserve">
+    <value>Geheugentimings</value>
+  </data>
+  <data name="MemoryType" xml:space="preserve">
+    <value>Geheugentype</value>
+  </data>
+  <data name="MemoryTypeEccCapable" xml:space="preserve">
+    <value>{0}, ECC-geschikt</value>
+  </data>
+  <data name="Min" xml:space="preserve">
+    <value>Min</value>
+  </data>
+  <data name="Minimize" xml:space="preserve">
+    <value>Minimaliseren</value>
+  </data>
+  <data name="MinimizeToTray" xml:space="preserve">
+    <value>Minimaliseren naar systeemvak</value>
+  </data>
+  <data name="Missing" xml:space="preserve">
+    <value>ontbreekt</value>
+  </data>
+  <data name="Mode" xml:space="preserve">
+    <value>Modus</value>
+  </data>
+  <data name="ModuleManufacturer" xml:space="preserve">
+    <value>Modulefabrikant</value>
+  </data>
+  <data name="Modules" xml:space="preserve">
+    <value>Modules</value>
+  </data>
+  <data name="ModulesAndThermalSensorsLoaded" xml:space="preserve">
+    <value>{0} module(s) geladen - {1} temperatuursensor(en)</value>
+  </data>
+  <data name="ModulesLoaded" xml:space="preserve">
+    <value>{0} module(s) geladen</value>
+  </data>
+  <data name="ModulesLoadedLimitedInfo" xml:space="preserve">
+    <value>{0} module(s) geladen - beperkte info (geen SPD/PMIC-gegevens)</value>
+  </data>
+  <data name="ModuleType" xml:space="preserve">
+    <value>Moduletype</value>
+  </data>
+  <data name="MotherboardSensors" xml:space="preserve">
+    <value>Moederbordsensoren</value>
+  </data>
+  <data name="MotherboardUnavailable" xml:space="preserve">
+    <value>Moederbord: n.v.t.</value>
+  </data>
+  <data name="Name" xml:space="preserve">
+    <value>Naam</value>
+  </data>
+  <data name="Names" xml:space="preserve">
+    <value>Namen</value>
+  </data>
+  <data name="NewVersionAvailable" xml:space="preserve">
+    <value>Nieuwe versie {0} is beschikbaar.
+U gebruikt versie {1}.</value>
+  </data>
+  <data name="No" xml:space="preserve">
+    <value>Nee</value>
+  </data>
+  <data name="NoApcbOptions" xml:space="preserve">
+    <value>De opgestarte APCB bevat geen optietokens (alle opties staan op Auto).</value>
+  </data>
+  <data name="NoBackupApcb" xml:space="preserve">
+    <value>geen back-up-APCB</value>
+  </data>
+  <data name="NoData" xml:space="preserve">
+    <value>Geen gegevens</value>
+  </data>
+  <data name="NoDimmSlotSelected" xml:space="preserve">
+    <value>Geen DIMM-slot geselecteerd.</value>
+  </data>
+  <data name="NoEvents" xml:space="preserve">
+    <value>Geen gebeurtenissen</value>
+  </data>
+  <data name="NoMemoryTimings" xml:space="preserve">
+    <value>Geen geheugentimings beschikbaar.</value>
+  </data>
+  <data name="NoModulesDetected" xml:space="preserve">
+    <value>Geen geheugenmodules gedetecteerd</value>
+  </data>
+  <data name="NoModuleTelemetry" xml:space="preserve">
+    <value>Geen telemetriegegevens beschikbaar voor deze module</value>
+  </data>
+  <data name="None" xml:space="preserve">
+    <value>Geen</value>
+  </data>
+  <data name="NonZeroByteCount" xml:space="preserve">
+    <value>{0} bytes ongelijk aan nul</value>
+  </data>
+  <data name="NoRadius" xml:space="preserve">
+    <value>Geen radius</value>
+  </data>
+  <data name="NoSectionsSelected" xml:space="preserve">
+    <value>Niets geselecteerd.</value>
+  </data>
+  <data name="NoSensorsAvailable" xml:space="preserve">
+    <value>Geen sensoren beschikbaar op dit systeem</value>
+  </data>
+  <data name="NoSpdData" xml:space="preserve">
+    <value>Geen SPD-gegevens beschikbaar.</value>
+  </data>
+  <data name="NotAvailable" xml:space="preserve">
+    <value>Niet beschikbaar</value>
+  </data>
+  <data name="NotAvailableShort" xml:space="preserve">
+    <value>n.v.t.</value>
+  </data>
+  <data name="NoTimingProfiles" xml:space="preserve">
+    <value>Geen timingprofielen beschikbaar.</value>
+  </data>
+  <data name="NotInApob" xml:space="preserve">
+    <value>niet in APOB</value>
+  </data>
+  <data name="NotNow" xml:space="preserve">
+    <value>Niet nu</value>
+  </data>
+  <data name="NotSet" xml:space="preserve">
+    <value>Niet ingesteld</value>
+  </data>
+  <data name="NoUpdateData" xml:space="preserve">
+    <value>Geen gegevens ontvangen.</value>
+  </data>
+  <data name="OdtDriveStrength" xml:space="preserve">
+    <value>ODT &amp; driversterkte</value>
+  </data>
+  <data name="OdtDriveStrengthByBlock" xml:space="preserve">
+    <value>ODT &amp; driversterkte per timingblok</value>
+  </data>
+  <data name="Off" xml:space="preserve">
+    <value>Uit</value>
+  </data>
+  <data name="OfferCrashReport" xml:space="preserve">
+    <value>ZenTimings is op {0} onverwacht afgesloten.
+
+Wilt u een debugrapport naar de ontwikkelaar sturen?</value>
+  </data>
+  <data name="OfferErrorReport" xml:space="preserve">
+    <value>{0}
+
+U kunt een debugrapport naar de ontwikkelaar sturen om te helpen dit op te lossen.</value>
+  </data>
+  <data name="Offset" xml:space="preserve">
+    <value>Offset</value>
+  </data>
+  <data name="OK" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="OpenApcbFailed" xml:space="preserve">
+    <value>Fout bij het openen van de APCB:
+{0}</value>
+  </data>
+  <data name="OpenApobFailed" xml:space="preserve">
+    <value>Fout bij het openen van de APOB:
+{0}</value>
+  </data>
+  <data name="OpenChangelogFailed" xml:space="preserve">
+    <value>Kan het wijzigingslog niet openen: {0}</value>
+  </data>
+  <data name="OpenDebugReport" xml:space="preserve">
+    <value>ZenTimings-debugrapport openen</value>
+  </data>
+  <data name="OpenDebugReportFailed" xml:space="preserve">
+    <value>Fout bij het openen van het debugrapport:
+{0}</value>
+  </data>
+  <data name="OpenDebugReportMenu" xml:space="preserve">
+    <value>Debugrapport _openen (bèta)...</value>
+  </data>
+  <data name="OpenFolder" xml:space="preserve">
+    <value>Map openen</value>
+  </data>
+  <data name="OpenGitHub" xml:space="preserve">
+    <value>GitHub-pagina openen</value>
+  </data>
+  <data name="OpenLinkFailed" xml:space="preserve">
+    <value>Kan {0} niet openen: {1}</value>
+  </data>
+  <data name="OpenSensorsFailed" xml:space="preserve">
+    <value>Fout bij het openen van het sensorvenster:
+{0}</value>
+  </data>
+  <data name="OpenSpdFailed" xml:space="preserve">
+    <value>Fout bij het openen van de SPD-info:
+{0}</value>
+  </data>
+  <data name="Option" xml:space="preserve">
+    <value>Optie</value>
+  </data>
+  <data name="OptionalEmail" xml:space="preserve">
+    <value>E-mail (optioneel)</value>
+  </data>
+  <data name="Options" xml:space="preserve">
+    <value>Opties</value>
+  </data>
+  <data name="OptionsMenu" xml:space="preserve">
+    <value>_Opties</value>
+  </data>
+  <data name="Overview" xml:space="preserve">
+    <value>Overzicht</value>
+  </data>
+  <data name="Package" xml:space="preserve">
+    <value>Behuizing</value>
+  </data>
+  <data name="PartNumber" xml:space="preserve">
+    <value>Onderdeelnummer</value>
+  </data>
+  <data name="PawnIoInstallerExitCode" xml:space="preserve">
+    <value>Het PawnIO-installatieprogramma is afgesloten met code {0}.</value>
+  </data>
+  <data name="PawnIoInstallerStartFailed" xml:space="preserve">
+    <value>Kan het PawnIO-installatieprogramma niet starten.</value>
+  </data>
+  <data name="PawnIoInstallFailed" xml:space="preserve">
+    <value>PawnIO kon niet worden geïnstalleerd.
+{0}</value>
+  </data>
+  <data name="PawnIoInstallPrompt" xml:space="preserve">
+    <value>ZenTimings leest de geheugentimings en sensoren via de PawnIO-driver, die niet op dit systeem is geïnstalleerd.
+
+De meegeleverde PawnIO{0} nu installeren? Het PawnIO-installatieprogramma wordt geopend, en ZenTimings start opnieuw wanneer het klaar is.
+
+Zonder de driver kan ZenTimings niet werken en wordt het afgesloten.
+
+PawnIO is open source: {1}</value>
+  </data>
+  <data name="PawnIoRequired" xml:space="preserve">
+    <value>PawnIO-driver vereist</value>
+  </data>
+  <data name="Physical" xml:space="preserve">
+    <value>Fysiek</value>
+  </data>
+  <data name="Plugins" xml:space="preserve">
+    <value>Plug-ins</value>
+  </data>
+  <data name="PmicHighTemperature" xml:space="preserve">
+    <value>PMIC max. temp.</value>
+  </data>
+  <data name="PmicTemperature" xml:space="preserve">
+    <value>PMIC-temp.</value>
+  </data>
+  <data name="PmicVendorRevision" xml:space="preserve">
+    <value>{0} rev. {1}</value>
+  </data>
+  <data name="PmuTrainingFailure" xml:space="preserve">
+    <value>PMU-trainingsfout</value>
+  </data>
+  <data name="PngFileFilter" xml:space="preserve">
+    <value>PNG-bestanden (*.png)|*.png|Alle bestanden (*.*)|*.*</value>
+  </data>
+  <data name="PowerTableError" xml:space="preserve">
+    <value>Fout in de powertabel!</value>
+  </data>
+  <data name="PowerTableInitFailed" xml:space="preserve">
+    <value>Kan de powertabel niet initialiseren.
+
+Sluit de toepassing en probeer het opnieuw. Als het probleem blijft, probeer dan het systeem opnieuw op te starten.</value>
+  </data>
+  <data name="PowerTableSkipped" xml:space="preserve">
+    <value>Kan de powertabel niet ophalen.
+Wordt overgeslagen.</value>
+  </data>
+  <data name="PreparingUpdate" xml:space="preserve">
+    <value>Update voorbereiden...</value>
+  </data>
+  <data name="PrintSerialNumbers" xml:space="preserve">
+    <value>Serienummers weergeven</value>
+  </data>
+  <data name="ProcessorOdtPullDownHint" xml:space="preserve">
+    <value>Processor-ODT-impedantie pull-down</value>
+  </data>
+  <data name="ProcessorOdtPullUpHint" xml:space="preserve">
+    <value>Processor-ODT-impedantie pull-up</value>
+  </data>
+  <data name="Profiles" xml:space="preserve">
+    <value>Profielen</value>
+  </data>
+  <data name="Rank" xml:space="preserve">
+    <value>Rank</value>
+  </data>
+  <data name="RawCard" xml:space="preserve">
+    <value>Raw card</value>
+  </data>
+  <data name="ReadingApcb" xml:space="preserve">
+    <value>APCB uit de SPI-flash lezen...</value>
+  </data>
+  <data name="ReadingPowerTable" xml:space="preserve">
+    <value>Powertabel lezen</value>
+  </data>
+  <data name="ReadingPowerTableElapsed" xml:space="preserve">
+    <value>Powertabel lezen ({0} s)</value>
+  </data>
+  <data name="ReadingSpd" xml:space="preserve">
+    <value>SPD-gegevens lezen…</value>
+  </data>
+  <data name="ReadSpdFailed" xml:space="preserve">
+    <value>Fout bij het lezen van de SPD: {0}</value>
+  </data>
+  <data name="ReadSpdWarning" xml:space="preserve">
+    <value>Waarschuwing: kan SPD-gegevens niet lezen - {0}</value>
+  </data>
+  <data name="Ready" xml:space="preserve">
+    <value>Gereed</value>
+  </data>
+  <data name="ReferenceId" xml:space="preserve">
+    <value>Referentie-ID</value>
+  </data>
+  <data name="ReferenceIdHint" xml:space="preserve">
+    <value>Vermeld deze ID als u het probleem meldt op GitHub of in de forums.</value>
+  </data>
+  <data name="RefreshingPartialSpd" xml:space="preserve">
+    <value>Gedeeltelijke SPD gedetecteerd, vernieuwen…</value>
+  </data>
+  <data name="RefreshMode" xml:space="preserve">
+    <value>Refresh</value>
+  </data>
+  <data name="RefreshSensorsFailed" xml:space="preserve">
+    <value>Fout bij het vernieuwen van de sensoren: {0}</value>
+  </data>
+  <data name="RefreshTelemetryFailed" xml:space="preserve">
+    <value>Fout bij het vernieuwen van de telemetrie: {0}</value>
+  </data>
+  <data name="Register" xml:space="preserve">
+    <value>Register</value>
+  </data>
+  <data name="ReleaseChannel" xml:space="preserve">
+    <value>Releasekanaal</value>
+  </data>
+  <data name="RemoveService" xml:space="preserve">
+    <value>De service verwijderen</value>
+  </data>
+  <data name="ReportAdvancedModeOff" xml:space="preserve">
+    <value>De geavanceerde modus staat uit, dus de powertabel, APOB, AOD en AGESA-gegevens staan niet in het rapport.</value>
+  </data>
+  <data name="ReportCopyFailed" xml:space="preserve">
+    <value>Het rapport is verzonden, maar er kon geen kopie worden opgeslagen</value>
+  </data>
+  <data name="ReportCopySaved" xml:space="preserve">
+    <value>Er is een kopie van het rapport opgeslagen</value>
+  </data>
+  <data name="ReportCopySaveFailed" xml:space="preserve">
+    <value>Het verzonden rapport kon niet worden opgeslagen: {0}</value>
+  </data>
+  <data name="ReportErrorDetailsHint" xml:space="preserve">
+    <value>Het foutbericht en de bijbehorende regels uit het crashlog, toegevoegd aan het einde van het rapport.</value>
+  </data>
+  <data name="ReportFileFilter" xml:space="preserve">
+    <value>Tekstbestanden (*.txt;*.log)|*.txt;*.log|Alle bestanden (*.*)|*.*</value>
+  </data>
+  <data name="ReportIntro" xml:space="preserve">
+    <value>Het rapport gaat rechtstreeks naar de ontwikkelaar van ZenTimings en helpt uw probleem op te sporen.</value>
+  </data>
+  <data name="ReportPrivacyHint" xml:space="preserve">
+    <value>Alleen wat hierboven wordt getoond, wordt verzonden. Serienummers worden alleen opgenomen als 'Serienummers weergeven' was ingeschakeld toen het rapport werd gemaakt.</value>
+  </data>
+  <data name="ReportProblem" xml:space="preserve">
+    <value>Een probleem melden...</value>
+  </data>
+  <data name="ReportProblemMenu" xml:space="preserve">
+    <value>Een probleem _melden...</value>
+  </data>
+  <data name="ReportRateLimit" xml:space="preserve">
+    <value>Er zijn te veel rapporten verzonden vanaf uw verbinding. Probeer het later opnieuw.</value>
+  </data>
+  <data name="ReportScreenshotFailed" xml:space="preserve">
+    <value>Het hoofdvenster kon niet worden vastgelegd.</value>
+  </data>
+  <data name="ReportScreenshotHint" xml:space="preserve">
+    <value>Een afbeelding van het hoofdvenster, zodat de ontwikkelaar ziet wat u ziet.</value>
+  </data>
+  <data name="ReportSendFailed" xml:space="preserve">
+    <value>Het rapport kon niet worden verzonden: {0}</value>
+  </data>
+  <data name="ReportSent" xml:space="preserve">
+    <value>Rapport verzonden</value>
+  </data>
+  <data name="ReportServerError" xml:space="preserve">
+    <value>De server gaf een fout terug ({0}).</value>
+  </data>
+  <data name="ReportServerTimeout" xml:space="preserve">
+    <value>De server reageerde niet op tijd. Probeer het later opnieuw.</value>
+  </data>
+  <data name="ReportServerUnavailable" xml:space="preserve">
+    <value>Kan de server niet bereiken. Controleer uw internetverbinding en probeer het opnieuw.</value>
+  </data>
+  <data name="ReportTextSize" xml:space="preserve">
+    <value>{0} tekst</value>
+  </data>
+  <data name="ReportThankYou" xml:space="preserve">
+    <value>Bedankt! De ontwikkelaar gaat ernaar kijken.</value>
+  </data>
+  <data name="ReportThankYouWithEmail" xml:space="preserve">
+    <value>Bedankt! De ontwikkelaar gaat ernaar kijken en neemt mogelijk per e-mail contact met u op.</value>
+  </data>
+  <data name="ReportUnexpectedResponse" xml:space="preserve">
+    <value>De server stuurde een onverwacht antwoord.</value>
+  </data>
+  <data name="RequiresWindows11" xml:space="preserve">
+    <value>Vereist Windows 11</value>
+  </data>
+  <data name="ResetSettings" xml:space="preserve">
+    <value>Terugzetten</value>
+  </data>
+  <data name="ResetStats" xml:space="preserve">
+    <value>Statistieken resetten</value>
+  </data>
+  <data name="ResizeWindowHint" xml:space="preserve">
+    <value>Dubbelklik om passend te maken, sleep om het formaat te wijzigen</value>
+  </data>
+  <data name="Resources" xml:space="preserve">
+    <value>Bronnen</value>
+  </data>
+  <data name="Restart" xml:space="preserve">
+    <value>Opnieuw starten</value>
+  </data>
+  <data name="RestartFailed" xml:space="preserve">
+    <value>Kan {0} niet opnieuw starten.
+{1}</value>
+  </data>
+  <data name="RestoreWindow" xml:space="preserve">
+    <value>Herstellen</value>
+  </data>
+  <data name="RowColumnAddressBits" xml:space="preserve">
+    <value>{0} rij- / {1} kolombits</value>
+  </data>
+  <data name="Save" xml:space="preserve">
+    <value>Opslaan</value>
+  </data>
+  <data name="SaveAs" xml:space="preserve">
+    <value>Opslaan als</value>
+  </data>
+  <data name="SaveAsMenu" xml:space="preserve">
+    <value>Opslaan als...</value>
+  </data>
+  <data name="SaveEllipsis" xml:space="preserve">
+    <value>Opslaan...</value>
+  </data>
+  <data name="SaveFailed" xml:space="preserve">
+    <value>Opslaan mislukt: {0}</value>
+  </data>
+  <data name="SaveScreenshotFailed" xml:space="preserve">
+    <value>Schermafbeelding opslaan mislukt: {0}</value>
+  </data>
+  <data name="SaveSettingsFailed" xml:space="preserve">
+    <value>Kan de instellingen niet in het bestand opslaan!</value>
+  </data>
+  <data name="SaveWindowPosition" xml:space="preserve">
+    <value>Positie opslaan bij sluiten</value>
+  </data>
+  <data name="Screenshot" xml:space="preserve">
+    <value>Schermafbeelding</value>
+  </data>
+  <data name="ScreenshotCopied" xml:space="preserve">
+    <value>Schermafbeelding naar het klembord gekopieerd.</value>
+  </data>
+  <data name="ScreenshotTitle" xml:space="preserve">
+    <value>ZenTimings-schermafbeelding</value>
+  </data>
+  <data name="SdramWidth" xml:space="preserve">
+    <value>SDRAM-breedte</value>
+  </data>
+  <data name="SearchTimings" xml:space="preserve">
+    <value>Timings zoeken...</value>
+  </data>
+  <data name="Second" xml:space="preserve">
+    <value>s</value>
+  </data>
+  <data name="Seconds" xml:space="preserve">
+    <value>seconden</value>
+  </data>
+  <data name="SelectScreenshotFolder" xml:space="preserve">
+    <value>Selecteer een map om schermafbeeldingen op te slaan</value>
+  </data>
+  <data name="Send" xml:space="preserve">
+    <value>Verzenden</value>
+  </data>
+  <data name="SendDebugReport" xml:space="preserve">
+    <value>Debugrapport verzenden</value>
+  </data>
+  <data name="SendEllipsis" xml:space="preserve">
+    <value>Verzenden...</value>
+  </data>
+  <data name="Sending" xml:space="preserve">
+    <value>Verzenden...</value>
+  </data>
+  <data name="SendReportEllipsis" xml:space="preserve">
+    <value>Rapport verzenden...</value>
+  </data>
+  <data name="SendToDeveloper" xml:space="preserve">
+    <value>Naar ontwikkelaar sturen</value>
+  </data>
+  <data name="Sensor" xml:space="preserve">
+    <value>Sensor</value>
+  </data>
+  <data name="Sensors" xml:space="preserve">
+    <value>Sensoren</value>
+  </data>
+  <data name="SensorsMenu" xml:space="preserve">
+    <value>_Sensoren</value>
+  </data>
+  <data name="SensorSources" xml:space="preserve">
+    <value>Sensorbronnen</value>
+  </data>
+  <data name="SensorsRunningTime" xml:space="preserve">
+    <value>Actief: {0}</value>
+  </data>
+  <data name="SerialNumber" xml:space="preserve">
+    <value>Serienummer</value>
+  </data>
+  <data name="SerialNumberShort" xml:space="preserve">
+    <value>Serienr.</value>
+  </data>
+  <data name="Setting" xml:space="preserve">
+    <value>Instelling</value>
+  </data>
+  <data name="SettingsApplyOnRestart" xml:space="preserve">
+    <value>Sommige instellingen worden bij de volgende start toegepast.</value>
+  </data>
+  <data name="SettingsSaved" xml:space="preserve">
+    <value>Instellingen opgeslagen.</value>
+  </data>
+  <data name="SettingStatus" xml:space="preserve">
+    <value>{0} (status 0x{1:X4})</value>
+  </data>
+  <data name="Show" xml:space="preserve">
+    <value>Weergeven</value>
+  </data>
+  <data name="ShowDriverError" xml:space="preserve">
+    <value>Fout weergeven als de driver niet is geladen</value>
+  </data>
+  <data name="ShowingSpd" xml:space="preserve">
+    <value>SPD van {0}</value>
+  </data>
+  <data name="SignatureDownloadFailed" xml:space="preserve">
+    <value>Kan het handtekeningbestand niet downloaden.
+De update is om veiligheidsredenen geannuleerd.</value>
+  </data>
+  <data name="SingleInstance" xml:space="preserve">
+    <value>Eén exemplaar</value>
+  </data>
+  <data name="Size" xml:space="preserve">
+    <value>Grootte</value>
+  </data>
+  <data name="Skip" xml:space="preserve">
+    <value>Overslaan</value>
+  </data>
+  <data name="SkipAppUpdateVersion" xml:space="preserve">
+    <value>Niet meer vragen naar deze update</value>
+  </data>
+  <data name="SkipDriverUpdateVersion" xml:space="preserve">
+    <value>Niet meer herinneren aan deze versie</value>
+  </data>
+  <data name="Slot" xml:space="preserve">
+    <value>Slot</value>
+  </data>
+  <data name="SmallRadius" xml:space="preserve">
+    <value>Kleine radius</value>
+  </data>
+  <data name="SmbiosHandle" xml:space="preserve">
+    <value>SMBIOS-handle</value>
+  </data>
+  <data name="SmuDriverMissing" xml:space="preserve">
+    <value>De Ryzen SMU-module is niet geladen.
+Controleer of de PawnIO-driver correct is geïnstalleerd.</value>
+  </data>
+  <data name="SnapWindows" xml:space="preserve">
+    <value>Vensters aan elkaar laten klikken</value>
+  </data>
+  <data name="SocOdtHint" xml:space="preserve">
+    <value>SoC ODT die aan de DRAM wordt doorgegeven (MR17)</value>
+  </data>
+  <data name="Source" xml:space="preserve">
+    <value>Bron</value>
+  </data>
+  <data name="SpdBankGroups.one" xml:space="preserve">
+    <value>{0} groep x {1} = {2} banken</value>
+  </data>
+  <data name="SpdBankGroups.other" xml:space="preserve">
+    <value>{0} groepen x {1} = {2} banken</value>
+  </data>
+  <data name="SpdBusWidth" xml:space="preserve">
+    <value>{0} bit</value>
+  </data>
+  <data name="SpdBusWidthEcc" xml:space="preserve">
+    <value>{0} bit + {1} bit ECC</value>
+  </data>
+  <data name="SpdBusWidthEccPerSubChannel" xml:space="preserve">
+    <value>{0} bit + {1} bit ECC per subkanaal</value>
+  </data>
+  <data name="SpdBusWidthSubChannels" xml:space="preserve">
+    <value>{0} bit ({1}x {2}-bit subkanalen)</value>
+  </data>
+  <data name="SpdBusWidthSubChannelsEcc" xml:space="preserve">
+    <value>{0} bit ({1}x {2}-bit subkanalen) + {3} bit ECC per subkanaal</value>
+  </data>
+  <data name="SpdDataUnavailable" xml:space="preserve">
+    <value>n.v.t. (geen SPD-gegevens)</value>
+  </data>
+  <data name="SpdDieDensityDies" xml:space="preserve">
+    <value>{0}, {1} dies per behuizing</value>
+  </data>
+  <data name="SpdDieDensityDiesOddRanks" xml:space="preserve">
+    <value>{0}, {1} dies per behuizing (oneven ranks {2})</value>
+  </data>
+  <data name="SpdDieDensityOddRanks" xml:space="preserve">
+    <value>{0} (oneven ranks {1})</value>
+  </data>
+  <data name="SpdDumpError" xml:space="preserve">
+    <value>SPD-dump mislukt: {0}</value>
+  </data>
+  <data name="SpdDumpFailed" xml:space="preserve">
+    <value>Dump mislukt.</value>
+  </data>
+  <data name="SpdDumpReturnedFalse" xml:space="preserve">
+    <value>SPD-dump mislukt. De bewerking gaf false terug.</value>
+  </data>
+  <data name="SpdDumpSaved" xml:space="preserve">
+    <value>SPD gedumpt naar {0}</value>
+  </data>
+  <data name="SpdFileFilter" xml:space="preserve">
+    <value>SPD-bestanden (*.spd)|*.spd|Binaire bestanden (*.bin)|*.bin|Alle bestanden (*.*)|*.*</value>
+  </data>
+  <data name="SpdHub" xml:space="preserve">
+    <value>SPD-hub</value>
+  </data>
+  <data name="SpdHubTemperature" xml:space="preserve">
+    <value>SPD-hub-temp.</value>
+  </data>
+  <data name="SpdInformation" xml:space="preserve">
+    <value>SPD-informatie</value>
+  </data>
+  <data name="SpdModulesLoaded" xml:space="preserve">
+    <value>{0} SPD-module(s) geladen</value>
+  </data>
+  <data name="SpdNoProfiles" xml:space="preserve">
+    <value>geen</value>
+  </data>
+  <data name="SpdNotDetected" xml:space="preserve">
+    <value>Geen SPD-gegevens gedetecteerd</value>
+  </data>
+  <data name="SpdProfileList.one" xml:space="preserve">
+    <value>profiel {1}</value>
+  </data>
+  <data name="SpdProfileList.other" xml:space="preserve">
+    <value>profielen {1}</value>
+  </data>
+  <data name="SpdRanks.one" xml:space="preserve">
+    <value>{0} rank</value>
+  </data>
+  <data name="SpdRanks.other" xml:space="preserve">
+    <value>{0} ranks</value>
+  </data>
+  <data name="SpdRanksLogical.one" xml:space="preserve">
+    <value>{0} rank, {1} logisch</value>
+  </data>
+  <data name="SpdRanksLogical.other" xml:space="preserve">
+    <value>{0} ranks, {1} logisch</value>
+  </data>
+  <data name="SpdRegisterRevision" xml:space="preserve">
+    <value>{0} (rev. 0x{1:X2})</value>
+  </data>
+  <data name="SpdRevision" xml:space="preserve">
+    <value>SPD-revisie</value>
+  </data>
+  <data name="SpdTimingMinimum" xml:space="preserve">
+    <value>{0} ps, min. {1} nCK</value>
+  </data>
+  <data name="Speed" xml:space="preserve">
+    <value>Snelheid</value>
+  </data>
+  <data name="Stable" xml:space="preserve">
+    <value>Stabiel</value>
+  </data>
+  <data name="StableOnly" xml:space="preserve">
+    <value>Alleen stabiele versies</value>
+  </data>
+  <data name="StableUpdateAvailable" xml:space="preserve">
+    <value>Stabiele update beschikbaar</value>
+  </data>
+  <data name="StartMinimized" xml:space="preserve">
+    <value>Geminimaliseerd starten</value>
+  </data>
+  <data name="StartupAndWindow" xml:space="preserve">
+    <value>Opstarten &amp; venster</value>
+  </data>
+  <data name="StartupTask" xml:space="preserve">
+    <value>Opstarttaak</value>
+  </data>
+  <data name="SupportedCl" xml:space="preserve">
+    <value>Ondersteunde CL</value>
+  </data>
+  <data name="Svi2Plugin" xml:space="preserve">
+    <value>SVI2-plug-in</value>
+  </data>
+  <data name="System" xml:space="preserve">
+    <value>Systeem</value>
+  </data>
+  <data name="SystemDefaultLanguage" xml:space="preserve">
+    <value>Systeemstandaard</value>
+  </data>
+  <data name="SystemInfo" xml:space="preserve">
+    <value>Systeeminfo</value>
+  </data>
+  <data name="SystemInfoWindowTitle" xml:space="preserve">
+    <value>Systeeminfo</value>
+  </data>
+  <data name="TableSize" xml:space="preserve">
+    <value>Tabelgrootte</value>
+  </data>
+  <data name="Temperature" xml:space="preserve">
+    <value>Temperatuur</value>
+  </data>
+  <data name="TextExportFormat" xml:space="preserve">
+    <value>Tekst (pad = waarde)</value>
+  </data>
+  <data name="TextFileFilter" xml:space="preserve">
+    <value>Tekstbestanden (*.txt)|*.txt|Alle bestanden (*.*)|*.*</value>
+  </data>
+  <data name="TextFileFilterLower" xml:space="preserve">
+    <value>tekstbestanden (*.txt)|*.txt|Alle bestanden (*.*)|*.*</value>
+  </data>
+  <data name="Theme" xml:space="preserve">
+    <value>Thema</value>
+  </data>
+  <data name="ThemeBlack" xml:space="preserve">
+    <value>Black</value>
+  </data>
+  <data name="ThemeBurntOrange" xml:space="preserve">
+    <value>Burnt Orange</value>
+  </data>
+  <data name="ThemeDark" xml:space="preserve">
+    <value>Dark</value>
+  </data>
+  <data name="ThemeDarkMint" xml:space="preserve">
+    <value>Dark Mint</value>
+  </data>
+  <data name="ThemeDarkMintGradient" xml:space="preserve">
+    <value>Dark Mint Gradient</value>
+  </data>
+  <data name="ThemeLight" xml:space="preserve">
+    <value>Light</value>
+  </data>
+  <data name="ThemeRetroWave" xml:space="preserve">
+    <value>Retro Wave</value>
+  </data>
+  <data name="ThermalSensor" xml:space="preserve">
+    <value>Temperatuursensor</value>
+  </data>
+  <data name="ThermalSensors" xml:space="preserve">
+    <value>Temperatuursensoren</value>
+  </data>
+  <data name="Thickness" xml:space="preserve">
+    <value>Dikte</value>
+  </data>
+  <data name="Threads" xml:space="preserve">
+    <value>Threads</value>
+  </data>
+  <data name="Timing" xml:space="preserve">
+    <value>Timing</value>
+  </data>
+  <data name="TimingBlockCount" xml:space="preserve">
+    <value>{0} timingblokken</value>
+  </data>
+  <data name="Timings" xml:space="preserve">
+    <value>Timings</value>
+  </data>
+  <data name="TimingsPanelUnavailable" xml:space="preserve">
+    <value>Geen timingpaneel voor dit geheugentype.</value>
+  </data>
+  <data name="TimingsShown" xml:space="preserve">
+    <value>{0} timings weergegeven over {1} kana(a)l(en).</value>
+  </data>
+  <data name="ToggleModuleInfo" xml:space="preserve">
+    <value>Module-info weergeven/verbergen</value>
+  </data>
+  <data name="ToggleSection" xml:space="preserve">
+    <value>Sectie samenvouwen / uitvouwen</value>
+  </data>
+  <data name="Token" xml:space="preserve">
+    <value>Token</value>
+  </data>
+  <data name="TokensAndStatus" xml:space="preserve">
+    <value>Tokens / status</value>
+  </data>
+  <data name="ToolsMenu" xml:space="preserve">
+    <value>_Extra</value>
+  </data>
+  <data name="TopOfSystemMemory" xml:space="preserve">
+    <value>Bovengrens van het geheugen</value>
+  </data>
+  <data name="TotalPower" xml:space="preserve">
+    <value>Totaal vermogen</value>
+  </data>
+  <data name="TrademarkNotice" xml:space="preserve">
+    <value>De logo's van ASUS, G.Skill, MSI, Colorful, OriginCode en Biwin en andere handelsmerken zijn eigendom van hun respectieve eigenaren.</value>
+  </data>
+  <data name="TrainedApob" xml:space="preserve">
+    <value>Getraind (APOB)</value>
+  </data>
+  <data name="Type" xml:space="preserve">
+    <value>Type</value>
+  </data>
+  <data name="UclkRatio" xml:space="preserve">
+    <value>UCLK-verhouding</value>
+  </data>
+  <data name="UnexpectedError" xml:space="preserve">
+    <value>Er is een onverwachte fout opgetreden: {0}</value>
+  </data>
+  <data name="UnexpectedErrorWithLog" xml:space="preserve">
+    <value>Er is een onverwachte fout opgetreden: {0}
+
+Details zijn geschreven naar {1}</value>
+  </data>
+  <data name="UninstallInpOutOnExit" xml:space="preserve">
+    <value>inpoutx64-driver verwijderen bij sluiten</value>
+  </data>
+  <data name="UninstallNotifications" xml:space="preserve">
+    <value>Meldingen bij verwijderen</value>
+  </data>
+  <data name="Unknown" xml:space="preserve">
+    <value>Onbekend</value>
+  </data>
+  <data name="UnknownCpu" xml:space="preserve">
+    <value>Onbekende CPU</value>
+  </data>
+  <data name="UnknownDieStepping" xml:space="preserve">
+    <value>(Onbekend 0x{0:X2})</value>
+  </data>
+  <data name="UnknownError" xml:space="preserve">
+    <value>onbekende fout</value>
+  </data>
+  <data name="UnknownToken" xml:space="preserve">
+    <value>Token onbekend</value>
+  </data>
+  <data name="UnreadableSettings" xml:space="preserve">
+    <value>Ongeldig of verouderd instellingenbestand!
+De instellingen worden teruggezet naar de standaardwaarden en eigen instellingen gaan verloren.</value>
+  </data>
+  <data name="UnreadableSettingsBackup" xml:space="preserve">
+    <value>Ongeldig of verouderd instellingenbestand!
+De instellingen worden teruggezet naar de standaardwaarden en eigen instellingen gaan verloren.
+
+Het oude bestand is bewaard als {0}</value>
+  </data>
+  <data name="Unsupported" xml:space="preserve">
+    <value>Niet ondersteund</value>
+  </data>
+  <data name="UnsupportedCpu" xml:space="preserve">
+    <value>Niet-ondersteunde CPU</value>
+  </data>
+  <data name="UnsupportedCpuFamily" xml:space="preserve">
+    <value>De CPU-familie wordt niet ondersteund.</value>
+  </data>
+  <data name="UnsupportedCpuModel" xml:space="preserve">
+    <value>Het CPU-model wordt niet ondersteund.</value>
+  </data>
+  <data name="UnsupportedCpuModelTitle" xml:space="preserve">
+    <value>Niet-ondersteund CPU-model</value>
+  </data>
+  <data name="UnsupportedSpd" xml:space="preserve">
+    <value>Ongeldige of niet-ondersteunde SPD (apparaattype 0x{0:X2})</value>
+  </data>
+  <data name="Update" xml:space="preserve">
+    <value>Bijwerken</value>
+  </data>
+  <data name="UpdateAvailable" xml:space="preserve">
+    <value>Update beschikbaar</value>
+  </data>
+  <data name="UpdateCheckError" xml:space="preserve">
+    <value>Er is een fout opgetreden bij het controleren op updates:
+{0}</value>
+  </data>
+  <data name="UpdateCheckFailed" xml:space="preserve">
+    <value>Controle op updates mislukt</value>
+  </data>
+  <data name="UpdateCheckFailedWithHint" xml:space="preserve">
+    <value>{0}
+
+De controle bij het opstarten kan hier worden uitgeschakeld, en in Opties weer worden ingeschakeld.</value>
+  </data>
+  <data name="UpdateChecksumMismatch" xml:space="preserve">
+    <value>Verificatie van de update mislukt. De checksum van het gedownloade bestand komt niet overeen met de verwachte waarde.
+De update is om veiligheidsredenen geannuleerd.</value>
+  </data>
+  <data name="UpdateDownloadFailed" xml:space="preserve">
+    <value>Kan de update niet downloaden:
+{0}</value>
+  </data>
+  <data name="UpdateExeMissing" xml:space="preserve">
+    <value>De gedownloade update bevat geen ZenTimings.exe.
+De update is geannuleerd.</value>
+  </data>
+  <data name="UpdateFailed" xml:space="preserve">
+    <value>Update mislukt</value>
+  </data>
+  <data name="UpdateMetadataSignatureInvalid" xml:space="preserve">
+    <value>Verificatie van de handtekening van de updatemetagegevens mislukt. Er is mogelijk met de update-XML geknoeid. De update is om veiligheidsredenen geannuleerd.</value>
+  </data>
+  <data name="UpdateNotNewer" xml:space="preserve">
+    <value>De gedownloade versie ({0}) is niet nieuwer dan de geïnstalleerde versie ({1}).
+De update is om veiligheidsredenen geannuleerd.</value>
+  </data>
+  <data name="UpdateNow" xml:space="preserve">
+    <value>Nu bijwerken</value>
+  </data>
+  <data name="UpdateServerUnavailable" xml:space="preserve">
+    <value>Er is een probleem met het bereiken van de updateserver. Controleer uw internetverbinding en probeer het later opnieuw.</value>
+  </data>
+  <data name="UpdateSignatureInvalid" xml:space="preserve">
+    <value>Verificatie van de handtekening van de update mislukt. Er is mogelijk met het gedownloade bestand geknoeid.
+De update is om veiligheidsredenen geannuleerd.</value>
+  </data>
+  <data name="UpdateStartupTaskFailed" xml:space="preserve">
+    <value>Kan de Windows-opstarttaak niet bijwerken.</value>
+  </data>
+  <data name="UpdateTitle" xml:space="preserve">
+    <value>ZenTimings-update</value>
+  </data>
+  <data name="Value" xml:space="preserve">
+    <value>Waarde</value>
+  </data>
+  <data name="VerifyingChecksum" xml:space="preserve">
+    <value>Checksum verifiëren...</value>
+  </data>
+  <data name="VerifyingSignature" xml:space="preserve">
+    <value>Digitale handtekening verifiëren...</value>
+  </data>
+  <data name="VerifyingUpdate" xml:space="preserve">
+    <value>Update verifiëren...</value>
+  </data>
+  <data name="Version" xml:space="preserve">
+    <value>Versie</value>
+  </data>
+  <data name="VersionNumber" xml:space="preserve">
+    <value>Versie {0}</value>
+  </data>
+  <data name="ViewFullScreenshot" xml:space="preserve">
+    <value>Volledige schermafbeelding bekijken</value>
+  </data>
+  <data name="VisitMotherboardPage" xml:space="preserve">
+    <value>Klik om de pagina van {0} te bezoeken</value>
+  </data>
+  <data name="Voltage" xml:space="preserve">
+    <value>Spanning</value>
+  </data>
+  <data name="Voltages" xml:space="preserve">
+    <value>Spanningen</value>
+  </data>
+  <data name="WaitingForDriverCleanup" xml:space="preserve">
+    <value>Wachten op het opruimen van de driver...</value>
+  </data>
+  <data name="Warning" xml:space="preserve">
+    <value>Waarschuwing</value>
+  </data>
+  <data name="WckCkRatioHint" xml:space="preserve">
+    <value>Verhouding WCK tot CK; de data loopt op WCK</value>
+  </data>
+  <data name="WhatHappened" xml:space="preserve">
+    <value>Wat is er gebeurd?</value>
+  </data>
+  <data name="WhatsNew" xml:space="preserve">
+    <value>Wat is er nieuw</value>
+  </data>
+  <data name="WheaErrorsSinceBoot" xml:space="preserve">
+    <value>Fouten sinds opstarten</value>
+  </data>
+  <data name="Win32ErrorDescription" xml:space="preserve">
+    <value>{0} (fout {1})</value>
+  </data>
+  <data name="Yes" xml:space="preserve">
+    <value>Ja</value>
+  </data>
+  <data name="Copyright" xml:space="preserve">
+    <value>Copyright {0}</value>
+  </data>
+  <data name="Author" xml:space="preserve">
+    <value>Auteur: {0}</value>
+  </data>
+</root>

@@ -1,542 +1,95 @@
 <local:ThemedWindow
-    xmlns:local="clr-namespace:ZenTimings"
     x:Class="ZenTimings.Windows.OptionsDialog"
     xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
-    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:controls="clr-namespace:ZenTimings.Controls"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:loc="clr-namespace:ZenTimings.Localization"
+    xmlns:local="clr-namespace:ZenTimings"
     xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
     xmlns:theming="clr-namespace:ZenTimings.Theming"
-    xmlns:controls="clr-namespace:ZenTimings.Controls"
-    mc:Ignorable="d"
     x:Name="OptionsWindow"
-    Title="Options"
-    Height="560"
-    Width="702"
-    ResizeMode="NoResize"
-    WindowStartupLocation="CenterOwner"
-    Icon="/ZenTimings;component/Resources/new-icon/16.png"
-    SizeToContent="WidthAndHeight"
-    ShowInTaskbar="False"
+    Title="{loc:Text Options}"
+    Width="450"
+    Height="866"
     BorderThickness="1"
-    UseLayoutRounding="True"
+    Closing="OptionsWindow_Closing"
+    Icon="/ZenTimings;component/Resources/new-icon/16.png"
+    ResizeMode="NoResize"
+    ShowInTaskbar="False"
+    SizeToContent="Manual"
     Style="{DynamicResource WindowStyles}"
-    Closing="OptionsWindow_Closing">
+    UseLayoutRounding="True"
+    WindowStartupLocation="CenterOwner"
+    mc:Ignorable="d">
 
     <local:ThemedWindow.Resources>
         <Style x:Key="SectionHeader" TargetType="TextBlock">
-            <Setter Property="Padding" Value="4 3" />
+            <Setter Property="Padding" Value="4,3" />
         </Style>
         <Style x:Key="SectionIcon" TargetType="controls:AppIcon">
             <Setter Property="IconWidth" Value="12" />
             <Setter Property="IconHeight" Value="12" />
             <Setter Property="Fill" Value="{DynamicResource TextColor}" />
             <Setter Property="VerticalAlignment" Value="Center" />
-            <Setter Property="Margin" Value="0 3 4 3" />
+            <Setter Property="Margin" Value="0,3,4,3" />
         </Style>
         <Style x:Key="SectionHeaderPanel" TargetType="StackPanel">
             <Setter Property="Orientation" Value="Horizontal" />
         </Style>
         <Style x:Key="SectionPanel" TargetType="StackPanel">
             <Setter Property="Orientation" Value="Vertical" />
-            <Setter Property="Margin" Value="6 2" />
+            <Setter Property="Margin" Value="6,2" />
         </Style>
         <Style x:Key="SectionGrid" TargetType="Grid">
-            <Setter Property="Margin" Value="20 4 8 4" />
+            <Setter Property="Margin" Value="20,4,8,4" />
         </Style>
         <Style x:Key="SettingLabel" TargetType="TextBlock">
-            <Setter Property="Margin" Value="0 2 5 2" />
+            <Setter Property="Margin" Value="0,2,5,2" />
             <Setter Property="VerticalAlignment" Value="Center" />
         </Style>
-        <Style x:Key="SettingToggle" TargetType="ToggleButton" BasedOn="{StaticResource {x:Static theming:ThemeStyles.ToggleSwitch}}">
-            <Setter Property="Margin" Value="0 2 5 2" />
+        <Style
+            x:Key="SettingToggle"
+            BasedOn="{StaticResource {x:Static theming:ThemeStyles.ToggleSwitch}}"
+            TargetType="ToggleButton">
+            <Setter Property="Margin" Value="0,2,5,2" />
         </Style>
-        <Style x:Key="SettingCombo" TargetType="ComboBox" BasedOn="{StaticResource {x:Type ComboBox}}">
+        <Style
+            x:Key="SettingCombo"
+            BasedOn="{StaticResource {x:Type ComboBox}}"
+            TargetType="ComboBox">
             <Setter Property="HorizontalAlignment" Value="Left" />
             <Setter Property="VerticalAlignment" Value="Top" />
-            <Setter Property="Margin" Value="5 4 0 4" />
+            <Setter Property="Margin" Value="5,4,0,4" />
             <Setter Property="Width" Value="151" />
         </Style>
     </local:ThemedWindow.Resources>
 
-    <StackPanel x:Name="OptionWindowContent" Margin="4 0">
+    <DockPanel x:Name="OptionWindowContent" Margin="4,0">
         <Popup
             x:Name="OptionsPopup"
-            Panel.ZIndex="100"
-            PlacementTarget="{Binding ElementName=OptionWindowContent}"
-            VerticalAlignment="Center"
-            Placement="Relative"
             HorizontalAlignment="Center"
-            VerticalOffset="0"
+            VerticalAlignment="Center"
+            Panel.ZIndex="100"
             AllowsTransparency="True"
-            Opacity="0.8"
-            PopupAnimation="Fade"
             ClipToBounds="True"
-            StaysOpen="False"
+            MouseDown="OptionsPopup_MouseDown"
+            Opacity="0.8"
+            Placement="Relative"
+            PlacementTarget="{Binding ElementName=OptionWindowContent}"
+            PopupAnimation="Fade"
             ScrollViewer.VerticalScrollBarVisibility="Disabled"
-            MouseDown="OptionsPopup_MouseDown">
+            StaysOpen="False"
+            VerticalOffset="0">
             <TextBlock
                 Name="OptionsPopupText"
+                Padding="10"
                 Background="{DynamicResource SuccessBackground}"
-                Padding="10" Opacity="0.95">
-                Settings Saved.
-            </TextBlock>
+                Opacity="0.95"
+                Text="{loc:Text SettingsSaved}" />
         </Popup>
 
-        <Grid Margin="0 0 0 4">
-            <Grid.ColumnDefinitions>
-                <ColumnDefinition Width="*" />
-                <ColumnDefinition Width="*" />
-            </Grid.ColumnDefinitions>
-            <Grid.RowDefinitions>
-                <RowDefinition Height="Auto" />
-                <RowDefinition Height="Auto" />
-                <RowDefinition Height="Auto" />
-            </Grid.RowDefinitions>
-
-        <!-- General -->
-        <StackPanel Grid.Column="0" Grid.Row="0" Style="{StaticResource SectionPanel}">
-            <StackPanel Style="{StaticResource SectionHeaderPanel}">
-                <controls:AppIcon Kind="IconGeneral" Style="{StaticResource SectionIcon}" />
-                <TextBlock Text="General" Style="{StaticResource SectionHeader}" />
-            </StackPanel>
-            <Border Style="{DynamicResource Separator}" />
-            <Grid Style="{StaticResource SectionGrid}">
-                <Grid.ColumnDefinitions>
-                    <ColumnDefinition Width="140" />
-                    <ColumnDefinition Width="78" />
-                    <ColumnDefinition Width="78" />
-                    <ColumnDefinition Width="auto" />
-                </Grid.ColumnDefinitions>
-
-                <Grid.RowDefinitions>
-                    <RowDefinition Height="auto" />
-                    <RowDefinition Height="auto" />
-                    <RowDefinition Height="auto" />
-                    <RowDefinition Height="auto" />
-                    <RowDefinition Height="auto" />
-                </Grid.RowDefinitions>
-
-                <ToggleButton
-                    x:Name="checkBoxAdvancedMode"
-                    Grid.Column="0"
-                    Grid.Row="0"
-                    Grid.ColumnSpan="3"
-                    Style="{StaticResource SettingToggle}"
-                    Content="Advanced mode"
-                    Click="CheckBoxAdvancedMode_Click" />
-
-                <ToggleButton
-                    x:Name="checkBoxAutoRefresh"
-                    Grid.Column="0"
-                    Grid.Row="1"
-                    Content="Auto refresh"
-                    Style="{StaticResource SettingToggle}"
-                    Click="CheckBoxAutoRefresh_Click" />
-
-                <controls:NumericTextBox
-                    x:Name="numericUpDownRefreshInterval"
-                    Minimum="20"
-                    Increment="100"
-                    FallbackValue="2000"
-                    AllowEmpty="False"
-                    Grid.Column="1"
-                    Grid.Row="1"
-                    Margin="5 0 5 0" />
-
-                <Label
-                    x:Name="msText"
-                    Grid.Column="2"
-                    Grid.Row="1"
-                    Content="ms"
-                    VerticalAlignment="Center"
-                    Padding="5 0" FontWeight="Normal" />
-
-                <ToggleButton
-                    x:Name="checkBoxCheckUpdate"
-                    Grid.Column="0"
-                    Grid.Row="2"
-                    Grid.ColumnSpan="3"
-                    Style="{StaticResource SettingToggle}"
-                    Content="Check for updates" />
-
-                <TextBlock
-                    x:Name="labelReleaseChannel"
-                    Grid.Column="0"
-                    Grid.Row="3"
-                    Style="{StaticResource SettingLabel}"
-                    Text="Release channel"
-                    IsEnabled="{Binding IsChecked, ElementName=checkBoxCheckUpdate}" />
-
-                <ComboBox
-                    x:Name="comboBoxReleaseChannel"
-                    Grid.Column="1"
-                    Grid.Row="3"
-                    Grid.ColumnSpan="2"
-                    Style="{StaticResource SettingCombo}"
-                    IsEnabled="{Binding IsChecked, ElementName=checkBoxCheckUpdate}">
-                    <ComboBoxItem Content="Stable" ToolTip="Stable releases only" />
-                    <ComboBoxItem Content="Beta" ToolTip="Beta releases only" />
-                    <ComboBoxItem Content="Any" ToolTip="Stable and beta releases, whichever is newer" />
-                </ComboBox>
-
-                <ToggleButton
-                    x:Name="checkBoxSingleInstance"
-                    Grid.Column="0"
-                    Grid.Row="4"
-                    Grid.ColumnSpan="3"
-                    Style="{StaticResource SettingToggle}"
-                    Content="Single instance" />
-            </Grid>
-        </StackPanel>
-
-        <!-- Appearance -->
-        <StackPanel Grid.Column="0" Grid.Row="1" Style="{StaticResource SectionPanel}">
-            <StackPanel Style="{StaticResource SectionHeaderPanel}">
-                <controls:AppIcon Kind="IconAppearance" Style="{StaticResource SectionIcon}" />
-                <TextBlock Text="Appearance" Style="{StaticResource SectionHeader}" />
-            </StackPanel>
-            <Border Style="{DynamicResource Separator}" />
-            <Grid Style="{StaticResource SectionGrid}">
-                <Grid.ColumnDefinitions>
-                    <ColumnDefinition Width="140" />
-                    <ColumnDefinition Width="78" />
-                    <ColumnDefinition Width="78" />
-                    <ColumnDefinition Width="auto" />
-                </Grid.ColumnDefinitions>
-
-                <Grid.RowDefinitions>
-                    <RowDefinition Height="auto" />
-                    <RowDefinition Height="auto" />
-                </Grid.RowDefinitions>
-
-                <TextBlock
-                    Grid.Column="0"
-                    Grid.Row="0"
-                    Style="{StaticResource SettingLabel}"
-                    Text="Theme" />
-                <ComboBox
-                    x:Name="comboBoxTheme"
-                    Grid.ColumnSpan="2"
-                    Grid.Column="1"
-                    Grid.Row="0"
-                    Style="{StaticResource SettingCombo}"
-                    SelectionChanged="ComboBoxTheme_SelectionChanged">
-                    <ComboBoxItem Content="Light" Tag="Light" />
-                    <ComboBoxItem Content="Dark" Tag="Dark" />
-                    <ComboBoxItem Content="Dark Mint" Tag="DarkMint" />
-                    <ComboBoxItem Content="Dark Mint Gradient" Tag="DarkMintGradient" />
-                    <ComboBoxItem Content="Asus ROG" Tag="AsusRog" />
-                    <ComboBoxItem Content="Dracula" Tag="Dracula" />
-                    <ComboBoxItem Content="Retro Wave" Tag="RetroWave" />
-                    <ComboBoxItem Content="Burnt Orange" Tag="BurntOrange" />
-                    <ComboBoxItem Content="Black" Tag="Black" />
-                </ComboBox>
-
-                <TextBlock
-                    x:Name="labelCornerRadius"
-                    Grid.Column="0"
-                    Grid.Row="1"
-                    Style="{StaticResource SettingLabel}"
-                    Text="Corner radius (Win 11)" />
-                <ComboBox
-                    x:Name="comboBoxCornerRadius"
-                    Grid.ColumnSpan="2"
-                    Grid.Column="1"
-                    Grid.Row="1"
-                    Style="{StaticResource SettingCombo}">
-                    <ComboBoxItem Content="Auto" />
-                    <ComboBoxItem Content="No Radius" />
-                    <ComboBoxItem Content="Default Radius" />
-                    <ComboBoxItem Content="Small Radius" />
-                </ComboBox>
-            </Grid>
-        </StackPanel>
-
-        <!-- Sensors -->
-        <StackPanel Grid.Column="1" Grid.Row="0" Style="{StaticResource SectionPanel}">
-            <StackPanel Style="{StaticResource SectionHeaderPanel}">
-                <controls:AppIcon Kind="IconTemperature" Style="{StaticResource SectionIcon}" />
-                <TextBlock Text="Sensor Sources" Style="{StaticResource SectionHeader}" />
-            </StackPanel>
-            <Border Style="{DynamicResource Separator}" />
-            <Grid Style="{StaticResource SectionGrid}">
-                <Grid.ColumnDefinitions>
-                    <ColumnDefinition Width="140" />
-                    <ColumnDefinition Width="78" />
-                    <ColumnDefinition Width="78" />
-                    <ColumnDefinition Width="auto" />
-                </Grid.ColumnDefinitions>
-
-                <Grid.RowDefinitions>
-                    <RowDefinition Height="auto" />
-                    <RowDefinition Height="auto" />
-                    <RowDefinition Height="auto" />
-                    <RowDefinition Height="auto" />
-                </Grid.RowDefinitions>
-
-                <TextBlock
-                    x:Name="labelImpedanceSource"
-                    Grid.Column="0"
-                    Grid.Row="0"
-                    Style="{StaticResource SettingLabel}"
-                    Text="Impedance table" />
-                <ComboBox
-                    x:Name="comboBoxImpedanceSource"
-                    Grid.ColumnSpan="2"
-                    Grid.Column="1"
-                    Grid.Row="0"
-                    Style="{StaticResource SettingCombo}">
-                    <ComboBoxItem Content="Legacy" />
-                    <ComboBoxItem Content="Extended" />
-                </ComboBox>
-
-                <TextBlock
-                    x:Name="labelVsocSource"
-                    Grid.Column="0"
-                    Grid.Row="1"
-                    Style="{StaticResource SettingLabel}"
-                    Text="VSOC" />
-                <ComboBox
-                    x:Name="comboBoxVsocSensorSource"
-                    Grid.Column="1"
-                    Grid.ColumnSpan="2"
-                    Grid.Row="1"
-                    Style="{StaticResource SettingCombo}" />
-
-                <TextBlock
-                    x:Name="labelVddioSource"
-                    Grid.Column="0"
-                    Grid.Row="2"
-                    Style="{StaticResource SettingLabel}"
-                    Text="VDDIO" />
-                <ComboBox
-                    x:Name="comboBoxVddioSensorSource"
-                    Grid.Column="1"
-                    Grid.ColumnSpan="2"
-                    Grid.Row="2"
-                    Style="{StaticResource SettingCombo}" />
-
-                <TextBlock
-                    x:Name="labelVmiscSource"
-                    Grid.Column="0"
-                    Grid.Row="3"
-                    Style="{StaticResource SettingLabel}"
-                    Text="VDD MISC" />
-                <ComboBox
-                    x:Name="comboBoxVmiscSensorSource"
-                    Grid.Column="1"
-                    Grid.ColumnSpan="2"
-                    Grid.Row="3"
-                    Style="{StaticResource SettingCombo}" />
-            </Grid>
-        </StackPanel>
-
-        <!-- Startup & Window -->
-        <StackPanel Grid.Column="0" Grid.Row="2" Style="{StaticResource SectionPanel}">
-            <StackPanel Style="{StaticResource SectionHeaderPanel}">
-                <controls:AppIcon Kind="IconStartup" Style="{StaticResource SectionIcon}" />
-                <TextBlock Text="Startup &amp; Window" Style="{StaticResource SectionHeader}" />
-            </StackPanel>
-            <Border Style="{DynamicResource Separator}" />
-            <Grid Style="{StaticResource SectionGrid}">
-                <Grid.ColumnDefinitions>
-                    <ColumnDefinition Width="140" />
-                    <ColumnDefinition Width="78" />
-                    <ColumnDefinition Width="78" />
-                    <ColumnDefinition Width="auto" />
-                </Grid.ColumnDefinitions>
-
-                <Grid.RowDefinitions>
-                    <RowDefinition Height="auto" />
-                    <RowDefinition Height="auto" />
-                    <RowDefinition Height="auto" />
-                    <RowDefinition Height="auto" />
-                    <RowDefinition Height="auto" />
-                </Grid.RowDefinitions>
-
-                <ToggleButton
-                    x:Name="checkBoxAutostart"
-                    Grid.Column="0"
-                    Grid.Row="0"
-                    Style="{StaticResource SettingToggle}"
-                    Content="Autostart on logon"
-                    Click="CheckBoxAutostart_Click" />
-
-                <controls:NumericTextBox
-                    x:Name="numericUpDownAutostartDelay"
-                    FallbackValue="12"
-                    AllowEmpty="False"
-                    Grid.Column="1"
-                    Grid.Row="0"
-                    Margin="5 0 5 0" />
-
-                <Label
-                    x:Name="secText"
-                    Grid.Column="2"
-                    Grid.Row="0"
-                    Content="sec"
-                    VerticalAlignment="Center"
-                    Padding="5 0" FontWeight="Normal" />
-
-                <ToggleButton
-                    x:Name="checkBoxStartMinimized"
-                    Grid.Column="0"
-                    Grid.Row="1"
-                    Grid.ColumnSpan="3"
-                    Style="{StaticResource SettingToggle}"
-                    Content="Start minimized" />
-
-                <ToggleButton
-                    x:Name="checkBoxMinimizeToTray"
-                    Content="Minimize to tray"
-                    Grid.Row="2"
-                    Grid.Column="0"
-                    Grid.ColumnSpan="3"
-                    Style="{StaticResource SettingToggle}" />
-
-                <ToggleButton
-                    x:Name="checkBoxSavePosition"
-                    Grid.Column="0"
-                    Grid.Row="3"
-                    Grid.ColumnSpan="3"
-                    Style="{StaticResource SettingToggle}"
-                    Content="Save position on app close" />
-
-                <ToggleButton
-                    x:Name="checkBoxWindowSnapping"
-                    Grid.Column="0"
-                    Grid.Row="4"
-                    Grid.ColumnSpan="3"
-                    Style="{StaticResource SettingToggle}"
-                    Content="Snap windows together" />
-            </Grid>
-        </StackPanel>
-
-        <!-- Driver -->
-        <StackPanel Grid.Column="1" Grid.Row="2" Style="{StaticResource SectionPanel}">
-            <StackPanel Style="{StaticResource SectionHeaderPanel}">
-                <controls:AppIcon Kind="IconDriver" Style="{StaticResource SectionIcon}" />
-                <TextBlock Text="Driver" Style="{StaticResource SectionHeader}" />
-            </StackPanel>
-            <Border Style="{DynamicResource Separator}" />
-
-            <Grid Style="{StaticResource SectionGrid}">
-                <Grid.ColumnDefinitions>
-                    <ColumnDefinition Width="140" />
-                    <ColumnDefinition Width="78" />
-                    <ColumnDefinition Width="78" />
-                    <ColumnDefinition Width="auto" />
-                </Grid.ColumnDefinitions>
-
-                <Grid.RowDefinitions>
-                    <RowDefinition Height="auto" />
-                    <RowDefinition Height="auto" />
-                    <RowDefinition Height="auto" />
-                </Grid.RowDefinitions>
-
-                <ToggleButton
-                    x:Name="checkBoxAutoUninstallDriver"
-                    Grid.Column="0"
-                    Grid.Row="0"
-                    Grid.ColumnSpan="3"
-                    Style="{StaticResource SettingToggle}"
-                    Content="Uninstall inpoutx64 driver on close" />
-
-                <TextBlock
-                    Grid.Column="0"
-                    Grid.Row="1"
-                    Style="{StaticResource SettingLabel}"
-                    Text="Uninstall notifications" />
-
-                <ComboBox
-                    x:Name="comboBoxDriverNotification"
-                    Grid.Column="1"
-                    Grid.Row="1"
-                    Grid.ColumnSpan="2"
-                    Style="{StaticResource SettingCombo}"
-                    IsEnabled="{Binding IsChecked, ElementName=checkBoxAutoUninstallDriver}">
-                    <ComboBoxItem Content="None" />
-                    <ComboBoxItem Content="Errors only" />
-                    <ComboBoxItem Content="All" />
-                </ComboBox>
-
-                <ToggleButton
-                    x:Name="checkBoxShowInpOutDriverError"
-                    Grid.Column="0"
-                    Grid.Row="2"
-                    Grid.ColumnSpan="3"
-                    Style="{StaticResource SettingToggle}"
-                    Content="Show error when the driver is not loaded" />
-            </Grid>
-        </StackPanel>
-
-        <!-- Screenshot -->
-        <StackPanel Grid.Column="1" Grid.Row="1" Style="{StaticResource SectionPanel}">
-            <StackPanel Style="{StaticResource SectionHeaderPanel}">
-                <controls:AppIcon Kind="IconScreenshot" Style="{StaticResource SectionIcon}" />
-                <TextBlock Text="Screenshot" Style="{StaticResource SectionHeader}" />
-            </StackPanel>
-            <Border Style="{DynamicResource Separator}" />
-            <Grid Style="{StaticResource SectionGrid}">
-                <Grid.ColumnDefinitions>
-                    <ColumnDefinition Width="140" />
-                    <ColumnDefinition Width="78" />
-                    <ColumnDefinition Width="78" />
-                    <ColumnDefinition Width="auto" />
-                </Grid.ColumnDefinitions>
-
-                <Grid.RowDefinitions>
-                    <RowDefinition Height="auto" />
-                    <RowDefinition Height="auto" />
-                </Grid.RowDefinitions>
-
-                <TextBlock
-                    Grid.Column="0"
-                    Grid.Row="0"
-                    Style="{StaticResource SettingLabel}"
-                    Text="Mode" />
-                <ComboBox
-                    x:Name="comboBoxScreenshot"
-                    Grid.ColumnSpan="2"
-                    Grid.Column="1"
-                    Grid.Row="0"
-                    Style="{StaticResource SettingCombo}">
-                    <ComboBoxItem Content="App Window" />
-                    <ComboBoxItem Content="Full Desktop" />
-                </ComboBox>
-
-                <TextBlock
-                    x:Name="screenshotPath"
-                    Grid.Column="0"
-                    Grid.Row="1"
-                    Style="{StaticResource SettingLabel}"
-                    Text="Location" />
-
-                    <StackPanel Orientation="Horizontal" Grid.Column="1" Grid.Row="1" Grid.ColumnSpan="2">
-                        <TextBox
-                            x:Name="textBoxScreenshotPath"
-                            Margin="5 4 0 0"
-                            Width="120"
-                            IsReadOnly="True"
-                            VerticalAlignment="Top" />
-
-                        <Button
-                            x:Name="buttonBrowseScreenshotPath"
-                            Margin="5 4 0 0"
-                            Width="26"
-                            Height="24"
-                            HorizontalAlignment="Left"
-                            VerticalAlignment="Top"
-                            ToolTip="Browse"
-                            Click="ButtonBrowseScreenshotPath_Click">
-                            <controls:AppIcon Kind="IconFolder" IconWidth="13" IconHeight="13" Fill="{DynamicResource TextColor}" />
-                        </Button>
-                    </StackPanel>
-                </Grid>
-        </StackPanel>
-        </Grid>
-
-        <Grid>
+        <Grid DockPanel.Dock="Bottom">
             <Grid.ColumnDefinitions>
                 <ColumnDefinition />
                 <ColumnDefinition Width="auto" />
@@ -548,38 +101,554 @@
             <Button
                 x:Name="buttonSettingsRestart"
                 Grid.Column="1"
-                Content="Restart"
-                Visibility="Hidden"
-                Margin="6 6 0 6"
-                Width="70"
-                Click="ButtonSettingsRestart_Click" />
+                MinWidth="70"
+                Margin="6,6,0,6"
+                Click="ButtonSettingsRestart_Click"
+                Content="{loc:Text Restart}"
+                Visibility="Hidden" />
 
             <Button
                 x:Name="buttonSettingsReset"
                 Grid.Column="0"
-                Content="Reset"
+                MinWidth="70"
+                Margin="6,6,0,6"
                 HorizontalAlignment="Left"
-                Margin="6 6 0 6"
-                Width="70"
-                Click="ButtonSettingsReset_Click" />
+                Click="ButtonSettingsReset_Click"
+                Content="{loc:Text ResetSettings}" />
 
             <Button
                 x:Name="buttonSettingsApply"
                 Grid.Column="3"
-                Content="Apply"
-                Margin="6 6 0 6"
-                Style="{DynamicResource {x:Static theming:ThemeStyles.AccentButton}}"
-                Width="70"
-                Click="ButtonSettingsApply_Click" />
+                MinWidth="70"
+                Margin="6,6,0,6"
+                Click="ButtonSettingsApply_Click"
+                Content="{loc:Text Apply}"
+                Style="{DynamicResource {x:Static theming:ThemeStyles.AccentButton}}" />
 
             <Button
                 x:Name="buttonSettingsCancel"
                 Grid.Column="4"
-                Content="Close"
-                IsCancel="True"
-                Width="70"
+                MinWidth="70"
                 Margin="6"
-                Click="ButtonSettingsCancel_Click" />
+                Click="ButtonSettingsCancel_Click"
+                Content="{loc:Text Close}"
+                IsCancel="True" />
         </Grid>
-    </StackPanel>
+        <ScrollViewer>
+            <Grid Margin="0,0,0,4">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*" />
+                    <!--  ColumnDefinition Width="*" /  -->
+                </Grid.ColumnDefinitions>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto" />
+                    <RowDefinition Height="Auto" />
+                    <RowDefinition Height="Auto" />
+                    <RowDefinition Height="Auto" />
+                    <RowDefinition Height="Auto" />
+                    <RowDefinition Height="Auto" />
+                </Grid.RowDefinitions>
+
+                <!--  General  -->
+                <StackPanel
+                    Grid.Row="0"
+                    Grid.Column="0"
+                    Style="{StaticResource SectionPanel}">
+                    <StackPanel Style="{StaticResource SectionHeaderPanel}">
+                        <controls:AppIcon Kind="IconGeneral" Style="{StaticResource SectionIcon}" />
+                        <TextBlock Style="{StaticResource SectionHeader}" Text="{loc:Text General}" />
+                    </StackPanel>
+                    <Border Style="{DynamicResource Separator}" />
+                    <Grid Style="{StaticResource SectionGrid}">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="140*" />
+                            <ColumnDefinition Width="78" />
+                            <ColumnDefinition Width="78" />
+                            <ColumnDefinition Width="auto" />
+                        </Grid.ColumnDefinitions>
+
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="auto" />
+                            <RowDefinition Height="auto" />
+                            <RowDefinition Height="auto" />
+                            <RowDefinition Height="auto" />
+                            <RowDefinition Height="auto" />
+                            <RowDefinition Height="auto" />
+                            <RowDefinition Height="auto" />
+                        </Grid.RowDefinitions>
+
+                        <ToggleButton
+                            x:Name="checkBoxAdvancedMode"
+                            Grid.Row="0"
+                            Grid.Column="0"
+                            Grid.ColumnSpan="3"
+                            Click="CheckBoxAdvancedMode_Click"
+                            Content="{loc:Text AdvancedMode}"
+                            Style="{StaticResource SettingToggle}" />
+
+                        <ToggleButton
+                            x:Name="checkBoxAutoRefresh"
+                            Grid.Row="1"
+                            Grid.Column="0"
+                            Click="CheckBoxAutoRefresh_Click"
+                            Content="{loc:Text AutoRefresh}"
+                            Style="{StaticResource SettingToggle}" />
+
+                        <controls:NumericTextBox
+                            x:Name="numericUpDownRefreshInterval"
+                            Grid.Row="1"
+                            Grid.Column="1"
+                            Margin="5,0,5,0"
+                            AllowEmpty="False"
+                            FallbackValue="2000"
+                            Increment="100"
+                            Minimum="20" />
+
+                        <Label
+                            x:Name="msText"
+                            Grid.Row="1"
+                            Grid.Column="2"
+                            Padding="5,0"
+                            VerticalAlignment="Center"
+                            Content="ms"
+                            FontWeight="Normal" />
+
+                        <ToggleButton
+                            x:Name="checkBoxSingleInstance"
+                            Grid.Row="2"
+                            Grid.Column="0"
+                            Grid.ColumnSpan="3"
+                            Content="{loc:Text SingleInstance}"
+                            Style="{StaticResource SettingToggle}" />
+
+                        <ToggleButton
+                            x:Name="checkBoxCheckUpdate"
+                            Grid.Row="3"
+                            Grid.Column="0"
+                            Grid.ColumnSpan="3"
+                            Content="{loc:Text CheckForUpdates}"
+                            Style="{StaticResource SettingToggle}" />
+
+                        <TextBlock
+                            x:Name="labelReleaseChannel"
+                            Grid.Row="4"
+                            Grid.Column="0"
+                            IsEnabled="{Binding IsChecked, ElementName=checkBoxCheckUpdate}"
+                            Style="{StaticResource SettingLabel}"
+                            Text="{loc:Text ReleaseChannel}" />
+
+                        <ComboBox
+                            x:Name="comboBoxReleaseChannel"
+                            Grid.Row="4"
+                            Grid.Column="1"
+                            Grid.ColumnSpan="2"
+                            IsEnabled="{Binding IsChecked, ElementName=checkBoxCheckUpdate}"
+                            Style="{StaticResource SettingCombo}">
+                            <ComboBoxItem Content="{loc:Text Stable}" ToolTip="{loc:Text StableOnly}" />
+                            <ComboBoxItem Content="{loc:Text Beta}" ToolTip="{loc:Text BetaOnly}" />
+                            <ComboBoxItem Content="{loc:Text AnyReleaseChannel}" ToolTip="{loc:Text AnyReleaseChannelHint}" />
+                        </ComboBox>
+
+                        <TextBlock
+                            x:Name="labelLanguage"
+                            Grid.Row="5"
+                            Grid.Column="0"
+                            Style="{StaticResource SettingLabel}"
+                            Text="{loc:Text Language}" />
+
+                        <ComboBox
+                            x:Name="comboBoxLanguage"
+                            Grid.Row="5"
+                            Grid.Column="1"
+                            Grid.ColumnSpan="2"
+                            SelectionChanged="ComboBoxLanguage_SelectionChanged"
+                            Style="{StaticResource SettingCombo}" />
+
+                        <TextBlock
+                            x:Name="labelLanguageRestart"
+                            Grid.Row="6"
+                            Grid.Column="0"
+                            Grid.ColumnSpan="4"
+                            MaxWidth="296"
+                            HorizontalAlignment="Left"
+                            FontStyle="Italic"
+                            Style="{StaticResource SettingLabel}"
+                            Text="{loc:Text LanguageRestartHint}"
+                            TextWrapping="Wrap"
+                            Visibility="Collapsed" />
+                    </Grid>
+                </StackPanel>
+
+                <!--  Appearance  -->
+                <StackPanel
+                    Grid.Row="1"
+                    Grid.Column="0"
+                    Style="{StaticResource SectionPanel}">
+                    <StackPanel Style="{StaticResource SectionHeaderPanel}">
+                        <controls:AppIcon Kind="IconAppearance" Style="{StaticResource SectionIcon}" />
+                        <TextBlock Style="{StaticResource SectionHeader}" Text="{loc:Text Appearance}" />
+                    </StackPanel>
+                    <Border Style="{DynamicResource Separator}" />
+                    <Grid Style="{StaticResource SectionGrid}">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="140*" />
+                            <ColumnDefinition Width="78" />
+                            <ColumnDefinition Width="78" />
+                            <ColumnDefinition Width="auto" />
+                        </Grid.ColumnDefinitions>
+
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="auto" />
+                            <RowDefinition Height="auto" />
+                        </Grid.RowDefinitions>
+
+                        <TextBlock
+                            Grid.Row="0"
+                            Grid.Column="0"
+                            Style="{StaticResource SettingLabel}"
+                            Text="{loc:Text Theme}" />
+                        <ComboBox
+                            x:Name="comboBoxTheme"
+                            Grid.Row="0"
+                            Grid.Column="1"
+                            Grid.ColumnSpan="2"
+                            SelectionChanged="ComboBoxTheme_SelectionChanged"
+                            Style="{StaticResource SettingCombo}">
+                            <ComboBoxItem Content="{loc:Text ThemeLight}" Tag="Light" />
+                            <ComboBoxItem Content="{loc:Text ThemeDark}" Tag="Dark" />
+                            <ComboBoxItem Content="{loc:Text ThemeDarkMint}" Tag="DarkMint" />
+                            <ComboBoxItem Content="{loc:Text ThemeDarkMintGradient}" Tag="DarkMintGradient" />
+                            <ComboBoxItem Content="Asus ROG" Tag="AsusRog" />
+                            <ComboBoxItem Content="Dracula" Tag="Dracula" />
+                            <ComboBoxItem Content="{loc:Text ThemeRetroWave}" Tag="RetroWave" />
+                            <ComboBoxItem Content="{loc:Text ThemeBurntOrange}" Tag="BurntOrange" />
+                            <ComboBoxItem Content="{loc:Text ThemeBlack}" Tag="Black" />
+                        </ComboBox>
+
+                        <TextBlock
+                            x:Name="labelCornerRadius"
+                            Grid.Row="1"
+                            Grid.Column="0"
+                            Style="{StaticResource SettingLabel}"
+                            Text="{loc:Text CornerRadius}" />
+                        <ComboBox
+                            x:Name="comboBoxCornerRadius"
+                            Grid.Row="1"
+                            Grid.Column="1"
+                            Grid.ColumnSpan="2"
+                            Style="{StaticResource SettingCombo}">
+                            <ComboBoxItem Content="{loc:Text AutoOption}" />
+                            <ComboBoxItem Content="{loc:Text NoRadius}" />
+                            <ComboBoxItem Content="{loc:Text DefaultRadius}" />
+                            <ComboBoxItem Content="{loc:Text SmallRadius}" />
+                        </ComboBox>
+                    </Grid>
+                </StackPanel>
+
+                <!--  Sensors  -->
+                <StackPanel
+                    Grid.Row="4"
+                    Grid.Column="0"
+                    Style="{StaticResource SectionPanel}">
+                    <StackPanel Style="{StaticResource SectionHeaderPanel}">
+                        <controls:AppIcon Kind="IconTemperature" Style="{StaticResource SectionIcon}" />
+                        <TextBlock Style="{StaticResource SectionHeader}" Text="{loc:Text SensorSources}" />
+                    </StackPanel>
+                    <Border Style="{DynamicResource Separator}" />
+                    <Grid Style="{StaticResource SectionGrid}">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="140*" />
+                            <ColumnDefinition Width="78" />
+                            <ColumnDefinition Width="78" />
+                            <ColumnDefinition Width="auto" />
+                        </Grid.ColumnDefinitions>
+
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="auto" />
+                            <RowDefinition Height="auto" />
+                            <RowDefinition Height="auto" />
+                            <RowDefinition Height="auto" />
+                        </Grid.RowDefinitions>
+
+                        <TextBlock
+                            x:Name="labelImpedanceSource"
+                            Grid.Row="0"
+                            Grid.Column="0"
+                            Style="{StaticResource SettingLabel}"
+                            Text="{loc:Text ImpedanceTable}" />
+                        <ComboBox
+                            x:Name="comboBoxImpedanceSource"
+                            Grid.Row="0"
+                            Grid.Column="1"
+                            Grid.ColumnSpan="2"
+                            Style="{StaticResource SettingCombo}">
+                            <ComboBoxItem Content="{loc:Text LegacyDriver}" />
+                            <ComboBoxItem Content="{loc:Text ExtendedDriver}" />
+                        </ComboBox>
+
+                        <TextBlock
+                            x:Name="labelVsocSource"
+                            Grid.Row="1"
+                            Grid.Column="0"
+                            Style="{StaticResource SettingLabel}"
+                            Text="VSOC" />
+                        <ComboBox
+                            x:Name="comboBoxVsocSensorSource"
+                            Grid.Row="1"
+                            Grid.Column="1"
+                            Grid.ColumnSpan="2"
+                            Style="{StaticResource SettingCombo}" />
+
+                        <TextBlock
+                            x:Name="labelVddioSource"
+                            Grid.Row="2"
+                            Grid.Column="0"
+                            Style="{StaticResource SettingLabel}"
+                            Text="VDDIO" />
+                        <ComboBox
+                            x:Name="comboBoxVddioSensorSource"
+                            Grid.Row="2"
+                            Grid.Column="1"
+                            Grid.ColumnSpan="2"
+                            Style="{StaticResource SettingCombo}" />
+
+                        <TextBlock
+                            x:Name="labelVmiscSource"
+                            Grid.Row="3"
+                            Grid.Column="0"
+                            Style="{StaticResource SettingLabel}"
+                            Text="VDD MISC" />
+                        <ComboBox
+                            x:Name="comboBoxVmiscSensorSource"
+                            Grid.Row="3"
+                            Grid.Column="1"
+                            Grid.ColumnSpan="2"
+                            Style="{StaticResource SettingCombo}" />
+                    </Grid>
+                </StackPanel>
+
+                <!--  Startup & Window  -->
+                <StackPanel
+                    Grid.Row="2"
+                    Grid.Column="0"
+                    Style="{StaticResource SectionPanel}">
+                    <StackPanel Style="{StaticResource SectionHeaderPanel}">
+                        <controls:AppIcon Kind="IconStartup" Style="{StaticResource SectionIcon}" />
+                        <TextBlock Style="{StaticResource SectionHeader}" Text="{loc:Text StartupAndWindow}" />
+                    </StackPanel>
+                    <Border Style="{DynamicResource Separator}" />
+                    <Grid Style="{StaticResource SectionGrid}">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="140*" />
+                            <ColumnDefinition Width="78" />
+                            <ColumnDefinition Width="78" />
+                            <ColumnDefinition Width="auto" />
+                        </Grid.ColumnDefinitions>
+
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="auto" />
+                            <RowDefinition Height="auto" />
+                            <RowDefinition Height="auto" />
+                            <RowDefinition Height="auto" />
+                            <RowDefinition Height="auto" />
+                        </Grid.RowDefinitions>
+
+                        <ToggleButton
+                            x:Name="checkBoxAutostart"
+                            Grid.Row="0"
+                            Grid.Column="0"
+                            Click="CheckBoxAutostart_Click"
+                            Content="{loc:Text AutostartOnLogon}"
+                            Style="{StaticResource SettingToggle}" />
+
+                        <controls:NumericTextBox
+                            x:Name="numericUpDownAutostartDelay"
+                            Grid.Row="0"
+                            Grid.Column="1"
+                            Margin="5,0,5,0"
+                            AllowEmpty="False"
+                            FallbackValue="12" />
+
+                        <Label
+                            x:Name="secText"
+                            Grid.Row="0"
+                            Grid.Column="2"
+                            Padding="5,0"
+                            VerticalAlignment="Center"
+                            Content="{loc:Text Second}"
+                            FontWeight="Normal" />
+
+                        <ToggleButton
+                            x:Name="checkBoxStartMinimized"
+                            Grid.Row="1"
+                            Grid.Column="0"
+                            Grid.ColumnSpan="3"
+                            Content="{loc:Text StartMinimized}"
+                            Style="{StaticResource SettingToggle}" />
+
+                        <ToggleButton
+                            x:Name="checkBoxMinimizeToTray"
+                            Grid.Row="2"
+                            Grid.Column="0"
+                            Grid.ColumnSpan="3"
+                            Content="{loc:Text MinimizeToTray}"
+                            Style="{StaticResource SettingToggle}" />
+
+                        <ToggleButton
+                            x:Name="checkBoxSavePosition"
+                            Grid.Row="3"
+                            Grid.Column="0"
+                            Grid.ColumnSpan="3"
+                            Content="{loc:Text SaveWindowPosition}"
+                            Style="{StaticResource SettingToggle}" />
+
+                        <ToggleButton
+                            x:Name="checkBoxWindowSnapping"
+                            Grid.Row="4"
+                            Grid.Column="0"
+                            Grid.ColumnSpan="3"
+                            Content="{loc:Text SnapWindows}"
+                            Style="{StaticResource SettingToggle}" />
+                    </Grid>
+                </StackPanel>
+
+                <!--  Driver  -->
+                <StackPanel
+                    Grid.Row="5"
+                    Grid.Column="0"
+                    Style="{StaticResource SectionPanel}">
+                    <StackPanel Style="{StaticResource SectionHeaderPanel}">
+                        <controls:AppIcon Kind="IconDriver" Style="{StaticResource SectionIcon}" />
+                        <TextBlock Style="{StaticResource SectionHeader}" Text="{loc:Text Driver}" />
+                    </StackPanel>
+                    <Border Style="{DynamicResource Separator}" />
+
+                    <Grid Style="{StaticResource SectionGrid}">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="140*" />
+                            <ColumnDefinition Width="78" />
+                            <ColumnDefinition Width="78" />
+                            <ColumnDefinition Width="auto" />
+                        </Grid.ColumnDefinitions>
+
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="auto" />
+                            <RowDefinition Height="auto" />
+                            <RowDefinition Height="auto" />
+                        </Grid.RowDefinitions>
+
+                        <ToggleButton
+                            x:Name="checkBoxShowInpOutDriverError"
+                            Grid.Row="0"
+                            Grid.Column="0"
+                            Grid.ColumnSpan="3"
+                            Content="{loc:Text ShowDriverError}"
+                            Style="{StaticResource SettingToggle}" />
+
+                        <ToggleButton
+                            x:Name="checkBoxAutoUninstallDriver"
+                            Grid.Row="1"
+                            Grid.Column="0"
+                            Grid.ColumnSpan="3"
+                            Content="{loc:Text UninstallInpOutOnExit}"
+                            Style="{StaticResource SettingToggle}" />
+
+                        <TextBlock
+                            Grid.Row="2"
+                            Grid.Column="0"
+                            Style="{StaticResource SettingLabel}"
+                            Text="{loc:Text UninstallNotifications}" />
+
+                        <ComboBox
+                            x:Name="comboBoxDriverNotification"
+                            Grid.Row="2"
+                            Grid.Column="1"
+                            Grid.ColumnSpan="2"
+                            IsEnabled="{Binding IsChecked, ElementName=checkBoxAutoUninstallDriver}"
+                            Style="{StaticResource SettingCombo}">
+                            <ComboBoxItem Content="{loc:Text None}" />
+                            <ComboBoxItem Content="{loc:Text ErrorsOnly}" />
+                            <ComboBoxItem Content="{loc:Text All}" />
+                        </ComboBox>
+                    </Grid>
+                </StackPanel>
+
+                <!--  Screenshot  -->
+                <StackPanel
+                    Grid.Row="3"
+                    Grid.Column="0"
+                    Style="{StaticResource SectionPanel}">
+                    <StackPanel Style="{StaticResource SectionHeaderPanel}">
+                        <controls:AppIcon Kind="IconScreenshot" Style="{StaticResource SectionIcon}" />
+                        <TextBlock Style="{StaticResource SectionHeader}" Text="{loc:Text Screenshot}" />
+                    </StackPanel>
+                    <Border Style="{DynamicResource Separator}" />
+                    <Grid Style="{StaticResource SectionGrid}">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="140*" />
+                            <ColumnDefinition Width="78" />
+                            <ColumnDefinition Width="78" />
+                            <ColumnDefinition Width="auto" />
+                        </Grid.ColumnDefinitions>
+
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="auto" />
+                            <RowDefinition Height="auto" />
+                        </Grid.RowDefinitions>
+
+                        <TextBlock
+                            Grid.Row="0"
+                            Grid.Column="0"
+                            Style="{StaticResource SettingLabel}"
+                            Text="{loc:Text Mode}" />
+                        <ComboBox
+                            x:Name="comboBoxScreenshot"
+                            Grid.Row="0"
+                            Grid.Column="1"
+                            Grid.ColumnSpan="2"
+                            Style="{StaticResource SettingCombo}">
+                            <ComboBoxItem Content="{loc:Text AppWindow}" />
+                            <ComboBoxItem Content="{loc:Text FullDesktop}" />
+                        </ComboBox>
+
+                        <TextBlock
+                            x:Name="screenshotPath"
+                            Grid.Row="1"
+                            Grid.Column="0"
+                            Style="{StaticResource SettingLabel}"
+                            Text="{loc:Text Location}" />
+
+                        <StackPanel
+                            Grid.Row="1"
+                            Grid.Column="1"
+                            Grid.ColumnSpan="2"
+                            Orientation="Horizontal">
+                            <TextBox
+                                x:Name="textBoxScreenshotPath"
+                                Width="120"
+                                Margin="5,4,0,0"
+                                VerticalAlignment="Top"
+                                IsReadOnly="True" />
+
+                            <Button
+                                x:Name="buttonBrowseScreenshotPath"
+                                Width="26"
+                                Height="24"
+                                Margin="5,4,0,0"
+                                HorizontalAlignment="Left"
+                                VerticalAlignment="Top"
+                                Click="ButtonBrowseScreenshotPath_Click"
+                                ToolTip="{loc:Text Browse}">
+                                <controls:AppIcon
+                                    Fill="{DynamicResource TextColor}"
+                                    IconHeight="13"
+                                    IconWidth="13"
+                                    Kind="IconFolder" />
+                            </Button>
+                        </StackPanel>
+                    </Grid>
+                </StackPanel>
+            </Grid>
+        </ScrollViewer>
+    </DockPanel>
 </local:ThemedWindow>

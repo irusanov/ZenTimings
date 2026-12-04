@@ -7,11 +7,11 @@ using System.Windows;
 // set of attributes. Change these attribute values to modify the information
 // associated with an assembly.
 [assembly: AssemblyTitle("ZenTimings")]
-[assembly: AssemblyDescription("Author: Ivan Rusanov")]
+[assembly: AssemblyDescription("Ivan Rusanov")]
 [assembly: AssemblyConfiguration("")]
 [assembly: AssemblyCompany("ZenTimings")]
 [assembly: AssemblyProduct("ZenTimings")]
-[assembly: AssemblyCopyright("Copyright © 2019-2026")]
+[assembly: AssemblyCopyright("© 2019-2026")]
 [assembly: AssemblyTrademark("")]
 [assembly: AssemblyCulture("")]
 

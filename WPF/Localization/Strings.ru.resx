@@ -1,0 +1,2513 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Machine translation, not reviewed by a native speaker.
+  User interface texts in Русский (ru). See LOCALIZATION.md: same keys and {0}, {1}... placeholders as Strings.resx.
+-->
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="About" xml:space="preserve">
+    <value>О программе</value>
+  </data>
+  <data name="AboutMenu" xml:space="preserve">
+    <value>_О программе</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>Активный</value>
+  </data>
+  <data name="ActiveApcbInstance" xml:space="preserve">
+    <value>Активный экземпляр APCB</value>
+  </data>
+  <data name="ActiveMemoryClock" xml:space="preserve">
+    <value>Активная MemClk</value>
+  </data>
+  <data name="Address" xml:space="preserve">
+    <value>Адрес</value>
+  </data>
+  <data name="Addressing" xml:space="preserve">
+    <value>Адресация</value>
+  </data>
+  <data name="AddressRange" xml:space="preserve">
+    <value>Диапазон адресов</value>
+  </data>
+  <data name="AddressUnavailableFromFile" xml:space="preserve">
+    <value>недоступно (загружено из файла)</value>
+  </data>
+  <data name="AdvancedInfo" xml:space="preserve">
+    <value>Подробная информация</value>
+  </data>
+  <data name="AdvancedMode" xml:space="preserve">
+    <value>Расширенный режим</value>
+  </data>
+  <data name="AdvancedTimings" xml:space="preserve">
+    <value>Расширенные тайминги</value>
+  </data>
+  <data name="All" xml:space="preserve">
+    <value>Все</value>
+  </data>
+  <data name="AllChannelsSideBySide" xml:space="preserve">
+    <value>Все каналы рядом</value>
+  </data>
+  <data name="AllDimmsSnapshot" xml:space="preserve">
+    <value>Все модули DIMM (снимок)</value>
+  </data>
+  <data name="AllDimmsTitle" xml:space="preserve">
+    <value>{0} - Все модули DIMM</value>
+  </data>
+  <data name="Am5BiosList" xml:space="preserve">
+    <value>Список AGESA/UEFI/BIOS для AM5 (Reous)</value>
+  </data>
+  <data name="AnotherProgram" xml:space="preserve">
+    <value>другая программа</value>
+  </data>
+  <data name="AnyReleaseChannel" xml:space="preserve">
+    <value>Любой</value>
+  </data>
+  <data name="AnyReleaseChannelHint" xml:space="preserve">
+    <value>Стабильные и бета-версии, какая новее</value>
+  </data>
+  <data name="AodTable" xml:space="preserve">
+    <value>Таблица AOD</value>
+  </data>
+  <data name="ApcbAutoValueTooltip" xml:space="preserve">
+    <value>{0}
+Не сохранено в APCB (Auto)</value>
+  </data>
+  <data name="ApcbDisplayFailed" xml:space="preserve">
+    <value>Не удалось отобразить APCB: {0}</value>
+  </data>
+  <data name="ApcbEntryBackup" xml:space="preserve">
+    <value>0x{0:X2} резервный</value>
+  </data>
+  <data name="ApcbEntryWritable" xml:space="preserve">
+    <value>0x{0:X2} записываемый</value>
+  </data>
+  <data name="ApcbImageError" xml:space="preserve">
+    <value>ошибка: {0}</value>
+  </data>
+  <data name="ApcbImages" xml:space="preserve">
+    <value>Образы APCB (SPI flash)</value>
+  </data>
+  <data name="ApcbImageTokensChecksumBad.one" xml:space="preserve">
+    <value>{0} токен, контрольная сумма НЕВЕРНА</value>
+  </data>
+  <data name="ApcbImageTokensChecksumBad.few" xml:space="preserve">
+    <value>{0} токена, контрольная сумма НЕВЕРНА</value>
+  </data>
+  <data name="ApcbImageTokensChecksumBad.many" xml:space="preserve">
+    <value>{0} токенов, контрольная сумма НЕВЕРНА</value>
+  </data>
+  <data name="ApcbImageTokensChecksumBad.other" xml:space="preserve">
+    <value>{0} токена, контрольная сумма НЕВЕРНА</value>
+  </data>
+  <data name="ApcbImageTokensChecksumBadBooted.one" xml:space="preserve">
+    <value>{0} токен, контрольная сумма НЕВЕРНА, загружен</value>
+  </data>
+  <data name="ApcbImageTokensChecksumBadBooted.few" xml:space="preserve">
+    <value>{0} токена, контрольная сумма НЕВЕРНА, загружен</value>
+  </data>
+  <data name="ApcbImageTokensChecksumBadBooted.many" xml:space="preserve">
+    <value>{0} токенов, контрольная сумма НЕВЕРНА, загружен</value>
+  </data>
+  <data name="ApcbImageTokensChecksumBadBooted.other" xml:space="preserve">
+    <value>{0} токена, контрольная сумма НЕВЕРНА, загружен</value>
+  </data>
+  <data name="ApcbImageTokensChecksumOk.one" xml:space="preserve">
+    <value>{0} токен, контрольная сумма OK</value>
+  </data>
+  <data name="ApcbImageTokensChecksumOk.few" xml:space="preserve">
+    <value>{0} токена, контрольная сумма OK</value>
+  </data>
+  <data name="ApcbImageTokensChecksumOk.many" xml:space="preserve">
+    <value>{0} токенов, контрольная сумма OK</value>
+  </data>
+  <data name="ApcbImageTokensChecksumOk.other" xml:space="preserve">
+    <value>{0} токена, контрольная сумма OK</value>
+  </data>
+  <data name="ApcbImageTokensChecksumOkBooted.one" xml:space="preserve">
+    <value>{0} токен, контрольная сумма OK, загружен</value>
+  </data>
+  <data name="ApcbImageTokensChecksumOkBooted.few" xml:space="preserve">
+    <value>{0} токена, контрольная сумма OK, загружен</value>
+  </data>
+  <data name="ApcbImageTokensChecksumOkBooted.many" xml:space="preserve">
+    <value>{0} токенов, контрольная сумма OK, загружен</value>
+  </data>
+  <data name="ApcbImageTokensChecksumOkBooted.other" xml:space="preserve">
+    <value>{0} токена, контрольная сумма OK, загружен</value>
+  </data>
+  <data name="ApcbInfo" xml:space="preserve">
+    <value>Информация об APCB</value>
+  </data>
+  <data name="ApcbLiveSystemOnly" xml:space="preserve">
+    <value>APCB считывается только с работающей системы (не из отчёта отладки и не из дампа).</value>
+  </data>
+  <data name="ApcbNamedOptionsCount" xml:space="preserve">
+    <value>{0} (с именами: {1})</value>
+  </data>
+  <data name="ApcbNeedsApob" xml:space="preserve">
+    <value>Таблица APOB недоступна в этой системе, поэтому APCB не удаётся найти.</value>
+  </data>
+  <data name="ApcbNotFound" xml:space="preserve">
+    <value>APCB не найден в каталогах BIOS.</value>
+  </data>
+  <data name="ApcbOptionsHint" xml:space="preserve">
+    <value>Параметры, оставленные в Auto, не сохраняются в APCB, поэтому в списке только значения, заданные в BIOS (или пресетами материнской платы).</value>
+  </data>
+  <data name="ApcbReadFailed" xml:space="preserve">
+    <value>Не удалось прочитать APCB: {0}</value>
+  </data>
+  <data name="ApcbSetOptions" xml:space="preserve">
+    <value>Заданные параметры</value>
+  </data>
+  <data name="ApcbTokenDescription" xml:space="preserve">
+    <value>Токен 0x{0:X8}, {1}, экземпляр {2}, приоритет 0x{3:X2}</value>
+  </data>
+  <data name="ApobBiosCopy" xml:space="preserve">
+    <value>APOB (копия BIOS)</value>
+  </data>
+  <data name="ApobDump" xml:space="preserve">
+    <value>Дамп APOB</value>
+  </data>
+  <data name="ApobDumpError" xml:space="preserve">
+    <value>Ошибка дампа APOB</value>
+  </data>
+  <data name="ApobDumpFailed" xml:space="preserve">
+    <value>Ошибка при создании дампа APOB:
+{0}</value>
+  </data>
+  <data name="ApobDumpSaved" xml:space="preserve">
+    <value>Таблица APOB успешно экспортирована в:
+{0}</value>
+  </data>
+  <data name="ApobEncryptedEntry" xml:space="preserve">
+    <value>{0} (зашифровано)</value>
+  </data>
+  <data name="ApobEntries" xml:space="preserve">
+    <value>Записи APOB</value>
+  </data>
+  <data name="ApobEntriesCount" xml:space="preserve">
+    <value>{0} (зашифровано: {1})</value>
+  </data>
+  <data name="ApobEntryCount" xml:space="preserve">
+    <value>Записей: {0}</value>
+  </data>
+  <data name="ApobFileFilter" xml:space="preserve">
+    <value>Двоичные файлы (*.bin)|*.bin|Файлы APOB (*.apob)|*.apob|Все файлы (*.*)|*.*</value>
+  </data>
+  <data name="ApobInfo" xml:space="preserve">
+    <value>Информация об APOB</value>
+  </data>
+  <data name="ApobTable" xml:space="preserve">
+    <value>Таблица APOB</value>
+  </data>
+  <data name="ApobTableUnavailable" xml:space="preserve">
+    <value>Таблица APOB недоступна в этой системе.</value>
+  </data>
+  <data name="ApobUnavailable" xml:space="preserve">
+    <value>Таблица APOB недоступна в этой системе.</value>
+  </data>
+  <data name="Appearance" xml:space="preserve">
+    <value>Внешний вид</value>
+  </data>
+  <data name="Apply" xml:space="preserve">
+    <value>Применить</value>
+  </data>
+  <data name="ApplyingUpdate" xml:space="preserve">
+    <value>Установка обновления...</value>
+  </data>
+  <data name="AppUpToDate" xml:space="preserve">
+    <value>ZenTimings обновлён до последней версии.</value>
+  </data>
+  <data name="AppWindow" xml:space="preserve">
+    <value>Окно приложения</value>
+  </data>
+  <data name="AsusWmiSensors" xml:space="preserve">
+    <value>Датчики ASUS WMI</value>
+  </data>
+  <data name="AtLeastTwoDfeTaps" xml:space="preserve">
+    <value>2 или больше (tap 2 обучен)</value>
+  </data>
+  <data name="AutoFit" xml:space="preserve">
+    <value>Автоподбор размера</value>
+  </data>
+  <data name="AutoFitTimingsHint" xml:space="preserve">
+    <value>Изменяет размер окна так, чтобы все отображаемые тайминги были видны без прокрутки. Сначала окно растёт по высоте до высоты экрана и добавляет колонки рядом, только если в одну колонку всё не помещается. Учитывает поиск и фильтр "Только отличия".</value>
+  </data>
+  <data name="Automatic" xml:space="preserve">
+    <value>Auto</value>
+  </data>
+  <data name="AutomaticWithValue" xml:space="preserve">
+    <value>Auto ({0})</value>
+  </data>
+  <data name="AutoOpen" xml:space="preserve">
+    <value>Открывать автоматически</value>
+  </data>
+  <data name="AutoOption" xml:space="preserve">
+    <value>Автоматически</value>
+  </data>
+  <data name="AutoRefresh" xml:space="preserve">
+    <value>Автообновление</value>
+  </data>
+  <data name="AutoRefreshOff" xml:space="preserve">
+    <value>Автообновление выключено</value>
+  </data>
+  <data name="AutostartOnLogon" xml:space="preserve">
+    <value>Запускать при входе в систему</value>
+  </data>
+  <data name="AutostartWritablePathWarning" xml:space="preserve">
+    <value>Задача автозапуска запускает ZenTimings с правами администратора при каждом входе, а {0} можно изменить без этих прав. Программа, работающая под вашей учётной записью, может подменить ZenTimings и получить права администратора при следующем входе.
+
+Чтобы избежать этого, переместите ZenTimings в папку, запись в которую разрешена только администраторам (например, Program Files).
+
+Всё равно включить автозапуск?</value>
+  </data>
+  <data name="AvailableVersion" xml:space="preserve">
+    <value>Доступная версия:</value>
+  </data>
+  <data name="Average" xml:space="preserve">
+    <value>Среднее</value>
+  </data>
+  <data name="BackupApcbDefaults" xml:space="preserve">
+    <value>По умолчанию (резервный APCB)</value>
+  </data>
+  <data name="Banks" xml:space="preserve">
+    <value>Банки</value>
+  </data>
+  <data name="BaseAddress" xml:space="preserve">
+    <value>Начало</value>
+  </data>
+  <data name="BclkStatus.Failed" xml:space="preserve">
+    <value>Ошибка</value>
+  </data>
+  <data name="BclkStatus.Ok" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="BclkStatus.Unavailable" xml:space="preserve">
+    <value>Недоступно</value>
+  </data>
+  <data name="Beta" xml:space="preserve">
+    <value>Бета</value>
+  </data>
+  <data name="BetaBadge" xml:space="preserve">
+    <value>БЕТА</value>
+  </data>
+  <data name="BetaChannelSkipped" xml:space="preserve">
+    <value>Бета-канал пропущен, проверяется только стабильный канал.</value>
+  </data>
+  <data name="BetaOnly" xml:space="preserve">
+    <value>Только бета-версии</value>
+  </data>
+  <data name="BetaUpdateAvailable" xml:space="preserve">
+    <value>Доступно БЕТА-обновление</value>
+  </data>
+  <data name="BetaUpdateCheckFailed" xml:space="preserve">
+    <value>Не удалось проверить бета-обновления</value>
+  </data>
+  <data name="BetaVersionNumber" xml:space="preserve">
+    <value>Версия {0} - бета</value>
+  </data>
+  <data name="BiosApcb" xml:space="preserve">
+    <value>BIOS (APCB)</value>
+  </data>
+  <data name="BiosOptions" xml:space="preserve">
+    <value>Параметры BIOS (загруженный APCB)</value>
+  </data>
+  <data name="BootedApcbInstance" xml:space="preserve">
+    <value>Загруженный экземпляр APCB</value>
+  </data>
+  <data name="BootedApcbNotFound" xml:space="preserve">
+    <value>0x{0:X} (не найден во флеш-памяти, показаны все записываемые APCB)</value>
+  </data>
+  <data name="BootedApcbUnknown" xml:space="preserve">
+    <value>неизвестно (показаны все записываемые APCB)</value>
+  </data>
+  <data name="Browse" xml:space="preserve">
+    <value>Обзор</value>
+  </data>
+  <data name="BrowseEllipsis" xml:space="preserve">
+    <value>Обзор...</value>
+  </data>
+  <data name="BundledPawnIoMissing" xml:space="preserve">
+    <value>Отсутствует встроенный установщик PawnIO.</value>
+  </data>
+  <data name="Burst" xml:space="preserve">
+    <value>Burst</value>
+  </data>
+  <data name="BusWidth" xml:space="preserve">
+    <value>Ширина шины</value>
+  </data>
+  <data name="ByteCount" xml:space="preserve">
+    <value>Байт: {0}</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Отмена</value>
+  </data>
+  <data name="Capacity" xml:space="preserve">
+    <value>Объём</value>
+  </data>
+  <data name="ChangedFromDefault" xml:space="preserve">
+    <value>Изменено относительно значения по умолчанию</value>
+  </data>
+  <data name="Changelog" xml:space="preserve">
+    <value>Список изменений</value>
+  </data>
+  <data name="ChangelogNotFound" xml:space="preserve">
+    <value>Список изменений не найден: {0}</value>
+  </data>
+  <data name="ChannelInterleave" xml:space="preserve">
+    <value>Чередование каналов</value>
+  </data>
+  <data name="ChannelShort" xml:space="preserve">
+    <value>Кан. {0}</value>
+  </data>
+  <data name="ChannelShortPState" xml:space="preserve">
+    <value>Кан. {0} P{1}</value>
+  </data>
+  <data name="ChannelTimings" xml:space="preserve">
+    <value>Тайминги каналов</value>
+  </data>
+  <data name="CheckForUpdate" xml:space="preserve">
+    <value>Проверить обновление</value>
+  </data>
+  <data name="CheckForUpdates" xml:space="preserve">
+    <value>Проверить обновления</value>
+  </data>
+  <data name="Checking" xml:space="preserve">
+    <value>Проверка...</value>
+  </data>
+  <data name="CheckingForUpdates" xml:space="preserve">
+    <value>Проверка обновлений...</value>
+  </data>
+  <data name="Checksum" xml:space="preserve">
+    <value>Контрольная сумма</value>
+  </data>
+  <data name="ChecksumBad" xml:space="preserve">
+    <value>Неверная</value>
+  </data>
+  <data name="ChecksumDownloadFailed" xml:space="preserve">
+    <value>Не удалось загрузить файл контрольной суммы.
+Обновление отменено по соображениям безопасности.</value>
+  </data>
+  <data name="ChecksumOk" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="ChooseExportSections" xml:space="preserve">
+    <value>Выберите разделы для включения</value>
+  </data>
+  <data name="ChooseVisibleSensors" xml:space="preserve">
+    <value>Выберите видимые датчики</value>
+  </data>
+  <data name="Class" xml:space="preserve">
+    <value>Класс</value>
+  </data>
+  <data name="Clipboard" xml:space="preserve">
+    <value>Буфер обмена</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>Закрыть</value>
+  </data>
+  <data name="CodeContributors" xml:space="preserve">
+    <value>Участники разработки: mann1x, Erruar, tsg2k2, deadfellow34, b1zya</value>
+  </data>
+  <data name="Collecting" xml:space="preserve">
+    <value>Сбор данных...</value>
+  </data>
+  <data name="CollectingSystemInfo" xml:space="preserve">
+    <value>Сбор сведений о системе...</value>
+  </data>
+  <data name="Components" xml:space="preserve">
+    <value>Компоненты</value>
+  </data>
+  <data name="ConfiguredSpeed" xml:space="preserve">
+    <value>Настроенная скорость</value>
+  </data>
+  <data name="ConfiguredVoltage" xml:space="preserve">
+    <value>Настроенное напряжение</value>
+  </data>
+  <data name="ConfirmAppUpdate" xml:space="preserve">
+    <value>Обновить приложение сейчас?</value>
+  </data>
+  <data name="ConfirmResetSettings" xml:space="preserve">
+    <value>Сбросить все настройки приложения к значениям по умолчанию?</value>
+  </data>
+  <data name="ConfirmResetTitle" xml:space="preserve">
+    <value>Подтверждение сброса</value>
+  </data>
+  <data name="Connecting" xml:space="preserve">
+    <value>Подключение...</value>
+  </data>
+  <data name="Continue" xml:space="preserve">
+    <value>Продолжить</value>
+  </data>
+  <data name="CopiedCharacterCount" xml:space="preserve">
+    <value>Скопировано в буфер обмена (символов: {0}).</value>
+  </data>
+  <data name="Copy" xml:space="preserve">
+    <value>Копировать</value>
+  </data>
+  <data name="CopyFailed" xml:space="preserve">
+    <value>Не удалось скопировать: {0}</value>
+  </data>
+  <data name="CopyReferenceId" xml:space="preserve">
+    <value>Копировать идентификатор</value>
+  </data>
+  <data name="CopyScreenshotFailed" xml:space="preserve">
+    <value>Не удалось скопировать снимок экрана в буфер обмена: {0}</value>
+  </data>
+  <data name="CopySelectedTab" xml:space="preserve">
+    <value>Копировать выбранную вкладку в буфер обмена</value>
+  </data>
+  <data name="CopyToClipboard" xml:space="preserve">
+    <value>Копировать в буфер обмена</value>
+  </data>
+  <data name="CopyVisibleTimings" xml:space="preserve">
+    <value>Копировать отображаемые тайминги в буфер обмена</value>
+  </data>
+  <data name="Core" xml:space="preserve">
+    <value>Ядро</value>
+  </data>
+  <data name="Core.AcpiRsdpChecksumFailed" xml:space="preserve">
+    <value>ACPI: проверка контрольной суммы RSDP не пройдена</value>
+  </data>
+  <data name="Core.AcpiRsdpNotFound" xml:space="preserve">
+    <value>ACPI: сигнатура RSDP не найдена</value>
+  </data>
+  <data name="Core.AcpiRsdpReadFailed" xml:space="preserve">
+    <value>ACPI: не удалось прочитать область RSDP</value>
+  </data>
+  <data name="Core.AcpiRsdpTruncated" xml:space="preserve">
+    <value>ACPI: RSDP обрезан в конце области</value>
+  </data>
+  <data name="Core.ApcbFlashReadFailed" xml:space="preserve">
+    <value>ошибка чтения флеш-памяти</value>
+  </data>
+  <data name="Core.ApcbGroupHeaderInvalid" xml:space="preserve">
+    <value>неверный заголовок группы по +0x{0:X}</value>
+  </data>
+  <data name="Core.ApcbHeaderSizeInvalid" xml:space="preserve">
+    <value>неверный размер заголовка</value>
+  </data>
+  <data name="Core.ApcbInvalidSignature" xml:space="preserve">
+    <value>не APCB</value>
+  </data>
+  <data name="Core.ApcbSizeMismatch" xml:space="preserve">
+    <value>размер APCB 0x{0:X} не помещается в слот 0x{1:X}</value>
+  </data>
+  <data name="Core.ApcbTypeHeaderInvalid" xml:space="preserve">
+    <value>неверный заголовок типа по +0x{0:X}</value>
+  </data>
+  <data name="Core.ApcbVersionUnsupported" xml:space="preserve">
+    <value>версия APCB 0x{0:X} не декодируется</value>
+  </data>
+  <data name="Core.ApobDriverUnavailable" xml:space="preserve">
+    <value>Драйвер APOB {0} недоступен.</value>
+  </data>
+  <data name="Core.ApobHeaderInvalid" xml:space="preserve">
+    <value>Не удалось разобрать заголовок APOB по адресу 0x{0:X8}.</value>
+  </data>
+  <data name="Core.ApobMainConfigMissing" xml:space="preserve">
+    <value>Основной блок конфигурации APOB не найден или не прошёл проверку.</value>
+  </data>
+  <data name="Core.ApobNoDriver" xml:space="preserve">
+    <value>Нет доступного драйвера APOB: не удалось загрузить ни модуль PawnIO AMDAPOB, ни драйвер ввода-вывода.</value>
+  </data>
+  <data name="Core.ApobNoEntries" xml:space="preserve">
+    <value>В таблице APOB не найдено корректных записей.</value>
+  </data>
+  <data name="Core.ApobNotFound" xml:space="preserve">
+    <value>Таблица APOB не найдена через драйвер {0}.</value>
+  </data>
+  <data name="Core.ApobRawHeaderSizeInvalid" xml:space="preserve">
+    <value>Неверный размер заголовка сырой таблицы.</value>
+  </data>
+  <data name="Core.ApobRawSignatureMissing" xml:space="preserve">
+    <value>Сырая таблица не начинается с сигнатуры APOB.</value>
+  </data>
+  <data name="Core.ApobReadFailed" xml:space="preserve">
+    <value>Не удалось прочитать таблицу APOB ({0} байт) по адресу 0x{1:X8} через драйвер {2}.</value>
+  </data>
+  <data name="Core.ApobReportBufferTooLarge" xml:space="preserve">
+    <value>Смещения и размеры данных APOB превышают поддерживаемую длину буфера.</value>
+  </data>
+  <data name="Core.ApobReportOffsetsOutOfRange" xml:space="preserve">
+    <value>Смещения данных APOB выходят за поддерживаемый диапазон.</value>
+  </data>
+  <data name="Core.ApobReportRawDataMissing" xml:space="preserve">
+    <value>В указанном отчёте отладки не найден раздел APOB 'Raw Data'.</value>
+  </data>
+  <data name="Core.ApobUnsupportedFamily" xml:space="preserve">
+    <value>Семейство CPU ({0}) не поддерживается разбором APOB; раскладка смещений не будет угадываться.</value>
+  </data>
+  <data name="Core.CpuInitFailed" xml:space="preserve">
+    <value>Не удалось инициализировать модуль CPU.</value>
+  </data>
+  <data name="Core.DllLoadFailed" xml:space="preserve">
+    <value>Не удаётся загрузить {0}</value>
+  </data>
+  <data name="Core.IoModuleInitFailed" xml:space="preserve">
+    <value>Ошибка инициализации модуля IO.</value>
+  </data>
+  <data name="Core.IsaBusTimeout" xml:space="preserve">
+    <value>Истекло время ожидания блокировки шины ISA ({0} мс).</value>
+  </data>
+  <data name="Core.NoDdr5Modules" xml:space="preserve">
+    <value>Модули DDR5 не найдены.</value>
+  </data>
+  <data name="Core.None" xml:space="preserve">
+    <value>Нет ошибки.</value>
+  </data>
+  <data name="Core.NotAmdCpu" xml:space="preserve">
+    <value>Не процессор AMD</value>
+  </data>
+  <data name="Core.PawnIoAmdModuleInitFailed" xml:space="preserve">
+    <value>Ошибка инициализации модуля PawnIO AMD.</value>
+  </data>
+  <data name="Core.PawnIoModuleFileNotFound" xml:space="preserve">
+    <value>Модуль PawnIO не найден: {0}</value>
+  </data>
+  <data name="Core.PawnIoNotInstalled" xml:space="preserve">
+    <value>PawnIO не установлен.</value>
+  </data>
+  <data name="Core.PawnIoResourceNotFound" xml:space="preserve">
+    <value>Встроенный ресурс '{0}' не найден.</value>
+  </data>
+  <data name="Core.PawnIoSmnModuleNotLoaded" xml:space="preserve">
+    <value>Не удалось загрузить модуль PawnIO Ryzen SMN. Убедитесь, что драйвер PawnIO установлен и запущен, а приложение работает от имени администратора.</value>
+  </data>
+  <data name="Core.PawnIoSmuModuleNotLoaded" xml:space="preserve">
+    <value>Не удалось загрузить модуль PawnIO Ryzen SMU. Убедитесь, что драйвер PawnIO установлен и запущен, а приложение работает от имени администратора.</value>
+  </data>
+  <data name="Core.PciBusTimeout" xml:space="preserve">
+    <value>Истекло время ожидания блокировки шины PCI ({0} мс).</value>
+  </data>
+  <data name="Core.PmTableReadFailed" xml:space="preserve">
+    <value>Не удалось прочитать таблицу PM (0x{0:X8}).</value>
+  </data>
+  <data name="Core.PmTableResolveFailed" xml:space="preserve">
+    <value>Не удалось определить таблицу PM (0x{0:X8}, возвращённые значения: {1}).</value>
+  </data>
+  <data name="Core.PowerTableInvalidSize" xml:space="preserve">
+    <value>Неверный размер таблицы.</value>
+  </data>
+  <data name="Core.SmbusTimeout" xml:space="preserve">
+    <value>Истекло время ожидания блокировки SMBus ({0} мс).</value>
+  </data>
+  <data name="Core.SpdReadFailed" xml:space="preserve">
+    <value>Не удалось прочитать SPD модуля DIMM по адресу 0x{0:X2}.</value>
+  </data>
+  <data name="Core.SpdReadIncomplete" xml:space="preserve">
+    <value>Не удалось прочитать SPD модуля DIMM по адресу 0x{0:X2} полностью.</value>
+  </data>
+  <data name="Core.WmiConnectFailed" xml:space="preserve">
+    <value>Не удалось подключиться к {0}</value>
+  </data>
+  <data name="Core.WmiServiceNotRunning" xml:space="preserve">
+    <value>Служба инструментария управления Windows не запущена</value>
+  </data>
+  <data name="CoreLoading" xml:space="preserve">
+    <value>Ядро: {0}</value>
+  </data>
+  <data name="CoreMap" xml:space="preserve">
+    <value>Карта ядер</value>
+  </data>
+  <data name="CoreStage.Aod" xml:space="preserve">
+    <value>AOD</value>
+  </data>
+  <data name="CoreStage.Apob" xml:space="preserve">
+    <value>APOB</value>
+  </data>
+  <data name="CoreStage.AsusWmi" xml:space="preserve">
+    <value>ASUS WMI</value>
+  </data>
+  <data name="CoreStage.Bclk" xml:space="preserve">
+    <value>BCLK</value>
+  </data>
+  <data name="CoreStage.Cpuid" xml:space="preserve">
+    <value>CPUID</value>
+  </data>
+  <data name="CoreStage.CpuTopology" xml:space="preserve">
+    <value>Топология CPU</value>
+  </data>
+  <data name="CoreStage.MemoryConfiguration" xml:space="preserve">
+    <value>Конфигурация памяти</value>
+  </data>
+  <data name="CoreStage.PawnIoModules" xml:space="preserve">
+    <value>Модули PawnIO</value>
+  </data>
+  <data name="CoreStage.PowerTable" xml:space="preserve">
+    <value>Таблица питания</value>
+  </data>
+  <data name="CoreStage.Smu" xml:space="preserve">
+    <value>SMU</value>
+  </data>
+  <data name="CoreStage.SmuTest" xml:space="preserve">
+    <value>Тест SMU</value>
+  </data>
+  <data name="CoreStage.SystemInfo" xml:space="preserve">
+    <value>Сведения о системе</value>
+  </data>
+  <data name="CornerRadius" xml:space="preserve">
+    <value>Скругление углов (Win 11)</value>
+  </data>
+  <data name="CpuNameError" xml:space="preserve">
+    <value>Ошибка получения имени CPU</value>
+  </data>
+  <data name="CreateDebugReportMenu" xml:space="preserve">
+    <value>_Создать, сохранить или отправить отчёт отладки...</value>
+  </data>
+  <data name="Current" xml:space="preserve">
+    <value>Текущее</value>
+  </data>
+  <data name="CurrentReadings" xml:space="preserve">
+    <value>Текущие показания</value>
+  </data>
+  <data name="CurrentVersion" xml:space="preserve">
+    <value>Текущая версия:</value>
+  </data>
+  <data name="Cycles" xml:space="preserve">
+    <value>Циклы</value>
+  </data>
+  <data name="DataA" xml:space="preserve">
+    <value>Данные A</value>
+  </data>
+  <data name="DataB" xml:space="preserve">
+    <value>Данные B</value>
+  </data>
+  <data name="DataRate" xml:space="preserve">
+    <value>Скорость передачи</value>
+  </data>
+  <data name="Debug" xml:space="preserve">
+    <value>Debug</value>
+  </data>
+  <data name="DebugMenu" xml:space="preserve">
+    <value>_Отладка</value>
+  </data>
+  <data name="DebugReport" xml:space="preserve">
+    <value>Отчёт отладки</value>
+  </data>
+  <data name="DebugReportGenerationFailed" xml:space="preserve">
+    <value>Ошибка при создании отчёта отладки:
+{0}</value>
+  </data>
+  <data name="DebugReportInstructions" xml:space="preserve">
+    <value>Нажмите кнопку Debug, чтобы создать отчёт.</value>
+  </data>
+  <data name="DebugReportSaved" xml:space="preserve">
+    <value>Отчёт отладки сохранён как {0}</value>
+  </data>
+  <data name="DebugReportSaveFailed" xml:space="preserve">
+    <value>Не удалось сохранить отчёт отладки в {0}:
+{1}</value>
+  </data>
+  <data name="DebugReportTimedOut" xml:space="preserve">
+    <value>Отчёт отладки не завершился вовремя; показаны собранные данные.</value>
+  </data>
+  <data name="DebugReportVersion" xml:space="preserve">
+    <value>Отчёт отладки v{0}</value>
+  </data>
+  <data name="DebugReportWindow" xml:space="preserve">
+    <value>Окно отчёта</value>
+  </data>
+  <data name="Decrease" xml:space="preserve">
+    <value>Уменьшить</value>
+  </data>
+  <data name="Default" xml:space="preserve">
+    <value>По умолчанию</value>
+  </data>
+  <data name="DefaultRadius" xml:space="preserve">
+    <value>Скругление по умолчанию</value>
+  </data>
+  <data name="DefaultTokens" xml:space="preserve">
+    <value>Токены по умолчанию</value>
+  </data>
+  <data name="DeleteLiveFileOnExit" xml:space="preserve">
+    <value>Удалять файл при закрытии ZenTimings</value>
+  </data>
+  <data name="DeleteLiveSnapshot" xml:space="preserve">
+    <value>Живой снимок теперь выключен.
+
+Удалить записанный файл?
+{0}</value>
+  </data>
+  <data name="DerivedByAmdOverclocking" xml:space="preserve">
+    <value>Вычислено AMD Overclocking из других параметров</value>
+  </data>
+  <data name="DescribeProblem" xml:space="preserve">
+    <value>Опишите проблему: что вы делали, что ожидали и что произошло вместо этого.</value>
+  </data>
+  <data name="DfeTraining" xml:space="preserve">
+    <value>Обучение DFE и 2D</value>
+  </data>
+  <data name="DfeTrainingDescription" xml:space="preserve">
+    <value>Настройки RX/TX DFE и RX2D/TX2D: параметр BIOS (загруженный APCB) рядом с тем, что APOB показывает об обучении</value>
+  </data>
+  <data name="DieDensity" xml:space="preserve">
+    <value>Плотность кристалла</value>
+  </data>
+  <data name="DifferencesOnly" xml:space="preserve">
+    <value>Только отличия</value>
+  </data>
+  <data name="Dimms" xml:space="preserve">
+    <value>Модули DIMM</value>
+  </data>
+  <data name="DimmSlot" xml:space="preserve">
+    <value>Слот DIMM</value>
+  </data>
+  <data name="DimmsPerChannel" xml:space="preserve">
+    <value>DIMM/канал</value>
+  </data>
+  <data name="DimmTemperature" xml:space="preserve">
+    <value>Темп. DIMM</value>
+  </data>
+  <data name="DisabledZero" xml:space="preserve">
+    <value>Выключено (0)</value>
+  </data>
+  <data name="DismissScreenshot" xml:space="preserve">
+    <value>Щёлкните или нажмите Esc, чтобы закрыть</value>
+  </data>
+  <data name="DonatePayPal" xml:space="preserve">
+    <value>Поддержать через _PayPal</value>
+  </data>
+  <data name="DonateRevolut" xml:space="preserve">
+    <value>Поддержать через _Revolut</value>
+  </data>
+  <data name="Done" xml:space="preserve">
+    <value>Готово</value>
+  </data>
+  <data name="DontCheckOnStartup" xml:space="preserve">
+    <value>Не проверять при запуске</value>
+  </data>
+  <data name="DontShowAgain" xml:space="preserve">
+    <value>Больше не показывать</value>
+  </data>
+  <data name="DownloadingUpdate" xml:space="preserve">
+    <value>Загрузка обновления...</value>
+  </data>
+  <data name="DownloadingVerificationFiles" xml:space="preserve">
+    <value>Загрузка файлов проверки...</value>
+  </data>
+  <data name="DramCaOdtHint" xml:space="preserve">
+    <value>DRAM CA ODT (MR11)</value>
+  </data>
+  <data name="DramCkCsOdtHint" xml:space="preserve">
+    <value>DRAM CK / CS ODT включено (MR17 ODTD-CK / ODTD-CS)</value>
+  </data>
+  <data name="DramDqOdtHint" xml:space="preserve">
+    <value>DRAM DQ ODT (MR11)</value>
+  </data>
+  <data name="DramMaker" xml:space="preserve">
+    <value>Производитель DRAM</value>
+  </data>
+  <data name="DramManufacturer" xml:space="preserve">
+    <value>Производитель DRAM</value>
+  </data>
+  <data name="DramNonTargetDqOdtHint" xml:space="preserve">
+    <value>DRAM non-target DQ ODT (MR11 / MR41)</value>
+  </data>
+  <data name="DramPullDownStrengthHint" xml:space="preserve">
+    <value>Сила pull-down драйвера DRAM (MR3)</value>
+  </data>
+  <data name="DramStepping" xml:space="preserve">
+    <value>Степпинг DRAM</value>
+  </data>
+  <data name="DramVrefCaHint" xml:space="preserve">
+    <value>DRAM VrefCA, с которого начинается обучение (MR12)</value>
+  </data>
+  <data name="DramVrefDqHint" xml:space="preserve">
+    <value>DRAM VrefDQ, с которого начинается обучение (MR14 / MR15)</value>
+  </data>
+  <data name="DramWckOdtHint" xml:space="preserve">
+    <value>DRAM WCK ODT (MR18)</value>
+  </data>
+  <data name="Driver" xml:space="preserve">
+    <value>Драйвер</value>
+  </data>
+  <data name="DriverCleanupBusy" xml:space="preserve">
+    <value>Драйвер inpoutx64 уже останавливается или используется. Очистка прервана.</value>
+  </data>
+  <data name="DriverCleanupDisabledService" xml:space="preserve">
+    <value>Служба драйвера inpoutx64 отключена.
+
+Скорее всего, её отключили намеренно: мерой безопасности Windows для этого драйвера или администратором. Удаление отменит это, и ZenTimings снова установит драйвер при следующем запуске.
+
+Всё равно удалить службу?</value>
+  </data>
+  <data name="DriverCleanupDisabledServiceYesNo" xml:space="preserve">
+    <value>Служба драйвера inpoutx64 отключена.
+
+Скорее всего, её отключили намеренно: мерой безопасности Windows для этого драйвера или администратором. Удаление отменит это, и ZenTimings снова установит драйвер при следующем запуске.
+
+Всё равно удалить службу?
+
+Да: удалить драйвер и его службу.
+Нет: оставить как есть.</value>
+  </data>
+  <data name="DriverCleanupFileKept" xml:space="preserve">
+    <value>Служба удалена, но файл драйвера удалить не удалось.</value>
+  </data>
+  <data name="DriverCleanupInUse" xml:space="preserve">
+    <value>Драйвер inpoutx64 оставлен установленным, так как его использует {0}.</value>
+  </data>
+  <data name="DriverCleanupRemoved" xml:space="preserve">
+    <value>Драйвер inpoutx64 успешно удалён.</value>
+  </data>
+  <data name="DriverCleanupScmOpenFailed" xml:space="preserve">
+    <value>Не удалось открыть диспетчер управления службами. Ошибка: {0}</value>
+  </data>
+  <data name="DriverCleanupServiceDeleteFailed" xml:space="preserve">
+    <value>Драйвер inpoutx64 остановлен, но службу удалить не удалось.</value>
+  </data>
+  <data name="DriverCleanupServiceOpenFailed" xml:space="preserve">
+    <value>Не удалось открыть службу inpoutx64. Ошибка: {0}</value>
+  </data>
+  <data name="DriverCleanupServiceQueryFailed" xml:space="preserve">
+    <value>Не удалось опросить службу inpoutx64. Ошибка: {0}</value>
+  </data>
+  <data name="DriverCleanupServiceRemovedFileKept" xml:space="preserve">
+    <value>Служба inpoutx64 удалена, но файл драйвера удалить не удалось.</value>
+  </data>
+  <data name="DriverCleanupStopFailed" xml:space="preserve">
+    <value>Не удалось остановить драйвер inpoutx64. Ошибка: {0}</value>
+  </data>
+  <data name="DriverCleanupStopTimeout" xml:space="preserve">
+    <value>Не удалось остановить драйвер inpoutx64. Возможно, его использует другое приложение. Очистка прервана.</value>
+  </data>
+  <data name="DriverError" xml:space="preserve">
+    <value>Ошибка драйвера</value>
+  </data>
+  <data name="DriverUpdateDescription" xml:space="preserve">
+    <value>Доступна новая версия драйвера PawnIO. Обновление обеспечивает лучшую производительность, стабильность и совместимость.</value>
+  </data>
+  <data name="DriverUpdateRestartHint" xml:space="preserve">
+    <value>Обновление может потребовать перезагрузки системы, но её можно отложить, выбрав 'Перезагрузить позже'. Приложение сначала удалит предыдущий драйвер, а затем установит новую версию.</value>
+  </data>
+  <data name="DriverUpdateTitle" xml:space="preserve">
+    <value>Доступно обновление драйвера PawnIO</value>
+  </data>
+  <data name="DumpApobMenu" xml:space="preserve">
+    <value>Дамп таблицы _APOB</value>
+  </data>
+  <data name="DumpingSpd" xml:space="preserve">
+    <value>Создание дампа SPD для {0}…</value>
+  </data>
+  <data name="DumpSpd" xml:space="preserve">
+    <value>Дамп SPD</value>
+  </data>
+  <data name="EccDetected" xml:space="preserve">
+    <value>Обнаружена память с коррекцией ошибок (ECC)</value>
+  </data>
+  <data name="EccEnabled" xml:space="preserve">
+    <value>ECC включён</value>
+  </data>
+  <data name="EmailHint" xml:space="preserve">
+    <value>Нужен, только если вы хотите получить ответ</value>
+  </data>
+  <data name="EnableAdvancedForDebug" xml:space="preserve">
+    <value>Функции отладки требуют расширенного режима.
+
+Включить его сейчас (приложение перезапустится автоматически)?</value>
+  </data>
+  <data name="EnabledOne" xml:space="preserve">
+    <value>Включено (1)</value>
+  </data>
+  <data name="EnableLiveSnapshot" xml:space="preserve">
+    <value>Включить файл живого снимка</value>
+  </data>
+  <data name="EndAddress" xml:space="preserve">
+    <value>Конец</value>
+  </data>
+  <data name="Entries" xml:space="preserve">
+    <value>Записи</value>
+  </data>
+  <data name="Error" xml:space="preserve">
+    <value>Ошибка</value>
+  </data>
+  <data name="ErrorsOnly" xml:space="preserve">
+    <value>Только ошибки</value>
+  </data>
+  <data name="Event" xml:space="preserve">
+    <value>Событие</value>
+  </data>
+  <data name="EventCount" xml:space="preserve">
+    <value>Событий: {0}</value>
+  </data>
+  <data name="EventLog" xml:space="preserve">
+    <value>Журнал событий</value>
+  </data>
+  <data name="EventLogSentence" xml:space="preserve">
+    <value>Журнал событий</value>
+  </data>
+  <data name="Exit" xml:space="preserve">
+    <value>Выход</value>
+  </data>
+  <data name="ExitMenu" xml:space="preserve">
+    <value>_Выход</value>
+  </data>
+  <data name="ExpoBadChecksum" xml:space="preserve">
+    <value>{0} (неверная контрольная сумма)</value>
+  </data>
+  <data name="ExpoProfileOneTaa" xml:space="preserve">
+    <value>Профиль 1 tAA</value>
+  </data>
+  <data name="ExpoProfileOneTck" xml:space="preserve">
+    <value>Профиль 1 tCK</value>
+  </data>
+  <data name="ExpoProfiles" xml:space="preserve">
+    <value>Профили EXPO</value>
+  </data>
+  <data name="ExpoRevision" xml:space="preserve">
+    <value>Ревизия EXPO</value>
+  </data>
+  <data name="Export" xml:space="preserve">
+    <value>Экспорт</value>
+  </data>
+  <data name="ExportAllTimings" xml:space="preserve">
+    <value>Тайминги, все каналы</value>
+  </data>
+  <data name="ExportAod" xml:space="preserve">
+    <value>Таблица AOD (DDR5 / LPDDR5)</value>
+  </data>
+  <data name="ExportApob" xml:space="preserve">
+    <value>Таблица APOB (DDR5 / LPDDR5)</value>
+  </data>
+  <data name="ExportBiosMemoryController" xml:space="preserve">
+    <value>Контроллер памяти BIOS (DDR4 / LPDDR4)</value>
+  </data>
+  <data name="ExportDimmReadings" xml:space="preserve">
+    <value>Напряжения и температуры DIMM (DDR5 / LPDDR5)</value>
+  </data>
+  <data name="ExportMemoryRegisters" xml:space="preserve">
+    <value>Регистры контроллера памяти (низкий уровень, DDR5 / LPDDR5)</value>
+  </data>
+  <data name="ExportMenu" xml:space="preserve">
+    <value>Экспорт...</value>
+  </data>
+  <data name="ExportPowerTable" xml:space="preserve">
+    <value>Таблица питания (частоты, напряжения SoC)</value>
+  </data>
+  <data name="ExportSaved" xml:space="preserve">
+    <value>Сохранено как {0}</value>
+  </data>
+  <data name="ExportSpd" xml:space="preserve">
+    <value>SPD, профили XMP/EXPO, настройка PMIC (DDR5 / LPDDR5)</value>
+  </data>
+  <data name="ExportSystem" xml:space="preserve">
+    <value>Система (CPU, плата, BIOS, SMU)</value>
+  </data>
+  <data name="ExpoVersion" xml:space="preserve">
+    <value>Версия EXPO</value>
+  </data>
+  <data name="ExtendedDriver" xml:space="preserve">
+    <value>Расширенный</value>
+  </data>
+  <data name="ExtractingUpdate" xml:space="preserve">
+    <value>Распаковка обновления...</value>
+  </data>
+  <data name="FewerThanTwoDfeTaps" xml:space="preserve">
+    <value>1 или выкл. (tap 2 не используется)</value>
+  </data>
+  <data name="FileMenu" xml:space="preserve">
+    <value>_Файл</value>
+  </data>
+  <data name="FileName" xml:space="preserve">
+    <value>Имя файла</value>
+  </data>
+  <data name="FileNotFound" xml:space="preserve">
+    <value>Файл не найден</value>
+  </data>
+  <data name="FileWriteFailed" xml:space="preserve">
+    <value>Ошибка записи файла:
+{0}</value>
+  </data>
+  <data name="Format" xml:space="preserve">
+    <value>Формат:</value>
+  </data>
+  <data name="FromAmdCbs" xml:space="preserve">
+    <value>Задано в меню AMD CBS</value>
+  </data>
+  <data name="FromAmdOverclocking" xml:space="preserve">
+    <value>Задано в меню AMD Overclocking</value>
+  </data>
+  <data name="FromOxideApcb" xml:space="preserve">
+    <value>Имя из amd-apcb от Oxide</value>
+  </data>
+  <data name="FullDesktop" xml:space="preserve">
+    <value>Весь рабочий стол</value>
+  </data>
+  <data name="General" xml:space="preserve">
+    <value>Общие</value>
+  </data>
+  <data name="Group" xml:space="preserve">
+    <value>Группа</value>
+  </data>
+  <data name="Hardware" xml:space="preserve">
+    <value>Оборудование</value>
+  </data>
+  <data name="Height" xml:space="preserve">
+    <value>Высота</value>
+  </data>
+  <data name="HeightWithHeatSpreader" xml:space="preserve">
+    <value>{0}, с радиатором</value>
+  </data>
+  <data name="HelpMenu" xml:space="preserve">
+    <value>_Справка</value>
+  </data>
+  <data name="HiddenValue" xml:space="preserve">
+    <value>(скрыто)</value>
+  </data>
+  <data name="Hide" xml:space="preserve">
+    <value>Скрыть</value>
+  </data>
+  <data name="HideAllFans" xml:space="preserve">
+    <value>Скрыть все вентиляторы</value>
+  </data>
+  <data name="HideAllTemperatures" xml:space="preserve">
+    <value>Скрыть все температуры</value>
+  </data>
+  <data name="HideAllVoltages" xml:space="preserve">
+    <value>Скрыть все напряжения</value>
+  </data>
+  <data name="HideAllZeroSensors" xml:space="preserve">
+    <value>Скрыть все датчики с нулевым значением</value>
+  </data>
+  <data name="HideSelected" xml:space="preserve">
+    <value>Скрыть выбранные</value>
+  </data>
+  <data name="HtmlFileFilter" xml:space="preserve">
+    <value>Файлы HTML (*.html)|*.html|Все файлы (*.*)|*.*</value>
+  </data>
+  <data name="ImpedanceTable" xml:space="preserve">
+    <value>Таблица импедансов</value>
+  </data>
+  <data name="IncludeErrorDetails" xml:space="preserve">
+    <value>Включить сведения об ошибке</value>
+  </data>
+  <data name="IncludeLegend" xml:space="preserve">
+    <value>Включить краткую легенду (помогает ИИ-ассистентам читать файл)</value>
+  </data>
+  <data name="IncludeScreenshot" xml:space="preserve">
+    <value>Включить снимок экрана</value>
+  </data>
+  <data name="IncludeSerialNumbers" xml:space="preserve">
+    <value>Включить серийные номера модулей памяти</value>
+  </data>
+  <data name="Increase" xml:space="preserve">
+    <value>Увеличить</value>
+  </data>
+  <data name="Info" xml:space="preserve">
+    <value>Сведения</value>
+  </data>
+  <data name="Initializing" xml:space="preserve">
+    <value>Инициализация...</value>
+  </data>
+  <data name="InpOutDriverNotResponding" xml:space="preserve">
+    <value>Драйвер ввода-вывода не отвечает или не загружен.</value>
+  </data>
+  <data name="InpOutDriverUnavailable" xml:space="preserve">
+    <value>{0}
+
+Без драйвера {1}. Остальная часть ZenTimings работает как обычно. Это сообщение можно снова включить в настройках.</value>
+  </data>
+  <data name="InstallPawnIo" xml:space="preserve">
+    <value>Установить PawnIO</value>
+  </data>
+  <data name="Instance" xml:space="preserve">
+    <value>Экземпляр</value>
+  </data>
+  <data name="Interleaved" xml:space="preserve">
+    <value>С чередованием</value>
+  </data>
+  <data name="InterleaveMode" xml:space="preserve">
+    <value>Режим чередования</value>
+  </data>
+  <data name="InterleaveModeDetails" xml:space="preserve">
+    <value>0x{0:X} (возможности 0x{1:X}, размер 0x{2:X})</value>
+  </data>
+  <data name="InvalidEmail" xml:space="preserve">
+    <value>Этот адрес электронной почты выглядит неверным. Исправьте его или оставьте поле пустым.</value>
+  </data>
+  <data name="IoDriver" xml:space="preserve">
+    <value>Драйвер IO</value>
+  </data>
+  <data name="IODriver.AntiCheatActive" xml:space="preserve">
+    <value>Запущен драйвер античита, который, вероятно, блокирует драйвер ввода-вывода: {0}.</value>
+  </data>
+  <data name="IODriver.DeviceAccessDenied" xml:space="preserve">
+    <value>Доступ к устройству InpOut запрещён, хотя ZenTimings запущен от имени администратора. Устройство ограничило другое приложение или античит.</value>
+  </data>
+  <data name="IODriver.DllBadImage" xml:space="preserve">
+    <value>{0} повреждён или не предназначен для этой версии Windows.</value>
+  </data>
+  <data name="IODriver.DllBlockedByAntivirus" xml:space="preserve">
+    <value>Антивирус заблокировал {0}.</value>
+  </data>
+  <data name="IODriver.DllBlockedByPolicy" xml:space="preserve">
+    <value>Windows заблокировала {0} политикой (Smart App Control, AppLocker или групповая политика).</value>
+  </data>
+  <data name="IODriver.DllDependencyMissing" xml:space="preserve">
+    <value>Не удалось загрузить {0}: отсутствует необходимая библиотека.</value>
+  </data>
+  <data name="IODriver.DllLoadFailed" xml:space="preserve">
+    <value>Не удалось загрузить {0}: {1}.</value>
+  </data>
+  <data name="IODriver.DllMissing" xml:space="preserve">
+    <value>{0} не найден в папке ZenTimings.</value>
+  </data>
+  <data name="IODriver.DriverBlockedByBlocklist" xml:space="preserve">
+    <value>Windows заблокировала загрузку драйвера InpOut. Драйвер, вероятно, находится в списке блокировки уязвимых драйверов Microsoft, который включён.</value>
+  </data>
+  <data name="IODriver.DriverBlockedByHvci" xml:space="preserve">
+    <value>Windows заблокировала загрузку драйвера InpOut. Целостность памяти (HVCI) включена и не допускает несовместимые с ней драйверы.</value>
+  </data>
+  <data name="IODriver.DriverBlockedByPolicy" xml:space="preserve">
+    <value>Windows заблокировала загрузку драйвера InpOut. Причиной может быть целостность памяти, список блокировки уязвимых драйверов или политика целостности кода.</value>
+  </data>
+  <data name="IODriver.DriverFileDeleted" xml:space="preserve">
+    <value>Файл драйвера InpOut отсутствует: он был удалён, вероятно, антивирусом.</value>
+  </data>
+  <data name="IODriver.DriverFileNotFound" xml:space="preserve">
+    <value>Файл драйвера InpOut, на который указывает служба, не найден.</value>
+  </data>
+  <data name="IODriver.DriverSignatureRejected" xml:space="preserve">
+    <value>Windows отклонила подпись файла драйвера InpOut (он не подписан, изменён или его сертификат подписи больше не принимается).</value>
+  </data>
+  <data name="IODriver.DriverStartFailed" xml:space="preserve">
+    <value>Не удалось запустить службу драйвера InpOut: {0}.</value>
+  </data>
+  <data name="IODriver.FixAntiCheatActive" xml:space="preserve">
+    <value>Закройте игру и её античит (или остановите его службу), затем перезапустите ZenTimings. Некоторые античиты остаются активными до перезагрузки компьютера.</value>
+  </data>
+  <data name="IODriver.FixDeviceAccessDenied" xml:space="preserve">
+    <value>Закройте другие программы мониторинга оборудования и античиты, затем перезагрузите компьютер.</value>
+  </data>
+  <data name="IODriver.FixDllBadImage" xml:space="preserve">
+    <value>Скачайте ZenTimings заново и замените всю папку.</value>
+  </data>
+  <data name="IODriver.FixDllBlockedByAntivirus" xml:space="preserve">
+    <value>Добавьте папку ZenTimings в исключения антивируса, восстановите файл из карантина и снова запустите ZenTimings.</value>
+  </data>
+  <data name="IODriver.FixDllBlockedByPolicy" xml:space="preserve">
+    <value>Отключите Smart App Control (Безопасность Windows &gt; Управление приложениями и браузером) или разрешите ZenTimings в политике, затем запустите его снова.</value>
+  </data>
+  <data name="IODriver.FixDllDependencyMissing" xml:space="preserve">
+    <value>Установите последний Microsoft Visual C++ Redistributable (x64) и убедитесь, что папка ZenTimings распакована полностью.</value>
+  </data>
+  <data name="IODriver.FixDllLoadFailed" xml:space="preserve">
+    <value>Скачайте ZenTimings заново, распакуйте в отдельную папку и запустите от имени администратора.</value>
+  </data>
+  <data name="IODriver.FixDllMissing" xml:space="preserve">
+    <value>Переустановите или заново распакуйте ZenTimings. Если файл продолжает пропадать, вероятно, его удаляет антивирус: добавьте папку ZenTimings в его исключения и восстановите файл.</value>
+  </data>
+  <data name="IODriver.FixDriverBlocked" xml:space="preserve">
+    <value>Чтобы разрешить драйвер, отключите целостность памяти (Безопасность Windows &gt; Безопасность устройства &gt; Изоляция ядра) и/или список блокировки уязвимых драйверов Microsoft, затем перезагрузите компьютер. Учтите, что эти защиты отключаются для всей системы, а не только для ZenTimings.</value>
+  </data>
+  <data name="IODriver.FixDriverFileDeleted" xml:space="preserve">
+    <value>Восстановите файл из карантина антивируса или перезапустите ZenTimings, чтобы драйвер был распакован снова, и добавьте папку ZenTimings в исключения антивируса.</value>
+  </data>
+  <data name="IODriver.FixDriverFileNotFound" xml:space="preserve">
+    <value>Перезапустите ZenTimings, чтобы драйвер был распакован снова. Если файл пропадает, вероятно, его удаляет антивирус.</value>
+  </data>
+  <data name="IODriver.FixDriverSignatureRejected" xml:space="preserve">
+    <value>Скачайте ZenTimings заново, чтобы получить неизменённый драйвер. Если проблема сохраняется, его может блокировать Smart App Control или целостность памяти (см. подробности).</value>
+  </data>
+  <data name="IODriver.FixDriverStartFailed" xml:space="preserve">
+    <value>Перезагрузите компьютер и запустите ZenTimings от имени администратора.</value>
+  </data>
+  <data name="IODriver.FixNotDetermined" xml:space="preserve">
+    <value>Закройте другие программы, использующие драйвер InpOut или WinIo (HWiNFO, OpenHardwareMonitor, игровые античиты), перезагрузите компьютер и запустите ZenTimings от имени администратора.</value>
+  </data>
+  <data name="IODriver.FixRecovered" xml:space="preserve">
+    <value>Перезапустите ZenTimings, чтобы использовать его.</value>
+  </data>
+  <data name="IODriver.FixRunAsAdministrator" xml:space="preserve">
+    <value>Закройте ZenTimings и запустите его снова через "Запуск от имени администратора".</value>
+  </data>
+  <data name="IODriver.FixRunningButNotAvailableAtStart" xml:space="preserve">
+    <value>Перезапустите ZenTimings. Если это повторяется, проверьте тип запуска службы (см. подробности) и что ещё запускает или останавливает драйвер.</value>
+  </data>
+  <data name="IODriver.FixRunningButNotResponding" xml:space="preserve">
+    <value>Другое приложение может удерживать драйвер в монопольном режиме, или он помечен на удаление. Закройте другие программы мониторинга оборудования; перезагрузка компьютера тоже помогает, но не обязательна.</value>
+  </data>
+  <data name="IODriver.FixServiceAccessDenied" xml:space="preserve">
+    <value>Закройте другие программы безопасности или античиты и перезагрузите компьютер.</value>
+  </data>
+  <data name="IODriver.FixServiceConfigChanged" xml:space="preserve">
+    <value>Верните настройку командой "sc config inpoutx64 start= demand" в командной строке администратора, затем снова запустите ZenTimings. Если в этом отказано, запустите uninstall_inpoutx64_driver.bat из папки ZenTimings от имени администратора, чтобы удалить службу драйвера.</value>
+  </data>
+  <data name="IODriver.FixServiceConfigChangedManaged" xml:space="preserve">
+    <value>Верните настройку командой "sc config inpoutx64 start= demand" в командной строке администратора, затем снова запустите ZenTimings. Если в этом отказано, обратитесь к ИТ-администратору (этот компьютер, похоже, управляется организацией), а не удаляйте службу самостоятельно.</value>
+  </data>
+  <data name="IODriver.FixServiceDisabled" xml:space="preserve">
+    <value>Если вы не отключали её сами, вероятно, это сделало обновление Windows или средство безопасности из-за известных проблем безопасности этого драйвера. Чтобы снова использовать драйвер, запустите от имени администратора uninstall_inpoutx64_driver.bat из папки ZenTimings или включите «Удалять драйвер inpoutx64 при закрытии» в разделе «Настройки» и закройте ZenTimings (перед удалением отключённой службы он спросит подтверждение). ZenTimings установит драйвер заново при следующем запуске. Делайте это, только если доверяете драйверу, так как это отменяет защиту.</value>
+  </data>
+  <data name="IODriver.FixServiceDisabledManaged" xml:space="preserve">
+    <value>Перед изменением обратитесь к ИТ-администратору: скорее всего, её отключили намеренно, и повторное включение или удаление обойдёт настройки вашей организации.</value>
+  </data>
+  <data name="IODriver.FixServiceNotCreated" xml:space="preserve">
+    <value>Перезагрузите компьютер и запустите ZenTimings от имени администратора. Если ошибка сохраняется, проверьте, что целостность памяти и список блокировки уязвимых драйверов Microsoft не блокируют драйвер (см. подробности).</value>
+  </data>
+  <data name="IODriver.FixServiceStartDenied" xml:space="preserve">
+    <value>Закройте программы безопасности или античиты и снова запустите ZenTimings.</value>
+  </data>
+  <data name="IODriver.FixWaitForDriverUser" xml:space="preserve">
+    <value>Закройте {0}: драйвер открыт в этой программе. Служба восстановится сама, когда все использующие её программы будут закрыты; затем снова запустите ZenTimings. Перезагрузка компьютера тоже помогает, но не обязательна. Если после их закрытия служба по-прежнему зависла, запустите uninstall_inpoutx64_driver.bat из папки ZenTimings от имени администратора, чтобы удалить службу драйвера.</value>
+  </data>
+  <data name="IODriver.FixWaitForDriverUserManaged" xml:space="preserve">
+    <value>Закройте {0}: драйвер открыт в этой программе. Служба восстановится сама, когда все использующие её программы будут закрыты; затем снова запустите ZenTimings. Перезагрузка компьютера тоже помогает, но не обязательна. Если после их закрытия служба по-прежнему зависла, обратитесь к ИТ-администратору (этот компьютер, похоже, управляется организацией), а не удаляйте службу самостоятельно.</value>
+  </data>
+  <data name="IODriver.FixWaitForDriverUsers" xml:space="preserve">
+    <value>Закройте программы, использующие драйверы ввода-вывода (HWiNFO, другие мониторы оборудования, другие окна ZenTimings, игровые античиты). Служба восстановится сама после их закрытия; затем снова запустите ZenTimings. Перезагрузка компьютера тоже помогает, но не обязательна. Если после их закрытия служба по-прежнему зависла, запустите uninstall_inpoutx64_driver.bat из папки ZenTimings от имени администратора, чтобы удалить службу драйвера.</value>
+  </data>
+  <data name="IODriver.FixWaitForDriverUsersManaged" xml:space="preserve">
+    <value>Закройте программы, использующие драйверы ввода-вывода (HWiNFO, другие мониторы оборудования, другие окна ZenTimings, игровые античиты). Служба восстановится сама после их закрытия; затем снова запустите ZenTimings. Перезагрузка компьютера тоже помогает, но не обязательна. Если после их закрытия служба по-прежнему зависла, обратитесь к ИТ-администратору (этот компьютер, похоже, управляется организацией), а не удаляйте службу самостоятельно.</value>
+  </data>
+  <data name="IODriver.NotAdministrator" xml:space="preserve">
+    <value>ZenTimings запущен не от имени администратора, поэтому драйвер ввода-вывода нельзя установить или открыть.</value>
+  </data>
+  <data name="IODriver.NotDetermined" xml:space="preserve">
+    <value>Драйвер ввода-вывода не загружен, и точную причину установить не удалось.</value>
+  </data>
+  <data name="IODriver.Recovered" xml:space="preserve">
+    <value>Служба драйвера InpOut была остановлена. Теперь её можно запустить.</value>
+  </data>
+  <data name="IODriver.RunningButNotAvailableAtStart" xml:space="preserve">
+    <value>Драйвер InpOut запущен и сейчас может быть открыт, но он был недоступен при запуске ZenTimings. Скорее всего, в тот момент он был остановлен или заблокирован и запустился позже.</value>
+  </data>
+  <data name="IODriver.RunningButNotResponding" xml:space="preserve">
+    <value>Служба драйвера InpOut запущена, но ZenTimings не удалось с ней связаться.</value>
+  </data>
+  <data name="IODriver.ServiceAccessDenied" xml:space="preserve">
+    <value>Доступ к службе драйвера InpOut запрещён, хотя ZenTimings запущен от имени администратора. Вероятно, её защищает средство безопасности или античит.</value>
+  </data>
+  <data name="IODriver.ServiceConfigChanged" xml:space="preserve">
+    <value>Служба драйвера InpOut остановлена и не может быть запущена: её тип запуска "{0}", а драйвер установлен для запуска по требованию. Другая программа или твик изменили настройки службы.</value>
+  </data>
+  <data name="IODriver.ServiceDisabled" xml:space="preserve">
+    <value>Служба драйвера InpOut отключена (тип запуска 4), поэтому Windows не загрузит её. Скорее всего, это сделано намеренно: мера безопасности Windows или Microsoft для этого драйвера, средство безопасности или администратор могут так отключать драйверы.</value>
+  </data>
+  <data name="IODriver.ServiceMarkedForDeletion" xml:space="preserve">
+    <value>Служба драйвера InpOut помечена на удаление, поэтому её нельзя запустить. Другое приложение удалило её, пока какая-то программа держала драйвер открытым.</value>
+  </data>
+  <data name="IODriver.ServiceNotCreated" xml:space="preserve">
+    <value>Служба драйвера InpOut не была создана. Возможно, её удалило другое приложение, или Windows либо средство безопасности отказались устанавливать драйвер.</value>
+  </data>
+  <data name="IODriver.ServiceStartDenied" xml:space="preserve">
+    <value>Windows отказала в запуске службы драйвера InpOut. Вероятно, средство безопасности или античит защищает диспетчер управления службами.</value>
+  </data>
+  <data name="IODriver.ServiceStopPending" xml:space="preserve">
+    <value>Служба драйвера InpOut находится в состоянии "останавливается", поэтому сейчас её нельзя использовать. Windows не может завершить остановку, пока какая-то программа держит драйвер открытым, например после того, как другое приложение попыталось его удалить.</value>
+  </data>
+  <data name="IODriverDetailLine" xml:space="preserve">
+    <value>- {0}</value>
+  </data>
+  <data name="IODriverFeature.BclkDetection" xml:space="preserve">
+    <value>определение BCLK недоступно</value>
+  </data>
+  <data name="IODriverFeature.MemoryImpedance" xml:space="preserve">
+    <value>значения импеданса памяти (ProcODT, RTT, силы драйверов) недоступны</value>
+  </data>
+  <data name="IODriverFeature.MemoryImpedanceBclkDetection" xml:space="preserve">
+    <value>значения импеданса памяти (ProcODT, RTT, силы драйверов) и определение BCLK недоступны</value>
+  </data>
+  <data name="IODriverHeadlineAndFix" xml:space="preserve">
+    <value>{0}
+
+{1}</value>
+  </data>
+  <data name="IODriverStartType.Automatic" xml:space="preserve">
+    <value>автоматически</value>
+  </data>
+  <data name="IODriverStartType.Boot" xml:space="preserve">
+    <value>при загрузке</value>
+  </data>
+  <data name="IODriverStartType.Disabled" xml:space="preserve">
+    <value>ОТКЛЮЧЕНА</value>
+  </data>
+  <data name="IODriverStartType.Manual" xml:space="preserve">
+    <value>вручную</value>
+  </data>
+  <data name="IODriverStartType.System" xml:space="preserve">
+    <value>системный</value>
+  </data>
+  <data name="IODriverStartType.Unknown" xml:space="preserve">
+    <value>неизвестно ({0})</value>
+  </data>
+  <data name="IODriverTextAndDetails" xml:space="preserve">
+    <value>{0}
+
+Подробности:
+{1}</value>
+  </data>
+  <data name="JedecBase" xml:space="preserve">
+    <value>База JEDEC</value>
+  </data>
+  <data name="JsonFileFilter" xml:space="preserve">
+    <value>Файлы JSON (*.json)|*.json|Все файлы (*.*)|*.*</value>
+  </data>
+  <data name="KnownTokens" xml:space="preserve">
+    <value>Известных токенов: {0} (AM5 / Phoenix / Strix CBS и AOD)</value>
+  </data>
+  <data name="Language" xml:space="preserve">
+    <value>Язык</value>
+  </data>
+  <data name="LanguageName" xml:space="preserve">
+    <value>Русский</value>
+  </data>
+  <data name="LanguageRestartHint" xml:space="preserve">
+    <value>Перезапустите ZenTimings, чтобы применить смену языка.</value>
+  </data>
+  <data name="LastMemoryTraining" xml:space="preserve">
+    <value>Последнее обучение памяти</value>
+  </data>
+  <data name="Later" xml:space="preserve">
+    <value>Позже</value>
+  </data>
+  <data name="LayoutProfile" xml:space="preserve">
+    <value>Профиль раскладки</value>
+  </data>
+  <data name="LeaveServiceAsIs" xml:space="preserve">
+    <value>Оставить как есть</value>
+  </data>
+  <data name="LegacyDriver" xml:space="preserve">
+    <value>Устаревший</value>
+  </data>
+  <data name="LiveSnapshot" xml:space="preserve">
+    <value>Живой снимок</value>
+  </data>
+  <data name="LiveSnapshotActiveHint" xml:space="preserve">
+    <value>Живой снимок включён, нажмите, чтобы изменить
+{0}
+Записывается при автообновлении, не чаще раза в {1:0.#} с</value>
+  </data>
+  <data name="LiveSnapshotDescription" xml:space="preserve">
+    <value>По умолчанию выключено. Когда включено, файл перезаписывается вместе с обновлением главного окна (автообновление в расширенном режиме), без дополнительных чтений оборудования. Выключите здесь и нажмите OK, чтобы прекратить запись и удалить файл.</value>
+  </data>
+  <data name="LiveSnapshotFile" xml:space="preserve">
+    <value>Файл живого снимка</value>
+  </data>
+  <data name="LiveSnapshotFileCollision" xml:space="preserve">
+    <value>{0} уже существует и не является снимком ZenTimings, выберите другое имя файла.</value>
+  </data>
+  <data name="LiveSnapshotFolder" xml:space="preserve">
+    <value>Папка для файла живого снимка</value>
+  </data>
+  <data name="LiveSnapshotInterval" xml:space="preserve">
+    <value>Записывать не чаще чем раз в</value>
+  </data>
+  <data name="LiveSnapshotIntervalRange" xml:space="preserve">
+    <value>Интервал должен быть от {0} до {1} секунд.</value>
+  </data>
+  <data name="LiveSnapshotInvalidName" xml:space="preserve">
+    <value>Это имя файла использовать нельзя, попробуйте "{0}".</value>
+  </data>
+  <data name="LiveSnapshotLinkedFolder" xml:space="preserve">
+    <value>{0} является ссылкой, запись в неё отклонена.</value>
+  </data>
+  <data name="LiveSnapshotMenu" xml:space="preserve">
+    <value>Файл живого снимка...</value>
+  </data>
+  <data name="LiveSnapshotPrivacyHint" xml:space="preserve">
+    <value>Серийные номера никогда не записываются в файл. Любой, кто может записывать в выбранную папку, может подменить файл; храните его в доверенной папке, если на него полагаются другие программы.</value>
+  </data>
+  <data name="LiveSnapshotUseAppFolder" xml:space="preserve">
+    <value>Записывать файл рядом с ZenTimings</value>
+  </data>
+  <data name="LiveSnapshotWriteFailed" xml:space="preserve">
+    <value>Не удалось записать файл живого снимка.
+{0}</value>
+  </data>
+  <data name="LoadAdvancedTimingsError" xml:space="preserve">
+    <value>Не удалось загрузить расширенные тайминги:
+{0}</value>
+  </data>
+  <data name="LoadAdvancedTimingsFailed" xml:space="preserve">
+    <value>Не удалось загрузить расширенные тайминги.</value>
+  </data>
+  <data name="Loading" xml:space="preserve">
+    <value>Загрузка...</value>
+  </data>
+  <data name="LoadModuleDataFailed" xml:space="preserve">
+    <value>Ошибка загрузки данных модуля:
+{0}</value>
+  </data>
+  <data name="LoadModulesFailed" xml:space="preserve">
+    <value>Ошибка загрузки модулей: {0}</value>
+  </data>
+  <data name="Location" xml:space="preserve">
+    <value>Расположение</value>
+  </data>
+  <data name="Logical" xml:space="preserve">
+    <value>Логические</value>
+  </data>
+  <data name="LogicalCore" xml:space="preserve">
+    <value>Логическое ядро</value>
+  </data>
+  <data name="MainWindowContents" xml:space="preserve">
+    <value>Что показывает главное окно</value>
+  </data>
+  <data name="ManageSensors" xml:space="preserve">
+    <value>Управление датчиками</value>
+  </data>
+  <data name="Manufactured" xml:space="preserve">
+    <value>Дата выпуска</value>
+  </data>
+  <data name="Manufacturer" xml:space="preserve">
+    <value>Производитель</value>
+  </data>
+  <data name="Max" xml:space="preserve">
+    <value>Макс.</value>
+  </data>
+  <data name="Maximize" xml:space="preserve">
+    <value>Развернуть</value>
+  </data>
+  <data name="MbistResult" xml:space="preserve">
+    <value>Результат MBIST</value>
+  </data>
+  <data name="MemoryBoost" xml:space="preserve">
+    <value>Memory boost</value>
+  </data>
+  <data name="MemoryConfiguration" xml:space="preserve">
+    <value>Конфигурация памяти</value>
+  </data>
+  <data name="MemoryController" xml:space="preserve">
+    <value>Контроллер памяти</value>
+  </data>
+  <data name="MemoryControllerReadFailed" xml:space="preserve">
+    <value>Не удалось прочитать конфигурацию контроллера памяти.</value>
+  </data>
+  <data name="MemoryMap" xml:space="preserve">
+    <value>Карта памяти</value>
+  </data>
+  <data name="MemoryModule" xml:space="preserve">
+    <value>Модуль</value>
+  </data>
+  <data name="MemoryModules" xml:space="preserve">
+    <value>Модули памяти</value>
+  </data>
+  <data name="MemoryProfileExpo" xml:space="preserve">
+    <value>Профиль памяти (EXPO)</value>
+  </data>
+  <data name="MemoryPstateHint" xml:space="preserve">
+    <value>P-state памяти, в котором работает контроллер памяти (P0 = полная скорость); APU в простое переключаются на более низкие</value>
+  </data>
+  <data name="MemorySettings" xml:space="preserve">
+    <value>Настройки памяти</value>
+  </data>
+  <data name="MemorySpeed" xml:space="preserve">
+    <value>Скорость</value>
+  </data>
+  <data name="MemoryTimings" xml:space="preserve">
+    <value>Тайминги памяти</value>
+  </data>
+  <data name="MemoryType" xml:space="preserve">
+    <value>Тип памяти</value>
+  </data>
+  <data name="MemoryTypeEccCapable" xml:space="preserve">
+    <value>{0}, поддержка ECC</value>
+  </data>
+  <data name="Min" xml:space="preserve">
+    <value>Мин.</value>
+  </data>
+  <data name="Minimize" xml:space="preserve">
+    <value>Свернуть</value>
+  </data>
+  <data name="MinimizeToTray" xml:space="preserve">
+    <value>Сворачивать в трей</value>
+  </data>
+  <data name="Missing" xml:space="preserve">
+    <value>отсутствует</value>
+  </data>
+  <data name="Mode" xml:space="preserve">
+    <value>Режим</value>
+  </data>
+  <data name="ModuleManufacturer" xml:space="preserve">
+    <value>Производитель модуля</value>
+  </data>
+  <data name="Modules" xml:space="preserve">
+    <value>Модули</value>
+  </data>
+  <data name="ModulesAndThermalSensorsLoaded" xml:space="preserve">
+    <value>Загружено модулей: {0} - датчиков температуры: {1}</value>
+  </data>
+  <data name="ModulesLoaded" xml:space="preserve">
+    <value>Загружено модулей: {0}</value>
+  </data>
+  <data name="ModulesLoadedLimitedInfo" xml:space="preserve">
+    <value>Загружено модулей: {0} - ограниченные сведения (нет данных SPD/PMIC)</value>
+  </data>
+  <data name="ModuleType" xml:space="preserve">
+    <value>Тип модуля</value>
+  </data>
+  <data name="MotherboardSensors" xml:space="preserve">
+    <value>Датчики материнской платы</value>
+  </data>
+  <data name="MotherboardUnavailable" xml:space="preserve">
+    <value>Материнская плата: н/д</value>
+  </data>
+  <data name="Name" xml:space="preserve">
+    <value>Имя</value>
+  </data>
+  <data name="Names" xml:space="preserve">
+    <value>Имена</value>
+  </data>
+  <data name="NewVersionAvailable" xml:space="preserve">
+    <value>Доступна новая версия {0}.
+У вас версия {1}.</value>
+  </data>
+  <data name="No" xml:space="preserve">
+    <value>Нет</value>
+  </data>
+  <data name="NoApcbOptions" xml:space="preserve">
+    <value>Загруженный APCB не содержит токенов параметров (все параметры в Auto).</value>
+  </data>
+  <data name="NoBackupApcb" xml:space="preserve">
+    <value>нет резервного APCB</value>
+  </data>
+  <data name="NoData" xml:space="preserve">
+    <value>Нет данных</value>
+  </data>
+  <data name="NoDimmSlotSelected" xml:space="preserve">
+    <value>Слот DIMM не выбран.</value>
+  </data>
+  <data name="NoEvents" xml:space="preserve">
+    <value>Нет событий</value>
+  </data>
+  <data name="NoMemoryTimings" xml:space="preserve">
+    <value>Тайминги памяти недоступны.</value>
+  </data>
+  <data name="NoModulesDetected" xml:space="preserve">
+    <value>Модули памяти не обнаружены</value>
+  </data>
+  <data name="NoModuleTelemetry" xml:space="preserve">
+    <value>Нет данных телеметрии для этого модуля</value>
+  </data>
+  <data name="None" xml:space="preserve">
+    <value>Нет</value>
+  </data>
+  <data name="NonZeroByteCount" xml:space="preserve">
+    <value>Ненулевых байт: {0}</value>
+  </data>
+  <data name="NoRadius" xml:space="preserve">
+    <value>Без скругления</value>
+  </data>
+  <data name="NoSectionsSelected" xml:space="preserve">
+    <value>Ничего не выбрано.</value>
+  </data>
+  <data name="NoSensorsAvailable" xml:space="preserve">
+    <value>В этой системе нет доступных датчиков</value>
+  </data>
+  <data name="NoSpdData" xml:space="preserve">
+    <value>Данные SPD недоступны.</value>
+  </data>
+  <data name="NotAvailable" xml:space="preserve">
+    <value>Недоступно</value>
+  </data>
+  <data name="NotAvailableShort" xml:space="preserve">
+    <value>н/д</value>
+  </data>
+  <data name="NoTimingProfiles" xml:space="preserve">
+    <value>Профили таймингов недоступны.</value>
+  </data>
+  <data name="NotInApob" xml:space="preserve">
+    <value>нет в APOB</value>
+  </data>
+  <data name="NotNow" xml:space="preserve">
+    <value>Не сейчас</value>
+  </data>
+  <data name="NotSet" xml:space="preserve">
+    <value>Не задано</value>
+  </data>
+  <data name="NoUpdateData" xml:space="preserve">
+    <value>Данные не получены.</value>
+  </data>
+  <data name="OdtDriveStrength" xml:space="preserve">
+    <value>ODT и сила драйверов</value>
+  </data>
+  <data name="OdtDriveStrengthByBlock" xml:space="preserve">
+    <value>ODT и сила драйверов по блокам таймингов</value>
+  </data>
+  <data name="Off" xml:space="preserve">
+    <value>Выкл.</value>
+  </data>
+  <data name="OfferCrashReport" xml:space="preserve">
+    <value>ZenTimings неожиданно завершил работу {0}.
+
+Отправить отчёт отладки разработчику?</value>
+  </data>
+  <data name="OfferErrorReport" xml:space="preserve">
+    <value>{0}
+
+Вы можете отправить отчёт отладки разработчику, чтобы помочь это исправить.</value>
+  </data>
+  <data name="Offset" xml:space="preserve">
+    <value>Смещение</value>
+  </data>
+  <data name="OK" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="OpenApcbFailed" xml:space="preserve">
+    <value>Ошибка открытия APCB:
+{0}</value>
+  </data>
+  <data name="OpenApobFailed" xml:space="preserve">
+    <value>Ошибка открытия APOB:
+{0}</value>
+  </data>
+  <data name="OpenChangelogFailed" xml:space="preserve">
+    <value>Не удалось открыть список изменений: {0}</value>
+  </data>
+  <data name="OpenDebugReport" xml:space="preserve">
+    <value>Открыть отчёт отладки ZenTimings</value>
+  </data>
+  <data name="OpenDebugReportFailed" xml:space="preserve">
+    <value>Ошибка открытия отчёта отладки:
+{0}</value>
+  </data>
+  <data name="OpenDebugReportMenu" xml:space="preserve">
+    <value>_Открыть отчёт отладки (бета)...</value>
+  </data>
+  <data name="OpenFolder" xml:space="preserve">
+    <value>Открыть папку</value>
+  </data>
+  <data name="OpenGitHub" xml:space="preserve">
+    <value>Открыть страницу GitHub</value>
+  </data>
+  <data name="OpenLinkFailed" xml:space="preserve">
+    <value>Не удалось открыть {0} {1}</value>
+  </data>
+  <data name="OpenSensorsFailed" xml:space="preserve">
+    <value>Ошибка открытия окна датчиков:
+{0}</value>
+  </data>
+  <data name="OpenSpdFailed" xml:space="preserve">
+    <value>Ошибка открытия сведений SPD:
+{0}</value>
+  </data>
+  <data name="Option" xml:space="preserve">
+    <value>Параметр</value>
+  </data>
+  <data name="OptionalEmail" xml:space="preserve">
+    <value>Эл. почта (необязательно)</value>
+  </data>
+  <data name="Options" xml:space="preserve">
+    <value>Настройки</value>
+  </data>
+  <data name="OptionsMenu" xml:space="preserve">
+    <value>_Настройки</value>
+  </data>
+  <data name="Overview" xml:space="preserve">
+    <value>Обзор</value>
+  </data>
+  <data name="Package" xml:space="preserve">
+    <value>Корпус</value>
+  </data>
+  <data name="PartNumber" xml:space="preserve">
+    <value>Номер детали</value>
+  </data>
+  <data name="PawnIoInstallerExitCode" xml:space="preserve">
+    <value>Установщик PawnIO завершился с кодом {0}.</value>
+  </data>
+  <data name="PawnIoInstallerStartFailed" xml:space="preserve">
+    <value>Не удалось запустить установщик PawnIO.</value>
+  </data>
+  <data name="PawnIoInstallFailed" xml:space="preserve">
+    <value>Не удалось установить PawnIO.
+{0}</value>
+  </data>
+  <data name="PawnIoInstallPrompt" xml:space="preserve">
+    <value>ZenTimings считывает тайминги памяти и датчики через драйвер PawnIO, который не установлен в этой системе.
+
+Установить встроенный PawnIO{0} сейчас? Откроется установщик PawnIO, а ZenTimings перезапустится по его завершении.
+
+Без драйвера ZenTimings не может работать и будет закрыт.
+
+PawnIO — программа с открытым исходным кодом: {1}</value>
+  </data>
+  <data name="PawnIoRequired" xml:space="preserve">
+    <value>Требуется драйвер PawnIO</value>
+  </data>
+  <data name="Physical" xml:space="preserve">
+    <value>Физические</value>
+  </data>
+  <data name="Plugins" xml:space="preserve">
+    <value>Плагины</value>
+  </data>
+  <data name="PmicHighTemperature" xml:space="preserve">
+    <value>Макс. темп. PMIC</value>
+  </data>
+  <data name="PmicTemperature" xml:space="preserve">
+    <value>Темп. PMIC</value>
+  </data>
+  <data name="PmicVendorRevision" xml:space="preserve">
+    <value>{0} rev {1}</value>
+  </data>
+  <data name="PmuTrainingFailure" xml:space="preserve">
+    <value>Сбой обучения PMU</value>
+  </data>
+  <data name="PngFileFilter" xml:space="preserve">
+    <value>файлы png (*.png)|*.png|Все файлы (*.*)|*.*</value>
+  </data>
+  <data name="PowerTableError" xml:space="preserve">
+    <value>Ошибка таблицы питания!</value>
+  </data>
+  <data name="PowerTableInitFailed" xml:space="preserve">
+    <value>Не удалось инициализировать таблицу питания.
+
+Закройте приложение и попробуйте снова. Если проблема сохраняется, попробуйте перезагрузить систему.</value>
+  </data>
+  <data name="PowerTableSkipped" xml:space="preserve">
+    <value>Не удалось получить таблицу питания.
+Пропуск.</value>
+  </data>
+  <data name="PreparingUpdate" xml:space="preserve">
+    <value>Подготовка обновления...</value>
+  </data>
+  <data name="PrintSerialNumbers" xml:space="preserve">
+    <value>Показывать серийные номера</value>
+  </data>
+  <data name="ProcessorOdtPullDownHint" xml:space="preserve">
+    <value>Импеданс ODT процессора, pull-down</value>
+  </data>
+  <data name="ProcessorOdtPullUpHint" xml:space="preserve">
+    <value>Импеданс ODT процессора, pull-up</value>
+  </data>
+  <data name="Profiles" xml:space="preserve">
+    <value>Профили</value>
+  </data>
+  <data name="Rank" xml:space="preserve">
+    <value>Ранг</value>
+  </data>
+  <data name="RawCard" xml:space="preserve">
+    <value>Raw card</value>
+  </data>
+  <data name="ReadingApcb" xml:space="preserve">
+    <value>Чтение APCB из SPI flash...</value>
+  </data>
+  <data name="ReadingPowerTable" xml:space="preserve">
+    <value>Чтение таблицы питания</value>
+  </data>
+  <data name="ReadingPowerTableElapsed" xml:space="preserve">
+    <value>Чтение таблицы питания ({0} с)</value>
+  </data>
+  <data name="ReadingSpd" xml:space="preserve">
+    <value>Чтение данных SPD…</value>
+  </data>
+  <data name="ReadSpdFailed" xml:space="preserve">
+    <value>Ошибка чтения SPD: {0}</value>
+  </data>
+  <data name="ReadSpdWarning" xml:space="preserve">
+    <value>Предупреждение: не удалось прочитать данные SPD - {0}</value>
+  </data>
+  <data name="Ready" xml:space="preserve">
+    <value>Готово</value>
+  </data>
+  <data name="ReferenceId" xml:space="preserve">
+    <value>Идентификатор</value>
+  </data>
+  <data name="ReferenceIdHint" xml:space="preserve">
+    <value>Укажите этот идентификатор, если будете обращаться по проблеме на GitHub или форумах.</value>
+  </data>
+  <data name="RefreshingPartialSpd" xml:space="preserve">
+    <value>Обнаружен неполный SPD, обновление…</value>
+  </data>
+  <data name="RefreshMode" xml:space="preserve">
+    <value>Режим</value>
+  </data>
+  <data name="RefreshSensorsFailed" xml:space="preserve">
+    <value>Ошибка обновления датчиков: {0}</value>
+  </data>
+  <data name="RefreshTelemetryFailed" xml:space="preserve">
+    <value>Ошибка обновления телеметрии: {0}</value>
+  </data>
+  <data name="Register" xml:space="preserve">
+    <value>Регистр</value>
+  </data>
+  <data name="ReleaseChannel" xml:space="preserve">
+    <value>Канал выпусков</value>
+  </data>
+  <data name="RemoveService" xml:space="preserve">
+    <value>Удалить службу</value>
+  </data>
+  <data name="ReportAdvancedModeOff" xml:space="preserve">
+    <value>Расширенный режим выключен, поэтому таблица питания, APOB, AOD и данные AGESA не входят в отчёт.</value>
+  </data>
+  <data name="ReportCopyFailed" xml:space="preserve">
+    <value>Отчёт отправлен, но сохранить копию не удалось</value>
+  </data>
+  <data name="ReportCopySaved" xml:space="preserve">
+    <value>Копия отчёта сохранена</value>
+  </data>
+  <data name="ReportCopySaveFailed" xml:space="preserve">
+    <value>Не удалось сохранить отправленный отчёт: {0}</value>
+  </data>
+  <data name="ReportErrorDetailsHint" xml:space="preserve">
+    <value>Сообщение об ошибке и соответствующие строки журнала сбоев, добавленные в конец отчёта.</value>
+  </data>
+  <data name="ReportFileFilter" xml:space="preserve">
+    <value>Текстовые файлы (*.txt;*.log)|*.txt;*.log|Все файлы (*.*)|*.*</value>
+  </data>
+  <data name="ReportIntro" xml:space="preserve">
+    <value>Отчёт отправляется напрямую разработчику ZenTimings и помогает найти причину проблемы.</value>
+  </data>
+  <data name="ReportPrivacyHint" xml:space="preserve">
+    <value>Отправляется только то, что показано выше. Серийные номера включаются, только если при создании отчёта был включён параметр 'Показывать серийные номера'.</value>
+  </data>
+  <data name="ReportProblem" xml:space="preserve">
+    <value>Сообщить о проблеме...</value>
+  </data>
+  <data name="ReportProblemMenu" xml:space="preserve">
+    <value>_Сообщить о проблеме...</value>
+  </data>
+  <data name="ReportRateLimit" xml:space="preserve">
+    <value>С вашего подключения отправлено слишком много отчётов. Попробуйте позже.</value>
+  </data>
+  <data name="ReportScreenshotFailed" xml:space="preserve">
+    <value>Не удалось сделать снимок главного окна.</value>
+  </data>
+  <data name="ReportScreenshotHint" xml:space="preserve">
+    <value>Изображение главного окна, чтобы разработчик видел то же, что и вы.</value>
+  </data>
+  <data name="ReportSendFailed" xml:space="preserve">
+    <value>Не удалось отправить отчёт: {0}</value>
+  </data>
+  <data name="ReportSent" xml:space="preserve">
+    <value>Отчёт отправлен</value>
+  </data>
+  <data name="ReportServerError" xml:space="preserve">
+    <value>Сервер вернул ошибку ({0}).</value>
+  </data>
+  <data name="ReportServerTimeout" xml:space="preserve">
+    <value>Сервер не ответил вовремя. Попробуйте позже.</value>
+  </data>
+  <data name="ReportServerUnavailable" xml:space="preserve">
+    <value>Не удалось связаться с сервером. Проверьте подключение к интернету и попробуйте снова.</value>
+  </data>
+  <data name="ReportTextSize" xml:space="preserve">
+    <value>{0} текста</value>
+  </data>
+  <data name="ReportThankYou" xml:space="preserve">
+    <value>Спасибо! Разработчик изучит проблему.</value>
+  </data>
+  <data name="ReportThankYouWithEmail" xml:space="preserve">
+    <value>Спасибо! Разработчик изучит проблему и может связаться с вами по электронной почте.</value>
+  </data>
+  <data name="ReportUnexpectedResponse" xml:space="preserve">
+    <value>Сервер прислал неожиданный ответ.</value>
+  </data>
+  <data name="RequiresWindows11" xml:space="preserve">
+    <value>Требуется Windows 11</value>
+  </data>
+  <data name="ResetSettings" xml:space="preserve">
+    <value>Сбросить</value>
+  </data>
+  <data name="ResetStats" xml:space="preserve">
+    <value>Сбросить статистику</value>
+  </data>
+  <data name="ResizeWindowHint" xml:space="preserve">
+    <value>Двойной щелчок — автоподбор, перетаскивание — изменение размера</value>
+  </data>
+  <data name="Resources" xml:space="preserve">
+    <value>Ресурсы</value>
+  </data>
+  <data name="Restart" xml:space="preserve">
+    <value>Перезапустить</value>
+  </data>
+  <data name="RestartFailed" xml:space="preserve">
+    <value>Не удалось перезапустить {0}.
+{1}</value>
+  </data>
+  <data name="RestoreWindow" xml:space="preserve">
+    <value>Восстановить</value>
+  </data>
+  <data name="RowColumnAddressBits" xml:space="preserve">
+    <value>Бит строк: {0} / столбцов: {1}</value>
+  </data>
+  <data name="Save" xml:space="preserve">
+    <value>Сохранить</value>
+  </data>
+  <data name="SaveAs" xml:space="preserve">
+    <value>Сохранить как</value>
+  </data>
+  <data name="SaveAsMenu" xml:space="preserve">
+    <value>Сохранить как...</value>
+  </data>
+  <data name="SaveEllipsis" xml:space="preserve">
+    <value>Сохранить...</value>
+  </data>
+  <data name="SaveFailed" xml:space="preserve">
+    <value>Не удалось сохранить: {0}</value>
+  </data>
+  <data name="SaveScreenshotFailed" xml:space="preserve">
+    <value>Не удалось сохранить снимок экрана: {0}</value>
+  </data>
+  <data name="SaveSettingsFailed" xml:space="preserve">
+    <value>Не удалось сохранить настройки в файл!</value>
+  </data>
+  <data name="SaveWindowPosition" xml:space="preserve">
+    <value>Сохранять положение при закрытии</value>
+  </data>
+  <data name="Screenshot" xml:space="preserve">
+    <value>Снимок экрана</value>
+  </data>
+  <data name="ScreenshotCopied" xml:space="preserve">
+    <value>Снимок экрана скопирован в буфер обмена.</value>
+  </data>
+  <data name="ScreenshotTitle" xml:space="preserve">
+    <value>Снимок экрана ZenTimings</value>
+  </data>
+  <data name="SdramWidth" xml:space="preserve">
+    <value>Ширина SDRAM</value>
+  </data>
+  <data name="SearchTimings" xml:space="preserve">
+    <value>Поиск таймингов...</value>
+  </data>
+  <data name="Second" xml:space="preserve">
+    <value>с</value>
+  </data>
+  <data name="Seconds" xml:space="preserve">
+    <value>с</value>
+  </data>
+  <data name="SelectScreenshotFolder" xml:space="preserve">
+    <value>Выберите папку для сохранения снимков экрана</value>
+  </data>
+  <data name="Send" xml:space="preserve">
+    <value>Отправить</value>
+  </data>
+  <data name="SendDebugReport" xml:space="preserve">
+    <value>Отправить отчёт отладки</value>
+  </data>
+  <data name="SendEllipsis" xml:space="preserve">
+    <value>Отправить...</value>
+  </data>
+  <data name="Sending" xml:space="preserve">
+    <value>Отправка...</value>
+  </data>
+  <data name="SendReportEllipsis" xml:space="preserve">
+    <value>Отправить отчёт...</value>
+  </data>
+  <data name="SendToDeveloper" xml:space="preserve">
+    <value>Отправить разработчику</value>
+  </data>
+  <data name="Sensor" xml:space="preserve">
+    <value>Датчик</value>
+  </data>
+  <data name="Sensors" xml:space="preserve">
+    <value>Датчики</value>
+  </data>
+  <data name="SensorsMenu" xml:space="preserve">
+    <value>_Датчики</value>
+  </data>
+  <data name="SensorSources" xml:space="preserve">
+    <value>Источники датчиков</value>
+  </data>
+  <data name="SensorsRunningTime" xml:space="preserve">
+    <value>Время работы: {0}</value>
+  </data>
+  <data name="SerialNumber" xml:space="preserve">
+    <value>Серийный номер</value>
+  </data>
+  <data name="SerialNumberShort" xml:space="preserve">
+    <value>Сер. №</value>
+  </data>
+  <data name="Setting" xml:space="preserve">
+    <value>Параметр</value>
+  </data>
+  <data name="SettingsApplyOnRestart" xml:space="preserve">
+    <value>Некоторые настройки будут применены при следующем запуске.</value>
+  </data>
+  <data name="SettingsSaved" xml:space="preserve">
+    <value>Настройки сохранены.</value>
+  </data>
+  <data name="SettingStatus" xml:space="preserve">
+    <value>{0} (статус 0x{1:X4})</value>
+  </data>
+  <data name="Show" xml:space="preserve">
+    <value>Показать</value>
+  </data>
+  <data name="ShowDriverError" xml:space="preserve">
+    <value>Показывать ошибку, если драйвер не загружен</value>
+  </data>
+  <data name="ShowingSpd" xml:space="preserve">
+    <value>SPD для {0}</value>
+  </data>
+  <data name="SignatureDownloadFailed" xml:space="preserve">
+    <value>Не удалось загрузить файл подписи.
+Обновление отменено по соображениям безопасности.</value>
+  </data>
+  <data name="SingleInstance" xml:space="preserve">
+    <value>Один экземпляр</value>
+  </data>
+  <data name="Size" xml:space="preserve">
+    <value>Размер</value>
+  </data>
+  <data name="Skip" xml:space="preserve">
+    <value>Пропустить</value>
+  </data>
+  <data name="SkipAppUpdateVersion" xml:space="preserve">
+    <value>Больше не спрашивать об этом обновлении</value>
+  </data>
+  <data name="SkipDriverUpdateVersion" xml:space="preserve">
+    <value>Больше не напоминать об этой версии</value>
+  </data>
+  <data name="Slot" xml:space="preserve">
+    <value>Слот</value>
+  </data>
+  <data name="SmallRadius" xml:space="preserve">
+    <value>Малое скругление</value>
+  </data>
+  <data name="SmbiosHandle" xml:space="preserve">
+    <value>Дескриптор SMBIOS</value>
+  </data>
+  <data name="SmuDriverMissing" xml:space="preserve">
+    <value>Модуль Ryzen SMU не загружен.
+Убедитесь, что драйвер PawnIO установлен правильно.</value>
+  </data>
+  <data name="SnapWindows" xml:space="preserve">
+    <value>Прилипание окон друг к другу</value>
+  </data>
+  <data name="SocOdtHint" xml:space="preserve">
+    <value>SoC ODT, сообщаемый DRAM (MR17)</value>
+  </data>
+  <data name="Source" xml:space="preserve">
+    <value>Источник</value>
+  </data>
+  <data name="SpdBankGroups.one" xml:space="preserve">
+    <value>{0} группа x {1} = {2} банков</value>
+  </data>
+  <data name="SpdBankGroups.few" xml:space="preserve">
+    <value>{0} группы x {1} = {2} банков</value>
+  </data>
+  <data name="SpdBankGroups.many" xml:space="preserve">
+    <value>{0} групп x {1} = {2} банков</value>
+  </data>
+  <data name="SpdBankGroups.other" xml:space="preserve">
+    <value>{0} группы x {1} = {2} банков</value>
+  </data>
+  <data name="SpdBusWidth" xml:space="preserve">
+    <value>{0} бит</value>
+  </data>
+  <data name="SpdBusWidthEcc" xml:space="preserve">
+    <value>{0} бит + {1} бит ECC</value>
+  </data>
+  <data name="SpdBusWidthEccPerSubChannel" xml:space="preserve">
+    <value>{0} бит + {1} бит ECC на подканал</value>
+  </data>
+  <data name="SpdBusWidthSubChannels" xml:space="preserve">
+    <value>{0} бит ({1}x подканалы по {2} бит)</value>
+  </data>
+  <data name="SpdBusWidthSubChannelsEcc" xml:space="preserve">
+    <value>{0} бит ({1}x подканалы по {2} бит) + {3} бит ECC на подканал</value>
+  </data>
+  <data name="SpdDataUnavailable" xml:space="preserve">
+    <value>н/д (нет данных SPD)</value>
+  </data>
+  <data name="SpdDieDensityDies" xml:space="preserve">
+    <value>{0}, кристаллов в корпусе: {1}</value>
+  </data>
+  <data name="SpdDieDensityDiesOddRanks" xml:space="preserve">
+    <value>{0}, кристаллов в корпусе: {1} (нечётные ранги {2})</value>
+  </data>
+  <data name="SpdDieDensityOddRanks" xml:space="preserve">
+    <value>{0} (нечётные ранги {1})</value>
+  </data>
+  <data name="SpdDumpError" xml:space="preserve">
+    <value>Не удалось создать дамп SPD: {0}</value>
+  </data>
+  <data name="SpdDumpFailed" xml:space="preserve">
+    <value>Не удалось создать дамп.</value>
+  </data>
+  <data name="SpdDumpReturnedFalse" xml:space="preserve">
+    <value>Не удалось создать дамп SPD. Операция вернула false.</value>
+  </data>
+  <data name="SpdDumpSaved" xml:space="preserve">
+    <value>Дамп SPD сохранён в {0}</value>
+  </data>
+  <data name="SpdFileFilter" xml:space="preserve">
+    <value>Файлы SPD (*.spd)|*.spd|Двоичные файлы (*.bin)|*.bin|Все файлы (*.*)|*.*</value>
+  </data>
+  <data name="SpdHub" xml:space="preserve">
+    <value>SPD hub</value>
+  </data>
+  <data name="SpdHubTemperature" xml:space="preserve">
+    <value>Темп. SPD Hub</value>
+  </data>
+  <data name="SpdInformation" xml:space="preserve">
+    <value>Сведения SPD</value>
+  </data>
+  <data name="SpdModulesLoaded" xml:space="preserve">
+    <value>Загружено модулей SPD: {0}</value>
+  </data>
+  <data name="SpdNoProfiles" xml:space="preserve">
+    <value>нет</value>
+  </data>
+  <data name="SpdNotDetected" xml:space="preserve">
+    <value>Данные SPD не обнаружены</value>
+  </data>
+  <data name="SpdProfileList.one" xml:space="preserve">
+    <value>профиль {1}</value>
+  </data>
+  <data name="SpdProfileList.few" xml:space="preserve">
+    <value>профили {1}</value>
+  </data>
+  <data name="SpdProfileList.many" xml:space="preserve">
+    <value>профили {1}</value>
+  </data>
+  <data name="SpdProfileList.other" xml:space="preserve">
+    <value>профили {1}</value>
+  </data>
+  <data name="SpdRanks.one" xml:space="preserve">
+    <value>{0} ранг</value>
+  </data>
+  <data name="SpdRanks.few" xml:space="preserve">
+    <value>{0} ранга</value>
+  </data>
+  <data name="SpdRanks.many" xml:space="preserve">
+    <value>{0} рангов</value>
+  </data>
+  <data name="SpdRanks.other" xml:space="preserve">
+    <value>{0} ранга</value>
+  </data>
+  <data name="SpdRanksLogical.one" xml:space="preserve">
+    <value>{0} ранг, логических: {1}</value>
+  </data>
+  <data name="SpdRanksLogical.few" xml:space="preserve">
+    <value>{0} ранга, логических: {1}</value>
+  </data>
+  <data name="SpdRanksLogical.many" xml:space="preserve">
+    <value>{0} рангов, логических: {1}</value>
+  </data>
+  <data name="SpdRanksLogical.other" xml:space="preserve">
+    <value>{0} ранга, логических: {1}</value>
+  </data>
+  <data name="SpdRegisterRevision" xml:space="preserve">
+    <value>{0} (rev 0x{1:X2})</value>
+  </data>
+  <data name="SpdRevision" xml:space="preserve">
+    <value>Ревизия SPD</value>
+  </data>
+  <data name="SpdTimingMinimum" xml:space="preserve">
+    <value>{0} пс, мин. {1} nCK</value>
+  </data>
+  <data name="Speed" xml:space="preserve">
+    <value>Скорость</value>
+  </data>
+  <data name="Stable" xml:space="preserve">
+    <value>Стабильная</value>
+  </data>
+  <data name="StableOnly" xml:space="preserve">
+    <value>Только стабильные версии</value>
+  </data>
+  <data name="StableUpdateAvailable" xml:space="preserve">
+    <value>Доступно стабильное обновление</value>
+  </data>
+  <data name="StartMinimized" xml:space="preserve">
+    <value>Запускать свёрнутым</value>
+  </data>
+  <data name="StartupAndWindow" xml:space="preserve">
+    <value>Запуск и окно</value>
+  </data>
+  <data name="StartupTask" xml:space="preserve">
+    <value>Задача автозапуска</value>
+  </data>
+  <data name="SupportedCl" xml:space="preserve">
+    <value>Поддерживаемые CL</value>
+  </data>
+  <data name="Svi2Plugin" xml:space="preserve">
+    <value>Плагин SVI2</value>
+  </data>
+  <data name="System" xml:space="preserve">
+    <value>Система</value>
+  </data>
+  <data name="SystemDefaultLanguage" xml:space="preserve">
+    <value>Как в системе</value>
+  </data>
+  <data name="SystemInfo" xml:space="preserve">
+    <value>Сведения о системе</value>
+  </data>
+  <data name="SystemInfoWindowTitle" xml:space="preserve">
+    <value>Сведения о системе</value>
+  </data>
+  <data name="TableSize" xml:space="preserve">
+    <value>Размер таблицы</value>
+  </data>
+  <data name="Temperature" xml:space="preserve">
+    <value>Температура</value>
+  </data>
+  <data name="TextExportFormat" xml:space="preserve">
+    <value>Текст (путь = значение)</value>
+  </data>
+  <data name="TextFileFilter" xml:space="preserve">
+    <value>Текстовые файлы (*.txt)|*.txt|Все файлы (*.*)|*.*</value>
+  </data>
+  <data name="TextFileFilterLower" xml:space="preserve">
+    <value>текстовые файлы (*.txt)|*.txt|Все файлы (*.*)|*.*</value>
+  </data>
+  <data name="Theme" xml:space="preserve">
+    <value>Тема</value>
+  </data>
+  <data name="ThemeBlack" xml:space="preserve">
+    <value>Black</value>
+  </data>
+  <data name="ThemeBurntOrange" xml:space="preserve">
+    <value>Burnt Orange</value>
+  </data>
+  <data name="ThemeDark" xml:space="preserve">
+    <value>Dark</value>
+  </data>
+  <data name="ThemeDarkMint" xml:space="preserve">
+    <value>Dark Mint</value>
+  </data>
+  <data name="ThemeDarkMintGradient" xml:space="preserve">
+    <value>Dark Mint Gradient</value>
+  </data>
+  <data name="ThemeLight" xml:space="preserve">
+    <value>Light</value>
+  </data>
+  <data name="ThemeRetroWave" xml:space="preserve">
+    <value>Retro Wave</value>
+  </data>
+  <data name="ThermalSensor" xml:space="preserve">
+    <value>Датчик температуры</value>
+  </data>
+  <data name="ThermalSensors" xml:space="preserve">
+    <value>Датчики температуры</value>
+  </data>
+  <data name="Thickness" xml:space="preserve">
+    <value>Толщина</value>
+  </data>
+  <data name="Threads" xml:space="preserve">
+    <value>Потоки</value>
+  </data>
+  <data name="Timing" xml:space="preserve">
+    <value>Тайминг</value>
+  </data>
+  <data name="TimingBlockCount" xml:space="preserve">
+    <value>Блоков таймингов: {0}</value>
+  </data>
+  <data name="Timings" xml:space="preserve">
+    <value>Тайминги</value>
+  </data>
+  <data name="TimingsPanelUnavailable" xml:space="preserve">
+    <value>Для этого типа памяти нет панели таймингов.</value>
+  </data>
+  <data name="TimingsShown" xml:space="preserve">
+    <value>Показано таймингов: {0}, каналов: {1}.</value>
+  </data>
+  <data name="ToggleModuleInfo" xml:space="preserve">
+    <value>Показать/скрыть сведения о модуле</value>
+  </data>
+  <data name="ToggleSection" xml:space="preserve">
+    <value>Свернуть / развернуть раздел</value>
+  </data>
+  <data name="Token" xml:space="preserve">
+    <value>Токен</value>
+  </data>
+  <data name="TokensAndStatus" xml:space="preserve">
+    <value>Токены / статус</value>
+  </data>
+  <data name="ToolsMenu" xml:space="preserve">
+    <value>_Инструменты</value>
+  </data>
+  <data name="TopOfSystemMemory" xml:space="preserve">
+    <value>Верхняя граница памяти</value>
+  </data>
+  <data name="TotalPower" xml:space="preserve">
+    <value>Общая мощность</value>
+  </data>
+  <data name="TrademarkNotice" xml:space="preserve">
+    <value>Логотипы ASUS, G.Skill, MSI, Colorful, OriginCode, Biwin и другие товарные знаки являются собственностью их владельцев.</value>
+  </data>
+  <data name="TrainedApob" xml:space="preserve">
+    <value>Обучено (APOB)</value>
+  </data>
+  <data name="Type" xml:space="preserve">
+    <value>Тип</value>
+  </data>
+  <data name="UclkRatio" xml:space="preserve">
+    <value>Соотношение UCLK</value>
+  </data>
+  <data name="UnexpectedError" xml:space="preserve">
+    <value>Произошла непредвиденная ошибка: {0}</value>
+  </data>
+  <data name="UnexpectedErrorWithLog" xml:space="preserve">
+    <value>Произошла непредвиденная ошибка: {0}
+
+Подробности записаны в {1}</value>
+  </data>
+  <data name="UninstallInpOutOnExit" xml:space="preserve">
+    <value>Удалять драйвер inpoutx64 при закрытии</value>
+  </data>
+  <data name="UninstallNotifications" xml:space="preserve">
+    <value>Уведомления об удалении</value>
+  </data>
+  <data name="Unknown" xml:space="preserve">
+    <value>Неизвестно</value>
+  </data>
+  <data name="UnknownCpu" xml:space="preserve">
+    <value>Неизвестный CPU</value>
+  </data>
+  <data name="UnknownDieStepping" xml:space="preserve">
+    <value>(Неизвестно 0x{0:X2})</value>
+  </data>
+  <data name="UnknownError" xml:space="preserve">
+    <value>неизвестная ошибка</value>
+  </data>
+  <data name="UnknownToken" xml:space="preserve">
+    <value>Неизвестный токен</value>
+  </data>
+  <data name="UnreadableSettings" xml:space="preserve">
+    <value>Неверный или устаревший файл настроек!
+Настройки будут сброшены к значениям по умолчанию, все пользовательские настройки будут потеряны.</value>
+  </data>
+  <data name="UnreadableSettingsBackup" xml:space="preserve">
+    <value>Неверный или устаревший файл настроек!
+Настройки будут сброшены к значениям по умолчанию, все пользовательские настройки будут потеряны.
+
+Старый файл сохранён как {0}</value>
+  </data>
+  <data name="Unsupported" xml:space="preserve">
+    <value>Не поддерживается</value>
+  </data>
+  <data name="UnsupportedCpu" xml:space="preserve">
+    <value>Неподдерживаемый CPU</value>
+  </data>
+  <data name="UnsupportedCpuFamily" xml:space="preserve">
+    <value>Семейство CPU не поддерживается.</value>
+  </data>
+  <data name="UnsupportedCpuModel" xml:space="preserve">
+    <value>Модель CPU не поддерживается.</value>
+  </data>
+  <data name="UnsupportedCpuModelTitle" xml:space="preserve">
+    <value>Неподдерживаемая модель CPU</value>
+  </data>
+  <data name="UnsupportedSpd" xml:space="preserve">
+    <value>Неверный или неподдерживаемый SPD (тип устройства 0x{0:X2})</value>
+  </data>
+  <data name="Update" xml:space="preserve">
+    <value>Обновить</value>
+  </data>
+  <data name="UpdateAvailable" xml:space="preserve">
+    <value>Доступно обновление</value>
+  </data>
+  <data name="UpdateCheckError" xml:space="preserve">
+    <value>Ошибка при проверке обновлений:
+{0}</value>
+  </data>
+  <data name="UpdateCheckFailed" xml:space="preserve">
+    <value>Не удалось проверить обновления</value>
+  </data>
+  <data name="UpdateCheckFailedWithHint" xml:space="preserve">
+    <value>{0}
+
+Проверку при запуске можно отключить здесь и снова включить в настройках.</value>
+  </data>
+  <data name="UpdateChecksumMismatch" xml:space="preserve">
+    <value>Проверка обновления не пройдена. Контрольная сумма загруженного файла не совпадает с ожидаемой.
+Обновление отменено по соображениям безопасности.</value>
+  </data>
+  <data name="UpdateDownloadFailed" xml:space="preserve">
+    <value>Не удалось загрузить обновление:
+{0}</value>
+  </data>
+  <data name="UpdateExeMissing" xml:space="preserve">
+    <value>Загруженное обновление не содержит ZenTimings.exe.
+Обновление отменено.</value>
+  </data>
+  <data name="UpdateFailed" xml:space="preserve">
+    <value>Обновление не удалось</value>
+  </data>
+  <data name="UpdateMetadataSignatureInvalid" xml:space="preserve">
+    <value>Проверка подписи метаданных обновления не пройдена. XML обновления мог быть изменён. Обновление отменено по соображениям безопасности.</value>
+  </data>
+  <data name="UpdateNotNewer" xml:space="preserve">
+    <value>Загруженная версия ({0}) не новее установленной ({1}).
+Обновление отменено по соображениям безопасности.</value>
+  </data>
+  <data name="UpdateNow" xml:space="preserve">
+    <value>Обновить сейчас</value>
+  </data>
+  <data name="UpdateServerUnavailable" xml:space="preserve">
+    <value>Не удаётся связаться с сервером обновлений. Проверьте подключение к интернету и попробуйте позже.</value>
+  </data>
+  <data name="UpdateSignatureInvalid" xml:space="preserve">
+    <value>Проверка подписи обновления не пройдена. Загруженный файл мог быть изменён.
+Обновление отменено по соображениям безопасности.</value>
+  </data>
+  <data name="UpdateStartupTaskFailed" xml:space="preserve">
+    <value>Не удалось обновить задачу автозапуска Windows.</value>
+  </data>
+  <data name="UpdateTitle" xml:space="preserve">
+    <value>Обновление ZenTimings</value>
+  </data>
+  <data name="Value" xml:space="preserve">
+    <value>Значение</value>
+  </data>
+  <data name="VerifyingChecksum" xml:space="preserve">
+    <value>Проверка контрольной суммы...</value>
+  </data>
+  <data name="VerifyingSignature" xml:space="preserve">
+    <value>Проверка цифровой подписи...</value>
+  </data>
+  <data name="VerifyingUpdate" xml:space="preserve">
+    <value>Проверка обновления...</value>
+  </data>
+  <data name="Version" xml:space="preserve">
+    <value>Версия</value>
+  </data>
+  <data name="VersionNumber" xml:space="preserve">
+    <value>Версия {0}</value>
+  </data>
+  <data name="ViewFullScreenshot" xml:space="preserve">
+    <value>Показать снимок экрана полностью</value>
+  </data>
+  <data name="VisitMotherboardPage" xml:space="preserve">
+    <value>Нажмите, чтобы открыть страницу {0}</value>
+  </data>
+  <data name="Voltage" xml:space="preserve">
+    <value>Напряжение</value>
+  </data>
+  <data name="Voltages" xml:space="preserve">
+    <value>Напряжения</value>
+  </data>
+  <data name="WaitingForDriverCleanup" xml:space="preserve">
+    <value>Ожидание очистки драйвера...</value>
+  </data>
+  <data name="Warning" xml:space="preserve">
+    <value>Предупреждение</value>
+  </data>
+  <data name="WckCkRatioHint" xml:space="preserve">
+    <value>Соотношение WCK к CK, данные передаются по WCK</value>
+  </data>
+  <data name="WhatHappened" xml:space="preserve">
+    <value>Что произошло?</value>
+  </data>
+  <data name="WhatsNew" xml:space="preserve">
+    <value>Что нового</value>
+  </data>
+  <data name="WheaErrorsSinceBoot" xml:space="preserve">
+    <value>Ошибок с момента загрузки</value>
+  </data>
+  <data name="Win32ErrorDescription" xml:space="preserve">
+    <value>{0} (ошибка {1})</value>
+  </data>
+  <data name="Yes" xml:space="preserve">
+    <value>Да</value>
+  </data>
+  <data name="Copyright" xml:space="preserve">
+    <value>Авторские права {0}</value>
+  </data>
+  <data name="Author" xml:space="preserve">
+    <value>Автор: {0}</value>
+  </data>
+</root>

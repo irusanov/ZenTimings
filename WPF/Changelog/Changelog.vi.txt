@@ -1,0 +1,7 @@
+# v143.764 beta Nov 30, 2026
+ - Giao diện được dịch sang 24 ngôn ngữ, có thêm tùy chọn Ngôn ngữ
+ - Lỗi driver I/O khi khởi động giờ giải thích nguyên nhân và cách khắc phục
+ - Tự động gỡ sẽ hỏi trước khi xóa dịch vụ driver đã bị vô hiệu hóa
+ - Báo cáo gỡ lỗi giải thích vì sao driver I/O không khả dụng thay vì báo lỗi
+ - Khởi động nhanh hơn vì các phép đo BCLK giờ chạy ở nền
+ - Hộp thoại Tùy chọn được sắp xếp lại để chứa các bản dịch dài hơn

@@ -1,0 +1,7 @@
+# v143.764 beta Nov 30, 2026
+ - Interfaccia tradotta in 24 lingue, con una nuova opzione Lingua
+ - Gli errori del driver I/O all'avvio ora spiegano la causa e come risolverla
+ - La rimozione automatica chiede conferma prima di eliminare un servizio driver disattivato
+ - Il report di debug spiega perché il driver I/O non è disponibile invece di fallire
+ - Avvio più rapido perché le misurazioni del BCLK ora avvengono in background
+ - Finestra Opzioni riorganizzata per contenere traduzioni più lunghe

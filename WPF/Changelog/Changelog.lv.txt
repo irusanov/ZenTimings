@@ -1,0 +1,7 @@
+# v143.764 beta Nov 30, 2026
+ - Saskarne tulkota 24 valodās, ar jaunu valodas opciju
+ - I/O draivera kļūdas palaišanas laikā tagad paskaidro cēloni un kā to labot
+ - Automātiskā noņemšana jautā pirms atspējota draivera pakalpojuma dzēšanas
+ - Atkļūdošanas atskaite paskaidro, kāpēc I/O draiveris nav pieejams, nevis beidzas ar kļūdu
+ - Palaišana ir ātrāka, jo BCLK mērījumi tagad notiek fonā
+ - Opciju dialogs pārkārtots, lai ietilptu garāki tulkojumi

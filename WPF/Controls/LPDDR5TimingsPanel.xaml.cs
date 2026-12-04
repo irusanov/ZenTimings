@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using System.Windows.Controls;
 using ZenStates.Core.Hardware.Apob;
 using ZenTimings.Common;
+using ZenTimings.Localization;
 
 namespace ZenTimings.Controls
 {
@@ -45,7 +46,7 @@ namespace ZenTimings.Controls
 
             SetRow(rowDqOdt, modeRegisters.DqOdt.ToString());
             SetRow(rowNtOdt, modeRegisters.NtDqOdt.ToString());
-            SetRow(rowCaOdt, modeRegisters.CaOdtDisabled ? "Off" : modeRegisters.CaOdt.ToString());
+            SetRow(rowCaOdt, modeRegisters.CaOdtDisabled ? UiText.Get("Off") : modeRegisters.CaOdt.ToString());
             SetRow(rowWckOdt, modeRegisters.WckOdt.ToString());
             SetRow(rowCkCsOdt, Setting(modeRegisters, "CK/CS ODT"));
             SetRow(rowSocOdt, modeRegisters.SocOdt.ToString());
