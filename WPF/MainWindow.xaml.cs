@@ -369,7 +369,8 @@ namespace ZenTimings
             }
             catch (Exception ex)
             {
-                HandleError(CoreText.For(ex), UiText.Get("Error"), ex);
+                var offerReport = (ex as CoreException).Status != CoreStatus.NotAmdCpu;
+                HandleError(CoreText.For(ex), UiText.Get("Error"), ex, offerReport);
                 ExitApplication();
                 TerminateStartup();
             }
