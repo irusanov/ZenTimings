@@ -770,7 +770,9 @@ namespace ZenTimings
                     {
                         comboBoxPartNumber.Items.Add(new ComboBoxItem
                         {
-                            Content = module.ToString(),
+                            Content = settings.AdvancedMode
+                                ? $"{module.Slot}: {GetModuleDescription(module, true)}"
+                                : module.ToString(),
                             Tag = module.PartNumber
                         });
                     }
