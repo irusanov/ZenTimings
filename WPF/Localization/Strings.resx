@@ -876,7 +876,7 @@ Delete the file that was being written?
     <value>Driver</value>
   </data>
   <data name="DriverCleanupBusy" xml:space="preserve">
-    <value>The inpoutx64 driver is already being stopped or is currently in use. Cleanup was aborted.</value>
+    <value>The inpoutx64 driver is already being stopped or is currently in use. Cleanup was aborted. The driver can't be used until the program or service holding it is closed or restarted.</value>
   </data>
   <data name="DriverCleanupDisabledService" xml:space="preserve">
     <value>The inpoutx64 driver service is disabled.
@@ -922,8 +922,11 @@ No: leave it as it is.</value>
   <data name="DriverCleanupStopFailed" xml:space="preserve">
     <value>Could not stop the inpoutx64 driver. Error: {0}</value>
   </data>
+  <data name="DriverCleanupStopHeldBy" xml:space="preserve">
+    <value>A stop of the inpoutx64 driver is pending, but Windows could not finish it. {0} may still have the driver open. Close that program or stop its service, and the driver should then stop by itself. Until then the driver can't be used.</value>
+  </data>
   <data name="DriverCleanupStopTimeout" xml:space="preserve">
-    <value>The inpoutx64 driver could not be stopped. It may be in use by another application. Cleanup was aborted.</value>
+    <value>The inpoutx64 driver could not be stopped. It may be in use by another application. Cleanup was aborted. The driver can't be used until the program or service holding it is closed or restarted.</value>
   </data>
   <data name="DriverError" xml:space="preserve">
     <value>Driver Error</value>

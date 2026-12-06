@@ -55,6 +55,9 @@ namespace ZenTimings
             IsDriverCleanupMode = e.Args.Any(
                 a => string.Equals(a, "/driver-cleanup", StringComparison.OrdinalIgnoreCase));
 
+            // Lets the driver diagnostics name the program (or service) that has the InpOut driver open.
+            ZenStates.Core.Drivers.IODriverDiagnostics.FindDriverUser = InpOutUsage.FindUser;
+
             if (IsDriverCleanupMode)
             {
                 StartCleanupProcess(e);

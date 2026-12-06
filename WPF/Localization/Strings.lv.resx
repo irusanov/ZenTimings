@@ -822,7 +822,7 @@ Dzēst ierakstīto failu?
     <value>Draiveris</value>
   </data>
   <data name="DriverCleanupBusy" xml:space="preserve">
-    <value>inpoutx64 draiveris jau tiek apturēts vai pašlaik tiek izmantots. Tīrīšana pārtraukta.</value>
+    <value>inpoutx64 draiveris jau tiek apturēts vai pašlaik tiek izmantots. Tīrīšana pārtraukta. Draiveri nevar izmantot, kamēr to turošā programma vai pakalpojums nav aizvērts vai restartēts.</value>
   </data>
   <data name="DriverCleanupDisabledService" xml:space="preserve">
     <value>inpoutx64 draivera pakalpojums ir atspējots.
@@ -868,8 +868,11 @@ Nē: atstāt kā ir.</value>
   <data name="DriverCleanupStopFailed" xml:space="preserve">
     <value>Neizdevās apturēt inpoutx64 draiveri. Kļūda: {0}</value>
   </data>
+  <data name="DriverCleanupStopHeldBy" xml:space="preserve">
+    <value>Draivera inpoutx64 apturēšana ir gaidīšanas stāvoklī, taču Windows to nevarēja pabeigt. Iespējams, {0} joprojām ir atvēris draiveri. Aizveriet šo programmu vai apturiet tās pakalpojumu, un draiverim vajadzētu apstāties pašam. Līdz tam draiveri nevar izmantot.</value>
+  </data>
   <data name="DriverCleanupStopTimeout" xml:space="preserve">
-    <value>Neizdevās apturēt inpoutx64 draiveri. To, iespējams, izmanto cita lietotne. Tīrīšana pārtraukta.</value>
+    <value>Neizdevās apturēt inpoutx64 draiveri. To, iespējams, izmanto cita lietotne. Tīrīšana pārtraukta. Draiveri nevar izmantot, kamēr to turošā programma vai pakalpojums nav aizvērts vai restartēts.</value>
   </data>
   <data name="DriverError" xml:space="preserve">
     <value>Draivera kļūda</value>

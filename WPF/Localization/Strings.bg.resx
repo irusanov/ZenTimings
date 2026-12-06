@@ -810,7 +810,7 @@
     <value>Драйвер</value>
   </data>
   <data name="DriverCleanupBusy" xml:space="preserve">
-    <value>Драйверът inpoutx64 вече се спира или в момента се използва. Почистването е прекратено.</value>
+    <value>Драйверът inpoutx64 вече се спира или в момента се използва. Почистването е прекратено. Драйверът не може да се използва, докато програмата или услугата, която го държи, не бъде затворена или рестартирана.</value>
   </data>
   <data name="DriverCleanupDisabledService" xml:space="preserve">
     <value>Услугата на драйвера inpoutx64 е изключена.
@@ -856,8 +856,11 @@
   <data name="DriverCleanupStopFailed" xml:space="preserve">
     <value>Драйверът inpoutx64 не може да се спре. Грешка: {0}</value>
   </data>
+  <data name="DriverCleanupStopHeldBy" xml:space="preserve">
+    <value>Спирането на драйвера inpoutx64 е в изчакване, но Windows не успя да го завърши. Възможно е {0} все още да държи драйвера отворен. Затворете тази програма или спрете нейната услуга и драйверът би трябвало да спре сам. Дотогава драйверът не може да се използва.</value>
+  </data>
   <data name="DriverCleanupStopTimeout" xml:space="preserve">
-    <value>Драйверът inpoutx64 не може да бъде спрян. Възможно е да се използва от друго приложение. Почистването е прекратено.</value>
+    <value>Драйверът inpoutx64 не може да бъде спрян. Възможно е да се използва от друго приложение. Почистването е прекратено. Драйверът не може да се използва, докато програмата или услугата, която го държи, не бъде затворена или рестартирана.</value>
   </data>
   <data name="DriverError" xml:space="preserve">
     <value>Грешка в драйвера</value>

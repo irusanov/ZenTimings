@@ -220,7 +220,14 @@ namespace ZenTimings.Helpers
                 if (status.dwCurrentState == SERVICE_STOP_PENDING)
                 {
                     if (notificationLevel > NotificationLevel.None)
-                        DriverCleanerNotification.Show("ZenTimings", UiText.Get("DriverCleanupBusy"), true);
+                    {
+                        string holder = FindHolder();
+
+                        if (holder != null)
+                            DriverCleanerNotification.Show("ZenTimings", UiText.Format("DriverCleanupStopHeldBy", holder), true);
+                        else
+                            DriverCleanerNotification.Show("ZenTimings", UiText.Get("DriverCleanupBusy"), true);
+                    }
 
                     return;
                 }
@@ -363,7 +370,20 @@ namespace ZenTimings.Helpers
                 if (!WaitUntilStopped(service, stopDeadline))
                 {
                     if (notificationLevel > NotificationLevel.None)
-                        DriverCleanerNotification.Show("ZenTimings", UiText.Get("DriverCleanupStopTimeout"), true);
+                    {
+                        /*
+                            * The stop request is pending, but Windows can't finish it while a program still has the
+                            * device open. The service stays in that state until the holder is closed or stopped (it is
+                            * often a service of another program, which the check at the top could not see).
+                            * Say which program it is.
+                            */
+                        string holder = FindHolder();
+
+                        if (holder != null)
+                            DriverCleanerNotification.Show("ZenTimings", UiText.Format("DriverCleanupStopHeldBy", holder), true);
+                        else
+                            DriverCleanerNotification.Show("ZenTimings", UiText.Get("DriverCleanupStopTimeout"), true);
+                    }
 
                     return;
                 }
@@ -501,6 +521,19 @@ namespace ZenTimings.Helpers
             {
                 // Can't ask: leave a service somebody disabled alone.
                 return false;
+            }
+        }
+
+        // The program (and its service, when it is one) that has the driver open, or null when none is found.
+        private static string FindHolder()
+        {
+            try
+            {
+                return InpOutUsage.FindUser();
+            }
+            catch
+            {
+                return null;
             }
         }
 

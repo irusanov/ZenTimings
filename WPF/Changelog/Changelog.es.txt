@@ -5,3 +5,4 @@
  - El informe de depuración explica por qué el controlador de E/S no está disponible en lugar de fallar
  - El inicio es más rápido porque las mediciones de BCLK ahora se ejecutan en segundo plano
  - El diálogo de Opciones se reorganizó para dar cabida a traducciones más largas
+ - La limpieza del controlador ahora indica el programa o servicio que mantiene abierto el controlador InpOut y también detecta servicios

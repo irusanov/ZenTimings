@@ -5,3 +5,4 @@
  - O relatório de depuração explica por que o driver de E/S não está disponível, em vez de falhar
  - Inicialização mais rápida porque as medições de BCLK agora rodam em segundo plano
  - Janela de Opções reorganizada para comportar traduções mais longas
+ - A limpeza do driver agora indica o programa ou serviço que mantém o driver InpOut aberto e também deteta serviços

@@ -5,3 +5,4 @@
  - Le rapport de débogage explique pourquoi le pilote d'E/S n'est pas disponible au lieu d'échouer
  - Démarrage plus rapide, car les mesures du BCLK s'exécutent désormais en arrière-plan
  - Boîte de dialogue Options réorganisée pour accueillir des traductions plus longues
+ - Le nettoyage du pilote indique maintenant le programme ou le service qui garde le pilote InpOut ouvert, et détecte aussi les services

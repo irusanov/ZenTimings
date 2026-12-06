@@ -822,7 +822,7 @@ Odstrániť zapísaný súbor?
     <value>Ovládač</value>
   </data>
   <data name="DriverCleanupBusy" xml:space="preserve">
-    <value>Ovládač inpoutx64 sa už zastavuje alebo sa práve používa. Upratovanie bolo prerušené.</value>
+    <value>Ovládač inpoutx64 sa už zastavuje alebo sa práve používa. Upratovanie bolo prerušené. Ovládač sa nedá používať, kým sa program alebo služba, ktorá ho drží, nezatvorí alebo nereštartuje.</value>
   </data>
   <data name="DriverCleanupDisabledService" xml:space="preserve">
     <value>Služba ovládača inpoutx64 je zakázaná.
@@ -868,8 +868,11 @@ Nie: ponechať bez zmeny.</value>
   <data name="DriverCleanupStopFailed" xml:space="preserve">
     <value>Ovládač inpoutx64 nemožno zastaviť. Chyba: {0}</value>
   </data>
+  <data name="DriverCleanupStopHeldBy" xml:space="preserve">
+    <value>Zastavenie ovládača inpoutx64 čaká na dokončenie, ale systém Windows ho nedokázal dokončiť. Ovládač môže mať stále otvorený program {0}. Zatvorte tento program alebo zastavte jeho službu a ovládač by sa mal zastaviť sám. Dovtedy sa ovládač nedá používať.</value>
+  </data>
   <data name="DriverCleanupStopTimeout" xml:space="preserve">
-    <value>Ovládač inpoutx64 nemožno zastaviť. Môže ho používať iná aplikácia. Upratovanie bolo prerušené.</value>
+    <value>Ovládač inpoutx64 nemožno zastaviť. Môže ho používať iná aplikácia. Upratovanie bolo prerušené. Ovládač sa nedá používať, kým sa program alebo služba, ktorá ho drží, nezatvorí alebo nereštartuje.</value>
   </data>
   <data name="DriverError" xml:space="preserve">
     <value>Chyba ovládača</value>

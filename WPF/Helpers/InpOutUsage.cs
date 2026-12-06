@@ -19,6 +19,12 @@ namespace ZenTimings.Helpers
     /// whatever it is called or which copy of the library it uses, and a program that does not
     /// load the driver is not affected.
     ///
+    /// Services are the usual blind spot: they run as SYSTEM, in session 0, and a handle in such a process can only be
+    /// duplicated with SeDebugPrivilege, which an administrator has but which is switched off until it is enabled.
+    /// It is enabled for the scan. Processes that still can't be opened (protected processes) are not inspected; for
+    /// those, and for handles that are skipped because their name query could block, a second check looks for a
+    /// loaded inpout library in the processes of running services.
+    ///
     /// A program that starts right after the check can still be missed. If the scan cannot run
     /// (no access) or does not finish in time, the result is "not in use", so the cleanup behaves
     /// as it did before this check existed.
@@ -44,8 +50,9 @@ namespace ZenTimings.Helpers
 
         // Access masks of handles whose name query is known to block forever: synchronous pipes (and the like)
         // with a read or write pending. A thread stuck in that query can't be ended, not even when the process exits,
-        // so the process stays in Task Manager without a window and keeps its files locked. Skipping them is safe:
-        // the inpoutx64 device is opened with other access rights.
+        // so the process stays in Task Manager without a window and keeps its files locked. They are queried last.
+        // (Skipping them altogether was tried: it is wrong, the inpoutx64 device is opened with such an access mask
+        // too, and a program holding it was no longer found.)
         private static bool MayBlockNameQuery(uint grantedAccess)
         {
             return grantedAccess == 0x0012019F
@@ -86,6 +93,74 @@ namespace ZenTimings.Helpers
 
         [DllImport("kernel32.dll", CharSet = CharSet.Unicode)]
         private static extern void OutputDebugString(string message);
+
+        [DllImport("advapi32.dll", SetLastError = true)]
+        private static extern bool OpenProcessToken(IntPtr process, uint desiredAccess, out IntPtr token);
+
+        [DllImport("advapi32.dll", CharSet = CharSet.Unicode, SetLastError = true)]
+        private static extern bool LookupPrivilegeValue(string systemName, string name, out long luid);
+
+        [DllImport("advapi32.dll", SetLastError = true)]
+        private static extern bool AdjustTokenPrivileges(IntPtr token, bool disableAll, ref TokenPrivileges newState, int bufferLength, IntPtr previous, IntPtr returnLength);
+
+        [DllImport("advapi32.dll", CharSet = CharSet.Unicode, SetLastError = true)]
+        private static extern IntPtr OpenSCManager(string machineName, string databaseName, uint desiredAccess);
+
+        [DllImport("advapi32.dll", SetLastError = true)]
+        private static extern bool CloseServiceHandle(IntPtr handle);
+
+        [DllImport("advapi32.dll", CharSet = CharSet.Unicode, SetLastError = true)]
+        private static extern bool EnumServicesStatusEx(IntPtr scManager, int infoLevel, uint serviceType, uint serviceState,
+            IntPtr services, uint bufferSize, out uint bytesNeeded, out uint servicesReturned, ref uint resumeHandle, string groupName);
+
+        [DllImport("kernel32.dll", SetLastError = true)]
+        private static extern IntPtr CreateToolhelp32Snapshot(uint flags, uint processId);
+
+        [DllImport("kernel32.dll", CharSet = CharSet.Unicode, SetLastError = true)]
+        private static extern bool Module32FirstW(IntPtr snapshot, ref ModuleEntry32 entry);
+
+        [DllImport("kernel32.dll", CharSet = CharSet.Unicode, SetLastError = true)]
+        private static extern bool Module32NextW(IntPtr snapshot, ref ModuleEntry32 entry);
+
+        [StructLayout(LayoutKind.Sequential, Pack = 4)]
+        private struct TokenPrivileges
+        {
+            public uint Count;
+            public long Luid;
+            public uint Attributes;
+        }
+
+        [StructLayout(LayoutKind.Sequential, CharSet = CharSet.Unicode)]
+        private struct ModuleEntry32
+        {
+            public uint Size;
+            public uint ModuleId;
+            public uint ProcessId;
+            public uint GlobalUsage;
+            public uint ProcessUsage;
+            public IntPtr BaseAddress;
+            public uint BaseSize;
+            public IntPtr Module;
+
+            [MarshalAs(UnmanagedType.ByValTStr, SizeConst = 256)]
+            public string ModuleName;
+
+            [MarshalAs(UnmanagedType.ByValTStr, SizeConst = 260)]
+            public string ExePath;
+        }
+
+        private const uint TOKEN_ADJUST_PRIVILEGES = 0x0020;
+        private const uint TOKEN_QUERY = 0x0008;
+        private const uint SE_PRIVILEGE_ENABLED = 2;
+        private const uint SC_MANAGER_CONNECT = 0x0001;
+        private const uint SERVICE_WIN32 = 0x30;
+        private const uint SERVICE_ACTIVE = 1;
+        private const uint TH32CS_SNAPMODULE = 0x8;
+        private const uint TH32CS_SNAPMODULE32 = 0x10;
+
+        // Libraries that open the inpout device when they load. A program with one of them loaded is treated as a user
+        // of the driver even when its handle can't be found by the scan (see FindLibraryUser).
+        private static readonly string[] InpOutLibraries = { "inpoutx64.dll", "inpout32.dll", "inpoutx64", "inpout32" };
 
         private struct Candidate
         {
@@ -196,44 +271,88 @@ namespace ZenTimings.Helpers
                     if (!TryFindTypeIndex(table, currentId, probe.SafeFileHandle.DangerousGetHandle(), out fileTypeIndex))
                         return false;
 
-                    ScanState state = new ScanState();
-                    state.Deadline = DateTime.UtcNow.AddMilliseconds(ScanTimeoutMs);
+                    // Pass 1 runs with the rights the process has, exactly as before: the processes that can be opened
+                    // are scanned first, so a normal program holding the device is found quickly.
+                    HashSet<int> unreadable;
+                    int found = RunPass(table, currentId, ignoreId, fileTypeIndex, null, out unreadable, timer);
 
-                    Dictionary<int, IntPtr> processHandles = new Dictionary<int, IntPtr>();
-
-                    try
+                    // Pass 2: services (SYSTEM, session 0) can only be opened with SeDebugPrivilege, which an administrator
+                    // has but which is switched off until enabled. Only the processes pass 1 could not open are scanned.
+                    if (found == 0 && unreadable.Count > 0)
                     {
-                        state.Candidates = CollectCandidates(table, currentId, ignoreId, fileTypeIndex, processHandles);
+                        IntPtr debugToken = EnableDebugPrivilege();
 
-                        int found = RunScan(state);
-
-                        Trace(string.Format("InpOutUsage: {0} ms, {1} candidates, {2} checked, {3} blocked, {4}",
-                            timer.ElapsedMilliseconds, state.Candidates.Count, state.Checked, state.TimedOut, found != 0 ? "in use" : "not in use"));
-
-                        if (found != 0)
+                        if (debugToken != IntPtr.Zero)
                         {
-                            user = ProcessName(found);
-                            return true;
-                        }
-
-                        return false;
-                    }
-                    finally
-                    {
-                        // Threads that are still running may still be using these.
-                        if (Volatile.Read(ref state.Active) <= 0)
-                        {
-                            foreach (IntPtr process in processHandles.Values)
+                            try
                             {
-                                if (process != IntPtr.Zero)
-                                    CloseHandle(process);
+                                HashSet<int> stillUnreadable;
+                                found = RunPass(table, currentId, ignoreId, fileTypeIndex, unreadable, out stillUnreadable, timer);
+                            }
+                            finally
+                            {
+                                RestorePrivilege(debugToken);
                             }
                         }
                     }
+
+                    if (found != 0)
+                    {
+                        user = Describe(found, currentId);
+                        return true;
+                    }
+
+                    // Nothing found. The scan can't see into protected processes, and it skips handles whose name query
+                    // could block (see MayBlockNameQuery), so look for a loaded inpout library in the services as well.
+                    int libraryUser = FindLibraryUser(currentId, ignoreId);
+
+                    Trace("InpOutUsage: library check " + (libraryUser != 0 ? "found pid " + libraryUser : "found nothing"));
+
+                    if (libraryUser != 0)
+                    {
+                        user = Describe(libraryUser, currentId);
+                        return true;
+                    }
+
+                    return false;
                 }
                 finally
                 {
                     Marshal.FreeHGlobal(table);
+                }
+            }
+        }
+
+        // One scan over the handle table. onlyPids limits it to those processes (null: all). unreadable receives the
+        // processes that could not be opened. Returns the id of a process that has the device open, or 0.
+        private static int RunPass(IntPtr table, int currentId, int ignoreId, ushort fileTypeIndex, HashSet<int> onlyPids, out HashSet<int> unreadable, Stopwatch timer)
+        {
+            ScanState state = new ScanState();
+            state.Deadline = DateTime.UtcNow.AddMilliseconds(ScanTimeoutMs);
+
+            Dictionary<int, IntPtr> processHandles = new Dictionary<int, IntPtr>();
+
+            try
+            {
+                state.Candidates = CollectCandidates(table, currentId, ignoreId, fileTypeIndex, processHandles, onlyPids, out unreadable);
+
+                int found = RunScan(state);
+
+                Trace(string.Format("InpOutUsage: {0} ms, {1} candidates, {2} checked, {3} blocked, {4} not readable, {5}",
+                    timer.ElapsedMilliseconds, state.Candidates.Count, state.Checked, state.TimedOut, unreadable.Count, found != 0 ? "in use" : "not in use"));
+
+                return found;
+            }
+            finally
+            {
+                // Threads that are still running may still be using these.
+                if (Volatile.Read(ref state.Active) <= 0)
+                {
+                    foreach (IntPtr process in processHandles.Values)
+                    {
+                        if (process != IntPtr.Zero)
+                            CloseHandle(process);
+                    }
                 }
             }
         }
@@ -306,11 +425,14 @@ namespace ZenTimings.Helpers
         }
 
         // File handles of other processes, one per file object, whose owner can be opened.
-        private static List<Candidate> CollectCandidates(IntPtr table, int currentId, int ignoreId, ushort fileTypeIndex, Dictionary<int, IntPtr> processHandles)
+        // unreadable counts the processes that could not be opened (protected processes, no access).
+        private static List<Candidate> CollectCandidates(IntPtr table, int currentId, int ignoreId, ushort fileTypeIndex, Dictionary<int, IntPtr> processHandles, HashSet<int> onlyPids, out HashSet<int> unreadable)
         {
             List<Candidate> candidates = new List<Candidate>();
+            List<Candidate> riskyCandidates = new List<Candidate>();
             HashSet<long> seenObjects = new HashSet<long>();
             long count = EntryCount(table);
+            unreadable = new HashSet<int>();
 
             for (long i = 0; i < count; i++)
             {
@@ -324,13 +446,14 @@ namespace ZenTimings.Helpers
                 if (pid == currentId || pid == ignoreId || pid <= 4)
                     continue;
 
-                // GrantedAccess follows the handle value in SYSTEM_HANDLE_TABLE_ENTRY_INFO_EX.
-                if (MayBlockNameQuery((uint)Marshal.ReadInt32(entry, 24)))
+                if (onlyPids != null && !onlyPids.Contains(pid))
                     continue;
 
-                // The same file object can be reached through several handles.
-                if (!seenObjects.Add(Marshal.ReadInt64(entry, 0)))
-                    continue;
+                // GrantedAccess follows the handle value in SYSTEM_HANDLE_TABLE_ENTRY_INFO_EX.
+                // These handles are not skipped: 0x0012019F is GENERIC_READ|GENERIC_WRITE on a synchronous handle, which is
+                // also how a program opens the inpout device, so skipping them hides ordinary users of the driver. They are
+                // queried last instead, after every other handle, so a blocked query costs the least.
+                bool risky = MayBlockNameQuery((uint)Marshal.ReadInt32(entry, 24));
 
                 IntPtr process;
 
@@ -338,19 +461,219 @@ namespace ZenTimings.Helpers
                 {
                     process = OpenProcess(PROCESS_DUP_HANDLE, false, pid);
                     processHandles[pid] = process;
+
+                    if (process == IntPtr.Zero)
+                        unreadable.Add(pid);
                 }
 
+                // Checked after the process was opened: a file object whose first handle sits in a process that can't be
+                // opened must still be reachable through a handle in a process that can.
                 if (process == IntPtr.Zero)
+                    continue;
+
+                // The same file object can be reached through several handles.
+                if (!seenObjects.Add(Marshal.ReadInt64(entry, 0)))
                     continue;
 
                 Candidate candidate;
                 candidate.Pid = pid;
                 candidate.Process = process;
                 candidate.Handle = (IntPtr)Marshal.ReadInt64(entry, 16);
-                candidates.Add(candidate);
+
+                if (risky)
+                    riskyCandidates.Add(candidate);
+                else
+                    candidates.Add(candidate);
             }
 
+            candidates.AddRange(riskyCandidates);
             return candidates;
+        }
+
+        // ---------------------------------------------------------------- services and privileges
+
+        // Enables SeDebugPrivilege in the token of this process. Returns the token handle to pass to RestorePrivilege,
+        // or zero when the privilege is not held (not an administrator) or was enabled already.
+        private static IntPtr EnableDebugPrivilege()
+        {
+            IntPtr token = IntPtr.Zero;
+
+            try
+            {
+                long luid;
+
+                if (!OpenProcessToken(GetCurrentProcess(), TOKEN_ADJUST_PRIVILEGES | TOKEN_QUERY, out token) || !LookupPrivilegeValue(null, "SeDebugPrivilege", out luid))
+                {
+                    if (token != IntPtr.Zero)
+                        CloseHandle(token);
+
+                    return IntPtr.Zero;
+                }
+
+                TokenPrivileges privileges = new TokenPrivileges { Count = 1, Luid = luid, Attributes = SE_PRIVILEGE_ENABLED };
+
+                // Succeeds with ERROR_NOT_ALL_ASSIGNED (1300) when the token does not hold the privilege.
+                if (!AdjustTokenPrivileges(token, false, ref privileges, 0, IntPtr.Zero, IntPtr.Zero) || Marshal.GetLastWin32Error() != 0)
+                {
+                    CloseHandle(token);
+                    return IntPtr.Zero;
+                }
+
+                return token;
+            }
+            catch
+            {
+                if (token != IntPtr.Zero)
+                    CloseHandle(token);
+
+                return IntPtr.Zero;
+            }
+        }
+
+        // Switches SeDebugPrivilege off again, so the rest of the process runs with the rights it had.
+        private static void RestorePrivilege(IntPtr token)
+        {
+            if (token == IntPtr.Zero)
+                return;
+
+            try
+            {
+                long luid;
+
+                if (LookupPrivilegeValue(null, "SeDebugPrivilege", out luid))
+                {
+                    TokenPrivileges privileges = new TokenPrivileges { Count = 1, Luid = luid, Attributes = 0 };
+                    AdjustTokenPrivileges(token, false, ref privileges, 0, IntPtr.Zero, IntPtr.Zero);
+                }
+            }
+            catch
+            {
+            }
+            finally
+            {
+                CloseHandle(token);
+            }
+        }
+
+        // Process id -> names of the running services in it (several services can share a svchost process).
+        private static Dictionary<int, string> QueryServiceProcesses()
+        {
+            Dictionary<int, string> result = new Dictionary<int, string>();
+            IntPtr scm = IntPtr.Zero;
+            IntPtr buffer = IntPtr.Zero;
+
+            try
+            {
+                scm = OpenSCManager(null, null, SC_MANAGER_CONNECT);
+
+                if (scm == IntPtr.Zero)
+                    return result;
+
+                uint size = 256 * 1024;
+                uint resume = 0;
+                uint needed;
+                uint returned;
+
+                buffer = Marshal.AllocHGlobal((int)size);
+
+                if (!EnumServicesStatusEx(scm, 0, SERVICE_WIN32, SERVICE_ACTIVE, buffer, size, out needed, out returned, ref resume, null))
+                {
+                    if (Marshal.GetLastWin32Error() != 234 || needed == 0) // ERROR_MORE_DATA
+                        return result;
+
+                    Marshal.FreeHGlobal(buffer);
+                    size = needed + 4096;
+                    resume = 0;
+                    buffer = Marshal.AllocHGlobal((int)size);
+
+                    if (!EnumServicesStatusEx(scm, 0, SERVICE_WIN32, SERVICE_ACTIVE, buffer, size, out needed, out returned, ref resume, null))
+                        return result;
+                }
+
+                // ENUM_SERVICE_STATUS_PROCESS: two string pointers, then SERVICE_STATUS_PROCESS (36 bytes, process id at
+                // offset 28), the whole struct aligned to the pointer size.
+                int stride = (IntPtr.Size * 2 + 36 + IntPtr.Size - 1) / IntPtr.Size * IntPtr.Size;
+
+                for (int i = 0; i < returned; i++)
+                {
+                    IntPtr item = IntPtr.Add(buffer, i * stride);
+                    string name = Marshal.PtrToStringUni(Marshal.ReadIntPtr(item, 0));
+                    int pid = Marshal.ReadInt32(item, IntPtr.Size * 2 + 28);
+
+                    if (pid <= 4 || string.IsNullOrEmpty(name))
+                        continue;
+
+                    string existing;
+                    result[pid] = result.TryGetValue(pid, out existing) ? existing + ", " + name : name;
+                }
+            }
+            catch
+            {
+            }
+            finally
+            {
+                if (buffer != IntPtr.Zero)
+                    Marshal.FreeHGlobal(buffer);
+
+                if (scm != IntPtr.Zero)
+                    CloseServiceHandle(scm);
+            }
+
+            return result;
+        }
+
+        // Looks for an inpout library in the processes of the running services (and nowhere else: the scan covers the
+        // other processes, and a snapshot of every process would be slow). Returns the process id, or 0.
+        private static int FindLibraryUser(int currentId, int ignoreId)
+        {
+            foreach (int pid in QueryServiceProcesses().Keys)
+            {
+                if (pid == currentId || pid == ignoreId)
+                    continue;
+
+                if (HasInpOutLibrary(pid))
+                    return pid;
+            }
+
+            return 0;
+        }
+
+        private static bool HasInpOutLibrary(int pid)
+        {
+            IntPtr snapshot = CreateToolhelp32Snapshot(TH32CS_SNAPMODULE | TH32CS_SNAPMODULE32, (uint)pid);
+
+            // Protected processes and processes that are starting or ending can't be listed.
+            if (snapshot == IntPtr.Zero || snapshot == new IntPtr(-1))
+                return false;
+
+            try
+            {
+                ModuleEntry32 entry = new ModuleEntry32();
+                entry.Size = (uint)Marshal.SizeOf(typeof(ModuleEntry32));
+
+                for (bool ok = Module32FirstW(snapshot, ref entry); ok; ok = Module32NextW(snapshot, ref entry))
+                {
+                    string name = entry.ModuleName;
+
+                    if (string.IsNullOrEmpty(name))
+                        continue;
+
+                    foreach (string library in InpOutLibraries)
+                    {
+                        if (string.Equals(name, library, StringComparison.OrdinalIgnoreCase))
+                            return true;
+                    }
+                }
+            }
+            catch
+            {
+            }
+            finally
+            {
+                CloseHandle(snapshot);
+            }
+
+            return false;
         }
 
         // ---------------------------------------------------------------- scan
@@ -496,17 +819,38 @@ namespace ZenTimings.Helpers
             return Marshal.PtrToStringUni(text, length / 2);
         }
 
-        private static string ProcessName(int pid)
+        // "name (service "Svc", PID 123)" or "name (PID 123)".
+        private static string Describe(int pid, int currentId)
         {
+            string name;
+
             try
             {
                 using (Process process = Process.GetProcessById(pid))
-                    return process.ProcessName;
+                    name = process.ProcessName;
             }
             catch
             {
-                return UiText.Get("AnotherProgram");
+                name = UiText.Get("AnotherProgram");
             }
+
+            string services;
+
+            if (QueryServiceProcesses().TryGetValue(pid, out services))
+                return string.Format("{0} (service {1}, PID {2})", name, services, pid);
+
+            return string.Format("{0} (PID {1})", name, pid);
+        }
+
+        /// <summary>
+        /// For the driver diagnostics: the process that has the device open (see <see cref="IsUsedByOtherProcess"/>),
+        /// with its service name and process id, or null.
+        /// </summary>
+        internal static string FindUser()
+        {
+            string user;
+
+            return IsUsedByOtherProcess(0, out user) ? user : null;
         }
     }
 }

@@ -5,3 +5,4 @@
  - Hata ayıklama raporu, başarısız olmak yerine G/Ç sürücüsünün neden kullanılamadığını açıklıyor
  - BCLK ölçümleri artık arka planda çalıştığı için başlangıç daha hızlı
  - Seçenekler penceresi daha uzun çeviriler sığacak şekilde yeniden düzenlendi
+ - Sürücü temizliği artık InpOut sürücüsünü açık tutan programı veya hizmeti belirtiyor ve hizmetleri de algılıyor

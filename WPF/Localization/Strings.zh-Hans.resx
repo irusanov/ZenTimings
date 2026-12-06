@@ -810,7 +810,7 @@
     <value>驱动程序</value>
   </data>
   <data name="DriverCleanupBusy" xml:space="preserve">
-    <value>inpoutx64 驱动程序正在停止或正在使用中。已中止清理。</value>
+    <value>inpoutx64 驱动程序正在停止或正在使用中。已中止清理。在持有该驱动程序的程序或服务被关闭或重新启动之前，无法使用该驱动程序。</value>
   </data>
   <data name="DriverCleanupDisabledService" xml:space="preserve">
     <value>inpoutx64 驱动程序服务已被禁用。
@@ -856,8 +856,11 @@
   <data name="DriverCleanupStopFailed" xml:space="preserve">
     <value>无法停止 inpoutx64 驱动程序。错误：{0}</value>
   </data>
+  <data name="DriverCleanupStopHeldBy" xml:space="preserve">
+    <value>inpoutx64 驱动程序的停止操作处于挂起状态，但 Windows 无法完成。{0} 可能仍然打开着该驱动程序。请关闭该程序或停止其服务，驱动程序随后应会自行停止。在此之前无法使用该驱动程序。</value>
+  </data>
   <data name="DriverCleanupStopTimeout" xml:space="preserve">
-    <value>无法停止 inpoutx64 驱动程序，可能有其他应用程序正在使用。已中止清理。</value>
+    <value>无法停止 inpoutx64 驱动程序，可能有其他应用程序正在使用。已中止清理。在持有该驱动程序的程序或服务被关闭或重新启动之前，无法使用该驱动程序。</value>
   </data>
   <data name="DriverError" xml:space="preserve">
     <value>驱动程序错误</value>

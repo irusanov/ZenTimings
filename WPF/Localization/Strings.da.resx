@@ -810,7 +810,7 @@ Vil du slette filen, der blev skrevet?
     <value>Driver</value>
   </data>
   <data name="DriverCleanupBusy" xml:space="preserve">
-    <value>inpoutx64-driveren er allerede ved at blive stoppet eller er i brug. Oprydningen blev afbrudt.</value>
+    <value>inpoutx64-driveren er allerede ved at blive stoppet eller er i brug. Oprydningen blev afbrudt. Driveren kan ikke bruges, før det program eller den tjeneste, der holder den, er lukket eller genstartet.</value>
   </data>
   <data name="DriverCleanupDisabledService" xml:space="preserve">
     <value>inpoutx64-drivertjenesten er deaktiveret.
@@ -856,8 +856,11 @@ Nej: lad den være som den er.</value>
   <data name="DriverCleanupStopFailed" xml:space="preserve">
     <value>inpoutx64-driveren kunne ikke stoppes. Fejl: {0}</value>
   </data>
+  <data name="DriverCleanupStopHeldBy" xml:space="preserve">
+    <value>Standsningen af inpoutx64-driveren afventer, men Windows kunne ikke gennemføre den. {0} har muligvis stadig driveren åben. Luk det program, eller stop dets tjeneste, så bør driveren stoppe af sig selv. Indtil da kan driveren ikke bruges.</value>
+  </data>
   <data name="DriverCleanupStopTimeout" xml:space="preserve">
-    <value>inpoutx64-driveren kunne ikke stoppes. Den bruges muligvis af et andet program. Oprydningen blev afbrudt.</value>
+    <value>inpoutx64-driveren kunne ikke stoppes. Den bruges muligvis af et andet program. Oprydningen blev afbrudt. Driveren kan ikke bruges, før det program eller den tjeneste, der holder den, er lukket eller genstartet.</value>
   </data>
   <data name="DriverError" xml:space="preserve">
     <value>Driverfejl</value>

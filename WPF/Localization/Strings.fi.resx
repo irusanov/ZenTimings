@@ -810,7 +810,7 @@ Poistetaanko kirjoitettu tiedosto?
     <value>Ajuri</value>
   </data>
   <data name="DriverCleanupBusy" xml:space="preserve">
-    <value>inpoutx64-ajuria pysäytetään jo tai se on käytössä. Siivous keskeytettiin.</value>
+    <value>inpoutx64-ajuria pysäytetään jo tai se on käytössä. Siivous keskeytettiin. Ajuria ei voi käyttää, ennen kuin sitä pitävä ohjelma tai palvelu on suljettu tai käynnistetty uudelleen.</value>
   </data>
   <data name="DriverCleanupDisabledService" xml:space="preserve">
     <value>inpoutx64-ajuripalvelu on poistettu käytöstä.
@@ -856,8 +856,11 @@ Ei: jätä se ennalleen.</value>
   <data name="DriverCleanupStopFailed" xml:space="preserve">
     <value>inpoutx64-ajuria ei voitu pysäyttää. Virhe: {0}</value>
   </data>
+  <data name="DriverCleanupStopHeldBy" xml:space="preserve">
+    <value>inpoutx64-ajurin pysäytys on kesken, mutta Windows ei pystynyt viimeistelemään sitä. {0} saattaa yhä pitää ajuria auki. Sulje kyseinen ohjelma tai pysäytä sen palvelu, jolloin ajurin pitäisi pysähtyä itsestään. Siihen asti ajuria ei voi käyttää.</value>
+  </data>
   <data name="DriverCleanupStopTimeout" xml:space="preserve">
-    <value>inpoutx64-ajuria ei voitu pysäyttää. Toinen sovellus saattaa käyttää sitä. Siivous keskeytettiin.</value>
+    <value>inpoutx64-ajuria ei voitu pysäyttää. Toinen sovellus saattaa käyttää sitä. Siivous keskeytettiin. Ajuria ei voi käyttää, ennen kuin sitä pitävä ohjelma tai palvelu on suljettu tai käynnistetty uudelleen.</value>
   </data>
   <data name="DriverError" xml:space="preserve">
     <value>Ajurivirhe</value>

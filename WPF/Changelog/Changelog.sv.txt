@@ -5,3 +5,4 @@
  - Felsökningsrapporten förklarar varför I/O-drivrutinen inte är tillgänglig i stället för att misslyckas
  - Snabbare start eftersom BCLK-mätningarna nu körs i bakgrunden
  - Dialogrutan Alternativ omorganiserad för att rymma längre översättningar
+ - Drivrutinsrensningen anger nu programmet eller tjänsten som håller InpOut-drivrutinen öppen och upptäcker även tjänster

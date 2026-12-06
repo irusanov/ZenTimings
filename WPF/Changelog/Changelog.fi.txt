@@ -5,3 +5,4 @@
  - Vianmääritysraportti kertoo, miksi I/O-ajuri ei ole käytettävissä, sen sijaan että se epäonnistuisi
  - Käynnistys on nopeampi, koska BCLK-mittaukset tehdään nyt taustalla
  - Asetukset-ikkuna järjestetty uudelleen pidempiä käännöksiä varten
+ - Ohjaimen siivous nimeää nyt ohjelman tai palvelun, joka pitää InpOut-ohjainta auki, ja tunnistaa myös palvelut

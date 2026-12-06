@@ -810,7 +810,7 @@ La actualización se canceló por motivos de seguridad.</value>
     <value>Controlador</value>
   </data>
   <data name="DriverCleanupBusy" xml:space="preserve">
-    <value>El controlador inpoutx64 ya se está deteniendo o está en uso. Se canceló la limpieza.</value>
+    <value>El controlador inpoutx64 ya se está deteniendo o está en uso. Se canceló la limpieza. El controlador no se puede usar hasta que se cierre o reinicie el programa o servicio que lo mantiene abierto.</value>
   </data>
   <data name="DriverCleanupDisabledService" xml:space="preserve">
     <value>El servicio del controlador inpoutx64 está desactivado.
@@ -856,8 +856,11 @@ No: dejarlo como está.</value>
   <data name="DriverCleanupStopFailed" xml:space="preserve">
     <value>No se pudo detener el controlador inpoutx64. Error: {0}</value>
   </data>
+  <data name="DriverCleanupStopHeldBy" xml:space="preserve">
+    <value>Hay una detención pendiente del controlador inpoutx64, pero Windows no pudo completarla. Es posible que {0} todavía tenga el controlador abierto. Cierre ese programa o detenga su servicio y el controlador debería detenerse por sí solo. Hasta entonces, el controlador no se puede usar.</value>
+  </data>
   <data name="DriverCleanupStopTimeout" xml:space="preserve">
-    <value>No se pudo detener el controlador inpoutx64. Puede que otra aplicación lo esté usando. Se canceló la limpieza.</value>
+    <value>No se pudo detener el controlador inpoutx64. Puede que otra aplicación lo esté usando. Se canceló la limpieza. El controlador no se puede usar hasta que se cierre o reinicie el programa o servicio que lo mantiene abierto.</value>
   </data>
   <data name="DriverError" xml:space="preserve">
     <value>Error del controlador</value>

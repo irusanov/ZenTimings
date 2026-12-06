@@ -810,7 +810,7 @@ Excluir o arquivo que estava sendo gravado?
     <value>Driver</value>
   </data>
   <data name="DriverCleanupBusy" xml:space="preserve">
-    <value>O driver inpoutx64 já está sendo parado ou está em uso. A limpeza foi cancelada.</value>
+    <value>O driver inpoutx64 já está sendo parado ou está em uso. A limpeza foi cancelada. O driver não pode ser usado até que o programa ou serviço que o mantém aberto seja fechado ou reiniciado.</value>
   </data>
   <data name="DriverCleanupDisabledService" xml:space="preserve">
     <value>O serviço do driver inpoutx64 está desativado.
@@ -856,8 +856,11 @@ Não: deixar como está.</value>
   <data name="DriverCleanupStopFailed" xml:space="preserve">
     <value>Não foi possível parar o driver inpoutx64. Erro: {0}</value>
   </data>
+  <data name="DriverCleanupStopHeldBy" xml:space="preserve">
+    <value>A paragem do controlador inpoutx64 está pendente, mas o Windows não conseguiu concluí-la. É possível que {0} ainda tenha o controlador aberto. Feche esse programa ou pare o respetivo serviço e o controlador deverá parar sozinho. Até lá, o controlador não pode ser utilizado.</value>
+  </data>
   <data name="DriverCleanupStopTimeout" xml:space="preserve">
-    <value>Não foi possível parar o driver inpoutx64. Ele pode estar em uso por outro programa. A limpeza foi cancelada.</value>
+    <value>Não foi possível parar o driver inpoutx64. Ele pode estar em uso por outro programa. A limpeza foi cancelada. O driver não pode ser usado até que o programa ou serviço que o mantém aberto seja fechado ou reiniciado.</value>
   </data>
   <data name="DriverError" xml:space="preserve">
     <value>Erro do driver</value>

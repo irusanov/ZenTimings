@@ -5,6 +5,7 @@
  - The debug report explains why the I/O driver is unavailable instead of failing
  - Startup is faster because the BCLK measurements now run in the background
  - Options dialog reorganized to fit longer translations
+ - The driver cleanup now names the program or service that holds the InpOut driver open, including services
 
 # v143.754 beta Nov 25, 2026
  - Send debug reports directly from the Debug dialog

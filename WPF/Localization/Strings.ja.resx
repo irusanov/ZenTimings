@@ -810,7 +810,7 @@ APCB に保存されていません (Auto)</value>
     <value>ドライバー</value>
   </data>
   <data name="DriverCleanupBusy" xml:space="preserve">
-    <value>inpoutx64 ドライバーは既に停止中か、使用中です。クリーンアップを中止しました。</value>
+    <value>inpoutx64 ドライバーは既に停止中か、使用中です。クリーンアップを中止しました。ドライバーを保持しているプログラムまたはサービスが閉じられるか再起動されるまで、ドライバーは使用できません。</value>
   </data>
   <data name="DriverCleanupDisabledService" xml:space="preserve">
     <value>inpoutx64 ドライバーサービスは無効になっています。
@@ -856,8 +856,11 @@ APCB に保存されていません (Auto)</value>
   <data name="DriverCleanupStopFailed" xml:space="preserve">
     <value>inpoutx64 ドライバーを停止できませんでした。エラー: {0}</value>
   </data>
+  <data name="DriverCleanupStopHeldBy" xml:space="preserve">
+    <value>inpoutx64 ドライバーの停止は保留中ですが、Windows は完了できませんでした。{0} がまだドライバーを開いている可能性があります。そのプログラムを閉じるか、そのサービスを停止すると、ドライバーは自動的に停止するはずです。それまでドライバーは使用できません。</value>
+  </data>
   <data name="DriverCleanupStopTimeout" xml:space="preserve">
-    <value>inpoutx64 ドライバーを停止できませんでした。別のアプリケーションが使用中の可能性があります。クリーンアップを中止しました。</value>
+    <value>inpoutx64 ドライバーを停止できませんでした。別のアプリケーションが使用中の可能性があります。クリーンアップを中止しました。ドライバーを保持しているプログラムまたはサービスが閉じられるか再起動されるまで、ドライバーは使用できません。</value>
   </data>
   <data name="DriverError" xml:space="preserve">
     <value>ドライバーエラー</value>

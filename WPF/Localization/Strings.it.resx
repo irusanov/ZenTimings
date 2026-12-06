@@ -810,7 +810,7 @@ Eliminare il file che veniva scritto?
     <value>Driver</value>
   </data>
   <data name="DriverCleanupBusy" xml:space="preserve">
-    <value>Il driver inpoutx64 è già in arresto o è attualmente in uso. Pulizia interrotta.</value>
+    <value>Il driver inpoutx64 è già in arresto o è attualmente in uso. Pulizia interrotta. Il driver non può essere usato finché il programma o il servizio che lo tiene aperto non viene chiuso o riavviato.</value>
   </data>
   <data name="DriverCleanupDisabledService" xml:space="preserve">
     <value>Il servizio del driver inpoutx64 è disattivato.
@@ -856,8 +856,11 @@ No: lascialo com'è.</value>
   <data name="DriverCleanupStopFailed" xml:space="preserve">
     <value>Impossibile arrestare il driver inpoutx64. Errore: {0}</value>
   </data>
+  <data name="DriverCleanupStopHeldBy" xml:space="preserve">
+    <value>L'arresto del driver inpoutx64 è in sospeso, ma Windows non è riuscito a completarlo. È possibile che {0} abbia ancora aperto il driver. Chiudi quel programma o arresta il suo servizio e il driver dovrebbe arrestarsi da solo. Fino ad allora il driver non può essere usato.</value>
+  </data>
   <data name="DriverCleanupStopTimeout" xml:space="preserve">
-    <value>Il driver inpoutx64 non può essere arrestato. Potrebbe essere in uso da un'altra applicazione. Pulizia interrotta.</value>
+    <value>Il driver inpoutx64 non può essere arrestato. Potrebbe essere in uso da un'altra applicazione. Pulizia interrotta. Il driver non può essere usato finché il programma o il servizio che lo tiene aperto non viene chiuso o riavviato.</value>
   </data>
   <data name="DriverError" xml:space="preserve">
     <value>Errore del driver</value>

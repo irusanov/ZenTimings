@@ -810,7 +810,7 @@ Ta bort filen som skrevs?
     <value>Drivrutin</value>
   </data>
   <data name="DriverCleanupBusy" xml:space="preserve">
-    <value>inpoutx64-drivrutinen håller redan på att stoppas eller används just nu. Rensningen avbröts.</value>
+    <value>inpoutx64-drivrutinen håller redan på att stoppas eller används just nu. Rensningen avbröts. Drivrutinen kan inte användas förrän programmet eller tjänsten som håller den har stängts eller startats om.</value>
   </data>
   <data name="DriverCleanupDisabledService" xml:space="preserve">
     <value>Tjänsten för inpoutx64-drivrutinen är inaktiverad.
@@ -856,8 +856,11 @@ Nej: låt den vara som den är.</value>
   <data name="DriverCleanupStopFailed" xml:space="preserve">
     <value>Det gick inte att stoppa inpoutx64-drivrutinen. Fel: {0}</value>
   </data>
+  <data name="DriverCleanupStopHeldBy" xml:space="preserve">
+    <value>Stoppet av inpoutx64-drivrutinen väntar, men Windows kunde inte slutföra det. {0} kan fortfarande ha drivrutinen öppen. Stäng det programmet eller stoppa dess tjänst, så bör drivrutinen stoppas av sig själv. Tills dess kan drivrutinen inte användas.</value>
+  </data>
   <data name="DriverCleanupStopTimeout" xml:space="preserve">
-    <value>inpoutx64-drivrutinen kunde inte stoppas. Den kan användas av ett annat program. Rensningen avbröts.</value>
+    <value>inpoutx64-drivrutinen kunde inte stoppas. Den kan användas av ett annat program. Rensningen avbröts. Drivrutinen kan inte användas förrän programmet eller tjänsten som håller den har stängts eller startats om.</value>
   </data>
   <data name="DriverError" xml:space="preserve">
     <value>Drivrutinsfel</value>

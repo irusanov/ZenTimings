@@ -5,3 +5,4 @@
  - Ladiaca správa vysvetľuje, prečo ovládač I/O nie je dostupný, namiesto zlyhania
  - Spustenie je rýchlejšie, pretože merania BCLK teraz bežia na pozadí
  - Dialóg Možnosti bol preusporiadaný, aby sa zmestili dlhšie preklady
+ - Čistenie ovládača teraz uvádza program alebo službu, ktorá drží ovládač InpOut otvorený, a rozpoznáva aj služby

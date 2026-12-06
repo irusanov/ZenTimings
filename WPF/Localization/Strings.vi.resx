@@ -810,7 +810,7 @@ Xóa tệp đã ghi?
     <value>Driver</value>
   </data>
   <data name="DriverCleanupBusy" xml:space="preserve">
-    <value>Driver inpoutx64 đang được dừng hoặc đang được sử dụng. Đã hủy dọn dẹp.</value>
+    <value>Driver inpoutx64 đang được dừng hoặc đang được sử dụng. Đã hủy dọn dẹp. Không thể sử dụng driver cho đến khi chương trình hoặc dịch vụ đang giữ nó được đóng hoặc khởi động lại.</value>
   </data>
   <data name="DriverCleanupDisabledService" xml:space="preserve">
     <value>Dịch vụ driver inpoutx64 đã bị vô hiệu hóa.
@@ -856,8 +856,11 @@ Không: giữ nguyên.</value>
   <data name="DriverCleanupStopFailed" xml:space="preserve">
     <value>Không thể dừng driver inpoutx64. Lỗi: {0}</value>
   </data>
+  <data name="DriverCleanupStopHeldBy" xml:space="preserve">
+    <value>Việc dừng trình điều khiển inpoutx64 đang chờ xử lý nhưng Windows không thể hoàn tất. Có thể {0} vẫn đang mở trình điều khiển. Hãy đóng chương trình đó hoặc dừng dịch vụ của nó, trình điều khiển sẽ tự dừng. Cho đến lúc đó, không thể sử dụng trình điều khiển.</value>
+  </data>
   <data name="DriverCleanupStopTimeout" xml:space="preserve">
-    <value>Không thể dừng driver inpoutx64. Có thể ứng dụng khác đang dùng nó. Đã hủy dọn dẹp.</value>
+    <value>Không thể dừng driver inpoutx64. Có thể ứng dụng khác đang dùng nó. Đã hủy dọn dẹp. Không thể sử dụng driver cho đến khi chương trình hoặc dịch vụ đang giữ nó được đóng hoặc khởi động lại.</value>
   </data>
   <data name="DriverError" xml:space="preserve">
     <value>Lỗi driver</value>

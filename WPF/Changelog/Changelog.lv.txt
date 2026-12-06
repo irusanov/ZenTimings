@@ -5,3 +5,4 @@
  - Atkļūdošanas atskaite paskaidro, kāpēc I/O draiveris nav pieejams, nevis beidzas ar kļūdu
  - Palaišana ir ātrāka, jo BCLK mērījumi tagad notiek fonā
  - Opciju dialogs pārkārtots, lai ietilptu garāki tulkojumi
+ - Draivera tīrīšana tagad norāda programmu vai pakalpojumu, kas tur atvērtu InpOut draiveri, un atpazīst arī pakalpojumus

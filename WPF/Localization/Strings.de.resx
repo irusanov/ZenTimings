@@ -810,7 +810,7 @@ Die Datei löschen, die geschrieben wurde?
     <value>Treiber</value>
   </data>
   <data name="DriverCleanupBusy" xml:space="preserve">
-    <value>Der inpoutx64-Treiber wird bereits beendet oder ist gerade in Verwendung. Die Bereinigung wurde abgebrochen.</value>
+    <value>Der inpoutx64-Treiber wird bereits beendet oder ist gerade in Verwendung. Die Bereinigung wurde abgebrochen. Der Treiber kann nicht verwendet werden, bis das Programm oder der Dienst, das bzw. der ihn belegt, geschlossen oder neu gestartet wurde.</value>
   </data>
   <data name="DriverCleanupDisabledService" xml:space="preserve">
     <value>Der inpoutx64-Treiberdienst ist deaktiviert.
@@ -856,8 +856,11 @@ Nein: unverändert lassen.</value>
   <data name="DriverCleanupStopFailed" xml:space="preserve">
     <value>Der inpoutx64-Treiber konnte nicht beendet werden. Fehler: {0}</value>
   </data>
+  <data name="DriverCleanupStopHeldBy" xml:space="preserve">
+    <value>Das Beenden des inpoutx64-Treibers steht aus, konnte von Windows aber nicht abgeschlossen werden. Möglicherweise hat {0} den Treiber noch geöffnet. Schließen Sie dieses Programm oder beenden Sie dessen Dienst, dann sollte sich der Treiber von selbst beenden. Bis dahin kann der Treiber nicht verwendet werden.</value>
+  </data>
   <data name="DriverCleanupStopTimeout" xml:space="preserve">
-    <value>Der inpoutx64-Treiber konnte nicht beendet werden. Er wird möglicherweise von einer anderen Anwendung verwendet. Die Bereinigung wurde abgebrochen.</value>
+    <value>Der inpoutx64-Treiber konnte nicht beendet werden. Er wird möglicherweise von einer anderen Anwendung verwendet. Die Bereinigung wurde abgebrochen. Der Treiber kann nicht verwendet werden, bis das Programm oder der Dienst, das bzw. der ihn belegt, geschlossen oder neu gestartet wurde.</value>
   </data>
   <data name="DriverError" xml:space="preserve">
     <value>Treiberfehler</value>

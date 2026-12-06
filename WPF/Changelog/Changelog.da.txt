@@ -5,3 +5,4 @@
  - Fejlfindingsrapporten forklarer, hvorfor I/O-driveren ikke er tilgængelig, i stedet for at fejle
  - Starten er hurtigere, fordi BCLK-målingerne nu kører i baggrunden
  - Dialogen Indstillinger er omarrangeret, så der er plads til længere oversættelser
+ - Driveropryddingen navngiver nu programmet eller tjenesten, der holder InpOut-driveren åben, og registrerer også tjenester

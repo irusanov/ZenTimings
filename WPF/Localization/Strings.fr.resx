@@ -810,7 +810,7 @@ Supprimer le fichier qui était écrit ?
     <value>Pilote</value>
   </data>
   <data name="DriverCleanupBusy" xml:space="preserve">
-    <value>Le pilote inpoutx64 est déjà en cours d'arrêt ou est actuellement utilisé. Le nettoyage a été interrompu.</value>
+    <value>Le pilote inpoutx64 est déjà en cours d'arrêt ou est actuellement utilisé. Le nettoyage a été interrompu. Le pilote est inutilisable tant que le programme ou le service qui le détient n'est pas fermé ou redémarré.</value>
   </data>
   <data name="DriverCleanupDisabledService" xml:space="preserve">
     <value>Le service du pilote inpoutx64 est désactivé.
@@ -856,8 +856,11 @@ Non : le laisser tel quel.</value>
   <data name="DriverCleanupStopFailed" xml:space="preserve">
     <value>Impossible d'arrêter le pilote inpoutx64. Erreur : {0}</value>
   </data>
+  <data name="DriverCleanupStopHeldBy" xml:space="preserve">
+    <value>L'arrêt du pilote inpoutx64 est en attente, mais Windows n'a pas pu le terminer. {0} a peut-être encore le pilote ouvert. Fermez ce programme ou arrêtez son service, et le pilote devrait alors s'arrêter de lui-même. D'ici là, le pilote est inutilisable.</value>
+  </data>
   <data name="DriverCleanupStopTimeout" xml:space="preserve">
-    <value>Le pilote inpoutx64 n'a pas pu être arrêté. Il est peut-être utilisé par une autre application. Le nettoyage a été interrompu.</value>
+    <value>Le pilote inpoutx64 n'a pas pu être arrêté. Il est peut-être utilisé par une autre application. Le nettoyage a été interrompu. Le pilote est inutilisable tant que le programme ou le service qui le détient n'est pas fermé ou redémarré.</value>
   </data>
   <data name="DriverError" xml:space="preserve">
     <value>Erreur de pilote</value>

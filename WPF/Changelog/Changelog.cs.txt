@@ -5,3 +5,4 @@
  - Ladicí zpráva vysvětluje, proč není ovladač I/O dostupný, místo aby selhala
  - Spuštění je rychlejší, protože měření BCLK nyní běží na pozadí
  - Dialog Možnosti byl přeuspořádán, aby se vešly delší překlady
+ - Úklid ovladače nyní uvádí program nebo službu, která má ovladač InpOut otevřený, a rozpozná i služby

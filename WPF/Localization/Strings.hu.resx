@@ -810,7 +810,7 @@ Törli a kiírt fájlt?
     <value>Illesztőprogram</value>
   </data>
   <data name="DriverCleanupBusy" xml:space="preserve">
-    <value>Az inpoutx64 illesztőprogram leállítása már folyamatban van, vagy éppen használatban van. A tisztítás megszakítva.</value>
+    <value>Az inpoutx64 illesztőprogram leállítása már folyamatban van, vagy éppen használatban van. A tisztítás megszakítva. Az illesztőprogram addig nem használható, amíg a használó programot vagy szolgáltatást be nem zárják vagy újra nem indítják.</value>
   </data>
   <data name="DriverCleanupDisabledService" xml:space="preserve">
     <value>Az inpoutx64 illesztőprogram-szolgáltatás le van tiltva.
@@ -856,8 +856,11 @@ Nem: marad, ahogy van.</value>
   <data name="DriverCleanupStopFailed" xml:space="preserve">
     <value>Az inpoutx64 illesztőprogram nem állítható le. Hiba: {0}</value>
   </data>
+  <data name="DriverCleanupStopHeldBy" xml:space="preserve">
+    <value>Az inpoutx64 illesztőprogram leállítása függőben van, de a Windows nem tudta befejezni. Lehet, hogy a(z) {0} még nyitva tartja az illesztőprogramot. Zárja be ezt a programot, vagy állítsa le a szolgáltatását, és az illesztőprogramnak magától le kell állnia. Addig az illesztőprogram nem használható.</value>
+  </data>
   <data name="DriverCleanupStopTimeout" xml:space="preserve">
-    <value>Az inpoutx64 illesztőprogram nem állítható le. Lehet, hogy egy másik alkalmazás használja. A tisztítás megszakítva.</value>
+    <value>Az inpoutx64 illesztőprogram nem állítható le. Lehet, hogy egy másik alkalmazás használja. A tisztítás megszakítva. Az illesztőprogram addig nem használható, amíg a használó programot vagy szolgáltatást be nem zárják vagy újra nem indítják.</value>
   </data>
   <data name="DriverError" xml:space="preserve">
     <value>Illesztőprogram-hiba</value>

@@ -810,7 +810,7 @@ Yazılan dosya silinsin mi?
     <value>Sürücü</value>
   </data>
   <data name="DriverCleanupBusy" xml:space="preserve">
-    <value>inpoutx64 sürücüsü zaten durduruluyor veya şu anda kullanımda. Temizleme iptal edildi.</value>
+    <value>inpoutx64 sürücüsü zaten durduruluyor veya şu anda kullanımda. Temizleme iptal edildi. Sürücüyü tutan program veya hizmet kapatılana ya da yeniden başlatılana kadar sürücü kullanılamaz.</value>
   </data>
   <data name="DriverCleanupDisabledService" xml:space="preserve">
     <value>inpoutx64 sürücü hizmeti devre dışı.
@@ -856,8 +856,11 @@ Hayır: olduğu gibi bırak.</value>
   <data name="DriverCleanupStopFailed" xml:space="preserve">
     <value>inpoutx64 sürücüsü durdurulamadı. Hata: {0}</value>
   </data>
+  <data name="DriverCleanupStopHeldBy" xml:space="preserve">
+    <value>inpoutx64 sürücüsünün durdurulması beklemede, ancak Windows bunu tamamlayamadı. {0} sürücüyü hâlâ açık tutuyor olabilir. Bu programı kapatın veya hizmetini durdurun; sürücü kendiliğinden durmalıdır. O zamana kadar sürücü kullanılamaz.</value>
+  </data>
   <data name="DriverCleanupStopTimeout" xml:space="preserve">
-    <value>inpoutx64 sürücüsü durdurulamadı. Başka bir uygulama kullanıyor olabilir. Temizleme iptal edildi.</value>
+    <value>inpoutx64 sürücüsü durdurulamadı. Başka bir uygulama kullanıyor olabilir. Temizleme iptal edildi. Sürücüyü tutan program veya hizmet kapatılana ya da yeniden başlatılana kadar sürücü kullanılamaz.</value>
   </data>
   <data name="DriverError" xml:space="preserve">
     <value>Sürücü hatası</value>

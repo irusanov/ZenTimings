@@ -834,7 +834,7 @@ Usunąć zapisany plik?
     <value>Sterownik</value>
   </data>
   <data name="DriverCleanupBusy" xml:space="preserve">
-    <value>Sterownik inpoutx64 jest już zatrzymywany lub jest w użyciu. Czyszczenie przerwano.</value>
+    <value>Sterownik inpoutx64 jest już zatrzymywany lub jest w użyciu. Czyszczenie przerwano. Sterownika nie można używać, dopóki program lub usługa, która go zajmuje, nie zostanie zamknięta albo ponownie uruchomiona.</value>
   </data>
   <data name="DriverCleanupDisabledService" xml:space="preserve">
     <value>Usługa sterownika inpoutx64 jest wyłączona.
@@ -880,8 +880,11 @@ Nie: pozostaw bez zmian.</value>
   <data name="DriverCleanupStopFailed" xml:space="preserve">
     <value>Nie można zatrzymać sterownika inpoutx64. Błąd: {0}</value>
   </data>
+  <data name="DriverCleanupStopHeldBy" xml:space="preserve">
+    <value>Zatrzymanie sterownika inpoutx64 oczekuje na zakończenie, ale system Windows nie mógł go dokończyć. Możliwe, że {0} nadal ma otwarty sterownik. Zamknij ten program lub zatrzymaj jego usługę, a sterownik powinien zatrzymać się samodzielnie. Do tego czasu sterownika nie można używać.</value>
+  </data>
   <data name="DriverCleanupStopTimeout" xml:space="preserve">
-    <value>Nie można zatrzymać sterownika inpoutx64. Może go używać inna aplikacja. Czyszczenie przerwano.</value>
+    <value>Nie można zatrzymać sterownika inpoutx64. Może go używać inna aplikacja. Czyszczenie przerwano. Sterownika nie można używać, dopóki program lub usługa, która go zajmuje, nie zostanie zamknięta albo ponownie uruchomiona.</value>
   </data>
   <data name="DriverError" xml:space="preserve">
     <value>Błąd sterownika</value>

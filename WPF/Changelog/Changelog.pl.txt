@@ -5,3 +5,4 @@
  - Raport debugowania wyjaśnia, dlaczego sterownik I/O jest niedostępny, zamiast kończyć się błędem
  - Szybsze uruchamianie, ponieważ pomiary BCLK działają teraz w tle
  - Okno Opcje przeorganizowane, aby zmieściły się dłuższe tłumaczenia
+ - Czyszczenie sterownika podaje teraz program lub usługę, która trzyma otwarty sterownik InpOut, i wykrywa także usługi

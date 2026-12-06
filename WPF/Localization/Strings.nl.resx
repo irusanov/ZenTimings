@@ -810,7 +810,7 @@ Het bestand verwijderen dat werd geschreven?
     <value>Driver</value>
   </data>
   <data name="DriverCleanupBusy" xml:space="preserve">
-    <value>De inpoutx64-driver wordt al gestopt of is momenteel in gebruik. Opruimen is afgebroken.</value>
+    <value>De inpoutx64-driver wordt al gestopt of is momenteel in gebruik. Opruimen is afgebroken. Het stuurprogramma kan niet worden gebruikt totdat het programma of de service die het vasthoudt, is gesloten of opnieuw gestart.</value>
   </data>
   <data name="DriverCleanupDisabledService" xml:space="preserve">
     <value>De inpoutx64-driverservice is uitgeschakeld.
@@ -856,8 +856,11 @@ Nee: laten zoals het is.</value>
   <data name="DriverCleanupStopFailed" xml:space="preserve">
     <value>Kan de inpoutx64-driver niet stoppen. Fout: {0}</value>
   </data>
+  <data name="DriverCleanupStopHeldBy" xml:space="preserve">
+    <value>Het stoppen van het inpoutx64-stuurprogramma is in behandeling, maar Windows kon het niet voltooien. Mogelijk heeft {0} het stuurprogramma nog open. Sluit dat programma of stop de bijbehorende service, dan zou het stuurprogramma vanzelf moeten stoppen. Tot die tijd kan het stuurprogramma niet worden gebruikt.</value>
+  </data>
   <data name="DriverCleanupStopTimeout" xml:space="preserve">
-    <value>De inpoutx64-driver kon niet worden gestopt. Mogelijk gebruikt een andere toepassing hem. Opruimen is afgebroken.</value>
+    <value>De inpoutx64-driver kon niet worden gestopt. Mogelijk gebruikt een andere toepassing hem. Opruimen is afgebroken. Het stuurprogramma kan niet worden gebruikt totdat het programma of de service die het vasthoudt, is gesloten of opnieuw gestart.</value>
   </data>
   <data name="DriverError" xml:space="preserve">
     <value>Driverfout</value>
