@@ -5,6 +5,7 @@ using System.Diagnostics;
 using System.IO;
 using System.Linq;
 using System.Windows;
+using System.Xml.Linq;
 using ZenTimings.Helpers;
 using ZenTimings.Localization;
 using ZenTimings.Utils;
@@ -95,27 +96,138 @@ namespace ZenTimings.Settings
 
         public AppSettings Reset() => Create();
 
+        /// <summary>
+        /// Set when the settings file could not be read as a whole or had values dropped. Shown by
+        /// <see cref="ShowLoadNotice"/> once the app starts; never shown while loading, because that runs in the
+        /// App constructor, before the app has any window or message loop of its own.
+        /// </summary>
+        private static string loadNotice;
+
         public AppSettings Load()
         {
             try
             {
                 if (File.Exists(Filename))
                 {
-                    return XmlUtils.DeserializeFromXmlFile<AppSettings>(Filename);
+                    return LoadTolerant();
                 }
             }
             catch (Exception ex)
             {
+                // Not XML at all, or nothing in it could be used: start with defaults, keep the old file as .bak
                 Debug.WriteLine(ex.Message);
                 string backup = BackupUnreadableFile();
-                MessageBox.Show(
-                    backup != null ? UiText.Format("UnreadableSettingsBackup", backup) : UiText.Get("UnreadableSettings"),
-                    UiText.Get("Error"),
-                    MessageBoxButton.OK,
-                    MessageBoxImage.Error);
+                loadNotice = backup != null ? UiText.Format("UnreadableSettingsBackup", backup) : UiText.Get("UnreadableSettings");
             }
 
             return Create();
+        }
+
+        /// <summary>Shows what <see cref="Load"/> had to report, once. Call it where a message box is safe (not from a constructor).</summary>
+        public static void ShowLoadNotice()
+        {
+            string notice = loadNotice;
+            loadNotice = null;
+
+            if (notice == null)
+                return;
+
+            try
+            {
+                MessageBox.Show(notice, UiText.Get("Error"), MessageBoxButton.OK, MessageBoxImage.Error);
+            }
+            catch (Exception ex)
+            {
+                // Must never stop the startup
+                Debug.WriteLine(ex.Message);
+            }
+        }
+
+        /// <summary>
+        /// Reads the settings file. Values written by older versions are migrated, and a value that can't be read
+        /// (an enum name that no longer exists, text in a number) is dropped, so it takes its default while the
+        /// rest of the file is kept. Throws only when the file is not usable at all.
+        /// </summary>
+        private AppSettings LoadTolerant()
+        {
+            // Read as text, not from the stream: files of earlier versions are UTF-8 but declare encoding="utf-16",
+            // and a stream reader would trust the declaration and fail
+            XDocument doc;
+            using (StreamReader reader = new StreamReader(Filename))
+                doc = XDocument.Load(reader);
+            XElement root = doc.Root;
+
+            if (root == null)
+                throw new InvalidDataException("The settings file has no root element.");
+
+            bool migrated = MigrateLegacyValues(root);
+
+            AppSettings settings;
+            try
+            {
+                settings = Deserialize(doc);
+            }
+            catch (InvalidOperationException)
+            {
+                // Find the elements that can't be read, one at a time, and leave them out
+                int dropped = 0;
+                foreach (XElement element in root.Elements().ToList())
+                {
+                    XDocument single = new XDocument(new XElement(root.Name, element));
+                    try
+                    {
+                        Deserialize(single);
+                    }
+                    catch (InvalidOperationException)
+                    {
+                        Debug.WriteLine("Settings: dropped unreadable value " + element.Name.LocalName);
+                        element.Remove();
+                        dropped++;
+                    }
+                }
+
+                // Still failing with every value checked on its own: the file is not usable
+                settings = Deserialize(doc);
+
+                if (dropped > 0)
+                {
+                    string backup = BackupUnreadableFile();
+                    loadNotice = backup != null
+                        ? UiText.Format("UnreadableSettingsBackup", backup)
+                        : UiText.Get("UnreadableSettings");
+                }
+
+                migrated = true;
+            }
+
+            // Writes the migrated values back, so the old ones are not read again
+            if (migrated)
+                settings.Save();
+
+            return settings;
+        }
+
+        private static AppSettings Deserialize(XDocument doc)
+        {
+            return XmlUtils.DeserializeFromXmlString<AppSettings>(doc.ToString(SaveOptions.DisableFormatting));
+        }
+
+        /// <summary>Renamed values of earlier versions. Returns true when something was changed.</summary>
+        private static bool MigrateLegacyValues(XElement root)
+        {
+            bool changed = false;
+
+            foreach (XElement channel in root.Elements("UpdateReleaseChannel"))
+            {
+                // The Release channel was renamed to Stable
+                if (string.Equals(channel.Value.Trim(), "Release", StringComparison.OrdinalIgnoreCase))
+                {
+                    channel.Value = nameof(ReleaseChannel.Stable);
+                    changed = true;
+                }
+            }
+
+            return changed;
         }
 
         // The file is replaced with defaults when it can't be read, so the old one is kept for the user to look at or repair
@@ -291,7 +403,7 @@ namespace ZenTimings.Settings
 
         /// <summary>
         /// Migration only: reads the old on/off beta setting from settings files written before
-        /// <see cref="UpdateReleaseChannel"/> existed (on maps to Any, off to Release). Never written back.
+        /// <see cref="UpdateReleaseChannel"/> existed (on maps to Any, off to Stable). Never written back.
         /// </summary>
         [Browsable(false)]
         public bool? ParticipateInBetaUpdates

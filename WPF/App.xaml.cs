@@ -72,6 +72,9 @@ namespace ZenTimings
             instanceMutex = new Mutex(true, mutexName, out createdNew);
             AppSettings settings = AppSettings.Instance;
 
+            // Before the splash: a message box can't end up behind it
+            AppSettings.ShowLoadNotice();
+
             if (!createdNew && settings.SingleInstance)
             {
                 // App is already running! Exit the application and
