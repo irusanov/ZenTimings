@@ -152,12 +152,14 @@ namespace ZenTimings.Common
 
             // Coverage of the top-left corner; the other three corners are its mirror images.
             var coverage = new byte[size, size];
+            var borderShare = new double[size, size];
             const int samples = CornerSamples * CornerSamples;
             for (int y = 0; y < size; y++)
             {
                 for (int x = 0; x < size; x++)
                 {
                     int inside = 0;
+                    int inBorder = 0;
                     for (int sy = 0; sy < CornerSamples; sy++)
                     {
                         double py = y + (sy + 0.5) / CornerSamples;
@@ -166,12 +168,26 @@ namespace ZenTimings.Common
                             double px = x + (sx + 0.5) / CornerSamples;
                             double dx = radius - px;
                             double dy = radius - py;
-                            if (px >= radius || py >= radius || dx * dx + dy * dy <= radius * radius)
+                            if (px >= radius || py >= radius)
+                            {
                                 inside++;
+                                continue;
+                            }
+
+                            double d2 = dx * dx + dy * dy;
+                            if (d2 <= radius * radius)
+                            {
+                                inside++;
+                                // DWM's border is 1 physical pixel wide, along the curve
+                                double inner = radius - 1.0;
+                                if (d2 >= inner * inner)
+                                    inBorder++;
+                            }
                         }
                     }
 
                     coverage[x, y] = (byte)(inside * 255 / samples);
+                    borderShare[x, y] = inside == 0 ? 0 : (double)inBorder / inside;
                 }
             }
 
@@ -183,19 +199,50 @@ namespace ZenTimings.Common
                 var pixels = new byte[stride * height];
                 Marshal.Copy(data.Scan0, pixels, 0, pixels.Length);
 
+                // The pixels along the arc hold the desktop blended into DWM's 1 px border, so keeping their color
+                // gives a halo of the desktop color. Redraw the arc instead: the border color (sampled from the
+                // straight edge next to each corner) over the window color just inside it, mixed by how much of
+                // each the pixel covers, with the antialiased coverage as alpha.
+                int[] borderX = { size, width - 1 - size, size, width - 1 - size };
+                int[] borderY = { 0, 0, height - 1, height - 1 };
+                int[] innerY = { 3, 3, height - 4, height - 4 };
+                var border = new byte[4][];
+                var inner = new byte[4][];
+                for (int i = 0; i < 4; i++)
+                {
+                    int o = borderY[i] * stride + borderX[i] * 4;
+                    border[i] = new[] { pixels[o], pixels[o + 1], pixels[o + 2] };
+                    o = innerY[i] * stride + borderX[i] * 4;
+                    inner[i] = new[] { pixels[o], pixels[o + 1], pixels[o + 2] };
+                }
+
                 for (int y = 0; y < size; y++)
                 {
                     for (int x = 0; x < size; x++)
                     {
                         byte alpha = coverage[x, y];
-                        if (alpha == 255)
+                        double cx = radius - (x + 0.5);
+                        double cy = radius - (y + 0.5);
+                        // Everything from the border inward to 2 px inside is redrawn; deeper is the window itself.
+                        bool band = cx > 0 && cy > 0 && cx * cx + cy * cy > (radius - 2.5) * (radius - 2.5);
+                        if (alpha == 255 && !band)
                             continue;
 
+                        double share = borderShare[x, y];
                         // Byte order in memory is B, G, R, A.
-                        pixels[y * stride + x * 4 + 3] = alpha;
-                        pixels[y * stride + (width - 1 - x) * 4 + 3] = alpha;
-                        pixels[(height - 1 - y) * stride + x * 4 + 3] = alpha;
-                        pixels[(height - 1 - y) * stride + (width - 1 - x) * 4 + 3] = alpha;
+                        int[] xs = { x, width - 1 - x, x, width - 1 - x };
+                        int[] ys = { y, y, height - 1 - y, height - 1 - y };
+                        for (int i = 0; i < 4; i++)
+                        {
+                            int o = ys[i] * stride + xs[i] * 4;
+                            if (band)
+                            {
+                                for (int c = 0; c < 3; c++)
+                                    pixels[o + c] = (byte)Math.Round(border[i][c] * share + inner[i][c] * (1 - share));
+                            }
+
+                            pixels[o + 3] = alpha;
+                        }
                     }
                 }
 
