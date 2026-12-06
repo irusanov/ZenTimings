@@ -2014,6 +2014,9 @@ Ignorée.</value>
   <data name="Show" xml:space="preserve">
     <value>Afficher</value>
   </data>
+  <data name="LoadInpOutDriver" xml:space="preserve">
+    <value>Charger le pilote InpOut</value>
+  </data>
   <data name="ShowDriverError" xml:space="preserve">
     <value>Afficher une erreur quand le pilote n'est pas chargé</value>
   </data>

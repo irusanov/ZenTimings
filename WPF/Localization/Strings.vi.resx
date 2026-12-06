@@ -2014,6 +2014,9 @@ Bỏ qua.</value>
   <data name="Show" xml:space="preserve">
     <value>Hiển thị</value>
   </data>
+  <data name="LoadInpOutDriver" xml:space="preserve">
+    <value>Tải trình điều khiển InpOut</value>
+  </data>
   <data name="ShowDriverError" xml:space="preserve">
     <value>Hiển thị lỗi khi driver chưa được tải</value>
   </data>

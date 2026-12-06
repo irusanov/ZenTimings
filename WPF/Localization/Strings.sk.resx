@@ -2026,6 +2026,9 @@ Preskakuje sa.</value>
   <data name="Show" xml:space="preserve">
     <value>Zobraziť</value>
   </data>
+  <data name="LoadInpOutDriver" xml:space="preserve">
+    <value>Načítať ovládač InpOut</value>
+  </data>
   <data name="ShowDriverError" xml:space="preserve">
     <value>Zobraziť chybu, keď ovládač nie je načítaný</value>
   </data>

@@ -6,3 +6,4 @@
  - Khởi động nhanh hơn vì các phép đo BCLK giờ chạy ở nền
  - Hộp thoại Tùy chọn được sắp xếp lại để chứa các bản dịch dài hơn
  - Dọn dẹp trình điều khiển giờ nêu tên chương trình hoặc dịch vụ đang giữ trình điều khiển InpOut và cũng phát hiện các dịch vụ
+ - Tùy chọn mới để tắt việc tải trình điều khiển InpOut; không có nó, các tính năng AOD và BCLK sẽ không khả dụng

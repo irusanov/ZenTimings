@@ -26,6 +26,7 @@ namespace ZenTimings.Windows
         private DispatcherTimer notificationTimer;
         private Theme _Theme;
         private readonly bool _AdvancedMode;
+        private readonly bool _LoadInpOutDriver;
         private readonly ImpedanceTableSource _ImpedanceTableSource;
         private readonly int _CornerRadius;
         private readonly MainViewModel _mainViewModel;
@@ -36,6 +37,7 @@ namespace ZenTimings.Windows
             _mainViewModel = mainViewModel;
             _Theme = appSettings.AppTheme;
             _AdvancedMode = appSettings.AdvancedMode;
+            _LoadInpOutDriver = appSettings.LoadInpOutDriver;
             _ImpedanceTableSource = appSettings.ImpedanceTableSrc;
             _CornerRadius = appSettings.CornerRadius;
 
@@ -152,6 +154,7 @@ namespace ZenTimings.Windows
             if (notificationLevelIndex > comboBoxDriverNotification.Items.Count - 1)
                 notificationLevelIndex = comboBoxDriverNotification.Items.Count - 1;
             comboBoxDriverNotification.SelectedIndex = notificationLevelIndex;
+            checkBoxLoadInpOutDriver.IsChecked = settings.LoadInpOutDriver;
             checkBoxShowInpOutDriverError.IsChecked = settings.ShowInpOutDriverError;
             LoadVoltageSensorSources(settings);
         }
@@ -271,6 +274,7 @@ namespace ZenTimings.Windows
                 appSettings.ImpedanceTableSrc = (ImpedanceTableSource)comboBoxImpedanceSource.SelectedIndex;
             appSettings.AutoUninstallDriver = (bool)checkBoxAutoUninstallDriver.IsChecked;
             appSettings.AutoUninstallDriverNotificationLevel = comboBoxDriverNotification.SelectedIndex - 1;
+            appSettings.LoadInpOutDriver = (bool)checkBoxLoadInpOutDriver.IsChecked;
             appSettings.ShowInpOutDriverError = (bool)checkBoxShowInpOutDriverError.IsChecked;
             if (_mainViewModel.IsVoltageSourceSelectionSupported)
             {
@@ -326,6 +330,7 @@ namespace ZenTimings.Windows
             var restartRequired = _AdvancedMode != appSettings.AdvancedMode ||
                                    _ImpedanceTableSource != appSettings.ImpedanceTableSrc ||
                                    _CornerRadius != appSettings.CornerRadius ||
+                                   _LoadInpOutDriver != appSettings.LoadInpOutDriver ||
                                    IsLanguageChange(appSettings.Language);
 
             if (restartRequired)

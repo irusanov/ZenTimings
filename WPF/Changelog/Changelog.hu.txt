@@ -6,3 +6,4 @@
  - Gyorsabb indítás, mert a BCLK-mérések most a háttérben futnak
  - A Beállítások ablak átrendezve, hogy elférjenek a hosszabb fordítások
  - Az illesztőprogram-tisztítás mostantól megnevezi az InpOut illesztőprogramot megnyitva tartó programot vagy szolgáltatást, és a szolgáltatásokat is felismeri
+ - Új beállítás az InpOut illesztőprogram betöltésének kikapcsolására; nélküle az AOD és a BCLK funkciók nem érhetők el

@@ -6,3 +6,4 @@
  - Sneller opstarten doordat de BCLK-metingen nu op de achtergrond draaien
  - Optiesvenster opnieuw ingedeeld voor langere vertalingen
  - Het opruimen van het stuurprogramma noemt nu het programma of de service die het InpOut-stuurprogramma open houdt en herkent ook services
+ - Nieuwe optie om het laden van de InpOut-driver uit te schakelen; zonder de driver zijn de AOD- en BCLK-functies niet beschikbaar

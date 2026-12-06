@@ -6,3 +6,4 @@
  - Avvio più rapido perché le misurazioni del BCLK ora avvengono in background
  - Finestra Opzioni riorganizzata per contenere traduzioni più lunghe
  - La pulizia del driver ora indica il programma o il servizio che tiene aperto il driver InpOut e rileva anche i servizi
+ - Nuova opzione per disattivare il caricamento del driver InpOut; senza di esso le funzioni AOD e BCLK non sono disponibili

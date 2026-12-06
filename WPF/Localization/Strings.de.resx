@@ -2014,6 +2014,9 @@ Wird übersprungen.</value>
   <data name="Show" xml:space="preserve">
     <value>Anzeigen</value>
   </data>
+  <data name="LoadInpOutDriver" xml:space="preserve">
+    <value>InpOut-Treiber laden</value>
+  </data>
   <data name="ShowDriverError" xml:space="preserve">
     <value>Fehler anzeigen, wenn der Treiber nicht geladen ist</value>
   </data>

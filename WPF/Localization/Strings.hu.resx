@@ -2014,6 +2014,9 @@ Kihagyva.</value>
   <data name="Show" xml:space="preserve">
     <value>Megjelenítés</value>
   </data>
+  <data name="LoadInpOutDriver" xml:space="preserve">
+    <value>Az InpOut illesztőprogram betöltése</value>
+  </data>
   <data name="ShowDriverError" xml:space="preserve">
     <value>Hiba megjelenítése, ha az illesztőprogram nincs betöltve</value>
   </data>

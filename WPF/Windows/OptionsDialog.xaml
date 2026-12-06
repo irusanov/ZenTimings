@@ -535,33 +535,43 @@
                             <RowDefinition Height="auto" />
                             <RowDefinition Height="auto" />
                             <RowDefinition Height="auto" />
+                            <RowDefinition Height="auto" />
                         </Grid.RowDefinitions>
 
                         <ToggleButton
-                            x:Name="checkBoxShowInpOutDriverError"
+                            x:Name="checkBoxLoadInpOutDriver"
                             Grid.Row="0"
                             Grid.Column="0"
                             Grid.ColumnSpan="3"
+                            Content="{loc:Text LoadInpOutDriver}"
+                            Style="{StaticResource SettingToggle}" />
+
+                        <ToggleButton
+                            x:Name="checkBoxShowInpOutDriverError"
+                            Grid.Row="1"
+                            Grid.Column="0"
+                            Grid.ColumnSpan="3"
                             Content="{loc:Text ShowDriverError}"
+                            IsEnabled="{Binding IsChecked, ElementName=checkBoxLoadInpOutDriver}"
                             Style="{StaticResource SettingToggle}" />
 
                         <ToggleButton
                             x:Name="checkBoxAutoUninstallDriver"
-                            Grid.Row="1"
+                            Grid.Row="2"
                             Grid.Column="0"
                             Grid.ColumnSpan="3"
                             Content="{loc:Text UninstallInpOutOnExit}"
                             Style="{StaticResource SettingToggle}" />
 
                         <TextBlock
-                            Grid.Row="2"
+                            Grid.Row="3"
                             Grid.Column="0"
                             Style="{StaticResource SettingLabel}"
                             Text="{loc:Text UninstallNotifications}" />
 
                         <ComboBox
                             x:Name="comboBoxDriverNotification"
-                            Grid.Row="2"
+                            Grid.Row="3"
                             Grid.Column="1"
                             Grid.ColumnSpan="2"
                             IsEnabled="{Binding IsChecked, ElementName=checkBoxAutoUninstallDriver}"

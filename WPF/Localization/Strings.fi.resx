@@ -2014,6 +2014,9 @@ Ohitetaan.</value>
   <data name="Show" xml:space="preserve">
     <value>Näytä</value>
   </data>
+  <data name="LoadInpOutDriver" xml:space="preserve">
+    <value>Lataa InpOut-ajuri</value>
+  </data>
   <data name="ShowDriverError" xml:space="preserve">
     <value>Näytä virhe, kun ajuria ei ole ladattu</value>
   </data>

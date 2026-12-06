@@ -218,6 +218,7 @@ namespace ZenTimings
                 SplashWindow.Loading(UiText.Get("Core"));
                 // Core initialization does most of the startup work; its stages are shown when
                 // CpuSingleton.VerboseProgress is on (off by default, the splash just says "Core").
+                CpuSingleton.LoadInpOutDriver = settings.LoadInpOutDriver;
                 CpuSingleton.InitProgress = (stage, detail) => SplashWindow.Loading(UiText.Format("CoreLoading", CoreText.For(stage, detail)));
                 cpu = CpuSingleton.Instance;
                 CpuSingleton.InitProgress = null;
@@ -300,10 +301,14 @@ namespace ZenTimings
                         SplashWindow.Loading(UiText.Get("PowerTableError"));
                     }
                     // I/O driver currently used for AOD (memory impedance values) and the BCLK clock registers
-                    SplashWindow.Loading(UiText.Get("IoDriver"));
-                    if (!WaitForInpoutDriverLoad() && settings.ShowInpOutDriverError)
+                    // Skipped when the user turned the driver off in Options: nothing was loaded, so there is nothing to wait for or report
+                    if (settings.LoadInpOutDriver)
                     {
-                        ShowInpOutDriverError();
+                        SplashWindow.Loading(UiText.Get("IoDriver"));
+                        if (!WaitForInpoutDriverLoad() && settings.ShowInpOutDriverError)
+                        {
+                            ShowInpOutDriverError();
+                        }
                     }
 
                     SplashWindow.Loading(UiText.Get("Plugins"));

@@ -317,7 +317,9 @@ namespace ZenTimings.Settings
         public bool StartMinimized { get; set; }
         public bool AutoUninstallDriver { get; set; } = true;
         public int AutoUninstallDriverNotificationLevel { get; set; } = (int)NotificationLevel.All;
-        /// <summary>Show the error at startup when the inpoutx64 driver can't be loaded (e.g. blocked by the system).</summary>
+        /// <summary>Load the InpOut driver at all (<see cref="ZenStates.Core.CoreOptions.LoadInpOutDriver"/>); off skips loading it and the features that need it (AOD, BCLK). Applies on restart.</summary>
+        public bool LoadInpOutDriver { get; set; } = true;
+        /// <summary>Show the error at startup when the inpoutx64 driver can't be loaded (e.g. blocked by the system). Not applicable when <see cref="LoadInpOutDriver"/> is off.</summary>
         public bool ShowInpOutDriverError { get; set; } = true;
         public double WindowLeft { get; set; } = -1;
         public double WindowTop { get; set; } = -1;

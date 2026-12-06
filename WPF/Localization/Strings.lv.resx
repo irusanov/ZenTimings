@@ -2026,6 +2026,9 @@ Izlaiž.</value>
   <data name="Show" xml:space="preserve">
     <value>Rādīt</value>
   </data>
+  <data name="LoadInpOutDriver" xml:space="preserve">
+    <value>Ielādēt InpOut draiveri</value>
+  </data>
   <data name="ShowDriverError" xml:space="preserve">
     <value>Rādīt kļūdu, ja draiveris nav ielādēts</value>
   </data>

@@ -2014,6 +2014,9 @@ PawnIO는 오픈 소스입니다: {1}</value>
   <data name="Show" xml:space="preserve">
     <value>표시</value>
   </data>
+  <data name="LoadInpOutDriver" xml:space="preserve">
+    <value>InpOut 드라이버 로드</value>
+  </data>
   <data name="ShowDriverError" xml:space="preserve">
     <value>드라이버가 로드되지 않으면 오류 표시</value>
   </data>

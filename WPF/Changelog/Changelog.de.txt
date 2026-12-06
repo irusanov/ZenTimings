@@ -6,3 +6,4 @@
  - Schnellerer Start, da die BCLK-Messungen jetzt im Hintergrund laufen
  - Optionen-Dialog neu angeordnet, damit längere Übersetzungen hineinpassen
  - Die Treiberbereinigung nennt jetzt das Programm oder den Dienst, der den InpOut-Treiber geöffnet hält, und erkennt auch Dienste
+ - Neue Option, um das Laden des InpOut-Treibers zu deaktivieren; ohne ihn sind AOD- und BCLK-Funktionen nicht verfügbar

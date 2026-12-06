@@ -2014,6 +2014,9 @@ Springes over.</value>
   <data name="Show" xml:space="preserve">
     <value>Vis</value>
   </data>
+  <data name="LoadInpOutDriver" xml:space="preserve">
+    <value>Indlæs InpOut-driveren</value>
+  </data>
   <data name="ShowDriverError" xml:space="preserve">
     <value>Vis fejl, når driveren ikke er indlæst</value>
   </data>

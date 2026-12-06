@@ -6,3 +6,4 @@
  - Palaišana ir ātrāka, jo BCLK mērījumi tagad notiek fonā
  - Opciju dialogs pārkārtots, lai ietilptu garāki tulkojumi
  - Draivera tīrīšana tagad norāda programmu vai pakalpojumu, kas tur atvērtu InpOut draiveri, un atpazīst arī pakalpojumus
+ - Jauna opcija InpOut draivera ielādes atspējošanai; bez tā AOD un BCLK funkcijas nav pieejamas

@@ -2014,6 +2014,9 @@ Hoppar över.</value>
   <data name="Show" xml:space="preserve">
     <value>Visa</value>
   </data>
+  <data name="LoadInpOutDriver" xml:space="preserve">
+    <value>Läs in InpOut-drivrutinen</value>
+  </data>
   <data name="ShowDriverError" xml:space="preserve">
     <value>Visa fel när drivrutinen inte är inläst</value>
   </data>

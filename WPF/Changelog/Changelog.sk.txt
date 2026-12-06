@@ -6,3 +6,4 @@
  - Spustenie je rýchlejšie, pretože merania BCLK teraz bežia na pozadí
  - Dialóg Možnosti bol preusporiadaný, aby sa zmestili dlhšie preklady
  - Čistenie ovládača teraz uvádza program alebo službu, ktorá drží ovládač InpOut otvorený, a rozpoznáva aj služby
+ - Nová voľba na vypnutie načítania ovládača InpOut; bez neho nie sú dostupné funkcie AOD a BCLK

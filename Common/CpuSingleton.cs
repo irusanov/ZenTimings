@@ -14,6 +14,12 @@ namespace ZenTimings.Common
         /// </summary>
         public static bool VerboseProgress { get; set; } = false;
 
+        /// <summary>
+        /// Passed to <see cref="CoreOptions.LoadInpOutDriver"/>: whether the core loads the InpOut driver. Set before the
+        /// first access to <see cref="Instance"/>.
+        /// </summary>
+        public static bool LoadInpOutDriver { get; set; } = true;
+
         /// <summary>The core when it has been created, null otherwise; never creates it.</summary>
         public static Cpu Existing => instance;
 
@@ -22,7 +28,7 @@ namespace ZenTimings.Common
             get
             {
                 if (instance == null)
-                    instance = new Cpu(new CoreOptions { InitProgress = InitProgress, VerboseProgress = VerboseProgress });
+                    instance = new Cpu(new CoreOptions { InitProgress = InitProgress, VerboseProgress = VerboseProgress, LoadInpOutDriver = LoadInpOutDriver });
 
                 return instance;
             }

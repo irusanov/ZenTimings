@@ -6,3 +6,4 @@
  - BCLK ölçümleri artık arka planda çalıştığı için başlangıç daha hızlı
  - Seçenekler penceresi daha uzun çeviriler sığacak şekilde yeniden düzenlendi
  - Sürücü temizliği artık InpOut sürücüsünü açık tutan programı veya hizmeti belirtiyor ve hizmetleri de algılıyor
+ - InpOut sürücüsünün yüklenmesini kapatan yeni seçenek; sürücü olmadan AOD ve BCLK özellikleri kullanılamaz

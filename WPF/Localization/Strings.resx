@@ -2093,6 +2093,9 @@ Skipping.</value>
   <data name="Show" xml:space="preserve">
     <value>Show</value>
   </data>
+  <data name="LoadInpOutDriver" xml:space="preserve">
+    <value>Load the InpOut driver</value>
+  </data>
   <data name="ShowDriverError" xml:space="preserve">
     <value>Show error when the driver is not loaded</value>
   </data>

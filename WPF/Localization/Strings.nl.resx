@@ -2014,6 +2014,9 @@ Wordt overgeslagen.</value>
   <data name="Show" xml:space="preserve">
     <value>Weergeven</value>
   </data>
+  <data name="LoadInpOutDriver" xml:space="preserve">
+    <value>InpOut-driver laden</value>
+  </data>
   <data name="ShowDriverError" xml:space="preserve">
     <value>Fout weergeven als de driver niet is geladen</value>
   </data>

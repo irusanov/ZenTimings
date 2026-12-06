@@ -6,3 +6,4 @@
  - Starten er hurtigere, fordi BCLK-målingerne nu kører i baggrunden
  - Dialogen Indstillinger er omarrangeret, så der er plads til længere oversættelser
  - Driveropryddingen navngiver nu programmet eller tjenesten, der holder InpOut-driveren åben, og registrerer også tjenester
+ - Ny indstilling til at slå indlæsning af InpOut-driveren fra; AOD- og BCLK-funktioner er ikke tilgængelige uden den

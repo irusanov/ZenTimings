@@ -2014,6 +2014,9 @@ Hopper over.</value>
   <data name="Show" xml:space="preserve">
     <value>Vis</value>
   </data>
+  <data name="LoadInpOutDriver" xml:space="preserve">
+    <value>Last inn InpOut-driveren</value>
+  </data>
   <data name="ShowDriverError" xml:space="preserve">
     <value>Vis feil når driveren ikke er lastet</value>
   </data>
