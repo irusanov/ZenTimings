@@ -1171,16 +1171,16 @@ Az illesztőprogram nélkül {1}. A ZenTimings többi része a szokásos módon 
     <value>Zárja be a játékot és az anti-cheatet (vagy állítsa le a szolgáltatását), majd indítsa újra a ZenTimingst. Egyes anti-cheatek a számítógép újraindításáig aktívak maradnak.</value>
   </data>
   <data name="IODriver.FixDeviceAccessDenied" xml:space="preserve">
-    <value>Zárja be a többi hardverfigyelő eszközt és anti-cheat szoftvert, majd indítsa újra a számítógépet.</value>
+    <value>Egy másik hardverfigyelő eszköz vagy egy anti-cheat korlátozhatja az illesztőprogramot. Segíthet az ilyen eszközök bezárása és a számítógép újraindítása. A biztonsági szoftver kikapcsolása nem szükséges: a ZenTimings az illesztőprogram nélkül is működik, korlátozott funkciókkal.</value>
   </data>
   <data name="IODriver.FixDllBadImage" xml:space="preserve">
     <value>Töltse le újra a ZenTimingst, és cserélje le a teljes mappát.</value>
   </data>
   <data name="IODriver.FixDllBlockedByAntivirus" xml:space="preserve">
-    <value>Adja hozzá a ZenTimings mappáját a víruskereső kivételeihez, állítsa vissza a fájlt a karanténból, és indítsa újra a ZenTimingst.</value>
+    <value>A víruskeresőd fenyegetésnek tarthatja a fájlt. A ZenTimings az illesztőprogram nélkül is működik, korlátozott funkciókkal. Ha megbízol a ZenTimingsben, lehetséges a fájlt visszaállítani a karanténból és a mappáját felvenni a víruskereső kivételei közé, de ez nem kötelező, és csökkenti a mappa védelmét.</value>
   </data>
   <data name="IODriver.FixDllBlockedByPolicy" xml:space="preserve">
-    <value>Kapcsolja ki a Smart App Controlt (Windows biztonság &gt; Alkalmazás- és böngészővezérlés), vagy engedélyezze a ZenTimingst a házirendben, majd indítsa újra.</value>
+    <value>Az Intelligens alkalmazásvezérlés vagy egy házirend blokkolja a fájlt. Ez a védelem a biztonságodat szolgálja, és a ZenTimings az illesztőprogram nélkül is működik, korlátozott funkciókkal. A fájl mégis engedélyezése a te döntésed; csökkenti az egész rendszer védelmét, és csak a ZenTimings miatt nem éri meg.</value>
   </data>
   <data name="IODriver.FixDllDependencyMissing" xml:space="preserve">
     <value>Telepítse a legújabb Microsoft Visual C++ Redistributable (x64) csomagot, és ellenőrizze, hogy a ZenTimings mappája teljesen ki van-e csomagolva.</value>
@@ -1189,13 +1189,13 @@ Az illesztőprogram nélkül {1}. A ZenTimings többi része a szokásos módon 
     <value>Töltse le újra a ZenTimingst, csomagolja ki egy saját mappába, és indítsa rendszergazdaként.</value>
   </data>
   <data name="IODriver.FixDllMissing" xml:space="preserve">
-    <value>Telepítse vagy csomagolja ki újra a ZenTimingst. Ha a fájl folyamatosan eltűnik, valószínűleg a víruskereső törli: adja hozzá a ZenTimings mappáját a kivételeihez, és állítsa vissza a fájlt.</value>
+    <value>A ZenTimings újratelepítése vagy újbóli kicsomagolása visszaállítja a fájlt. Ha folyton eltűnik, valószínűleg a víruskereső törli. Ha megbízol a ZenTimingsben, lehetséges a fájlt visszaállítani és a mappáját felvenni a víruskereső kivételei közé, de ez nem kötelező, és csökkenti a mappa védelmét.</value>
   </data>
   <data name="IODriver.FixDriverBlocked" xml:space="preserve">
-    <value>Az illesztőprogram engedélyezéséhez kapcsolja ki a memóriaintegritást (Windows biztonság &gt; Eszközbiztonság &gt; Magelkülönítés) és/vagy a Microsoft sebezhető illesztőprogramok tiltólistáját, majd indítsa újra a számítógépet. Vegye figyelembe, hogy ezek a védelmek az egész rendszerre kikapcsolnak, nem csak a ZenTimingsre.</value>
+    <value>Ez a Windows biztonsága, amely rendeltetésszerűen működik, és bekapcsolva hagyni a biztonságos választás. A ZenTimings enélkül az illesztőprogram nélkül is működik, korlátozott funkciókkal. A memóriaintegritást és a Microsoft sebezhető illesztőprogramok tiltólistáját ki lehet kapcsolni, aki ezt választja, de ez az egész rendszer védelmét csökkenti, és csak a ZenTimings miatt nem éri meg.</value>
   </data>
   <data name="IODriver.FixDriverFileDeleted" xml:space="preserve">
-    <value>Állítsa vissza a fájlt a víruskereső karanténjából, vagy indítsa újra a ZenTimingst, hogy az illesztőprogram újra kicsomagolódjon, és adja hozzá a ZenTimings mappáját a víruskereső kivételeihez.</value>
+    <value>A ZenTimings újraindítása újra kicsomagolja az illesztőprogramot. Ha a fájlt ismét törlik, valószínűleg a víruskereső az oka. Ha megbízol a ZenTimingsben, lehetséges a karanténból visszaállítani és a ZenTimings mappát felvenni a víruskereső kivételei közé, de ez nem kötelező, és csökkenti a mappa védelmét.</value>
   </data>
   <data name="IODriver.FixDriverFileNotFound" xml:space="preserve">
     <value>Indítsa újra a ZenTimingst, hogy az illesztőprogram újra kicsomagolódjon. Ha a fájl eltűnik, valószínűleg egy víruskereső törli.</value>
@@ -1207,7 +1207,7 @@ Az illesztőprogram nélkül {1}. A ZenTimings többi része a szokásos módon 
     <value>Indítsa újra a számítógépet, és indítsa a ZenTimingst rendszergazdaként.</value>
   </data>
   <data name="IODriver.FixNotDetermined" xml:space="preserve">
-    <value>Zárja be az InpOut vagy WinIo illesztőprogramot használó egyéb eszközöket (HWiNFO, OpenHardwareMonitor, játékok anti-cheatje), indítsa újra a számítógépet, és futtassa a ZenTimingst rendszergazdaként.</value>
+    <value>Zavarhat egy másik, I/O illesztőprogramot használó eszköz (HWiNFO, OpenHardwareMonitor, játékok csalásellenes védelme) vagy egy Windows biztonsági funkció. Segíthet az ilyen eszközök bezárása, a számítógép újraindítása és a ZenTimings rendszergazdaként való futtatása.</value>
   </data>
   <data name="IODriver.FixRecovered" xml:space="preserve">
     <value>Indítsa újra a ZenTimingst a használatához.</value>
@@ -1222,7 +1222,7 @@ Az illesztőprogram nélkül {1}. A ZenTimings többi része a szokásos módon 
     <value>Lehet, hogy egy másik alkalmazás kizárólagos állapotban tartja az illesztőprogramot, vagy törlésre van jelölve. Zárja be a többi hardverfigyelő eszközt; a számítógép újraindítása is megoldja, de nem szükséges.</value>
   </data>
   <data name="IODriver.FixServiceAccessDenied" xml:space="preserve">
-    <value>Zárja be a többi biztonsági vagy anti-cheat szoftvert, és indítsa újra a számítógépet.</value>
+    <value>A szolgáltatást valószínűleg egy biztonsági termék vagy egy anti-cheat védi. Segíthet a játék vagy az anti-cheat bezárása és a számítógép újraindítása. A biztonsági szoftver kikapcsolása nem szükséges: a ZenTimings az illesztőprogram nélkül is működik, korlátozott funkciókkal.</value>
   </data>
   <data name="IODriver.FixServiceConfigChanged" xml:space="preserve">
     <value>Állítsa vissza a "sc config inpoutx64 start= demand" paranccsal egy rendszergazdai parancssorban, majd indítsa újra a ZenTimingst. Ha ezt elutasítja, futtassa rendszergazdaként a ZenTimings mappájában lévő uninstall_inpoutx64_driver.bat fájlt az illesztőprogram-szolgáltatás eltávolításához.</value>
@@ -1231,16 +1231,16 @@ Az illesztőprogram nélkül {1}. A ZenTimings többi része a szokásos módon 
     <value>Állítsa vissza a "sc config inpoutx64 start= demand" paranccsal egy rendszergazdai parancssorban, majd indítsa újra a ZenTimingst. Ha ezt elutasítja, a szolgáltatás saját eltávolítása helyett forduljon az informatikai rendszergazdához (ez a gép szervezet által felügyeltnek tűnik).</value>
   </data>
   <data name="IODriver.FixServiceDisabled" xml:space="preserve">
-    <value>Ha nem Ön tiltotta le, valószínűleg egy Windows-frissítés vagy biztonsági eszköz tette meg az illesztőprogram ismert biztonsági problémái miatt. Az illesztőprogram újbóli használatához futtassa rendszergazdaként a ZenTimings mappájából az uninstall_inpoutx64_driver.bat fájlt, vagy kapcsolja be a(z) „Az inpoutx64 illesztőprogram eltávolítása bezáráskor” beállítást a(z) Beállítások részben, majd zárja be a ZenTimingset (letiltott szolgáltatás eltávolítása előtt rákérdez). A ZenTimings a következő indításakor újra telepíti az illesztőprogramot. Csak akkor tegye meg, ha megbízik az illesztőprogramban, mert ez feloldja a védelmet.</value>
+    <value>Ha nem te kapcsoltad ki, valószínűleg egy Windows-frissítés vagy egy biztonsági eszköz tette az illesztőprogram ismert biztonsági problémái miatt. Kikapcsolva hagyni a biztonságos választás, és a ZenTimings nélküle is működik, korlátozott funkciókkal. Ha mégis használni szeretnéd, a szolgáltatás visszaállítható az uninstall_inpoutx64_driver.bat rendszergazdaként történő futtatásával a ZenTimings mappából, vagy a(z) „Az inpoutx64 illesztőprogram eltávolítása bezáráskor” bekapcsolásával a Beállításokban és a ZenTimings bezárásával (kikapcsolt szolgáltatás eltávolítása előtt rákérdez). A ZenTimings a következő indításkor újra telepíti az illesztőprogramot. Ez feloldja a védelmet, ezért csak akkor érdemes fontolóra venni, ha megbízol az illesztőprogramban.</value>
   </data>
   <data name="IODriver.FixServiceDisabledManaged" xml:space="preserve">
     <value>A módosítás előtt forduljon az informatikai rendszergazdához: valószínűleg szándékosan tiltották le, és az újraengedélyezése vagy eltávolítása megkerülné a szervezet beállításait.</value>
   </data>
   <data name="IODriver.FixServiceNotCreated" xml:space="preserve">
-    <value>Indítsa újra a számítógépet, és indítsa a ZenTimingst rendszergazdaként. Ha továbbra sem sikerül, ellenőrizze, hogy a memóriaintegritás és a Microsoft sebezhető illesztőprogramok tiltólistája nem blokkolja-e az illesztőprogramot (lásd a részleteket).</value>
+    <value>Segíthet a számítógép újraindítása és a ZenTimings rendszergazdaként indítása. Ha még mindig nem sikerül, lehet, hogy a memóriaintegritás vagy a Microsoft sebezhető illesztőprogramok tiltólistája blokkolja az illesztőprogramot (lásd a részleteket).</value>
   </data>
   <data name="IODriver.FixServiceStartDenied" xml:space="preserve">
-    <value>Zárja be a biztonsági vagy anti-cheat szoftvert, és indítsa újra a ZenTimingst.</value>
+    <value>A szolgáltatásvezérlőt biztonsági szoftver vagy anti-cheat védheti. Segíthet a játék vagy az anti-cheat bezárása és a ZenTimings újraindítása. A biztonsági szoftver kikapcsolása nem szükséges: a ZenTimings az illesztőprogram nélkül is működik, korlátozott funkciókkal.</value>
   </data>
   <data name="IODriver.FixWaitForDriverUser" xml:space="preserve">
     <value>Zárja be ezt: {0}: nyitva tartja az illesztőprogramot. A szolgáltatás magától helyreáll, amint minden azt használó program bezárult; ezután indítsa újra a ZenTimingst. A számítógép újraindítása is megoldja, de nem szükséges. Ha a bezárásuk után is beragadva marad, futtassa rendszergazdaként a ZenTimings mappájában lévő uninstall_inpoutx64_driver.bat fájlt az illesztőprogram-szolgáltatás eltávolításához.</value>

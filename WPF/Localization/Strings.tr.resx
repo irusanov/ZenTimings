@@ -1171,16 +1171,16 @@ Sürücü olmadan {1}. ZenTimings'in geri kalanı her zamanki gibi çalışır. 
     <value>Oyunu ve anti-cheat'ini kapatın (veya hizmetini durdurun), ardından ZenTimings'i yeniden başlatın. Bazı anti-cheat'ler bilgisayar yeniden başlatılana kadar etkin kalır.</value>
   </data>
   <data name="IODriver.FixDeviceAccessDenied" xml:space="preserve">
-    <value>Diğer donanım izleme araçlarını ve anti-cheat yazılımlarını kapatın, ardından bilgisayarı yeniden başlatın.</value>
+    <value>Sürücüyü başka bir donanım izleme aracı veya bir hile koruması kısıtlıyor olabilir. Bu tür araçları kapatmak ve bilgisayarı yeniden başlatmak yardımcı olabilir. Güvenlik yazılımını kapatmak gerekmez: ZenTimings sürücü olmadan da çalışır, ancak işlevsellik sınırlıdır.</value>
   </data>
   <data name="IODriver.FixDllBadImage" xml:space="preserve">
     <value>ZenTimings'i yeniden indirin ve tüm klasörü değiştirin.</value>
   </data>
   <data name="IODriver.FixDllBlockedByAntivirus" xml:space="preserve">
-    <value>ZenTimings klasörünü virüsten koruma istisnalarına ekleyin, dosyayı karantinadan geri yükleyin ve ZenTimings'i yeniden başlatın.</value>
+    <value>Antivirüsünüz dosyayı tehdit olarak görüyor olabilir. ZenTimings sürücü olmadan da çalışır, ancak işlevsellik sınırlıdır. ZenTimings'e güveniyorsanız dosyayı karantinadan geri yüklemek ve klasörünü antivirüs dışlamalarına eklemek mümkündür, ancak bu isteğe bağlıdır ve o klasörün korumasını azaltır.</value>
   </data>
   <data name="IODriver.FixDllBlockedByPolicy" xml:space="preserve">
-    <value>Smart App Control'ü kapatın (Windows Güvenliği &gt; Uygulama ve tarayıcı denetimi) veya ilkede ZenTimings'e izin verin, ardından yeniden başlatın.</value>
+    <value>Dosyayı Akıllı Uygulama Denetimi veya bir ilke engelliyor. Bu koruma sizin güvenliğiniz içindir ve ZenTimings sürücü olmadan da çalışır, ancak işlevsellik sınırlıdır. Dosyaya yine de izin vermek sizin kararınızdır; tüm sistemin korumasını azaltır ve yalnızca ZenTimings için buna değmez.</value>
   </data>
   <data name="IODriver.FixDllDependencyMissing" xml:space="preserve">
     <value>En son Microsoft Visual C++ Redistributable (x64) paketini yükleyin ve ZenTimings klasörünün tamamen ayıklandığından emin olun.</value>
@@ -1189,13 +1189,13 @@ Sürücü olmadan {1}. ZenTimings'in geri kalanı her zamanki gibi çalışır. 
     <value>ZenTimings'i yeniden indirin, kendi klasörüne ayıklayın ve yönetici olarak başlatın.</value>
   </data>
   <data name="IODriver.FixDllMissing" xml:space="preserve">
-    <value>ZenTimings'i yeniden yükleyin veya yeniden ayıklayın. Dosya kaybolmaya devam ederse büyük olasılıkla virüsten koruma yazılımınız siliyor: ZenTimings klasörünü istisnalarına ekleyin ve dosyayı geri yükleyin.</value>
+    <value>ZenTimings'i yeniden yüklemek veya yeniden çıkarmak dosyayı geri getirir. Sürekli kayboluyorsa, muhtemelen antivirüsünüz siliyordur. ZenTimings'e güveniyorsanız dosyayı geri yüklemek ve klasörünü antivirüs dışlamalarına eklemek mümkündür, ancak bu isteğe bağlıdır ve o klasörün korumasını azaltır.</value>
   </data>
   <data name="IODriver.FixDriverBlocked" xml:space="preserve">
-    <value>Sürücüye izin vermek için Bellek Bütünlüğü'nü (Windows Güvenliği &gt; Cihaz güvenliği &gt; Çekirdek yalıtımı) ve/veya Microsoft Güvenlik Açığı Bulunan Sürücü Engelleme Listesi'ni kapatın, ardından bilgisayarı yeniden başlatın. Bu korumaların yalnızca ZenTimings için değil, tüm sistem için kapatıldığını unutmayın.</value>
+    <value>Bu, Windows güvenliğinin amaçlandığı gibi çalışmasıdır ve açık bırakmak güvenli seçimdir. ZenTimings bu sürücü olmadan da çalışır, ancak işlevsellik sınırlıdır. Bellek Bütünlüğü ve Microsoft Güvenlik Açığı Bulunan Sürücü Engelleme Listesi, isteyenler tarafından kapatılabilir; ancak bu, tüm sistemin korumasını azaltır ve yalnızca ZenTimings için buna değmez.</value>
   </data>
   <data name="IODriver.FixDriverFileDeleted" xml:space="preserve">
-    <value>Dosyayı virüsten koruma karantinasından geri yükleyin veya sürücünün yeniden ayıklanması için ZenTimings'i yeniden başlatın ve ZenTimings klasörünü virüsten koruma istisnalarına ekleyin.</value>
+    <value>ZenTimings'i yeniden başlatmak sürücüyü tekrar çıkarır. Dosya yine silinirse, neden muhtemelen antivirüsünüzdür. ZenTimings'e güveniyorsanız dosyayı karantinadan geri yüklemek ve ZenTimings klasörünü antivirüs dışlamalarına eklemek mümkündür, ancak bu isteğe bağlıdır ve o klasörün korumasını azaltır.</value>
   </data>
   <data name="IODriver.FixDriverFileNotFound" xml:space="preserve">
     <value>Sürücünün yeniden ayıklanması için ZenTimings'i yeniden başlatın. Dosya kaybolursa büyük olasılıkla bir virüsten koruma yazılımı siliyor.</value>
@@ -1207,7 +1207,7 @@ Sürücü olmadan {1}. ZenTimings'in geri kalanı her zamanki gibi çalışır. 
     <value>Bilgisayarı yeniden başlatın ve ZenTimings'i yönetici olarak başlatın.</value>
   </data>
   <data name="IODriver.FixNotDetermined" xml:space="preserve">
-    <value>InpOut veya WinIo sürücüsünü kullanan diğer araçları (HWiNFO, OpenHardwareMonitor, oyun anti-cheat'leri) kapatın, bilgisayarı yeniden başlatın ve ZenTimings'i yönetici olarak çalıştırın.</value>
+    <value>G/Ç sürücüsü kullanan başka bir araç (HWiNFO, OpenHardwareMonitor, oyun hile koruması) veya bir Windows güvenlik özelliği engel olabilir. Bu tür araçları kapatmak, bilgisayarı yeniden başlatmak ve ZenTimings'i yönetici olarak çalıştırmak yardımcı olabilir.</value>
   </data>
   <data name="IODriver.FixRecovered" xml:space="preserve">
     <value>Kullanmak için ZenTimings'i yeniden başlatın.</value>
@@ -1222,7 +1222,7 @@ Sürücü olmadan {1}. ZenTimings'in geri kalanı her zamanki gibi çalışır. 
     <value>Başka bir uygulama sürücüyü özel bir durumda tutuyor veya sürücü silinmek üzere işaretlenmiş olabilir. Diğer donanım izleme araçlarını kapatın; bilgisayarı yeniden başlatmak da sorunu giderir ancak gerekli değildir.</value>
   </data>
   <data name="IODriver.FixServiceAccessDenied" xml:space="preserve">
-    <value>Diğer güvenlik veya anti-cheat yazılımlarını kapatın ve bilgisayarı yeniden başlatın.</value>
+    <value>Hizmeti büyük olasılıkla bir güvenlik ürünü veya hile koruması koruyor. Oyunu veya hile korumasını kapatmak ve bilgisayarı yeniden başlatmak yardımcı olabilir. Güvenlik yazılımını kapatmak gerekmez: ZenTimings sürücü olmadan da çalışır, ancak işlevsellik sınırlıdır.</value>
   </data>
   <data name="IODriver.FixServiceConfigChanged" xml:space="preserve">
     <value>Yönetici komut isteminde "sc config inpoutx64 start= demand" ile geri ayarlayın, ardından ZenTimings'i yeniden başlatın. Bu reddedilirse sürücü hizmetini kaldırmak için ZenTimings klasöründeki uninstall_inpoutx64_driver.bat dosyasını yönetici olarak çalıştırın.</value>
@@ -1231,16 +1231,16 @@ Sürücü olmadan {1}. ZenTimings'in geri kalanı her zamanki gibi çalışır. 
     <value>Yönetici komut isteminde "sc config inpoutx64 start= demand" ile geri ayarlayın, ardından ZenTimings'i yeniden başlatın. Bu reddedilirse hizmeti kendiniz kaldırmak yerine BT yöneticinize başvurun (bu bilgisayar bir kuruluş tarafından yönetiliyor gibi görünüyor).</value>
   </data>
   <data name="IODriver.FixServiceDisabled" xml:space="preserve">
-    <value>Siz devre dışı bırakmadıysanız, büyük olasılıkla bu sürücünün bilinen güvenlik sorunları nedeniyle bir Windows güncellemesi veya güvenlik aracı yaptı. Sürücüyü yeniden kullanmak için uninstall_inpoutx64_driver.bat dosyasını ZenTimings klasöründen yönetici olarak çalıştırın veya Seçenekler bölümünde “Kapanışta inpoutx64 sürücüsünü kaldır” seçeneğini açıp ZenTimings’i kapatın (devre dışı bir hizmeti kaldırmadan önce sorar). ZenTimings, bir sonraki başlatılışında sürücüyü yeniden yükler. Korumayı kaldırdığı için bunu yalnızca sürücüye güveniyorsanız yapın.</value>
+    <value>Kendiniz devre dışı bırakmadıysanız, bunu büyük olasılıkla bu sürücünün bilinen güvenlik sorunları nedeniyle bir Windows güncellemesi veya bir güvenlik aracı yaptı. Devre dışı bırakılmış halde tutmak güvenli seçimdir ve ZenTimings onsuz da çalışır, ancak işlevsellik sınırlıdır. Yine de kullanmayı seçerseniz, hizmet uninstall_inpoutx64_driver.bat dosyasını ZenTimings klasöründen yönetici olarak çalıştırarak ya da Seçenekler'de "Kapanışta inpoutx64 sürücüsünü kaldır" ayarını açıp ZenTimings'i kapatarak sıfırlanabilir (devre dışı bir hizmeti kaldırmadan önce sorar). ZenTimings sürücüyü bir sonraki başlatmada yeniden yükler. Bu, korumayı geri alır; bu yüzden yalnızca sürücüye güveniyorsanız düşünün.</value>
   </data>
   <data name="IODriver.FixServiceDisabledManaged" xml:space="preserve">
     <value>Değiştirmeden önce BT yöneticinize başvurun: büyük olasılıkla bilerek devre dışı bırakıldı ve yeniden etkinleştirmek veya kaldırmak kuruluşunuzun ayarlarını atlatır.</value>
   </data>
   <data name="IODriver.FixServiceNotCreated" xml:space="preserve">
-    <value>Bilgisayarı yeniden başlatın ve ZenTimings'i yönetici olarak başlatın. Hâlâ başarısız olursa Bellek Bütünlüğü ve Microsoft Güvenlik Açığı Bulunan Sürücü Engelleme Listesi'nin sürücüyü engellemediğini denetleyin (ayrıntılara bakın).</value>
+    <value>Bilgisayarı yeniden başlatmak ve ZenTimings'i yönetici olarak başlatmak yardımcı olabilir. Yine de başarısız olursa, sürücüyü Bellek Bütünlüğü veya Microsoft Güvenlik Açığı Bulunan Sürücü Engelleme Listesi engelliyor olabilir (ayrıntılara bakın).</value>
   </data>
   <data name="IODriver.FixServiceStartDenied" xml:space="preserve">
-    <value>Güvenlik veya anti-cheat yazılımlarını kapatın ve ZenTimings'i yeniden başlatın.</value>
+    <value>Hizmet denetim yöneticisini bir güvenlik yazılımı veya hile koruması koruyor olabilir. Oyunu veya hile korumasını kapatmak ve ZenTimings'i yeniden başlatmak yardımcı olabilir. Güvenlik yazılımını kapatmak gerekmez: ZenTimings sürücü olmadan da çalışır, ancak işlevsellik sınırlıdır.</value>
   </data>
   <data name="IODriver.FixWaitForDriverUser" xml:space="preserve">
     <value>{0} programını kapatın: sürücüyü açık tutuyor. Hizmet, onu kullanan tüm programlar kapandığında kendiliğinden düzelir; ardından ZenTimings'i yeniden başlatın. Bilgisayarı yeniden başlatmak da sorunu giderir ancak gerekli değildir. Programlar kapandıktan sonra da takılı kalırsa sürücü hizmetini kaldırmak için ZenTimings klasöründeki uninstall_inpoutx64_driver.bat dosyasını yönetici olarak çalıştırın.</value>

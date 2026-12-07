@@ -1171,16 +1171,16 @@ Uten driveren gjelder: {1}. Resten av ZenTimings fungerer som vanlig. Du kan sl�
     <value>Lukk spillet og anti-cheaten (eller stopp tjenesten), og start deretter ZenTimings på nytt. Noen anti-cheats forblir aktive til datamaskinen startes på nytt.</value>
   </data>
   <data name="IODriver.FixDeviceAccessDenied" xml:space="preserve">
-    <value>Lukk andre verktøy for maskinvareovervåking og anti-cheat-programvare, og start deretter datamaskinen på nytt.</value>
+    <value>Et annet verktøy for maskinvareovervåking eller en anti-cheat begrenser kanskje driveren. Det kan hjelpe å lukke slike verktøy og starte datamaskinen på nytt. Det er ikke nødvendig å slå av sikkerhetsprogramvare: ZenTimings fungerer uten driveren, med begrenset funksjonalitet.</value>
   </data>
   <data name="IODriver.FixDllBadImage" xml:space="preserve">
     <value>Last ned ZenTimings på nytt og erstatt hele mappen.</value>
   </data>
   <data name="IODriver.FixDllBlockedByAntivirus" xml:space="preserve">
-    <value>Legg til ZenTimings-mappen i antivirusprogrammets unntak, gjenopprett filen fra karantene og start ZenTimings på nytt.</value>
+    <value>Antivirusprogrammet ditt kan oppfatte filen som en trussel. ZenTimings fungerer uten driveren, med begrenset funksjonalitet. Hvis du stoler på ZenTimings, er det mulig å gjenopprette filen fra karantene og legge mappen til i antivirusprogrammets unntak, men det er valgfritt og svekker beskyttelsen av den mappen.</value>
   </data>
   <data name="IODriver.FixDllBlockedByPolicy" xml:space="preserve">
-    <value>Slå av Smart App Control (Windows-sikkerhet &gt; App- og nettleserkontroll) eller tillat ZenTimings i policyen, og start det deretter på nytt.</value>
+    <value>Smart App Control eller en policy blokkerer filen. Denne beskyttelsen er der for din sikkerhet, og ZenTimings fungerer uten driveren, med begrenset funksjonalitet. Å tillate filen likevel er ditt valg; det svekker beskyttelsen for hele systemet og er ikke verdt det bare for ZenTimings.</value>
   </data>
   <data name="IODriver.FixDllDependencyMissing" xml:space="preserve">
     <value>Installer nyeste Microsoft Visual C++ Redistributable (x64) og kontroller at ZenTimings-mappen ble pakket helt ut.</value>
@@ -1189,13 +1189,13 @@ Uten driveren gjelder: {1}. Resten av ZenTimings fungerer som vanlig. Du kan sl�
     <value>Last ned ZenTimings på nytt, pakk det ut i en egen mappe og start det som administrator.</value>
   </data>
   <data name="IODriver.FixDllMissing" xml:space="preserve">
-    <value>Installer eller pakk ut ZenTimings på nytt. Hvis filen fortsetter å forsvinne, sletter antivirusprogrammet den sannsynligvis: legg til ZenTimings-mappen i unntakene og gjenopprett filen.</value>
+    <value>Å installere på nytt eller pakke ut ZenTimings på nytt gjenoppretter filen. Hvis den stadig forsvinner, sletter trolig antivirusprogrammet den. Hvis du stoler på ZenTimings, er det mulig å gjenopprette filen og legge mappen til i antivirusprogrammets unntak, men det er valgfritt og svekker beskyttelsen av den mappen.</value>
   </data>
   <data name="IODriver.FixDriverBlocked" xml:space="preserve">
-    <value>For å tillate driveren slår du av minneintegritet (Windows-sikkerhet &gt; Enhetssikkerhet &gt; Kjerneisolering) og/eller Microsoft Vulnerable Driver Blocklist og starter datamaskinen på nytt. Vær oppmerksom på at disse beskyttelsene slås av for hele systemet, ikke bare for ZenTimings.</value>
+    <value>Dette er Windows-sikkerheten som fungerer som tiltenkt, og å la den stå på er det trygge valget. ZenTimings fungerer uten denne driveren, med begrenset funksjonalitet. Minneintegritet og Microsoft Vulnerable Driver Blocklist kan slås av av dem som velger det, men det svekker beskyttelsen for hele systemet og er ikke verdt det bare for ZenTimings.</value>
   </data>
   <data name="IODriver.FixDriverFileDeleted" xml:space="preserve">
-    <value>Gjenopprett filen fra antivirusprogrammets karantene eller start ZenTimings på nytt slik at driveren pakkes ut igjen, og legg til ZenTimings-mappen i antivirusprogrammets unntak.</value>
+    <value>Å starte ZenTimings på nytt pakker ut driveren igjen. Hvis filen slettes igjen, er antivirusprogrammet trolig årsaken. Hvis du stoler på ZenTimings, er det mulig å gjenopprette den fra karantene og legge ZenTimings-mappen til i antivirusprogrammets unntak, men det er valgfritt og svekker beskyttelsen av den mappen.</value>
   </data>
   <data name="IODriver.FixDriverFileNotFound" xml:space="preserve">
     <value>Start ZenTimings på nytt slik at driveren pakkes ut igjen. Hvis filen forsvinner, sletter et antivirusprogram den sannsynligvis.</value>
@@ -1207,7 +1207,7 @@ Uten driveren gjelder: {1}. Resten av ZenTimings fungerer som vanlig. Du kan sl�
     <value>Start datamaskinen på nytt og start ZenTimings som administrator.</value>
   </data>
   <data name="IODriver.FixNotDetermined" xml:space="preserve">
-    <value>Lukk andre verktøy som bruker InpOut- eller WinIo-driveren (HWiNFO, OpenHardwareMonitor, anti-cheat i spill), start datamaskinen på nytt og kjør ZenTimings som administrator.</value>
+    <value>Et annet verktøy som bruker en I/O-driver (HWiNFO, OpenHardwareMonitor, anti-cheat i spill) eller en sikkerhetsfunksjon i Windows kan forstyrre. Det kan hjelpe å lukke slike verktøy, starte datamaskinen på nytt og kjøre ZenTimings som administrator.</value>
   </data>
   <data name="IODriver.FixRecovered" xml:space="preserve">
     <value>Start ZenTimings på nytt for å bruke den.</value>
@@ -1222,7 +1222,7 @@ Uten driveren gjelder: {1}. Resten av ZenTimings fungerer som vanlig. Du kan sl�
     <value>Et annet program kan holde driveren i eksklusiv bruk, eller den kan være merket for sletting. Lukk andre verktøy for maskinvareovervåking; omstart av datamaskinen løser det også, men er ikke nødvendig.</value>
   </data>
   <data name="IODriver.FixServiceAccessDenied" xml:space="preserve">
-    <value>Lukk annen sikkerhets- eller anti-cheat-programvare og start datamaskinen på nytt.</value>
+    <value>Trolig beskytter et sikkerhetsprodukt eller en anti-cheat tjenesten. Det kan hjelpe å lukke spillet eller anti-cheaten og starte datamaskinen på nytt. Det er ikke nødvendig å slå av sikkerhetsprogramvare: ZenTimings fungerer uten driveren, med begrenset funksjonalitet.</value>
   </data>
   <data name="IODriver.FixServiceConfigChanged" xml:space="preserve">
     <value>Sett den tilbake med "sc config inpoutx64 start= demand" i en ledetekst som administrator, og start deretter ZenTimings på nytt. Hvis det nektes, kjører du uninstall_inpoutx64_driver.bat fra ZenTimings-mappen som administrator for å fjerne drivertjenesten.</value>
@@ -1231,16 +1231,16 @@ Uten driveren gjelder: {1}. Resten av ZenTimings fungerer som vanlig. Du kan sl�
     <value>Sett den tilbake med "sc config inpoutx64 start= demand" i en ledetekst som administrator, og start deretter ZenTimings på nytt. Hvis det nektes, kontakter du IT-administratoren din (denne PC-en ser ut til å være administrert av en organisasjon) i stedet for å fjerne tjenesten selv.</value>
   </data>
   <data name="IODriver.FixServiceDisabled" xml:space="preserve">
-    <value>Hvis du ikke har deaktivert den selv, har sannsynligvis en Windows-oppdatering eller et sikkerhetsverktøy gjort det på grunn av kjente sikkerhetsproblemer med denne driveren. For å bruke driveren igjen kan du kjøre uninstall_inpoutx64_driver.bat fra ZenTimings-mappen som administrator, eller slå på «Avinstaller inpoutx64-driveren ved lukking» under Innstillinger og lukke ZenTimings (den spør før den fjerner en deaktivert tjeneste). ZenTimings installerer driveren på nytt neste gang det starter. Gjør dette bare hvis du stoler på driveren, siden det opphever beskyttelsen.</value>
+    <value>Hvis du ikke har slått den av selv, har trolig en Windows-oppdatering eller et sikkerhetsverktøy gjort det, på grunn av kjente sikkerhetsproblemer med driveren. Å la den stå avslått er det trygge valget, og ZenTimings fungerer uten den, med begrenset funksjonalitet. Hvis du likevel velger å bruke den, kan tjenesten tilbakestilles ved å kjøre uninstall_inpoutx64_driver.bat fra ZenTimings-mappen som administrator, eller ved å slå på "Avinstaller inpoutx64-driveren ved lukking" i Alternativer og lukke ZenTimings (den spør før en avslått tjeneste fjernes). ZenTimings installerer driveren på nytt ved neste oppstart. Dette opphever beskyttelsen, så vurder det bare hvis du stoler på driveren.</value>
   </data>
   <data name="IODriver.FixServiceDisabledManaged" xml:space="preserve">
     <value>Kontakt IT-administratoren din før du endrer den: den er mest sannsynlig deaktivert med vilje, og å aktivere eller fjerne den ville omgå organisasjonens innstillinger.</value>
   </data>
   <data name="IODriver.FixServiceNotCreated" xml:space="preserve">
-    <value>Start datamaskinen på nytt og start ZenTimings som administrator. Hvis det fortsatt mislykkes, kontrollerer du at minneintegritet og Microsoft Vulnerable Driver Blocklist ikke blokkerer driveren (se detaljene).</value>
+    <value>Det kan hjelpe å starte datamaskinen på nytt og starte ZenTimings som administrator. Hvis det fortsatt feiler, blokkerer kanskje minneintegritet eller Microsoft Vulnerable Driver Blocklist driveren (se detaljer).</value>
   </data>
   <data name="IODriver.FixServiceStartDenied" xml:space="preserve">
-    <value>Lukk sikkerhets- eller anti-cheat-programvaren og start ZenTimings på nytt.</value>
+    <value>Sikkerhetsprogramvare eller en anti-cheat beskytter kanskje tjenestekontrolløren. Det kan hjelpe å lukke spillet eller anti-cheaten og starte ZenTimings på nytt. Det er ikke nødvendig å slå av sikkerhetsprogramvare: ZenTimings fungerer uten driveren, med begrenset funksjonalitet.</value>
   </data>
   <data name="IODriver.FixWaitForDriverUser" xml:space="preserve">
     <value>Lukk {0}: programmet har driveren åpen. Tjenesten kommer seg av seg selv når alle programmer som bruker den, er lukket; start deretter ZenTimings på nytt. Omstart av datamaskinen løser det også, men er ikke nødvendig. Hvis den fortsatt henger etter at de er lukket, kjører du uninstall_inpoutx64_driver.bat fra ZenTimings-mappen som administrator for å fjerne drivertjenesten.</value>

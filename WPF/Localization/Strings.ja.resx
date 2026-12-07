@@ -1171,16 +1171,16 @@ APCB に保存されていません (Auto)</value>
     <value>ゲームとそのアンチチートを終了 (またはサービスを停止) してから、ZenTimings を再起動してください。アンチチートによってはコンピューターを再起動するまで動作し続けます。</value>
   </data>
   <data name="IODriver.FixDeviceAccessDenied" xml:space="preserve">
-    <value>他のハードウェア監視ツールとアンチチートソフトを終了してから、コンピューターを再起動してください。</value>
+    <value>別のハードウェア監視ツールまたはアンチチートがドライバーを制限している可能性があります。そのようなツールを閉じて、コンピューターを再起動すると改善する場合があります。セキュリティ ソフトウェアをオフにする必要はありません。ZenTimings はドライバーがなくても動作しますが、機能は限定されます。</value>
   </data>
   <data name="IODriver.FixDllBadImage" xml:space="preserve">
     <value>ZenTimings を再ダウンロードし、フォルダー全体を置き換えてください。</value>
   </data>
   <data name="IODriver.FixDllBlockedByAntivirus" xml:space="preserve">
-    <value>ZenTimings フォルダーをウイルス対策ソフトの除外に追加し、ファイルを検疫から復元して、ZenTimings を再度起動してください。</value>
+    <value>ウイルス対策ソフトがこのファイルを脅威と見なしている可能性があります。ZenTimings はドライバーがなくても動作し、機能は限定されます。ZenTimings を信頼できる場合は、隔離からファイルを復元し、そのフォルダーをウイルス対策の除外に追加することも可能ですが、任意であり、そのフォルダーの保護が下がります。</value>
   </data>
   <data name="IODriver.FixDllBlockedByPolicy" xml:space="preserve">
-    <value>Smart App Control をオフにする (Windows セキュリティ &gt; アプリとブラウザーの制御) か、ポリシーで ZenTimings を許可してから、再度起動してください。</value>
+    <value>スマート アプリ コントロールまたはポリシーがファイルをブロックしています。この保護はお客様の安全のためのもので、ZenTimings はドライバーがなくても動作し、機能は限定されます。それでもファイルを許可するかどうかはお客様の判断ですが、システム全体の保護が下がるため、ZenTimings のためだけに行う価値はありません。</value>
   </data>
   <data name="IODriver.FixDllDependencyMissing" xml:space="preserve">
     <value>最新の Microsoft Visual C++ Redistributable (x64) をインストールし、ZenTimings フォルダーが完全に展開されていることを確認してください。</value>
@@ -1189,13 +1189,13 @@ APCB に保存されていません (Auto)</value>
     <value>ZenTimings を再ダウンロードし、専用のフォルダーに展開して、管理者として起動してください。</value>
   </data>
   <data name="IODriver.FixDllMissing" xml:space="preserve">
-    <value>ZenTimings を再インストールまたは再展開してください。ファイルが消え続ける場合は、ウイルス対策ソフトが削除している可能性があります。ZenTimings フォルダーを除外に追加し、ファイルを復元してください。</value>
+    <value>ZenTimings を再インストールするか、再度展開するとファイルが復元されます。繰り返し消える場合は、ウイルス対策ソフトが削除している可能性が高いです。ZenTimings を信頼できる場合は、ファイルを復元し、そのフォルダーをウイルス対策の除外に追加することも可能ですが、任意であり、そのフォルダーの保護が下がります。</value>
   </data>
   <data name="IODriver.FixDriverBlocked" xml:space="preserve">
-    <value>ドライバーを許可するには、メモリ整合性 (Windows セキュリティ &gt; デバイスセキュリティ &gt; コア分離) と Microsoft の脆弱なドライバーのブロックリストの一方または両方をオフにして、コンピューターを再起動してください。これらの保護は ZenTimings だけでなくシステム全体でオフになることに注意してください。</value>
+    <value>これは Windows のセキュリティが意図どおりに動作しているもので、有効のままにしておくのが安全な選択です。ZenTimings はこのドライバーがなくても動作し、機能は限定されます。メモリ整合性と Microsoft の脆弱なドライバーのブロックリストは、希望する場合にオフにできますが、システム全体の保護が下がるため、ZenTimings のためだけに行う価値はありません。</value>
   </data>
   <data name="IODriver.FixDriverFileDeleted" xml:space="preserve">
-    <value>ウイルス対策ソフトの検疫からファイルを復元するか、ZenTimings を再起動してドライバーを再展開し、ZenTimings フォルダーをウイルス対策ソフトの除外に追加してください。</value>
+    <value>ZenTimings を再起動すると、ドライバーが再度展開されます。ファイルが再び削除される場合は、ウイルス対策ソフトが原因の可能性が高いです。ZenTimings を信頼できる場合は、隔離から復元し、ZenTimings フォルダーをウイルス対策の除外に追加することも可能ですが、任意であり、そのフォルダーの保護が下がります。</value>
   </data>
   <data name="IODriver.FixDriverFileNotFound" xml:space="preserve">
     <value>ZenTimings を再起動してドライバーを再展開してください。ファイルが消える場合は、ウイルス対策ソフトが削除している可能性があります。</value>
@@ -1207,7 +1207,7 @@ APCB に保存されていません (Auto)</value>
     <value>コンピューターを再起動し、ZenTimings を管理者として起動してください。</value>
   </data>
   <data name="IODriver.FixNotDetermined" xml:space="preserve">
-    <value>InpOut または WinIo ドライバーを使う他のツール (HWiNFO、OpenHardwareMonitor、ゲームのアンチチート) を終了し、コンピューターを再起動して、ZenTimings を管理者として実行してください。</value>
+    <value>I/O ドライバーを使用する別のツール (HWiNFO、OpenHardwareMonitor、ゲームのアンチチート) や Windows のセキュリティ機能が干渉している可能性があります。そのようなツールを閉じる、コンピューターを再起動する、ZenTimings を管理者として実行する、といった方法で改善する場合があります。</value>
   </data>
   <data name="IODriver.FixRecovered" xml:space="preserve">
     <value>使用するには ZenTimings を再起動してください。</value>
@@ -1222,7 +1222,7 @@ APCB に保存されていません (Auto)</value>
     <value>別のアプリケーションがドライバーを排他状態で保持しているか、削除予定になっている可能性があります。他のハードウェア監視ツールを終了してください。コンピューターの再起動でも解消しますが、必須ではありません。</value>
   </data>
   <data name="IODriver.FixServiceAccessDenied" xml:space="preserve">
-    <value>他のセキュリティソフトやアンチチートソフトを終了し、コンピューターを再起動してください。</value>
+    <value>セキュリティ製品またはアンチチートがサービスを保護している可能性が高いです。ゲームまたはそのアンチチートを閉じて、コンピューターを再起動すると改善する場合があります。セキュリティ ソフトウェアをオフにする必要はありません。ZenTimings はドライバーがなくても動作しますが、機能は限定されます。</value>
   </data>
   <data name="IODriver.FixServiceConfigChanged" xml:space="preserve">
     <value>管理者コマンドプロンプトで "sc config inpoutx64 start= demand" を実行して元に戻し、ZenTimings を再度起動してください。拒否される場合は、ZenTimings フォルダーの uninstall_inpoutx64_driver.bat を管理者として実行し、ドライバーサービスを削除してください。</value>
@@ -1231,16 +1231,16 @@ APCB に保存されていません (Auto)</value>
     <value>管理者コマンドプロンプトで "sc config inpoutx64 start= demand" を実行して元に戻し、ZenTimings を再度起動してください。拒否される場合は、自分でサービスを削除せず、IT 管理者に連絡してください (この PC は組織によって管理されているようです)。</value>
   </data>
   <data name="IODriver.FixServiceDisabled" xml:space="preserve">
-    <value>自分で無効化していない場合、このドライバーの既知のセキュリティ問題により、Windows Update またはセキュリティツールが無効化した可能性があります。ドライバーを再び使用するには、管理者として ZenTimings フォルダーの uninstall_inpoutx64_driver.bat を実行するか、オプションで「終了時に inpoutx64 ドライバーをアンインストール」を有効にして ZenTimings を閉じてください（無効化されたサービスを削除する前に確認が表示されます）。次回起動時に ZenTimings がドライバーを再インストールします。保護が解除されるため、ドライバーを信頼できる場合にのみ実行してください。</value>
+    <value>ご自身で無効にしていない場合は、このドライバーの既知のセキュリティ上の問題のため、Windows Update またはセキュリティ ツールが無効にした可能性が高いです。無効のままにしておくのが安全な選択で、ZenTimings はドライバーなしでも動作し、機能は限定されます。それでも使用する場合は、ZenTimings フォルダーの uninstall_inpoutx64_driver.bat を管理者として実行するか、オプションで「終了時に inpoutx64 ドライバーをアンインストール」をオンにして ZenTimings を閉じることで、サービスをリセットできます (無効なサービスを削除する前に確認が表示されます)。ZenTimings は次回起動時にドライバーを再インストールします。これは保護を解除することになるため、ドライバーを信頼できる場合にのみ検討してください。</value>
   </data>
   <data name="IODriver.FixServiceDisabledManaged" xml:space="preserve">
     <value>変更する前に IT 管理者に連絡してください: 意図的に無効化された可能性が高く、再有効化や削除は組織の設定を回避することになります。</value>
   </data>
   <data name="IODriver.FixServiceNotCreated" xml:space="preserve">
-    <value>コンピューターを再起動し、ZenTimings を管理者として起動してください。それでも失敗する場合は、メモリ整合性と Microsoft の脆弱なドライバーのブロックリストがドライバーをブロックしていないか確認してください (詳細を参照)。</value>
+    <value>コンピューターを再起動し、ZenTimings を管理者として起動すると改善する場合があります。それでも失敗する場合は、メモリ整合性または Microsoft の脆弱なドライバーのブロックリストがドライバーをブロックしている可能性があります (詳細を参照)。</value>
   </data>
   <data name="IODriver.FixServiceStartDenied" xml:space="preserve">
-    <value>セキュリティソフトやアンチチートソフトを終了し、ZenTimings を再度起動してください。</value>
+    <value>セキュリティ ソフトウェアまたはアンチチートがサービス コントロール マネージャーを保護している可能性があります。ゲームまたはそのアンチチートを閉じて、ZenTimings をもう一度起動すると改善する場合があります。セキュリティ ソフトウェアをオフにする必要はありません。ZenTimings はドライバーがなくても動作しますが、機能は限定されます。</value>
   </data>
   <data name="IODriver.FixWaitForDriverUser" xml:space="preserve">
     <value>{0} を終了してください: ドライバーを開いています。サービスは、使用しているすべてのプログラムが終了すると自動的に回復します。その後 ZenTimings を再度起動してください。コンピューターの再起動でも解消しますが、必須ではありません。終了後も停止したままの場合は、ZenTimings フォルダーの uninstall_inpoutx64_driver.bat を管理者として実行し、ドライバーサービスを削除してください。</value>

@@ -1183,16 +1183,16 @@ Bez ovladače {1}. Zbytek ZenTimings funguje normálně. Tuto zprávu můžete z
     <value>Zavřete hru a její anti-cheat (nebo zastavte jeho službu) a pak ZenTimings restartujte. Některé anti-cheaty zůstávají aktivní až do restartu počítače.</value>
   </data>
   <data name="IODriver.FixDeviceAccessDenied" xml:space="preserve">
-    <value>Zavřete ostatní nástroje pro monitorování hardwaru a anti-cheat software a pak restartujte počítač.</value>
+    <value>Ovladač může omezovat jiný nástroj pro monitorování hardwaru nebo anti-cheat. Může pomoci takové nástroje zavřít a restartovat počítač. Vypínat bezpečnostní software není nutné: ZenTimings funguje i bez ovladače, s omezenou funkčností.</value>
   </data>
   <data name="IODriver.FixDllBadImage" xml:space="preserve">
     <value>Znovu stáhněte ZenTimings a nahraďte celou složku.</value>
   </data>
   <data name="IODriver.FixDllBlockedByAntivirus" xml:space="preserve">
-    <value>Přidejte složku ZenTimings do výjimek antiviru, obnovte soubor z karantény a ZenTimings spusťte znovu.</value>
+    <value>Váš antivirus může soubor považovat za hrozbu. ZenTimings funguje i bez ovladače, s omezenou funkčností. Pokud ZenTimings důvěřujete, je možné soubor obnovit z karantény a přidat jeho složku do výjimek antiviru, ale je to volitelné a snižuje to ochranu této složky.</value>
   </data>
   <data name="IODriver.FixDllBlockedByPolicy" xml:space="preserve">
-    <value>Vypněte Smart App Control (Zabezpečení Windows &gt; Řízení aplikací a prohlížeče) nebo povolte ZenTimings v zásadách a pak jej spusťte znovu.</value>
+    <value>Soubor blokuje Inteligentní řízení aplikací nebo zásada. Tato ochrana je tu pro vaši bezpečnost a ZenTimings funguje i bez ovladače, s omezenou funkčností. Povolit soubor přesto je vaše rozhodnutí; sníží to ochranu celého systému a jen kvůli ZenTimings to nestojí za to.</value>
   </data>
   <data name="IODriver.FixDllDependencyMissing" xml:space="preserve">
     <value>Nainstalujte nejnovější Microsoft Visual C++ Redistributable (x64) a ověřte, že složka ZenTimings byla rozbalena celá.</value>
@@ -1201,13 +1201,13 @@ Bez ovladače {1}. Zbytek ZenTimings funguje normálně. Tuto zprávu můžete z
     <value>Znovu stáhněte ZenTimings, rozbalte jej do samostatné složky a spusťte jako správce.</value>
   </data>
   <data name="IODriver.FixDllMissing" xml:space="preserve">
-    <value>Přeinstalujte nebo znovu rozbalte ZenTimings. Pokud soubor stále mizí, pravděpodobně jej maže antivirus: přidejte složku ZenTimings do jeho výjimek a soubor obnovte.</value>
+    <value>Přeinstalování nebo opětovné rozbalení ZenTimings soubor obnoví. Pokud stále mizí, maže ho pravděpodobně váš antivirus. Pokud ZenTimings důvěřujete, je možné soubor obnovit a přidat jeho složku do výjimek antiviru, ale je to volitelné a snižuje to ochranu této složky.</value>
   </data>
   <data name="IODriver.FixDriverBlocked" xml:space="preserve">
-    <value>Chcete-li ovladač povolit, vypněte integritu paměti (Zabezpečení Windows &gt; Zabezpečení zařízení &gt; Izolace jádra) a/nebo seznam blokovaných zranitelných ovladačů Microsoftu a restartujte počítač. Mějte na paměti, že tyto ochrany se vypnou pro celý systém, nejen pro ZenTimings.</value>
+    <value>Je to zabezpečení Windows, které funguje, jak má, a ponechat je zapnuté je bezpečná volba. ZenTimings funguje i bez tohoto ovladače, s omezenou funkčností. Integritu paměti a seznam blokovaných zranitelných ovladačů Microsoftu lze vypnout, kdo si to přeje, ale sníží to ochranu celého systému a jen kvůli ZenTimings to nestojí za to.</value>
   </data>
   <data name="IODriver.FixDriverFileDeleted" xml:space="preserve">
-    <value>Obnovte soubor z karantény antiviru nebo restartujte ZenTimings, aby se ovladač znovu rozbalil, a přidejte složku ZenTimings do výjimek antiviru.</value>
+    <value>Restart ZenTimings ovladač znovu rozbalí. Pokud je soubor smazán znovu, příčinou je pravděpodobně váš antivirus. Pokud ZenTimings důvěřujete, je možné ho obnovit z karantény a přidat složku ZenTimings do výjimek antiviru, ale je to volitelné a snižuje to ochranu této složky.</value>
   </data>
   <data name="IODriver.FixDriverFileNotFound" xml:space="preserve">
     <value>Restartujte ZenTimings, aby se ovladač znovu rozbalil. Pokud soubor mizí, pravděpodobně jej maže antivirus.</value>
@@ -1219,7 +1219,7 @@ Bez ovladače {1}. Zbytek ZenTimings funguje normálně. Tuto zprávu můžete z
     <value>Restartujte počítač a spusťte ZenTimings jako správce.</value>
   </data>
   <data name="IODriver.FixNotDetermined" xml:space="preserve">
-    <value>Zavřete ostatní nástroje používající ovladač InpOut nebo WinIo (HWiNFO, OpenHardwareMonitor, herní anti-cheat), restartujte počítač a spusťte ZenTimings jako správce.</value>
+    <value>Může překážet jiný nástroj používající V/V ovladač (HWiNFO, OpenHardwareMonitor, herní anti-cheat) nebo bezpečnostní funkce Windows. Může pomoci takové nástroje zavřít, restartovat počítač a spustit ZenTimings jako správce.</value>
   </data>
   <data name="IODriver.FixRecovered" xml:space="preserve">
     <value>Restartujte ZenTimings, abyste jej mohli použít.</value>
@@ -1234,7 +1234,7 @@ Bez ovladače {1}. Zbytek ZenTimings funguje normálně. Tuto zprávu můžete z
     <value>Jiná aplikace může držet ovladač ve výhradním stavu, nebo může být označen k odstranění. Zavřete ostatní nástroje pro monitorování hardwaru; restart počítače to také vyřeší, ale není nutný.</value>
   </data>
   <data name="IODriver.FixServiceAccessDenied" xml:space="preserve">
-    <value>Zavřete ostatní bezpečnostní nebo anti-cheat software a restartujte počítač.</value>
+    <value>Službu pravděpodobně chrání bezpečnostní produkt nebo anti-cheat. Může pomoci zavřít hru nebo její anti-cheat a restartovat počítač. Vypínat bezpečnostní software není nutné: ZenTimings funguje i bez ovladače, s omezenou funkčností.</value>
   </data>
   <data name="IODriver.FixServiceConfigChanged" xml:space="preserve">
     <value>Nastavte jej zpět příkazem "sc config inpoutx64 start= demand" v příkazovém řádku správce a pak ZenTimings spusťte znovu. Pokud je to odmítnuto, spusťte jako správce uninstall_inpoutx64_driver.bat ze složky ZenTimings a odeberte službu ovladače.</value>
@@ -1243,16 +1243,16 @@ Bez ovladače {1}. Zbytek ZenTimings funguje normálně. Tuto zprávu můžete z
     <value>Nastavte jej zpět příkazem "sc config inpoutx64 start= demand" v příkazovém řádku správce a pak ZenTimings spusťte znovu. Pokud je to odmítnuto, obraťte se na správce IT (tento počítač vypadá jako spravovaný organizací) místo toho, abyste službu odebírali sami.</value>
   </data>
   <data name="IODriver.FixServiceDisabled" xml:space="preserve">
-    <value>Pokud jste ji nezakázali sami, pravděpodobně to udělala aktualizace Windows nebo bezpečnostní nástroj kvůli známým bezpečnostním problémům tohoto ovladače. Chcete-li ovladač znovu používat, spusťte jako správce soubor uninstall_inpoutx64_driver.bat ze složky ZenTimings, nebo v části Možnosti zapněte „Odinstalovat ovladač inpoutx64 při zavření“ a zavřete ZenTimings (před odebráním zakázané služby se zeptá). ZenTimings při dalším spuštění ovladač nainstaluje znovu. Udělejte to jen tehdy, pokud ovladači důvěřujete, protože tím se ochrana ruší.</value>
+    <value>Pokud jste ji nevypnuli sami, udělala to pravděpodobně aktualizace Windows nebo bezpečnostní nástroj kvůli známým bezpečnostním problémům tohoto ovladače. Ponechat ji vypnutou je bezpečná volba a ZenTimings funguje i bez ní, s omezenou funkčností. Pokud ji přesto chcete používat, lze službu obnovit spuštěním uninstall_inpoutx64_driver.bat ze složky ZenTimings jako správce, nebo zapnutím „Odinstalovat ovladač inpoutx64 při zavření“ v Možnostech a zavřením ZenTimings (před odebráním vypnuté služby se zeptá). ZenTimings ovladač při dalším spuštění nainstaluje znovu. Tím se ochrana ruší, zvažte to proto jen tehdy, pokud ovladači důvěřujete.</value>
   </data>
   <data name="IODriver.FixServiceDisabledManaged" xml:space="preserve">
     <value>Před změnou se obraťte na správce IT: nejspíše byla zakázána záměrně a její opětovné zapnutí nebo odebrání by obešlo nastavení vaší organizace.</value>
   </data>
   <data name="IODriver.FixServiceNotCreated" xml:space="preserve">
-    <value>Restartujte počítač a spusťte ZenTimings jako správce. Pokud to stále selhává, ověřte, že ovladač neblokuje integrita paměti a seznam blokovaných zranitelných ovladačů Microsoftu (viz podrobnosti).</value>
+    <value>Může pomoci restartovat počítač a spustit ZenTimings jako správce. Pokud to stále selhává, ovladač může blokovat integrita paměti nebo seznam blokovaných zranitelných ovladačů Microsoftu (viz podrobnosti).</value>
   </data>
   <data name="IODriver.FixServiceStartDenied" xml:space="preserve">
-    <value>Zavřete bezpečnostní nebo anti-cheat software a ZenTimings spusťte znovu.</value>
+    <value>Správce řízení služeb může chránit bezpečnostní software nebo anti-cheat. Může pomoci zavřít hru nebo její anti-cheat a znovu spustit ZenTimings. Vypínat bezpečnostní software není nutné: ZenTimings funguje i bez ovladače, s omezenou funkčností.</value>
   </data>
   <data name="IODriver.FixWaitForDriverUser" xml:space="preserve">
     <value>Zavřete {0}: má otevřený ovladač. Služba se sama obnoví, jakmile se zavřou všechny programy, které ji používají; pak ZenTimings spusťte znovu. Restart počítače to také vyřeší, ale není nutný. Pokud zůstane zaseknutá i po jejich zavření, spusťte jako správce uninstall_inpoutx64_driver.bat ze složky ZenTimings a odeberte službu ovladače.</value>

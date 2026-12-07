@@ -1171,16 +1171,16 @@ Không có driver, {1}. Phần còn lại của ZenTimings vẫn hoạt động 
     <value>Đóng trò chơi và anti-cheat của nó (hoặc dừng dịch vụ của nó), rồi khởi động lại ZenTimings. Một số anti-cheat vẫn hoạt động cho đến khi máy tính khởi động lại.</value>
   </data>
   <data name="IODriver.FixDeviceAccessDenied" xml:space="preserve">
-    <value>Đóng các công cụ giám sát phần cứng khác và phần mềm anti-cheat, rồi khởi động lại máy tính.</value>
+    <value>Driver có thể đang bị một công cụ giám sát phần cứng khác hoặc anti-cheat hạn chế. Đóng các công cụ đó và khởi động lại máy tính có thể giúp ích. Không cần tắt phần mềm bảo mật: ZenTimings vẫn chạy được khi không có driver, nhưng với chức năng hạn chế.</value>
   </data>
   <data name="IODriver.FixDllBadImage" xml:space="preserve">
     <value>Tải lại ZenTimings và thay toàn bộ thư mục.</value>
   </data>
   <data name="IODriver.FixDllBlockedByAntivirus" xml:space="preserve">
-    <value>Thêm thư mục ZenTimings vào danh sách loại trừ của phần mềm diệt virus, khôi phục tệp từ vùng cách ly và khởi động lại ZenTimings.</value>
+    <value>Phần mềm diệt virus của bạn có thể coi tệp là mối đe dọa. ZenTimings vẫn chạy được khi không có driver, nhưng với chức năng hạn chế. Nếu bạn tin tưởng ZenTimings, có thể khôi phục tệp từ khu cách ly và thêm thư mục của nó vào danh sách loại trừ của phần mềm diệt virus, nhưng việc này là tùy chọn và làm giảm bảo vệ cho thư mục đó.</value>
   </data>
   <data name="IODriver.FixDllBlockedByPolicy" xml:space="preserve">
-    <value>Tắt Smart App Control (Bảo mật Windows &gt; Kiểm soát ứng dụng và trình duyệt) hoặc cho phép ZenTimings trong chính sách, rồi khởi động lại.</value>
+    <value>Smart App Control hoặc một chính sách đang chặn tệp. Biện pháp bảo vệ này là vì sự an toàn của bạn, và ZenTimings vẫn chạy được khi không có driver, nhưng với chức năng hạn chế. Cho phép tệp dù vậy là quyết định của bạn; nó làm giảm bảo vệ của toàn hệ thống và không đáng chỉ vì ZenTimings.</value>
   </data>
   <data name="IODriver.FixDllDependencyMissing" xml:space="preserve">
     <value>Cài đặt Microsoft Visual C++ Redistributable (x64) mới nhất và đảm bảo thư mục ZenTimings đã được giải nén đầy đủ.</value>
@@ -1189,13 +1189,13 @@ Không có driver, {1}. Phần còn lại của ZenTimings vẫn hoạt động 
     <value>Tải lại ZenTimings, giải nén vào thư mục riêng và chạy với quyền quản trị.</value>
   </data>
   <data name="IODriver.FixDllMissing" xml:space="preserve">
-    <value>Cài đặt lại hoặc giải nén lại ZenTimings. Nếu tệp vẫn biến mất, có thể phần mềm diệt virus đang xóa nó: thêm thư mục ZenTimings vào danh sách loại trừ và khôi phục tệp.</value>
+    <value>Cài lại hoặc giải nén lại ZenTimings sẽ khôi phục tệp. Nếu tệp cứ biến mất, nhiều khả năng phần mềm diệt virus của bạn đang xóa nó. Nếu bạn tin tưởng ZenTimings, có thể khôi phục tệp và thêm thư mục của nó vào danh sách loại trừ của phần mềm diệt virus, nhưng việc này là tùy chọn và làm giảm bảo vệ cho thư mục đó.</value>
   </data>
   <data name="IODriver.FixDriverBlocked" xml:space="preserve">
-    <value>Để cho phép driver, hãy tắt Tính toàn vẹn bộ nhớ (Bảo mật Windows &gt; Bảo mật thiết bị &gt; Cách ly lõi) và/hoặc Danh sách chặn driver có lỗ hổng của Microsoft, rồi khởi động lại máy tính. Lưu ý rằng các biện pháp bảo vệ này sẽ bị tắt cho toàn hệ thống, không chỉ cho ZenTimings.</value>
+    <value>Đây là bảo mật của Windows đang hoạt động đúng như thiết kế, và để nó bật là lựa chọn an toàn. ZenTimings vẫn chạy được khi không có driver này, nhưng với chức năng hạn chế. Tính toàn vẹn bộ nhớ và Danh sách chặn driver có lỗ hổng của Microsoft có thể được tắt nếu bạn muốn, nhưng điều đó làm giảm bảo vệ của toàn hệ thống và không đáng chỉ vì ZenTimings.</value>
   </data>
   <data name="IODriver.FixDriverFileDeleted" xml:space="preserve">
-    <value>Khôi phục tệp từ vùng cách ly của phần mềm diệt virus hoặc khởi động lại ZenTimings để giải nén lại driver, và thêm thư mục ZenTimings vào danh sách loại trừ của phần mềm diệt virus.</value>
+    <value>Khởi động lại ZenTimings sẽ giải nén lại driver. Nếu tệp lại bị xóa, nguyên nhân nhiều khả năng là phần mềm diệt virus của bạn. Nếu bạn tin tưởng ZenTimings, có thể khôi phục nó từ khu cách ly và thêm thư mục ZenTimings vào danh sách loại trừ của phần mềm diệt virus, nhưng việc này là tùy chọn và làm giảm bảo vệ cho thư mục đó.</value>
   </data>
   <data name="IODriver.FixDriverFileNotFound" xml:space="preserve">
     <value>Khởi động lại ZenTimings để giải nén lại driver. Nếu tệp biến mất, có thể phần mềm diệt virus đang xóa nó.</value>
@@ -1207,7 +1207,7 @@ Không có driver, {1}. Phần còn lại của ZenTimings vẫn hoạt động 
     <value>Khởi động lại máy tính và chạy ZenTimings với quyền quản trị.</value>
   </data>
   <data name="IODriver.FixNotDetermined" xml:space="preserve">
-    <value>Đóng các công cụ khác dùng driver InpOut hoặc WinIo (HWiNFO, OpenHardwareMonitor, anti-cheat trò chơi), khởi động lại máy tính và chạy ZenTimings với quyền quản trị.</value>
+    <value>Một công cụ khác dùng driver I/O (HWiNFO, OpenHardwareMonitor, anti-cheat của game) hoặc một tính năng bảo mật của Windows có thể đang gây cản trở. Đóng các công cụ đó, khởi động lại máy tính và chạy ZenTimings với quyền quản trị viên có thể giúp ích.</value>
   </data>
   <data name="IODriver.FixRecovered" xml:space="preserve">
     <value>Khởi động lại ZenTimings để sử dụng.</value>
@@ -1222,7 +1222,7 @@ Không có driver, {1}. Phần còn lại của ZenTimings vẫn hoạt động 
     <value>Một ứng dụng khác có thể đang giữ driver ở trạng thái độc quyền, hoặc driver đã bị đánh dấu xóa. Đóng các công cụ giám sát phần cứng khác; khởi động lại máy tính cũng khắc phục được nhưng không bắt buộc.</value>
   </data>
   <data name="IODriver.FixServiceAccessDenied" xml:space="preserve">
-    <value>Đóng phần mềm bảo mật hoặc anti-cheat khác và khởi động lại máy tính.</value>
+    <value>Dịch vụ nhiều khả năng đang được một sản phẩm bảo mật hoặc anti-cheat bảo vệ. Đóng game hoặc anti-cheat của nó và khởi động lại máy tính có thể giúp ích. Không cần tắt phần mềm bảo mật: ZenTimings vẫn chạy được khi không có driver, nhưng với chức năng hạn chế.</value>
   </data>
   <data name="IODriver.FixServiceConfigChanged" xml:space="preserve">
     <value>Đặt lại bằng "sc config inpoutx64 start= demand" trong dấu nhắc lệnh quản trị, rồi khởi động lại ZenTimings. Nếu bị từ chối, hãy chạy uninstall_inpoutx64_driver.bat từ thư mục ZenTimings với quyền quản trị để gỡ dịch vụ driver.</value>
@@ -1231,16 +1231,16 @@ Không có driver, {1}. Phần còn lại của ZenTimings vẫn hoạt động 
     <value>Đặt lại bằng "sc config inpoutx64 start= demand" trong dấu nhắc lệnh quản trị, rồi khởi động lại ZenTimings. Nếu bị từ chối, hãy liên hệ quản trị viên IT (máy tính này có vẻ do một tổ chức quản lý) thay vì tự gỡ dịch vụ.</value>
   </data>
   <data name="IODriver.FixServiceDisabled" xml:space="preserve">
-    <value>Nếu bạn không tự vô hiệu hóa, có thể một bản cập nhật Windows hoặc công cụ bảo mật đã làm vậy do các vấn đề bảo mật đã biết của driver này. Để dùng lại trình điều khiển, hãy chạy uninstall_inpoutx64_driver.bat trong thư mục ZenTimings bằng quyền quản trị viên, hoặc bật “Gỡ driver inpoutx64 khi đóng” trong Tùy chọn rồi đóng ZenTimings (ứng dụng sẽ hỏi trước khi gỡ một dịch vụ đã bị vô hiệu hóa). ZenTimings sẽ cài đặt lại trình điều khiển ở lần khởi động tiếp theo. Chỉ làm vậy nếu bạn tin tưởng trình điều khiển, vì việc này hủy bỏ lớp bảo vệ.</value>
+    <value>Nếu bạn không tự tắt, nhiều khả năng một bản cập nhật Windows hoặc một công cụ bảo mật đã làm vậy vì các vấn đề bảo mật đã biết của driver này. Để nó tắt là lựa chọn an toàn, và ZenTimings vẫn chạy được khi không có nó, nhưng với chức năng hạn chế. Nếu bạn vẫn chọn dùng, có thể đặt lại dịch vụ bằng cách chạy uninstall_inpoutx64_driver.bat từ thư mục ZenTimings với quyền quản trị viên, hoặc bật "Gỡ driver inpoutx64 khi đóng" trong Tùy chọn và đóng ZenTimings (nó sẽ hỏi trước khi gỡ một dịch vụ đã bị tắt). ZenTimings sẽ cài lại driver ở lần khởi động tiếp theo. Việc này hủy bảo vệ, nên chỉ cân nhắc nếu bạn tin tưởng driver.</value>
   </data>
   <data name="IODriver.FixServiceDisabledManaged" xml:space="preserve">
     <value>Hãy liên hệ quản trị viên IT trước khi thay đổi: rất có thể nó đã bị vô hiệu hóa có chủ đích, và bật lại hoặc gỡ bỏ sẽ vượt qua cài đặt của tổ chức bạn.</value>
   </data>
   <data name="IODriver.FixServiceNotCreated" xml:space="preserve">
-    <value>Khởi động lại máy tính và chạy ZenTimings với quyền quản trị. Nếu vẫn thất bại, hãy kiểm tra Tính toàn vẹn bộ nhớ và Danh sách chặn driver có lỗ hổng của Microsoft không chặn driver (xem chi tiết).</value>
+    <value>Khởi động lại máy tính và chạy ZenTimings với quyền quản trị viên có thể giúp ích. Nếu vẫn lỗi, driver có thể đang bị Tính toàn vẹn bộ nhớ hoặc Danh sách chặn driver có lỗ hổng của Microsoft chặn (xem chi tiết).</value>
   </data>
   <data name="IODriver.FixServiceStartDenied" xml:space="preserve">
-    <value>Đóng phần mềm bảo mật hoặc anti-cheat và khởi động lại ZenTimings.</value>
+    <value>Trình quản lý điều khiển dịch vụ có thể đang được phần mềm bảo mật hoặc anti-cheat bảo vệ. Đóng game hoặc anti-cheat của nó và chạy lại ZenTimings có thể giúp ích. Không cần tắt phần mềm bảo mật: ZenTimings vẫn chạy được khi không có driver, nhưng với chức năng hạn chế.</value>
   </data>
   <data name="IODriver.FixWaitForDriverUser" xml:space="preserve">
     <value>Đóng {0}: chương trình này đang mở driver. Dịch vụ sẽ tự phục hồi khi mọi chương trình dùng nó đã đóng; sau đó khởi động lại ZenTimings. Khởi động lại máy tính cũng khắc phục được nhưng không bắt buộc. Nếu vẫn bị kẹt sau khi đã đóng, hãy chạy uninstall_inpoutx64_driver.bat từ thư mục ZenTimings với quyền quản trị để gỡ dịch vụ driver.</value>

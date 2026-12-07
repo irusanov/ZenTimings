@@ -1195,16 +1195,16 @@ Bez sterownika {1}. Reszta ZenTimings działa normalnie. Ten komunikat można po
     <value>Zamknij grę i jej anti-cheat (lub zatrzymaj jego usługę), a następnie uruchom ponownie ZenTimings. Niektóre anti-cheaty pozostają aktywne do ponownego uruchomienia komputera.</value>
   </data>
   <data name="IODriver.FixDeviceAccessDenied" xml:space="preserve">
-    <value>Zamknij inne narzędzia do monitorowania sprzętu i oprogramowanie anti-cheat, a następnie uruchom ponownie komputer.</value>
+    <value>Sterownik może ograniczać inne narzędzie do monitorowania sprzętu lub anty-cheat. Pomóc może zamknięcie takich narzędzi i ponowne uruchomienie komputera. Wyłączanie oprogramowania zabezpieczającego nie jest potrzebne: ZenTimings działa bez sterownika, z ograniczoną funkcjonalnością.</value>
   </data>
   <data name="IODriver.FixDllBadImage" xml:space="preserve">
     <value>Pobierz ponownie ZenTimings i zastąp cały folder.</value>
   </data>
   <data name="IODriver.FixDllBlockedByAntivirus" xml:space="preserve">
-    <value>Dodaj folder ZenTimings do wyjątków antywirusa, przywróć plik z kwarantanny i uruchom ponownie ZenTimings.</value>
+    <value>Twój program antywirusowy może uznawać plik za zagrożenie. ZenTimings działa bez sterownika, z ograniczoną funkcjonalnością. Jeśli ufasz ZenTimings, można przywrócić plik z kwarantanny i dodać jego folder do wyjątków programu antywirusowego, ale jest to opcjonalne i obniża ochronę tego folderu.</value>
   </data>
   <data name="IODriver.FixDllBlockedByPolicy" xml:space="preserve">
-    <value>Wyłącz Smart App Control (Zabezpieczenia Windows &gt; Kontrola aplikacji i przeglądarki) lub zezwól na ZenTimings w zasadach, a następnie uruchom go ponownie.</value>
+    <value>Plik blokuje Inteligentna kontrola aplikacji lub zasada. Ta ochrona jest po to, by dbać o Twoje bezpieczeństwo, a ZenTimings działa bez sterownika, z ograniczoną funkcjonalnością. Zezwolenie na plik mimo to jest Twoją decyzją; obniża ochronę całego systemu i nie warto tego robić tylko dla ZenTimings.</value>
   </data>
   <data name="IODriver.FixDllDependencyMissing" xml:space="preserve">
     <value>Zainstaluj najnowszy Microsoft Visual C++ Redistributable (x64) i upewnij się, że folder ZenTimings został w pełni rozpakowany.</value>
@@ -1213,13 +1213,13 @@ Bez sterownika {1}. Reszta ZenTimings działa normalnie. Ten komunikat można po
     <value>Pobierz ponownie ZenTimings, rozpakuj do osobnego folderu i uruchom jako administrator.</value>
   </data>
   <data name="IODriver.FixDllMissing" xml:space="preserve">
-    <value>Zainstaluj lub rozpakuj ponownie ZenTimings. Jeśli plik wciąż znika, najpewniej usuwa go antywirus: dodaj folder ZenTimings do jego wyjątków i przywróć plik.</value>
+    <value>Ponowna instalacja lub ponowne rozpakowanie ZenTimings przywraca plik. Jeśli stale znika, usuwa go prawdopodobnie Twój program antywirusowy. Jeśli ufasz ZenTimings, można przywrócić plik i dodać jego folder do wyjątków programu antywirusowego, ale jest to opcjonalne i obniża ochronę tego folderu.</value>
   </data>
   <data name="IODriver.FixDriverBlocked" xml:space="preserve">
-    <value>Aby zezwolić na sterownik, wyłącz integralność pamięci (Zabezpieczenia Windows &gt; Zabezpieczenia urządzenia &gt; Izolacja rdzenia) i/lub listę zablokowanych sterowników podatnych na ataki firmy Microsoft, a następnie uruchom ponownie komputer. Pamiętaj, że te zabezpieczenia wyłączają się dla całego systemu, nie tylko dla ZenTimings.</value>
+    <value>To zabezpieczenia Windows działają zgodnie z założeniem, a pozostawienie ich włączonych jest bezpieczniejszym wyborem. ZenTimings działa bez tego sterownika, z ograniczoną funkcjonalnością. Integralność pamięci i listę zablokowanych sterowników podatnych na ataki firmy Microsoft można wyłączyć, jeśli ktoś tak zdecyduje, ale obniża to ochronę całego systemu i nie warto tego robić tylko dla ZenTimings.</value>
   </data>
   <data name="IODriver.FixDriverFileDeleted" xml:space="preserve">
-    <value>Przywróć plik z kwarantanny antywirusa lub uruchom ponownie ZenTimings, aby sterownik został ponownie rozpakowany, i dodaj folder ZenTimings do wyjątków antywirusa.</value>
+    <value>Ponowne uruchomienie ZenTimings rozpakuje sterownik ponownie. Jeśli plik zostanie znowu usunięty, przyczyną jest prawdopodobnie Twój program antywirusowy. Jeśli ufasz ZenTimings, można go przywrócić z kwarantanny i dodać folder ZenTimings do wyjątków programu antywirusowego, ale jest to opcjonalne i obniża ochronę tego folderu.</value>
   </data>
   <data name="IODriver.FixDriverFileNotFound" xml:space="preserve">
     <value>Uruchom ponownie ZenTimings, aby sterownik został ponownie rozpakowany. Jeśli plik znika, najpewniej usuwa go antywirus.</value>
@@ -1231,7 +1231,7 @@ Bez sterownika {1}. Reszta ZenTimings działa normalnie. Ten komunikat można po
     <value>Uruchom ponownie komputer i uruchom ZenTimings jako administrator.</value>
   </data>
   <data name="IODriver.FixNotDetermined" xml:space="preserve">
-    <value>Zamknij inne narzędzia korzystające ze sterownika InpOut lub WinIo (HWiNFO, OpenHardwareMonitor, anti-cheat gier), uruchom ponownie komputer i uruchom ZenTimings jako administrator.</value>
+    <value>Może przeszkadzać inne narzędzie używające sterownika I/O (HWiNFO, OpenHardwareMonitor, anty-cheat w grach) lub funkcja zabezpieczeń Windows. Pomóc może zamknięcie takich narzędzi, ponowne uruchomienie komputera i uruchomienie ZenTimings jako administrator.</value>
   </data>
   <data name="IODriver.FixRecovered" xml:space="preserve">
     <value>Uruchom ponownie ZenTimings, aby go użyć.</value>
@@ -1246,7 +1246,7 @@ Bez sterownika {1}. Reszta ZenTimings działa normalnie. Ten komunikat można po
     <value>Inna aplikacja może trzymać sterownik w stanie wyłączności albo jest on oznaczony do usunięcia. Zamknij inne narzędzia do monitorowania sprzętu; ponowne uruchomienie komputera też to naprawia, ale nie jest wymagane.</value>
   </data>
   <data name="IODriver.FixServiceAccessDenied" xml:space="preserve">
-    <value>Zamknij inne oprogramowanie zabezpieczające lub anti-cheat i uruchom ponownie komputer.</value>
+    <value>Usługę prawdopodobnie chroni produkt zabezpieczający lub anty-cheat. Pomóc może zamknięcie gry lub jej anty-cheata i ponowne uruchomienie komputera. Wyłączanie oprogramowania zabezpieczającego nie jest potrzebne: ZenTimings działa bez sterownika, z ograniczoną funkcjonalnością.</value>
   </data>
   <data name="IODriver.FixServiceConfigChanged" xml:space="preserve">
     <value>Przywróć ustawienie poleceniem "sc config inpoutx64 start= demand" w wierszu polecenia administratora, a następnie uruchom ponownie ZenTimings. Jeśli zostanie to odrzucone, uruchom uninstall_inpoutx64_driver.bat z folderu ZenTimings jako administrator, aby usunąć usługę sterownika.</value>
@@ -1255,16 +1255,16 @@ Bez sterownika {1}. Reszta ZenTimings działa normalnie. Ten komunikat można po
     <value>Przywróć ustawienie poleceniem "sc config inpoutx64 start= demand" w wierszu polecenia administratora, a następnie uruchom ponownie ZenTimings. Jeśli zostanie to odrzucone, skontaktuj się z administratorem IT (ten komputer wygląda na zarządzany przez organizację) zamiast samodzielnie usuwać usługę.</value>
   </data>
   <data name="IODriver.FixServiceDisabled" xml:space="preserve">
-    <value>Jeśli nie wyłączyłeś jej sam, najpewniej zrobiła to aktualizacja Windows lub narzędzie zabezpieczające z powodu znanych problemów bezpieczeństwa tego sterownika. Aby ponownie używać sterownika, uruchom jako administrator plik uninstall_inpoutx64_driver.bat z folderu ZenTimings albo włącz opcję „Odinstaluj sterownik inpoutx64 przy zamykaniu” w Opcje i zamknij ZenTimings (przed usunięciem wyłączonej usługi program zapyta o potwierdzenie). ZenTimings zainstaluje sterownik ponownie przy następnym uruchomieniu. Zrób to tylko wtedy, gdy ufasz sterownikowi, ponieważ to znosi ochronę.</value>
+    <value>Jeśli nie wyłączono jej samodzielnie, zrobiła to prawdopodobnie aktualizacja Windows lub narzędzie zabezpieczające z powodu znanych problemów z bezpieczeństwem tego sterownika. Pozostawienie jej wyłączonej jest bezpiecznym wyborem, a ZenTimings działa bez niej, z ograniczoną funkcjonalnością. Jeśli mimo to zdecydujesz się jej używać, usługę można zresetować, uruchamiając uninstall_inpoutx64_driver.bat z folderu ZenTimings jako administrator, albo włączając „Odinstaluj sterownik inpoutx64 przy zamykaniu” w Opcjach i zamykając ZenTimings (przed usunięciem wyłączonej usługi pyta o zgodę). ZenTimings zainstaluje sterownik ponownie przy następnym uruchomieniu. Cofa to ochronę, więc rozważ to tylko wtedy, gdy ufasz sterownikowi.</value>
   </data>
   <data name="IODriver.FixServiceDisabledManaged" xml:space="preserve">
     <value>Przed zmianą skontaktuj się z administratorem IT: najpewniej wyłączono ją celowo, a ponowne włączenie lub usunięcie obeszłoby ustawienia Twojej organizacji.</value>
   </data>
   <data name="IODriver.FixServiceNotCreated" xml:space="preserve">
-    <value>Uruchom ponownie komputer i uruchom ZenTimings jako administrator. Jeśli nadal się nie udaje, sprawdź, czy integralność pamięci i lista zablokowanych sterowników podatnych na ataki firmy Microsoft nie blokują sterownika (zobacz szczegóły).</value>
+    <value>Pomóc może ponowne uruchomienie komputera i uruchomienie ZenTimings jako administrator. Jeśli nadal się nie udaje, sterownik może blokować integralność pamięci lub lista zablokowanych sterowników podatnych na ataki firmy Microsoft (zobacz szczegóły).</value>
   </data>
   <data name="IODriver.FixServiceStartDenied" xml:space="preserve">
-    <value>Zamknij oprogramowanie zabezpieczające lub anti-cheat i uruchom ponownie ZenTimings.</value>
+    <value>Menedżera sterowania usługami może chronić oprogramowanie zabezpieczające lub anty-cheat. Pomóc może zamknięcie gry lub jej anty-cheata i ponowne uruchomienie ZenTimings. Wyłączanie oprogramowania zabezpieczającego nie jest potrzebne: ZenTimings działa bez sterownika, z ograniczoną funkcjonalnością.</value>
   </data>
   <data name="IODriver.FixWaitForDriverUser" xml:space="preserve">
     <value>Zamknij {0}: ma otwarty sterownik. Usługa odzyska sprawność sama, gdy wszystkie używające jej programy zostaną zamknięte; następnie uruchom ponownie ZenTimings. Ponowne uruchomienie komputera też to naprawia, ale nie jest wymagane. Jeśli po zamknięciu programów nadal jest zawieszona, uruchom uninstall_inpoutx64_driver.bat z folderu ZenTimings jako administrator, aby usunąć usługę sterownika.</value>

@@ -1183,16 +1183,16 @@ Bez draivera {1}. Pārējā ZenTimings daļa darbojas kā parasti. Šo ziņojumu
     <value>Aizveriet spēli un tās anti-cheat (vai apturiet tā pakalpojumu), pēc tam restartējiet ZenTimings. Daži anti-cheat paliek aktīvi līdz datora restartēšanai.</value>
   </data>
   <data name="IODriver.FixDeviceAccessDenied" xml:space="preserve">
-    <value>Aizveriet citus aparatūras uzraudzības rīkus un anti-cheat programmatūru, pēc tam restartējiet datoru.</value>
+    <value>Draiveri var ierobežot cits aparatūras uzraudzības rīks vai anti-cheat. Var palīdzēt šādu rīku aizvēršana un datora restartēšana. Drošības programmatūru izslēgt nav nepieciešams: ZenTimings darbojas bez draivera, bet ar ierobežotu funkcionalitāti.</value>
   </data>
   <data name="IODriver.FixDllBadImage" xml:space="preserve">
     <value>Lejupielādējiet ZenTimings vēlreiz un aizstājiet visu mapi.</value>
   </data>
   <data name="IODriver.FixDllBlockedByAntivirus" xml:space="preserve">
-    <value>Pievienojiet ZenTimings mapi antivīrusa izņēmumiem, atjaunojiet failu no karantīnas un palaidiet ZenTimings vēlreiz.</value>
+    <value>Jūsu antivīruss var uzskatīt failu par draudu. ZenTimings darbojas bez draivera, bet ar ierobežotu funkcionalitāti. Ja uzticaties ZenTimings, failu var atjaunot no karantīnas un pievienot tā mapi antivīrusa izņēmumiem, taču tas nav obligāti un samazina šīs mapes aizsardzību.</value>
   </data>
   <data name="IODriver.FixDllBlockedByPolicy" xml:space="preserve">
-    <value>Izslēdziet Smart App Control (Windows drošība &gt; Lietotņu un pārlūka kontrole) vai atļaujiet ZenTimings politikā, pēc tam palaidiet to vēlreiz.</value>
+    <value>Failu bloķē Smart App Control vai politika. Šī aizsardzība ir jūsu drošībai, un ZenTimings darbojas bez draivera, bet ar ierobežotu funkcionalitāti. Atļaut failu tāpat ir jūsu lēmums; tas samazina visas sistēmas aizsardzību un tikai ZenTimings dēļ nav to vērts.</value>
   </data>
   <data name="IODriver.FixDllDependencyMissing" xml:space="preserve">
     <value>Instalējiet jaunāko Microsoft Visual C++ Redistributable (x64) un pārliecinieties, ka ZenTimings mape ir pilnībā izvilkta.</value>
@@ -1201,13 +1201,13 @@ Bez draivera {1}. Pārējā ZenTimings daļa darbojas kā parasti. Šo ziņojumu
     <value>Lejupielādējiet ZenTimings vēlreiz, izvelciet to atsevišķā mapē un palaidiet kā administrators.</value>
   </data>
   <data name="IODriver.FixDllMissing" xml:space="preserve">
-    <value>Pārinstalējiet vai vēlreiz izvelciet ZenTimings. Ja fails turpina pazust, to, visticamāk, dzēš antivīruss: pievienojiet ZenTimings mapi tā izņēmumiem un atjaunojiet failu.</value>
+    <value>ZenTimings pārinstalēšana vai atkārtota izpakošana atjauno failu. Ja tas pastāvīgi pazūd, to, visticamāk, dzēš jūsu antivīruss. Ja uzticaties ZenTimings, failu var atjaunot un pievienot tā mapi antivīrusa izņēmumiem, taču tas nav obligāti un samazina šīs mapes aizsardzību.</value>
   </data>
   <data name="IODriver.FixDriverBlocked" xml:space="preserve">
-    <value>Lai atļautu draiveri, izslēdziet atmiņas integritāti (Windows drošība &gt; Ierīces drošība &gt; Kodola izolācija) un/vai Microsoft ievainojamo draiveru bloķēšanas sarakstu, pēc tam restartējiet datoru. Ņemiet vērā, ka šīs aizsardzības tiek izslēgtas visai sistēmai, ne tikai ZenTimings.</value>
+    <value>Tā ir Windows drošība, kas darbojas, kā paredzēts, un to atstāt ieslēgtu ir drošā izvēle. ZenTimings darbojas bez šī draivera, bet ar ierobežotu funkcionalitāti. Atmiņas integritāti un Microsoft ievainojamo draiveru bloķēšanas sarakstu var izslēgt tie, kas to izvēlas, taču tas samazina visas sistēmas aizsardzību un tikai ZenTimings dēļ nav to vērts.</value>
   </data>
   <data name="IODriver.FixDriverFileDeleted" xml:space="preserve">
-    <value>Atjaunojiet failu no antivīrusa karantīnas vai restartējiet ZenTimings, lai draiveris tiktu izvilkts vēlreiz, un pievienojiet ZenTimings mapi antivīrusa izņēmumiem.</value>
+    <value>ZenTimings restartēšana draiveri izpako atkal. Ja fails tiek izdzēsts vēlreiz, cēlonis, visticamāk, ir jūsu antivīruss. Ja uzticaties ZenTimings, to var atjaunot no karantīnas un pievienot ZenTimings mapi antivīrusa izņēmumiem, taču tas nav obligāti un samazina šīs mapes aizsardzību.</value>
   </data>
   <data name="IODriver.FixDriverFileNotFound" xml:space="preserve">
     <value>Restartējiet ZenTimings, lai draiveris tiktu izvilkts vēlreiz. Ja fails pazūd, to, visticamāk, dzēš antivīruss.</value>
@@ -1219,7 +1219,7 @@ Bez draivera {1}. Pārējā ZenTimings daļa darbojas kā parasti. Šo ziņojumu
     <value>Restartējiet datoru un palaidiet ZenTimings kā administrators.</value>
   </data>
   <data name="IODriver.FixNotDetermined" xml:space="preserve">
-    <value>Aizveriet citus rīkus, kas izmanto InpOut vai WinIo draiveri (HWiNFO, OpenHardwareMonitor, spēļu anti-cheat), restartējiet datoru un palaidiet ZenTimings kā administrators.</value>
+    <value>Traucēt var cits rīks, kas izmanto I/O draiveri (HWiNFO, OpenHardwareMonitor, spēļu anti-cheat), vai kāda Windows drošības funkcija. Var palīdzēt šādu rīku aizvēršana, datora restartēšana un ZenTimings palaišana kā administratoram.</value>
   </data>
   <data name="IODriver.FixRecovered" xml:space="preserve">
     <value>Restartējiet ZenTimings, lai to izmantotu.</value>
@@ -1234,7 +1234,7 @@ Bez draivera {1}. Pārējā ZenTimings daļa darbojas kā parasti. Šo ziņojumu
     <value>Cita lietotne var turēt draiveri ekskluzīvā stāvoklī, vai tas var būt atzīmēts dzēšanai. Aizveriet citus aparatūras uzraudzības rīkus; datora restartēšana arī to novērš, bet nav obligāta.</value>
   </data>
   <data name="IODriver.FixServiceAccessDenied" xml:space="preserve">
-    <value>Aizveriet citu drošības vai anti-cheat programmatūru un restartējiet datoru.</value>
+    <value>Pakalpojumu, visticamāk, aizsargā drošības produkts vai anti-cheat. Var palīdzēt spēles vai tās anti-cheat aizvēršana un datora restartēšana. Drošības programmatūru izslēgt nav nepieciešams: ZenTimings darbojas bez draivera, bet ar ierobežotu funkcionalitāti.</value>
   </data>
   <data name="IODriver.FixServiceConfigChanged" xml:space="preserve">
     <value>Atjaunojiet to ar "sc config inpoutx64 start= demand" administratora komandu uzvednē, pēc tam palaidiet ZenTimings vēlreiz. Ja tas tiek atteikts, palaidiet uninstall_inpoutx64_driver.bat no ZenTimings mapes kā administrators, lai noņemtu draivera pakalpojumu.</value>
@@ -1243,16 +1243,16 @@ Bez draivera {1}. Pārējā ZenTimings daļa darbojas kā parasti. Šo ziņojumu
     <value>Atjaunojiet to ar "sc config inpoutx64 start= demand" administratora komandu uzvednē, pēc tam palaidiet ZenTimings vēlreiz. Ja tas tiek atteikts, sazinieties ar IT administratoru (šis dators, šķiet, ir organizācijas pārvaldīts), nevis noņemiet pakalpojumu paši.</value>
   </data>
   <data name="IODriver.FixServiceDisabled" xml:space="preserve">
-    <value>Ja jūs to neatspējojāt paši, to, visticamāk, izdarīja Windows atjauninājums vai drošības rīks šī draivera zināmo drošības problēmu dēļ. Lai atkal izmantotu draiveri, palaidiet uninstall_inpoutx64_driver.bat no ZenTimings mapes kā administrators vai ieslēdziet “Atinstalēt inpoutx64 draiveri, aizverot” sadaļā Opcijas un aizveriet ZenTimings (pirms atspējota pakalpojuma noņemšanas tas vaicā). ZenTimings nākamajā startēšanas reizē draiveri instalēs vēlreiz. Dariet to tikai tad, ja uzticaties draiverim, jo tas atceļ aizsardzību.</value>
+    <value>Ja neesat to izslēguši paši, to, visticamāk, izdarīja Windows atjauninājums vai drošības rīks zināmu draivera drošības problēmu dēļ. Atstāt to izslēgtu ir drošā izvēle, un ZenTimings darbojas arī bez tā, bet ar ierobežotu funkcionalitāti. Ja tomēr izvēlaties to izmantot, pakalpojumu var atiestatīt, palaižot uninstall_inpoutx64_driver.bat no ZenTimings mapes kā administratoram, vai ieslēdzot Opcijās "Atinstalēt inpoutx64 draiveri, aizverot" un aizverot ZenTimings (pirms izslēgta pakalpojuma noņemšanas tas jautā). ZenTimings nākamajā palaišanas reizē draiveri instalēs atkal. Tas atceļ aizsardzību, tāpēc apsveriet to tikai tad, ja uzticaties draiverim.</value>
   </data>
   <data name="IODriver.FixServiceDisabledManaged" xml:space="preserve">
     <value>Pirms izmaiņām sazinieties ar IT administratoru: tas, visticamāk, tika atspējots apzināti, un tā atkārtota iespējošana vai noņemšana apietu jūsu organizācijas iestatījumus.</value>
   </data>
   <data name="IODriver.FixServiceNotCreated" xml:space="preserve">
-    <value>Restartējiet datoru un palaidiet ZenTimings kā administrators. Ja tas joprojām neizdodas, pārbaudiet, vai atmiņas integritāte un Microsoft ievainojamo draiveru bloķēšanas saraksts nebloķē draiveri (skatiet detaļas).</value>
+    <value>Var palīdzēt datora restartēšana un ZenTimings palaišana kā administratoram. Ja tas joprojām neizdodas, draiveri var bloķēt atmiņas integritāte vai Microsoft ievainojamo draiveru bloķēšanas saraksts (skatiet detaļas).</value>
   </data>
   <data name="IODriver.FixServiceStartDenied" xml:space="preserve">
-    <value>Aizveriet drošības vai anti-cheat programmatūru un palaidiet ZenTimings vēlreiz.</value>
+    <value>Pakalpojumu pārvaldnieku var aizsargāt drošības programmatūra vai anti-cheat. Var palīdzēt spēles vai tās anti-cheat aizvēršana un ZenTimings atkārtota palaišana. Drošības programmatūru izslēgt nav nepieciešams: ZenTimings darbojas bez draivera, bet ar ierobežotu funkcionalitāti.</value>
   </data>
   <data name="IODriver.FixWaitForDriverUser" xml:space="preserve">
     <value>Aizveriet {0}: tajā ir atvērts draiveris. Pakalpojums atjaunojas pats, kad visas to izmantojošās programmas ir aizvērtas; pēc tam palaidiet ZenTimings vēlreiz. Datora restartēšana arī to novērš, bet nav obligāta. Ja pēc to aizvēršanas tas joprojām ir iestrēdzis, palaidiet uninstall_inpoutx64_driver.bat no ZenTimings mapes kā administrators, lai noņemtu draivera pakalpojumu.</value>

@@ -1171,16 +1171,16 @@
     <value>关闭游戏及其反作弊（或停止其服务），然后重启 ZenTimings。某些反作弊会一直保持活动，直到重启计算机。</value>
   </data>
   <data name="IODriver.FixDeviceAccessDenied" xml:space="preserve">
-    <value>关闭其他硬件监控工具和反作弊软件，然后重启计算机。</value>
+    <value>可能是其他硬件监控工具或反作弊程序限制了该驱动程序。关闭这些工具并重启计算机可能会有帮助。无需关闭安全软件：没有该驱动程序 ZenTimings 也能运行，但功能有限。</value>
   </data>
   <data name="IODriver.FixDllBadImage" xml:space="preserve">
     <value>重新下载 ZenTimings 并替换整个文件夹。</value>
   </data>
   <data name="IODriver.FixDllBlockedByAntivirus" xml:space="preserve">
-    <value>将 ZenTimings 文件夹添加到杀毒软件的排除项，从隔离区恢复该文件，然后重新启动 ZenTimings。</value>
+    <value>您的杀毒软件可能将该文件视为威胁。没有该驱动程序 ZenTimings 也能运行，但功能有限。如果您信任 ZenTimings，可以从隔离区还原该文件并将其文件夹添加到杀毒软件的排除项，但这是可选的，并且会降低该文件夹的保护。</value>
   </data>
   <data name="IODriver.FixDllBlockedByPolicy" xml:space="preserve">
-    <value>关闭 Smart App Control（Windows 安全中心 &gt; 应用和浏览器控制）或在策略中允许 ZenTimings，然后重新启动。</value>
+    <value>智能应用控制或某项策略正在阻止该文件。此保护是为了您的安全，没有该驱动程序 ZenTimings 也能运行，但功能有限。是否仍然允许该文件由您自己决定；这会降低整个系统的保护，仅为 ZenTimings 而这样做并不值得。</value>
   </data>
   <data name="IODriver.FixDllDependencyMissing" xml:space="preserve">
     <value>安装最新的 Microsoft Visual C++ Redistributable (x64)，并确保 ZenTimings 文件夹已完整解压。</value>
@@ -1189,13 +1189,13 @@
     <value>重新下载 ZenTimings，解压到单独的文件夹，并以管理员身份启动。</value>
   </data>
   <data name="IODriver.FixDllMissing" xml:space="preserve">
-    <value>重新安装或重新解压 ZenTimings。如果文件不断消失，很可能是杀毒软件在删除它：将 ZenTimings 文件夹添加到其排除项并恢复该文件。</value>
+    <value>重新安装或重新解压 ZenTimings 可还原该文件。如果它一再消失，很可能是杀毒软件将其删除。如果您信任 ZenTimings，可以还原该文件并将其文件夹添加到杀毒软件的排除项，但这是可选的，并且会降低该文件夹的保护。</value>
   </data>
   <data name="IODriver.FixDriverBlocked" xml:space="preserve">
-    <value>要允许该驱动程序，请关闭内存完整性（Windows 安全中心 &gt; 设备安全性 &gt; 内核隔离）和/或 Microsoft 易受攻击驱动程序阻止列表，然后重启计算机。请注意，这些保护会对整个系统关闭，而不仅仅是 ZenTimings。</value>
+    <value>这是 Windows 安全功能在按预期工作，保持开启是更安全的选择。没有此驱动程序，ZenTimings 也能运行，但功能有限。内存完整性和 Microsoft 易受攻击驱动程序阻止列表可由愿意的用户关闭，但这会降低整个系统的保护，仅为 ZenTimings 而这样做并不值得。</value>
   </data>
   <data name="IODriver.FixDriverFileDeleted" xml:space="preserve">
-    <value>从杀毒软件隔离区恢复该文件，或重启 ZenTimings 以重新解压驱动程序，并将 ZenTimings 文件夹添加到杀毒软件的排除项。</value>
+    <value>重新启动 ZenTimings 会再次解压该驱动程序。如果文件再次被删除，很可能是杀毒软件所致。如果您信任 ZenTimings，可以从隔离区还原并将 ZenTimings 文件夹添加到杀毒软件的排除项，但这是可选的，并且会降低该文件夹的保护。</value>
   </data>
   <data name="IODriver.FixDriverFileNotFound" xml:space="preserve">
     <value>重启 ZenTimings 以重新解压驱动程序。如果文件消失，很可能是杀毒软件在删除它。</value>
@@ -1207,7 +1207,7 @@
     <value>重启计算机，并以管理员身份启动 ZenTimings。</value>
   </data>
   <data name="IODriver.FixNotDetermined" xml:space="preserve">
-    <value>关闭其他使用 InpOut 或 WinIo 驱动程序的工具（HWiNFO、OpenHardwareMonitor、游戏反作弊），重启计算机，并以管理员身份运行 ZenTimings。</value>
+    <value>另一个使用 I/O 驱动程序的工具（HWiNFO、OpenHardwareMonitor、游戏反作弊）或某项 Windows 安全功能可能造成了干扰。关闭这些工具、重启计算机并以管理员身份运行 ZenTimings 可能会有帮助。</value>
   </data>
   <data name="IODriver.FixRecovered" xml:space="preserve">
     <value>重启 ZenTimings 即可使用。</value>
@@ -1222,7 +1222,7 @@
     <value>其他应用程序可能以独占状态占用了驱动程序，或者驱动程序已被标记为删除。关闭其他硬件监控工具；重启计算机也能解决，但并非必需。</value>
   </data>
   <data name="IODriver.FixServiceAccessDenied" xml:space="preserve">
-    <value>关闭其他安全软件或反作弊软件，然后重启计算机。</value>
+    <value>很可能是某个安全产品或反作弊程序在保护该服务。关闭游戏或其反作弊程序并重启计算机可能会有帮助。无需关闭安全软件：没有该驱动程序 ZenTimings 也能运行，但功能有限。</value>
   </data>
   <data name="IODriver.FixServiceConfigChanged" xml:space="preserve">
     <value>在管理员命令提示符中运行 "sc config inpoutx64 start= demand" 将其改回，然后重新启动 ZenTimings。如果被拒绝，请以管理员身份运行 ZenTimings 文件夹中的 uninstall_inpoutx64_driver.bat 来删除驱动程序服务。</value>
@@ -1231,16 +1231,16 @@
     <value>在管理员命令提示符中运行 "sc config inpoutx64 start= demand" 将其改回，然后重新启动 ZenTimings。如果被拒绝，请联系 IT 管理员（此电脑似乎由组织管理），而不要自行删除服务。</value>
   </data>
   <data name="IODriver.FixServiceDisabled" xml:space="preserve">
-    <value>如果不是你自己禁用的，很可能是 Windows 更新或安全工具因此驱动程序已知的安全问题而将其禁用。要再次使用该驱动程序，请以管理员身份运行 ZenTimings 文件夹中的 uninstall_inpoutx64_driver.bat，或在“选项”中启用“关闭时卸载 inpoutx64 驱动程序”并关闭 ZenTimings（移除已禁用的服务前会先询问）。ZenTimings 会在下次启动时重新安装驱动程序。这会取消保护，因此仅在你信任该驱动程序时才这样做。</value>
+    <value>如果不是您自己禁用的，很可能是 Windows 更新或安全工具因该驱动程序已知的安全问题而将其禁用。保持禁用是更安全的选择，没有它 ZenTimings 也能运行，但功能有限。如果您仍然选择使用，可以通过以管理员身份运行 ZenTimings 文件夹中的 uninstall_inpoutx64_driver.bat，或在选项中开启“关闭时卸载 inpoutx64 驱动程序”并关闭 ZenTimings 来重置该服务（删除已禁用的服务前会先询问）。ZenTimings 会在下次启动时重新安装该驱动程序。这会撤销保护，因此仅在您信任该驱动程序时才考虑。</value>
   </data>
   <data name="IODriver.FixServiceDisabledManaged" xml:space="preserve">
     <value>更改前请联系 IT 管理员：它很可能是被有意禁用的，重新启用或删除会绕过你所在组织的设置。</value>
   </data>
   <data name="IODriver.FixServiceNotCreated" xml:space="preserve">
-    <value>重启计算机，并以管理员身份启动 ZenTimings。如果仍然失败，请检查内存完整性和 Microsoft 易受攻击驱动程序阻止列表是否阻止了该驱动程序（参见详细信息）。</value>
+    <value>重启计算机并以管理员身份启动 ZenTimings 可能会有帮助。如果仍然失败，可能是内存完整性或 Microsoft 易受攻击驱动程序阻止列表正在阻止该驱动程序（请参阅详细信息）。</value>
   </data>
   <data name="IODriver.FixServiceStartDenied" xml:space="preserve">
-    <value>关闭安全软件或反作弊软件，然后重新启动 ZenTimings。</value>
+    <value>可能是安全软件或反作弊程序在保护服务控制管理器。关闭游戏或其反作弊程序并重新启动 ZenTimings 可能会有帮助。无需关闭安全软件：没有该驱动程序 ZenTimings 也能运行，但功能有限。</value>
   </data>
   <data name="IODriver.FixWaitForDriverUser" xml:space="preserve">
     <value>关闭 {0}：它打开着该驱动程序。所有使用它的程序关闭后，服务会自行恢复；然后重新启动 ZenTimings。重启计算机也能解决，但并非必需。如果关闭后仍然卡住，请以管理员身份运行 ZenTimings 文件夹中的 uninstall_inpoutx64_driver.bat 来删除驱动程序服务。</value>

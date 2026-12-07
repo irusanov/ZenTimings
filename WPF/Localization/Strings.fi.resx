@@ -1171,16 +1171,16 @@ Ilman ajuria {1}. Muu osa ZenTimingsista toimii normaalisti. Voit ottaa tämän 
     <value>Sulje peli ja sen anti-cheat (tai pysäytä sen palvelu) ja käynnistä ZenTimings uudelleen. Jotkin anti-cheatit pysyvät aktiivisina, kunnes tietokone käynnistetään uudelleen.</value>
   </data>
   <data name="IODriver.FixDeviceAccessDenied" xml:space="preserve">
-    <value>Sulje muut laitteistonvalvontatyökalut ja anti-cheat-ohjelmat ja käynnistä tietokone uudelleen.</value>
+    <value>Toinen laitteistonvalvontatyökalu tai huijauksenesto voi rajoittaa ajuria. Tällaisten työkalujen sulkeminen ja tietokoneen uudelleenkäynnistys voi auttaa. Suojausohjelmistoa ei tarvitse poistaa käytöstä: ZenTimings toimii ilman ajuria, mutta rajoitetuin toiminnoin.</value>
   </data>
   <data name="IODriver.FixDllBadImage" xml:space="preserve">
     <value>Lataa ZenTimings uudelleen ja korvaa koko kansio.</value>
   </data>
   <data name="IODriver.FixDllBlockedByAntivirus" xml:space="preserve">
-    <value>Lisää ZenTimings-kansio virustorjunnan poikkeuksiin, palauta tiedosto karanteenista ja käynnistä ZenTimings uudelleen.</value>
+    <value>Virustorjuntasi voi pitää tiedostoa uhkana. ZenTimings toimii ilman ajuria, mutta rajoitetuin toiminnoin. Jos luotat ZenTimingsiin, tiedoston voi palauttaa karanteenista ja lisätä sen kansion virustorjunnan poikkeuksiin, mutta se on valinnaista ja heikentää kyseisen kansion suojausta.</value>
   </data>
   <data name="IODriver.FixDllBlockedByPolicy" xml:space="preserve">
-    <value>Poista Smart App Control käytöstä (Windowsin suojaus &gt; Sovellusten ja selaimen hallinta) tai salli ZenTimings käytännössä ja käynnistä se uudelleen.</value>
+    <value>Smart App Control tai käytäntö estää tiedoston. Tämä suojaus on turvallisuuttasi varten, ja ZenTimings toimii ilman ajuria, mutta rajoitetuin toiminnoin. Tiedoston salliminen silti on sinun päätöksesi; se heikentää koko järjestelmän suojausta eikä ole sen arvoista pelkästään ZenTimingsin vuoksi.</value>
   </data>
   <data name="IODriver.FixDllDependencyMissing" xml:space="preserve">
     <value>Asenna uusin Microsoft Visual C++ Redistributable (x64) ja varmista, että ZenTimings-kansio on purettu kokonaan.</value>
@@ -1189,13 +1189,13 @@ Ilman ajuria {1}. Muu osa ZenTimingsista toimii normaalisti. Voit ottaa tämän 
     <value>Lataa ZenTimings uudelleen, pura se omaan kansioonsa ja käynnistä se järjestelmänvalvojana.</value>
   </data>
   <data name="IODriver.FixDllMissing" xml:space="preserve">
-    <value>Asenna tai pura ZenTimings uudelleen. Jos tiedosto katoaa jatkuvasti, virustorjunta luultavasti poistaa sen: lisää ZenTimings-kansio sen poikkeuksiin ja palauta tiedosto.</value>
+    <value>ZenTimingsin uudelleenasennus tai uudelleenpurkaminen palauttaa tiedoston. Jos se katoaa toistuvasti, virustorjuntasi todennäköisesti poistaa sen. Jos luotat ZenTimingsiin, tiedoston voi palauttaa ja lisätä sen kansion virustorjunnan poikkeuksiin, mutta se on valinnaista ja heikentää kyseisen kansion suojausta.</value>
   </data>
   <data name="IODriver.FixDriverBlocked" xml:space="preserve">
-    <value>Salli ajuri poistamalla käytöstä muistin eheys (Windowsin suojaus &gt; Laitteen suojaus &gt; Ytimen eristys) ja/tai Microsoftin haavoittuvien ajurien estoluettelo ja käynnistä tietokone uudelleen. Huomaa, että nämä suojaukset poistuvat käytöstä koko järjestelmästä, ei vain ZenTimingsilta.</value>
+    <value>Tämä on Windowsin suojaus toimimassa tarkoitetulla tavalla, ja sen pitäminen päällä on turvallinen valinta. ZenTimings toimii ilman tätä ajuria, mutta rajoitetuin toiminnoin. Muistin eheyden ja Microsoftin haavoittuvien ajurien estoluettelon voi poistaa käytöstä, jos niin haluaa, mutta se heikentää koko järjestelmän suojausta eikä ole sen arvoista pelkästään ZenTimingsin vuoksi.</value>
   </data>
   <data name="IODriver.FixDriverFileDeleted" xml:space="preserve">
-    <value>Palauta tiedosto virustorjunnan karanteenista tai käynnistä ZenTimings uudelleen, jotta ajuri puretaan uudelleen, ja lisää ZenTimings-kansio virustorjunnan poikkeuksiin.</value>
+    <value>ZenTimingsin uudelleenkäynnistys purkaa ajurin uudelleen. Jos tiedosto poistetaan taas, syynä on todennäköisesti virustorjuntasi. Jos luotat ZenTimingsiin, sen voi palauttaa karanteenista ja lisätä ZenTimings-kansion virustorjunnan poikkeuksiin, mutta se on valinnaista ja heikentää kyseisen kansion suojausta.</value>
   </data>
   <data name="IODriver.FixDriverFileNotFound" xml:space="preserve">
     <value>Käynnistä ZenTimings uudelleen, jotta ajuri puretaan uudelleen. Jos tiedosto katoaa, virustorjunta luultavasti poistaa sen.</value>
@@ -1207,7 +1207,7 @@ Ilman ajuria {1}. Muu osa ZenTimingsista toimii normaalisti. Voit ottaa tämän 
     <value>Käynnistä tietokone uudelleen ja käynnistä ZenTimings järjestelmänvalvojana.</value>
   </data>
   <data name="IODriver.FixNotDetermined" xml:space="preserve">
-    <value>Sulje muut InpOut- tai WinIo-ajuria käyttävät työkalut (HWiNFO, OpenHardwareMonitor, pelien anti-cheat), käynnistä tietokone uudelleen ja suorita ZenTimings järjestelmänvalvojana.</value>
+    <value>Toinen I/O-ajuria käyttävä työkalu (HWiNFO, OpenHardwareMonitor, pelien huijauksenesto) tai Windowsin suojausominaisuus voi häiritä. Tällaisten työkalujen sulkeminen, tietokoneen uudelleenkäynnistys ja ZenTimingsin ajaminen järjestelmänvalvojana voi auttaa.</value>
   </data>
   <data name="IODriver.FixRecovered" xml:space="preserve">
     <value>Käynnistä ZenTimings uudelleen käyttääksesi sitä.</value>
@@ -1222,7 +1222,7 @@ Ilman ajuria {1}. Muu osa ZenTimingsista toimii normaalisti. Voit ottaa tämän 
     <value>Toinen sovellus saattaa pitää ajuria yksinomaisessa tilassa, tai se voi olla merkitty poistettavaksi. Sulje muut laitteistonvalvontatyökalut; tietokoneen uudelleenkäynnistys myös korjaa tilanteen, mutta se ei ole välttämätöntä.</value>
   </data>
   <data name="IODriver.FixServiceAccessDenied" xml:space="preserve">
-    <value>Sulje muut tietoturva- tai anti-cheat-ohjelmat ja käynnistä tietokone uudelleen.</value>
+    <value>Palvelua suojaa todennäköisesti tietoturvatuote tai huijauksenesto. Pelin tai sen huijauksenestoyksikön sulkeminen ja tietokoneen uudelleenkäynnistys voi auttaa. Suojausohjelmistoa ei tarvitse poistaa käytöstä: ZenTimings toimii ilman ajuria, mutta rajoitetuin toiminnoin.</value>
   </data>
   <data name="IODriver.FixServiceConfigChanged" xml:space="preserve">
     <value>Palauta se komennolla "sc config inpoutx64 start= demand" järjestelmänvalvojan komentokehotteessa ja käynnistä ZenTimings uudelleen. Jos tämä evätään, suorita uninstall_inpoutx64_driver.bat ZenTimings-kansiosta järjestelmänvalvojana ajuripalvelun poistamiseksi.</value>
@@ -1231,16 +1231,16 @@ Ilman ajuria {1}. Muu osa ZenTimingsista toimii normaalisti. Voit ottaa tämän 
     <value>Palauta se komennolla "sc config inpoutx64 start= demand" järjestelmänvalvojan komentokehotteessa ja käynnistä ZenTimings uudelleen. Jos tämä evätään, ota yhteyttä IT-ylläpitoon (tämä tietokone näyttää olevan organisaation hallinnoima) sen sijaan, että poistaisit palvelun itse.</value>
   </data>
   <data name="IODriver.FixServiceDisabled" xml:space="preserve">
-    <value>Jos et poistanut sitä käytöstä itse, Windows-päivitys tai tietoturvatyökalu luultavasti teki sen tämän ajurin tunnettujen tietoturvaongelmien vuoksi. Voit ottaa ohjaimen takaisin käyttöön suorittamalla järjestelmänvalvojana tiedoston uninstall_inpoutx64_driver.bat ZenTimings-kansiosta tai ottamalla käyttöön asetuksen "Poista inpoutx64-ajuri suljettaessa" kohdassa Asetukset ja sulkemalla ZenTimingsin (se kysyy ennen kuin poistaa käytöstä poistetun palvelun). ZenTimings asentaa ohjaimen uudelleen seuraavalla käynnistyskerralla. Tee tämä vain, jos luotat ohjaimeen, koska se kumoaa suojauksen.</value>
+    <value>Jos et poistanut sitä itse käytöstä, sen teki todennäköisesti Windows-päivitys tai suojaustyökalu ajurin tunnettujen tietoturvaongelmien vuoksi. Sen pitäminen pois käytöstä on turvallinen valinta, ja ZenTimings toimii ilman sitä, mutta rajoitetuin toiminnoin. Jos silti haluat käyttää sitä, palvelun voi nollata ajamalla uninstall_inpoutx64_driver.bat ZenTimings-kansiosta järjestelmänvalvojana tai ottamalla Asetuksissa käyttöön "Poista inpoutx64-ajuri suljettaessa" ja sulkemalla ZenTimings (se kysyy ennen käytöstä poistetun palvelun poistamista). ZenTimings asentaa ajurin uudelleen seuraavalla käynnistyskerralla. Tämä kumoaa suojauksen, joten harkitse sitä vain, jos luotat ajuriin.</value>
   </data>
   <data name="IODriver.FixServiceDisabledManaged" xml:space="preserve">
     <value>Ota yhteyttä IT-ylläpitoon ennen muutoksia: se on todennäköisesti poistettu käytöstä tarkoituksella, ja sen uudelleen käyttöönotto tai poistaminen ohittaisi organisaatiosi asetukset.</value>
   </data>
   <data name="IODriver.FixServiceNotCreated" xml:space="preserve">
-    <value>Käynnistä tietokone uudelleen ja käynnistä ZenTimings järjestelmänvalvojana. Jos se epäonnistuu edelleen, tarkista, etteivät muistin eheys ja Microsoftin haavoittuvien ajurien estoluettelo estä ajuria (katso tiedot).</value>
+    <value>Tietokoneen uudelleenkäynnistys ja ZenTimingsin käynnistys järjestelmänvalvojana voi auttaa. Jos se epäonnistuu edelleen, muistin eheys tai Microsoftin haavoittuvien ajurien estoluettelo voi estää ajurin (katso lisätiedot).</value>
   </data>
   <data name="IODriver.FixServiceStartDenied" xml:space="preserve">
-    <value>Sulje tietoturva- tai anti-cheat-ohjelmat ja käynnistä ZenTimings uudelleen.</value>
+    <value>Tietoturvaohjelmisto tai huijauksenesto voi suojata palvelunhallintaa. Pelin tai sen huijauksenestoyksikön sulkeminen ja ZenTimingsin käynnistys uudelleen voi auttaa. Suojausohjelmistoa ei tarvitse poistaa käytöstä: ZenTimings toimii ilman ajuria, mutta rajoitetuin toiminnoin.</value>
   </data>
   <data name="IODriver.FixWaitForDriverUser" xml:space="preserve">
     <value>Sulje {0}: sillä on ajuri auki. Palvelu palautuu itsestään, kun kaikki sitä käyttävät ohjelmat on suljettu; käynnistä sitten ZenTimings uudelleen. Tietokoneen uudelleenkäynnistys myös korjaa tilanteen, mutta se ei ole välttämätöntä. Jos se on yhä jumissa ohjelmien sulkemisen jälkeen, suorita uninstall_inpoutx64_driver.bat ZenTimings-kansiosta järjestelmänvalvojana ajuripalvelun poistamiseksi.</value>
