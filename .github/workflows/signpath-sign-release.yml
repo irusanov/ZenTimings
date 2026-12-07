@@ -47,7 +47,11 @@ jobs:
           name: unsigned
           path: WPF\bin\Release\*
 
+      # Submits and returns immediately. Approval happens manually on the SignPath
+      # site; afterwards run the "Publish Signed Release" workflow with the
+      # signing request id shown in this run's summary.
       - name: Submit signing request
+        id: submit
         uses: signpath/github-action-submit-signing-request@v2
         with:
           api-token: '${{ secrets.SIGNPATH_API_TOKEN }}'
@@ -56,11 +60,13 @@ jobs:
           signing-policy-slug: 'release-signing'
           artifact-configuration-slug: 'zentimings-release-configuration'
           github-artifact-id: '${{ steps.upload-unsigned-artifact.outputs.artifact-id }}'
-          wait-for-completion: true
-          output-artifact-directory: 'signed'
+          wait-for-completion: false
 
-      - name: Upload signed artifact
-        uses: actions/upload-artifact@v4
-        with:
-          name: ZenTimings-${{ inputs.version }}-signed
-          path: signed/*
+      - name: Show signing request id
+        shell: pwsh
+        run: |
+          "### SignPath signing request submitted" >> $env:GITHUB_STEP_SUMMARY
+          "" >> $env:GITHUB_STEP_SUMMARY
+          "- Signing request id: ``${{ steps.submit.outputs.signing-request-id }}``" >> $env:GITHUB_STEP_SUMMARY
+          "- Approve it here: ${{ steps.submit.outputs.signing-request-web-url }}" >> $env:GITHUB_STEP_SUMMARY
+          "- Version: ${{ inputs.version }}" >> $env:GITHUB_STEP_SUMMARY

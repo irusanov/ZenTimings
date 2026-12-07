@@ -1,0 +1,44 @@
+name: Publish Signed Release
+
+# Run this after you have approved the signing request on the SignPath site.
+# It downloads the signed zip from SignPath and attaches it to a GitHub Release.
+on:
+  workflow_dispatch:
+    inputs:
+      signing-request-id:
+        description: 'SignPath signing request id (from the "Sign Release" run summary)'
+        required: true
+      tag:
+        description: 'Existing release tag to attach the signed zip to (e.g. v3.1.0)'
+        required: true
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write   # needed to upload release assets
+    steps:
+      - name: Download signed artifact from SignPath
+        env:
+          SIGNPATH_API_TOKEN: ${{ secrets.SIGNPATH_API_TOKEN }}
+          ORG_ID: f6b94766-123f-4577-a699-c091366c2d72
+          REQUEST_ID: ${{ inputs.signing-request-id }}
+        run: |
+          set -euo pipefail
+          base="https://app.signpath.io/API/v1/$ORG_ID/SigningRequests/$REQUEST_ID"
+          status=$(curl -fsS -H "Authorization: Bearer $SIGNPATH_API_TOKEN" "$base" | jq -r .status)
+          echo "Signing request status: $status"
+          if [ "$status" != "Completed" ]; then
+            echo "::error::Signing request is '$status', not 'Completed'. Approve it on SignPath first."
+            exit 1
+          fi
+          curl -fsS -H "Authorization: Bearer $SIGNPATH_API_TOKEN" -o signed.zip "$base/SignedArtifact"
+          ls -l signed.zip
+
+      - name: Attach to release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ inputs.tag }}
+        run: |
+          mv signed.zip "ZenTimings-${TAG}-signed.zip"
+          gh release upload "$TAG" "ZenTimings-${TAG}-signed.zip" --clobber --repo "${{ github.repository }}"
