@@ -184,6 +184,13 @@ namespace ZenTimings
             WindowUtils.TrySetBorderColor(this, brush);
         }
 
+        private void ApplyNativeThemeAndBorder()
+        {
+            // The border last: the theme's NativeBorderBrush wins over the window's BorderBrush.
+            ApplyNativeTheme();
+            ApplyNativeBorderFromTheme();
+        }
+
         public static void RefreshAllOpenWindows()
         {
             if (Application.Current == null)
@@ -194,7 +201,12 @@ namespace ZenTimings
                 var themedWindow = window as ThemedWindow;
                 if (themedWindow != null)
                 {
-                    themedWindow.ApplyNativeBorderFromTheme();
+                    themedWindow.ApplyNativeThemeAndBorder();
+
+                    // The new theme's resources may reach the window a moment later; apply once more then.
+                    themedWindow.Dispatcher.BeginInvoke(
+                        new Action(themedWindow.ApplyNativeThemeAndBorder),
+                        DispatcherPriority.Loaded);
                 }
             }
         }

@@ -279,6 +279,22 @@ namespace ZenTimings.Theming
         /// </summary>
         private void PrepareFirstFrame(HwndSource source)
         {
+            ApplyNativeTheme(source);
+        }
+
+        /// <summary>
+        /// Applies the current theme to what the native window draws itself: the composition background, the
+        /// erase color, the DWM dark mode (which colors the non-client edge and the rounded corners) and the border.
+        /// Call it again after the theme changes, otherwise those keep the colors of the theme the window opened with.
+        /// </summary>
+        public void ApplyNativeTheme()
+        {
+            if (PresentationSource.FromVisual(this) is HwndSource source)
+                ApplyNativeTheme(source);
+        }
+
+        private void ApplyNativeTheme(HwndSource source)
+        {
             if (AllowsTransparency)
                 return;
 
@@ -302,6 +318,10 @@ namespace ZenTimings.Theming
             // Windows 11 draws a border around the window; ThemedWindow keeps it in sync with the theme later on.
             if (BorderBrush is SolidColorBrush border && border.Color.A > 0)
                 SetDwmAttribute(hwnd, DWMWA_BORDER_COLOR, ToColorRef(border.Color));
+
+            // Once WPF draws the window, repaint so the corners pick up the new colors right away.
+            if (firstFrameRendered)
+                RedrawWindow(hwnd, IntPtr.Zero, IntPtr.Zero, RDW_INVALIDATE | RDW_FRAME | RDW_ALLCHILDREN);
         }
 
         private Color? GetThemeBackgroundColor()
@@ -382,6 +402,13 @@ namespace ZenTimings.Theming
         private const int DWMWA_USE_IMMERSIVE_DARK_MODE_BEFORE_20H1 = 19;
         private const int DWMWA_USE_IMMERSIVE_DARK_MODE = 20;
         private const int DWMWA_BORDER_COLOR = 34;
+        private const uint RDW_INVALIDATE = 0x0001;
+        private const uint RDW_ALLCHILDREN = 0x0080;
+        private const uint RDW_FRAME = 0x0400;
+
+        [DllImport("user32.dll")]
+        [return: MarshalAs(UnmanagedType.Bool)]
+        private static extern bool RedrawWindow(IntPtr hwnd, IntPtr updateRect, IntPtr updateRegion, uint flags);
 
         [StructLayout(LayoutKind.Sequential)]
         private struct RECT
