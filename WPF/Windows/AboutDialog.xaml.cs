@@ -2,7 +2,9 @@ using System;
 using System.Collections.Generic;
 using System.Diagnostics;
 using System.Reflection;
+using System.Text.RegularExpressions;
 using System.Windows;
+using System.Windows.Documents;
 using System.Windows.Threading;
 using ZenTimings.Helpers;
 using ZenTimings.Localization;
@@ -54,6 +56,8 @@ namespace ZenTimings.Windows
             this.labelCopyright.Text = UiText.Format("Copyright", AssemblyCopyright);
             this.labelCompanyName.Text = UiText.Format("Author", AssemblyDescription);
 
+            BuildCodeSigningCredit();
+
             // List of all modules, there might be more DLL files in the directory
             string[] files =
             {
@@ -87,6 +91,31 @@ namespace ZenTimings.Windows
             {
                 updater.UpdateCheckCompleteEvent += Updater_UpdateCheckCompleteEvent;
                 Closed += (s, e) => updater.UpdateCheckCompleteEvent -= Updater_UpdateCheckCompleteEvent;
+            }
+        }
+
+        // The localized sentence contains {0} for SignPath.io and {1} for SignPath Foundation,
+        // so translations can reorder them; each placeholder becomes a hyperlink.
+        private void BuildCodeSigningCredit()
+        {
+            labelCodeSigning.Inlines.Clear();
+
+            foreach (var part in Regex.Split(UiText.Get("CodeSigningCredit"), @"(\{[01]\})"))
+            {
+                if (part == "{0}" || part == "{1}")
+                {
+                    var isSite = part == "{0}";
+                    var link = new Hyperlink(new Run(isSite ? "SignPath.io" : "SignPath Foundation"))
+                    {
+                        NavigateUri = new Uri(isSite ? "https://signpath.io" : "https://signpath.org")
+                    };
+                    link.RequestNavigate += Hyperlink_RequestNavigate;
+                    labelCodeSigning.Inlines.Add(link);
+                }
+                else if (part.Length > 0)
+                {
+                    labelCodeSigning.Inlines.Add(new Run(part));
+                }
             }
         }
 

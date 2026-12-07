@@ -128,6 +128,12 @@
                                     </Hyperlink>
                                 </TextBlock>
                                 <TextBlock
+                                    x:Name="labelCodeSigning"
+                                    Margin="0,10,0,0"
+                                    Padding="0,2,5,2"
+                                    FontSize="11"
+                                    TextWrapping="Wrap" />
+                                <TextBlock
                                     Padding="0,10,0,0"
                                     FontSize="11"
                                     Foreground="{DynamicResource DisabledColor}"
