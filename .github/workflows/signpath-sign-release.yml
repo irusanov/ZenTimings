@@ -47,6 +47,11 @@ jobs:
           name: unsigned
           path: WPF\bin\Release\*
 
+      # Workaround: give GitHub a moment to finalize the artifact before SignPath looks it up.
+      - name: Wait for artifact to be available
+        shell: pwsh
+        run: Start-Sleep -Seconds 30
+
       # Submits and returns immediately. Approval happens manually on the SignPath
       # site; afterwards run the "Publish Signed Release" workflow with the
       # signing request id shown in this run's summary.
