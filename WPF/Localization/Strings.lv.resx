@@ -408,6 +408,9 @@ Atjauninājums ir atcelts drošības apsvērumu dēļ.</value>
   <data name="CodeContributors" xml:space="preserve">
     <value>Koda līdzautori: mann1x, Erruar, tsg2k2, deadfellow34, b1zya</value>
   </data>
+  <data name="CodeSigningCredit" xml:space="preserve">
+    <value>Bezmaksas koda parakstīšanu nodrošina {0}, sertifikātu izsniedz {1}</value>
+  </data>
   <data name="Collecting" xml:space="preserve">
     <value>Apkopo...</value>
   </data>
@@ -2321,6 +2324,13 @@ Pārliecinieties, ka PawnIO draiveris ir pareizi instalēts.</value>
   </data>
   <data name="UnexpectedError" xml:space="preserve">
     <value>Radās neparedzēta kļūda: {0}</value>
+  </data>
+  <data name="CoreAssemblyMissing" xml:space="preserve">
+    <value>ZenTimings nevar startēt, jo trūkst ZenStates-Core.dll vai to nevar ielādēt.
+
+{0}
+
+Pārinstalējiet ZenTimings un glabājiet visus tā failus vienā mapē. Ja problēma atkārtojas, pārbaudiet, vai antivīruss nav ievietojis ZenStates-Core.dll karantīnā.</value>
   </data>
   <data name="UnexpectedErrorWithLog" xml:space="preserve">
     <value>Radās neparedzēta kļūda: {0}

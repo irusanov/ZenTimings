@@ -1,7 +1,10 @@
 using System;
 using System.Diagnostics;
 using System.Globalization;
+using System.IO;
 using System.Linq;
+using System.Reflection;
+using System.Runtime.CompilerServices;
 using System.Threading;
 using System.Threading.Tasks;
 using System.Windows;
@@ -50,7 +53,67 @@ namespace ZenTimings
             UiText.SetLanguage(cleanup ? GetArgument(args, "/language:") : AppSettings.Instance.Language);
         }
 
+        /// <summary>
+        /// Must not touch any ZenStates-Core type, directly or through a callee's inlined body: the JIT resolves
+        /// those types when it compiles a method, so a missing or unloadable ZenStates-Core.dll would fail here,
+        /// outside any try/catch. Everything that uses the library lives in StartApplication.
+        /// </summary>
         protected override void OnStartup(StartupEventArgs e)
+        {
+            if (!EnsureCoreAssemblyLoads(e))
+            {
+                Environment.Exit(1);
+                return;
+            }
+
+            StartApplication(e);
+        }
+
+        /// <summary>
+        /// Loads ZenStates-Core (by reflection, so no Core type is needed to call it) and reports a missing,
+        /// blocked, corrupt or mismatched file with a message instead of an unhandled crash.
+        /// </summary>
+        private static bool EnsureCoreAssemblyLoads(StartupEventArgs e)
+        {
+            try
+            {
+                foreach (AssemblyName name in typeof(App).Assembly.GetReferencedAssemblies())
+                {
+                    if (name.Name.StartsWith("ZenStates-Core", StringComparison.OrdinalIgnoreCase))
+                        Assembly.Load(name);
+                }
+
+                return true;
+            }
+            catch (Exception ex) when (ex is FileNotFoundException || ex is FileLoadException || ex is BadImageFormatException)
+            {
+                CrashLog.Write("Startup (ZenStates-Core)", ex);
+
+                // The driver cleanup process is hidden and unattended: log only
+                bool cleanup = e.Args.Any(a => string.Equals(a, "/driver-cleanup", StringComparison.OrdinalIgnoreCase));
+
+                if (!cleanup)
+                {
+                    try
+                    {
+                        MessageBox.Show(
+                            UiText.Format("CoreAssemblyMissing", ex.Message),
+                            "ZenTimings",
+                            MessageBoxButton.OK,
+                            MessageBoxImage.Error);
+                    }
+                    catch
+                    {
+                        // Nothing more can be done if the message box itself fails.
+                    }
+                }
+
+                return false;
+            }
+        }
+
+        [MethodImpl(MethodImplOptions.NoInlining)]
+        private void StartApplication(StartupEventArgs e)
         {
             IsDriverCleanupMode = e.Args.Any(
                 a => string.Equals(a, "/driver-cleanup", StringComparison.OrdinalIgnoreCase));

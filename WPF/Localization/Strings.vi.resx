@@ -396,6 +396,9 @@ Vẫn bật tự khởi động?</value>
   <data name="CodeContributors" xml:space="preserve">
     <value>Người đóng góp mã: mann1x, Erruar, tsg2k2, deadfellow34, b1zya</value>
   </data>
+  <data name="CodeSigningCredit" xml:space="preserve">
+    <value>Ký mã miễn phí do {0} cung cấp, chứng chỉ do {1} cấp</value>
+  </data>
   <data name="Collecting" xml:space="preserve">
     <value>Đang thu thập...</value>
   </data>
@@ -2297,6 +2300,13 @@ Hãy đảm bảo driver PawnIO đã được cài đặt đúng.</value>
   </data>
   <data name="UnexpectedError" xml:space="preserve">
     <value>Đã xảy ra lỗi không mong đợi: {0}</value>
+  </data>
+  <data name="CoreAssemblyMissing" xml:space="preserve">
+    <value>ZenTimings không thể khởi động vì thiếu ZenStates-Core.dll hoặc không thể tải tệp này.
+
+{0}
+
+Hãy cài đặt lại ZenTimings và giữ tất cả tệp của nó trong cùng một thư mục. Nếu sự cố vẫn tiếp diễn, hãy kiểm tra xem phần mềm diệt virus có cách ly ZenStates-Core.dll hay không.</value>
   </data>
   <data name="UnexpectedErrorWithLog" xml:space="preserve">
     <value>Đã xảy ra lỗi không mong đợi: {0}

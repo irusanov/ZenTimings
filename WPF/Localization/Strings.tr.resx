@@ -396,6 +396,9 @@ Güncelleme güvenlik nedeniyle iptal edildi.</value>
   <data name="CodeContributors" xml:space="preserve">
     <value>Kod katkıda bulunanlar: mann1x, Erruar, tsg2k2, deadfellow34, b1zya</value>
   </data>
+  <data name="CodeSigningCredit" xml:space="preserve">
+    <value>Ücretsiz kod imzalama {0} tarafından sağlanır, sertifika {1} tarafından verilir</value>
+  </data>
   <data name="Collecting" xml:space="preserve">
     <value>Toplanıyor...</value>
   </data>
@@ -2297,6 +2300,13 @@ PawnIO sürücüsünün doğru yüklendiğinden emin olun.</value>
   </data>
   <data name="UnexpectedError" xml:space="preserve">
     <value>Beklenmeyen bir hata oluştu: {0}</value>
+  </data>
+  <data name="CoreAssemblyMissing" xml:space="preserve">
+    <value>ZenStates-Core.dll eksik olduğu veya yüklenemediği için ZenTimings başlatılamıyor.
+
+{0}
+
+ZenTimings'i yeniden yükleyin ve tüm dosyalarını aynı klasörde tutun. Sorun devam ederse virüsten koruma yazılımınızın ZenStates-Core.dll dosyasını karantinaya almadığını kontrol edin.</value>
   </data>
   <data name="UnexpectedErrorWithLog" xml:space="preserve">
     <value>Beklenmeyen bir hata oluştu: {0}

@@ -1,11 +1,22 @@
-# v143.764 beta Nov 30, 2026
+# v143.764 Dec 7, 2026
+ - Sürümler artık SignPath Foundation'ın ücretsiz sertifikasıyla kod imzalıdır
  - Arayüz yeni Dil seçeneğiyle 24 dile çevrildi
- - Başlangıçtaki G/Ç sürücüsü hataları artık nedeni ve nasıl düzeltileceğini açıklıyor
- - Otomatik kaldırma, devre dışı bırakılmış bir sürücü hizmetini silmeden önce sorar
- - Hata ayıklama raporu, başarısız olmak yerine G/Ç sürücüsünün neden kullanılamadığını açıklıyor
- - BCLK ölçümleri artık arka planda çalıştığı için başlangıç daha hızlı
- - Seçenekler penceresi daha uzun çeviriler sığacak şekilde yeniden düzenlendi
- - Sürücü temizliği artık InpOut sürücüsünü açık tutan programı veya hizmeti belirtiyor ve hizmetleri de algılıyor
- - InpOut sürücüsünün yüklenmesini kapatan yeni seçenek; sürücü olmadan AOD ve BCLK özellikleri kullanılamaz
- - Tepsiye küçült etkinken Sensörler penceresi de tepsiye küçülür ve menüden veya simgeye tıklanarak yeniden gösterilebilir; boyutu ve konumu artık tepsiden çıkılırken doğru kaydedilir
- - Ekran görüntüsü düğmesinin yanındaki yeni Sensörler düğmesi Sensörler penceresini açar ve kapatır
+ - InpOut sürücüsü: Tekrar gösterme düğmeli daha anlaşılır başlangıç hataları, yüklenmesini devre dışı bırakma seçeneği (AOD ve BCLK buna ihtiyaç duyar) ve neyin açık tuttuğunu belirten temizleme
+ - Sensörler penceresi: ekran görüntüsü düğmesinin yanında yeni düğme; Tepsiye küçült açıkken tepsiye de küçülür ve boyutunu ile konumunu korur
+ - Sensörler penceresi: ölçülen CPU ve bellek BCLK değerlerini içeren bir CPU bölümü, WHEA hata sayacı ve bu sensörlere sahip kartlarda ASUS WMI sensörleri
+ - ZenStates-Core.dll eksik olduğunda veya yüklenemediğinde başlangıçta çökmek yerine açık bir hata gösterir
+ - Hata ayıklama raporları artık doğrudan uygulamadan gönderilebilir
+ - Genişletilmiş SPD çözümlemesi (tCCD grupları) ve bellek modülleri için kısa üretici adları
+ - Önyüklenen APCB içinde saklanan BIOS seçeneklerini adları ve varsayılan değerleriyle gösteren yeni APCB penceresi (Gelişmiş mod)
+ - BCLK: bellek referans saati artık ölçülüyor ve eCLK modu (sync / async) doğru algılanıyor; MCLK, FCLK, UCLK, bellek frekansı ve ns cinsinden zamanlamalar bunu izliyor
+ - APU'lar: zamanlamalar ve bellek frekansı etkin bellek P-durumunu izler
+ - İkinci yuvada kanal başına tek DIMM olduğunda yanlış tRFC2 / tRFC4 değerleri düzeltildi
+ - Görüntülenmeyen Asus TUF logosu düzeltildi
+ - AGESA sürüm algılaması iyileştirildi, yedek olarak SMBIOS kullanılır
+ - APOB: tablo, BIOS görüntüsündeki adresinden bulunur; Raven Ridge, Picasso ve Dali DDR4 zamanlamaları, eğitilmiş PHY verileri ve DRAM eğitim sonuçları çözümlenir
+ - SuperIO: LibreHardwareMonitor ile eşitlendi, yeni kartlar eklendi (ROG CROSSHAIR X870E GLACIAL, ROG CROSSHAIR VI HERO, ROG STRIX X570-E GAMING, ROG STRIX B450-F GAMING, X570 AORUS ELITE, B850M FORCE) ve daha fazla Gigabyte kartında DDR4 VDIMM desteği
+ - Ayarlar atomik olarak kaydedilir ve okunamayan bir ayar dosyası değiştirilmeden önce yedeklenir
+ - Güncelleyici: güncelleme indirilirken pencere yanıt vermeye devam eder ve başarısız bir güncelleme bildirilir
+ - PawnIO kurulum istemi: daha anlaşılır metin ve PawnIO GitHub sayfasını açan bir düğme
+ - Otomatik başlatmayı, yönetici olmayan kullanıcıların yazabildiği bir klasörden etkinleştirirken uyarı
+

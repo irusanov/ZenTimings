@@ -396,6 +396,9 @@ Das Update wurde aus Sicherheitsgründen abgebrochen.</value>
   <data name="CodeContributors" xml:space="preserve">
     <value>Code-Beiträge: mann1x, Erruar, tsg2k2, deadfellow34, b1zya</value>
   </data>
+  <data name="CodeSigningCredit" xml:space="preserve">
+    <value>Kostenlose Code-Signierung durch {0}, Zertifikat von {1}</value>
+  </data>
   <data name="Collecting" xml:space="preserve">
     <value>Wird gesammelt...</value>
   </data>
@@ -2297,6 +2300,13 @@ Stellen Sie sicher, dass der PawnIO-Treiber korrekt installiert ist.</value>
   </data>
   <data name="UnexpectedError" xml:space="preserve">
     <value>Ein unerwarteter Fehler ist aufgetreten: {0}</value>
+  </data>
+  <data name="CoreAssemblyMissing" xml:space="preserve">
+    <value>ZenTimings kann nicht gestartet werden, weil ZenStates-Core.dll fehlt oder nicht geladen werden kann.
+
+{0}
+
+Installieren Sie ZenTimings neu und belassen Sie alle Dateien in einem Ordner. Falls das Problem weiter besteht, prüfen Sie, ob Ihr Virenscanner ZenStates-Core.dll in Quarantäne verschoben hat.</value>
   </data>
   <data name="UnexpectedErrorWithLog" xml:space="preserve">
     <value>Ein unerwarteter Fehler ist aufgetreten: {0}

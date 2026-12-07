@@ -396,6 +396,9 @@ APCB に保存されていません (Auto)</value>
   <data name="CodeContributors" xml:space="preserve">
     <value>コード貢献者: mann1x, Erruar, tsg2k2, deadfellow34, b1zya</value>
   </data>
+  <data name="CodeSigningCredit" xml:space="preserve">
+    <value>無料のコード署名は {0} が提供、証明書は {1} によるものです</value>
+  </data>
   <data name="Collecting" xml:space="preserve">
     <value>収集しています...</value>
   </data>
@@ -2297,6 +2300,13 @@ PawnIO ドライバーが正しくインストールされていることを確�
   </data>
   <data name="UnexpectedError" xml:space="preserve">
     <value>予期しないエラーが発生しました: {0}</value>
+  </data>
+  <data name="CoreAssemblyMissing" xml:space="preserve">
+    <value>ZenStates-Core.dll が見つからないか読み込めないため、ZenTimings を起動できません。
+
+{0}
+
+ZenTimings を再インストールし、すべてのファイルを同じフォルダーに置いてください。問題が続く場合は、ウイルス対策ソフトが ZenStates-Core.dll を隔離していないか確認してください。</value>
   </data>
   <data name="UnexpectedErrorWithLog" xml:space="preserve">
     <value>予期しないエラーが発生しました: {0}

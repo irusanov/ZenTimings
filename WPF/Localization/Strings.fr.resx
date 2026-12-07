@@ -396,6 +396,9 @@ La mise à jour a été annulée pour des raisons de sécurité.</value>
   <data name="CodeContributors" xml:space="preserve">
     <value>Contributeurs au code : mann1x, Erruar, tsg2k2, deadfellow34, b1zya</value>
   </data>
+  <data name="CodeSigningCredit" xml:space="preserve">
+    <value>Signature de code gratuite fournie par {0}, certificat de {1}</value>
+  </data>
   <data name="Collecting" xml:space="preserve">
     <value>Collecte...</value>
   </data>
@@ -2297,6 +2300,13 @@ Vérifiez que le pilote PawnIO est correctement installé.</value>
   </data>
   <data name="UnexpectedError" xml:space="preserve">
     <value>Une erreur inattendue s'est produite : {0}</value>
+  </data>
+  <data name="CoreAssemblyMissing" xml:space="preserve">
+    <value>ZenTimings ne peut pas démarrer, car ZenStates-Core.dll est introuvable ou ne peut pas être chargé.
+
+{0}
+
+Réinstallez ZenTimings et gardez tous ses fichiers dans le même dossier. Si le problème persiste, vérifiez que votre antivirus n'a pas mis ZenStates-Core.dll en quarantaine.</value>
   </data>
   <data name="UnexpectedErrorWithLog" xml:space="preserve">
     <value>Une erreur inattendue s'est produite : {0}

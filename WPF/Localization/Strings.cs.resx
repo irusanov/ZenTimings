@@ -408,6 +408,9 @@ Aktualizace byla z bezpečnostních důvodů zrušena.</value>
   <data name="CodeContributors" xml:space="preserve">
     <value>Přispěvatelé kódu: mann1x, Erruar, tsg2k2, deadfellow34, b1zya</value>
   </data>
+  <data name="CodeSigningCredit" xml:space="preserve">
+    <value>Bezplatné podepisování kódu poskytuje {0}, certifikát od {1}</value>
+  </data>
   <data name="Collecting" xml:space="preserve">
     <value>Shromažďování...</value>
   </data>
@@ -2321,6 +2324,13 @@ Ověřte, že je ovladač PawnIO správně nainstalován.</value>
   </data>
   <data name="UnexpectedError" xml:space="preserve">
     <value>Došlo k neočekávané chybě: {0}</value>
+  </data>
+  <data name="CoreAssemblyMissing" xml:space="preserve">
+    <value>Aplikace ZenTimings se nemůže spustit, protože soubor ZenStates-Core.dll chybí nebo ho nelze načíst.
+
+{0}
+
+Nainstalujte ZenTimings znovu a ponechte všechny jeho soubory v jedné složce. Pokud problém přetrvává, zkontrolujte, zda antivirus nepřesunul soubor ZenStates-Core.dll do karantény.</value>
   </data>
   <data name="UnexpectedErrorWithLog" xml:space="preserve">
     <value>Došlo k neočekávané chybě: {0}

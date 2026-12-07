@@ -1,11 +1,22 @@
-# v143.764 beta Nov 30, 2026
+# v143.764 Dec 7, 2026
+ - Utgåvor kodsigneras nu med ett kostnadsfritt certifikat från SignPath Foundation
  - Gränssnittet översatt till 24 språk, med ett nytt Språk-alternativ
- - I/O-drivrutinsfel vid start förklarar nu orsaken och hur den åtgärdas
- - Automatisk borttagning frågar innan en inaktiverad drivrutinstjänst tas bort
- - Felsökningsrapporten förklarar varför I/O-drivrutinen inte är tillgänglig i stället för att misslyckas
- - Snabbare start eftersom BCLK-mätningarna nu körs i bakgrunden
- - Dialogrutan Alternativ omorganiserad för att rymma längre översättningar
- - Drivrutinsrensningen anger nu programmet eller tjänsten som håller InpOut-drivrutinen öppen och upptäcker även tjänster
- - Nytt alternativ för att stänga av inläsningen av InpOut-drivrutinen; utan den är AOD- och BCLK-funktionerna inte tillgängliga
- - När Minimera till systemfältet är aktiverat minimeras även fönstret Sensorer till systemfältet och kan visas igen från menyn eller genom att klicka på ikonen; dess storlek och position sparas nu korrekt när appen avslutas från systemfältet
- - Ny Sensorer-knapp bredvid skärmdumpsknappen öppnar och stänger fönstret Sensorer
+ - InpOut-drivrutin: tydligare startfel med en knapp Visa inte igen, ett alternativ för att inaktivera inläsning (AOD och BCLK behöver den) och rensning som anger vad som håller den öppen
+ - Sensorfönster: ny knapp bredvid skärmdumpsknappen; med Minimera till systemfältet minimeras det också dit och behåller storlek och position
+ - Sensorfönster: en CPU-sektion med uppmätt CPU- och minnes-BCLK, en WHEA-felräknare och ASUS WMI-sensorer på moderkort som har dem
+ - Visar ett tydligt fel i stället för att krascha vid start när ZenStates-Core.dll saknas eller inte kan läsas in
+ - Felsökningsrapporter kan nu skickas direkt från programmet
+ - Utökad SPD-avkodning (tCCD-grupper) och korta tillverkarnamn för minnesmoduler
+ - Nytt APCB-fönster (Avancerat läge) som visar BIOS-alternativen som lagras i den startade APCB:n, med namn och standardvärden
+ - BCLK: minnets referensklocka mäts nu och eCLK-läget (sync / async) identifieras korrekt; MCLK, FCLK, UCLK, minnesfrekvens och timingar i ns följer den
+ - APU:er: timingar och minnesfrekvens följer det aktiva minnes-P-state
+ - Åtgärdat felaktiga tRFC2 / tRFC4 med en enda DIMM per kanal i den andra platsen
+ - Åtgärdat att Asus TUF-logotypen inte visades
+ - Förbättrad identifiering av AGESA-version, med SMBIOS som reserv
+ - APOB: tabellen hittas via sin adress i BIOS-avbilden; DDR4-timingar för Raven Ridge, Picasso och Dali, tränad PHY-data och DRAM-träningsresultat avkodas
+ - SuperIO: synkroniserad med LibreHardwareMonitor, med nya moderkort (ROG CROSSHAIR X870E GLACIAL, ROG CROSSHAIR VI HERO, ROG STRIX X570-E GAMING, ROG STRIX B450-F GAMING, X570 AORUS ELITE, B850M FORCE) och DDR4-VDIMM på fler Gigabyte-kort
+ - Inställningar sparas atomiskt, och en oläsbar inställningsfil säkerhetskopieras innan den ersätts
+ - Uppdatering: fönstret förblir responsivt under nedladdning, och en misslyckad uppdatering rapporteras
+ - PawnIO-installationsfråga: tydligare text och en knapp som öppnar PawnIO:s GitHub-sida
+ - Varning när autostart aktiveras från en mapp som icke-administratörer kan skriva till
+

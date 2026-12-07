@@ -396,6 +396,9 @@ De update is om veiligheidsredenen geannuleerd.</value>
   <data name="CodeContributors" xml:space="preserve">
     <value>Codebijdragers: mann1x, Erruar, tsg2k2, deadfellow34, b1zya</value>
   </data>
+  <data name="CodeSigningCredit" xml:space="preserve">
+    <value>Gratis codeondertekening door {0}, certificaat van {1}</value>
+  </data>
   <data name="Collecting" xml:space="preserve">
     <value>Verzamelen...</value>
   </data>
@@ -2297,6 +2300,13 @@ Controleer of de PawnIO-driver correct is geïnstalleerd.</value>
   </data>
   <data name="UnexpectedError" xml:space="preserve">
     <value>Er is een onverwachte fout opgetreden: {0}</value>
+  </data>
+  <data name="CoreAssemblyMissing" xml:space="preserve">
+    <value>ZenTimings kan niet starten omdat ZenStates-Core.dll ontbreekt of niet kan worden geladen.
+
+{0}
+
+Installeer ZenTimings opnieuw en houd alle bestanden in dezelfde map. Als het probleem zich blijft voordoen, controleer dan of uw antivirusprogramma ZenStates-Core.dll in quarantaine heeft geplaatst.</value>
   </data>
   <data name="UnexpectedErrorWithLog" xml:space="preserve">
     <value>Er is een onverwachte fout opgetreden: {0}

@@ -396,6 +396,9 @@
   <data name="CodeContributors" xml:space="preserve">
     <value>Συνεισφέροντες κώδικα: mann1x, Erruar, tsg2k2, deadfellow34, b1zya</value>
   </data>
+  <data name="CodeSigningCredit" xml:space="preserve">
+    <value>Δωρεάν υπογραφή κώδικα από το {0}, πιστοποιητικό από το {1}</value>
+  </data>
   <data name="Collecting" xml:space="preserve">
     <value>Συλλογή...</value>
   </data>
@@ -2297,6 +2300,13 @@
   </data>
   <data name="UnexpectedError" xml:space="preserve">
     <value>Παρουσιάστηκε μη αναμενόμενο σφάλμα: {0}</value>
+  </data>
+  <data name="CoreAssemblyMissing" xml:space="preserve">
+    <value>Το ZenTimings δεν μπορεί να ξεκινήσει, επειδή το ZenStates-Core.dll λείπει ή δεν μπορεί να φορτωθεί.
+
+{0}
+
+Επανεγκαταστήστε το ZenTimings και κρατήστε όλα τα αρχεία του στον ίδιο φάκελο. Αν το πρόβλημα συνεχίζεται, ελέγξτε αν το antivirus έχει θέσει το ZenStates-Core.dll σε καραντίνα.</value>
   </data>
   <data name="UnexpectedErrorWithLog" xml:space="preserve">
     <value>Παρουσιάστηκε μη αναμενόμενο σφάλμα: {0}

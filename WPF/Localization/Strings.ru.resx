@@ -420,6 +420,9 @@
   <data name="CodeContributors" xml:space="preserve">
     <value>Участники разработки: mann1x, Erruar, tsg2k2, deadfellow34, b1zya</value>
   </data>
+  <data name="CodeSigningCredit" xml:space="preserve">
+    <value>Бесплатная подпись кода от {0}, сертификат от {1}</value>
+  </data>
   <data name="Collecting" xml:space="preserve">
     <value>Сбор данных...</value>
   </data>
@@ -2345,6 +2348,13 @@ PawnIO — программа с открытым исходным кодом: {
   </data>
   <data name="UnexpectedError" xml:space="preserve">
     <value>Произошла непредвиденная ошибка: {0}</value>
+  </data>
+  <data name="CoreAssemblyMissing" xml:space="preserve">
+    <value>ZenTimings не может запуститься, так как ZenStates-Core.dll отсутствует или не может быть загружен.
+
+{0}
+
+Переустановите ZenTimings и храните все его файлы в одной папке. Если проблема повторяется, проверьте, не поместил ли антивирус ZenStates-Core.dll в карантин.</value>
   </data>
   <data name="UnexpectedErrorWithLog" xml:space="preserve">
     <value>Произошла непредвиденная ошибка: {0}

@@ -396,6 +396,9 @@ A frissítés biztonsági okokból megszakítva.</value>
   <data name="CodeContributors" xml:space="preserve">
     <value>Kódhozzájárulók: mann1x, Erruar, tsg2k2, deadfellow34, b1zya</value>
   </data>
+  <data name="CodeSigningCredit" xml:space="preserve">
+    <value>Ingyenes kódaláírást biztosítja: {0}, tanúsítvány: {1}</value>
+  </data>
   <data name="Collecting" xml:space="preserve">
     <value>Gyűjtés...</value>
   </data>
@@ -2297,6 +2300,13 @@ Ellenőrizze, hogy a PawnIO-illesztőprogram megfelelően telepítve van.</value
   </data>
   <data name="UnexpectedError" xml:space="preserve">
     <value>Váratlan hiba történt: {0}</value>
+  </data>
+  <data name="CoreAssemblyMissing" xml:space="preserve">
+    <value>A ZenTimings nem indulhat el, mert a ZenStates-Core.dll hiányzik vagy nem tölthető be.
+
+{0}
+
+Telepítse újra a ZenTimingst, és tartsa az összes fájlját egy mappában. Ha a hiba továbbra is fennáll, ellenőrizze, hogy a víruskereső nem helyezte-e karanténba a ZenStates-Core.dll fájlt.</value>
   </data>
   <data name="UnexpectedErrorWithLog" xml:space="preserve">
     <value>Váratlan hiba történt: {0}

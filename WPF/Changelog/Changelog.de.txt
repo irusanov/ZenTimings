@@ -1,11 +1,22 @@
-# v143.764 beta Nov 30, 2026
+# v143.764 Dec 7, 2026
+ - Releases sind jetzt mit einem kostenlosen Zertifikat der SignPath Foundation code-signiert
  - Oberfläche in 24 Sprachen übersetzt, mit neuer Option „Sprache“
- - I/O-Treiberfehler beim Start erklären jetzt die Ursache und die Behebung
- - Das automatische Entfernen fragt nach, bevor ein deaktivierter Treiberdienst gelöscht wird
- - Der Debug-Bericht erklärt, warum der I/O-Treiber nicht verfügbar ist, statt mit einem Fehler abzubrechen
- - Schnellerer Start, da die BCLK-Messungen jetzt im Hintergrund laufen
- - Optionen-Dialog neu angeordnet, damit längere Übersetzungen hineinpassen
- - Die Treiberbereinigung nennt jetzt das Programm oder den Dienst, der den InpOut-Treiber geöffnet hält, und erkennt auch Dienste
- - Neue Option, um das Laden des InpOut-Treibers zu deaktivieren; ohne ihn sind AOD- und BCLK-Funktionen nicht verfügbar
- - Bei aktivierter Option „In den Infobereich minimieren“ wird auch das Sensorenfenster in den Infobereich minimiert und lässt sich über das Menü oder per Klick auf das Symbol wieder anzeigen; Größe und Position werden beim Beenden aus dem Infobereich nun korrekt gespeichert
- - Neue Schaltfläche „Sensoren“ neben der Screenshot-Schaltfläche öffnet und schließt das Sensorenfenster
+ - InpOut-Treiber: verständlichere Startfehler mit Schaltfläche „Nicht mehr anzeigen“, Option zum Deaktivieren des Ladens (AOD und BCLK benötigen ihn) und Bereinigung, die nennt, was ihn geöffnet hält
+ - Sensorenfenster: neue Schaltfläche neben der Screenshot-Schaltfläche; mit „In den Infobereich minimieren“ wird es ebenfalls minimiert und behält Größe und Position
+ - Sensorenfenster: ein CPU-Abschnitt mit gemessenem CPU- und Speicher-BCLK, ein WHEA-Fehlerzähler und ASUS-WMI-Sensoren auf Boards, die sie haben
+ - Zeigt beim Start eine klare Fehlermeldung statt eines Absturzes, wenn ZenStates-Core.dll fehlt oder nicht geladen werden kann
+ - Debug-Berichte können jetzt direkt aus der Anwendung gesendet werden
+ - Erweiterte SPD-Dekodierung (tCCD-Gruppen) und kurze Herstellernamen für Speichermodule
+ - Neues APCB-Fenster (Erweiterter Modus) mit den im gebooteten APCB gespeicherten BIOS-Optionen samt Namen und Standardwerten
+ - BCLK: Der Speicher-Referenztakt wird jetzt gemessen und der eCLK-Modus (sync / async) korrekt erkannt; MCLK, FCLK, UCLK, Speicherfrequenz und Timings in ns folgen ihm
+ - APUs: Timings und Speicherfrequenz folgen dem aktiven Speicher-P-State
+ - Falsche tRFC2- / tRFC4-Werte bei nur einem DIMM pro Kanal im zweiten Steckplatz behoben
+ - Behoben: Das Asus-TUF-Logo wurde nicht angezeigt
+ - Verbesserte Erkennung der AGESA-Version, mit SMBIOS als Fallback
+ - APOB: Die Tabelle wird über ihre Adresse im BIOS-Abbild gefunden; DDR4-Timings von Raven Ridge, Picasso und Dali, trainierte PHY-Daten und DRAM-Trainingsergebnisse werden dekodiert
+ - SuperIO: mit LibreHardwareMonitor abgeglichen, neue Boards hinzugefügt (ROG CROSSHAIR X870E GLACIAL, ROG CROSSHAIR VI HERO, ROG STRIX X570-E GAMING, ROG STRIX B450-F GAMING, X570 AORUS ELITE, B850M FORCE) und DDR4-VDIMM auf weiteren Gigabyte-Boards
+ - Einstellungen werden atomar gespeichert, und eine unlesbare Einstellungsdatei wird vor dem Ersetzen gesichert
+ - Updater: Das Fenster bleibt während des Downloads reaktionsfähig, und ein fehlgeschlagenes Update wird gemeldet
+ - PawnIO-Installationsabfrage: verständlicherer Text und eine Schaltfläche, die die PawnIO-GitHub-Seite öffnet
+ - Warnung beim Aktivieren des Autostarts aus einem Ordner, in den Nicht-Administratoren schreiben dürfen
+

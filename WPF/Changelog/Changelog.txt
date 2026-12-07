@@ -1,14 +1,24 @@
-# v143.764 beta Nov 30, 2026
+# v143.764 Dec 7, 2026
+ - Releases are now code-signed with a free certificate from SignPath Foundation
  - Interface translation into 24 languages, with a new Language option
- - I/O driver errors at startup now explain the cause and how to fix it
- - Auto-remove asks before deleting a disabled driver service
- - The debug report explains why the I/O driver is unavailable instead of failing
- - Startup is faster because the BCLK measurements now run in the background
- - Options dialog reorganized to fit longer translations
- - The driver cleanup now names the program or service that holds the InpOut driver open, including services
- - New option to disable loading the InpOut driver; AOD and BCLK features are unavailable without it
- - With Minimize to tray enabled, the Sensors window also minimizes to the tray and can be shown again from the tray menu or by clicking the tray icon; its size and position are now saved correctly when exiting from the tray
- - New Sensors button next to the screenshot button opens and closes the Sensors window
+ - InpOut driver: clearer startup errors with a Don't show again button, an option to disable loading it (AOD and BCLK need it), and cleanup that names what holds it open
+ - Sensors window: new button next to the screenshot button; with Minimize to tray it also minimizes to the tray and keeps its size and position
+ - Sensors window: a CPU section with the measured CPU and memory BCLK, a WHEA error counter, and ASUS WMI sensors on boards that have them
+ - Shows a clear error instead of crashing at startup when ZenStates-Core.dll is missing or cannot be loaded
+ - You can now send debug reports directly from the application
+ - Extended SPD decoding (tCCD groups) and short vendor names for memory modules
+ - New APCB window (Advanced mode) showing the BIOS options stored in the booted APCB, with their names and defaults
+ - BCLK: the memory reference clock is now measured and sync / async eCLK mode is detected correctly; MCLK, FCLK, UCLK, memory frequency and timings in ns follow it
+ - APUs: timings and memory frequency follow the active memory P-state
+ - Fixed wrong tRFC2 / tRFC4 with a single DIMM per channel in the second slot
+ - Fixed Asus TUF logo not displaying
+ - Improved AGESA version detection, with SMBIOS as the fallback
+ - APOB: the table is found from its address in the BIOS image; Raven Ridge, Picasso and Dali DDR4 timings, trained PHY data and DRAM training results are decoded
+ - SuperIO: synced with LibreHardwareMonitor, with new boards added (ROG CROSSHAIR X870E GLACIAL, ROG CROSSHAIR VI HERO, ROG STRIX X570-E GAMING, ROG STRIX B450-F GAMING, X570 AORUS ELITE, B850M FORCE) and DDR4 VDIMM on more Gigabyte boards
+ - Settings are saved atomically, and an unreadable settings file is backed up before it is replaced
+ - Updater: the window stays responsive while an update downloads, and a failed update is reported
+ - PawnIO install prompt: clearer text and a button that opens the PawnIO GitHub page
+ - Warning when enabling autostart from a folder that non-admin users can write to
 
 # v143.754 beta Nov 25, 2026
  - Send debug reports directly from the Debug dialog

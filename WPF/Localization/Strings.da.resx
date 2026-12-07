@@ -396,6 +396,9 @@ Opdateringen er annulleret af sikkerhedshensyn.</value>
   <data name="CodeContributors" xml:space="preserve">
     <value>Kodebidragydere: mann1x, Erruar, tsg2k2, deadfellow34, b1zya</value>
   </data>
+  <data name="CodeSigningCredit" xml:space="preserve">
+    <value>Gratis kodesignering leveres af {0}, certifikat fra {1}</value>
+  </data>
   <data name="Collecting" xml:space="preserve">
     <value>Indsamler...</value>
   </data>
@@ -2297,6 +2300,13 @@ Sørg for, at PawnIO-driveren er installeret korrekt.</value>
   </data>
   <data name="UnexpectedError" xml:space="preserve">
     <value>Der opstod en uventet fejl: {0}</value>
+  </data>
+  <data name="CoreAssemblyMissing" xml:space="preserve">
+    <value>ZenTimings kan ikke starte, fordi ZenStates-Core.dll mangler eller ikke kan indlæses.
+
+{0}
+
+Geninstaller ZenTimings, og behold alle filerne i samme mappe. Hvis problemet fortsætter, så tjek, om dit antivirusprogram har sat ZenStates-Core.dll i karantæne.</value>
   </data>
   <data name="UnexpectedErrorWithLog" xml:space="preserve">
     <value>Der opstod en uventet fejl: {0}

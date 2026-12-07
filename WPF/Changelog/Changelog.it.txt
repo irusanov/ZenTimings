@@ -1,11 +1,22 @@
-# v143.764 beta Nov 30, 2026
+# v143.764 Dec 7, 2026
+ - Le versioni sono ora firmate con un certificato gratuito di SignPath Foundation
  - Interfaccia tradotta in 24 lingue, con una nuova opzione Lingua
- - Gli errori del driver I/O all'avvio ora spiegano la causa e come risolverla
- - La rimozione automatica chiede conferma prima di eliminare un servizio driver disattivato
- - Il report di debug spiega perché il driver I/O non è disponibile invece di fallire
- - Avvio più rapido perché le misurazioni del BCLK ora avvengono in background
- - Finestra Opzioni riorganizzata per contenere traduzioni più lunghe
- - La pulizia del driver ora indica il programma o il servizio che tiene aperto il driver InpOut e rileva anche i servizi
- - Nuova opzione per disattivare il caricamento del driver InpOut; senza di esso le funzioni AOD e BCLK non sono disponibili
- - Con Riduci nell'area di notifica attivo, anche la finestra Sensori viene ridotta nell'area di notifica e può essere mostrata di nuovo dal menu o facendo clic sull'icona; dimensione e posizione ora vengono salvate correttamente uscendo dall'area di notifica
- - Nuovo pulsante Sensori accanto al pulsante degli screenshot che apre e chiude la finestra Sensori
+ - Driver InpOut: errori di avvio più chiari con un pulsante Non mostrare più, opzione per disattivarne il caricamento (AOD e BCLK ne hanno bisogno) e pulizia che indica cosa lo tiene aperto
+ - Finestra Sensori: nuovo pulsante accanto al pulsante dello screenshot; con Riduci nella barra delle applicazioni viene ridotta anch'essa e mantiene dimensioni e posizione
+ - Finestra Sensori: una sezione CPU con il BCLK misurato di CPU e memoria, un contatore di errori WHEA e i sensori ASUS WMI sulle schede che li hanno
+ - Mostra un errore chiaro invece di bloccarsi all'avvio quando ZenStates-Core.dll manca o non può essere caricato
+ - Ora è possibile inviare i report di debug direttamente dall'applicazione
+ - Decodifica SPD estesa (gruppi tCCD) e nomi brevi dei produttori per i moduli di memoria
+ - Nuova finestra APCB (modalità Avanzata) con le opzioni del BIOS memorizzate nell'APCB avviato, con nomi e valori predefiniti
+ - BCLK: il clock di riferimento della memoria ora viene misurato e la modalità eCLK (sync / async) è rilevata correttamente; MCLK, FCLK, UCLK, frequenza della memoria e timing in ns lo seguono
+ - APU: timing e frequenza della memoria seguono il P-state di memoria attivo
+ - Corretti tRFC2 / tRFC4 errati con un solo DIMM per canale nel secondo slot
+ - Corretto il logo Asus TUF che non veniva visualizzato
+ - Rilevamento migliorato della versione AGESA, con SMBIOS come alternativa
+ - APOB: la tabella viene trovata dal suo indirizzo nell'immagine del BIOS; vengono decodificati i timing DDR4 di Raven Ridge, Picasso e Dali, i dati PHY addestrati e i risultati dell'addestramento DRAM
+ - SuperIO: sincronizzato con LibreHardwareMonitor, con nuove schede (ROG CROSSHAIR X870E GLACIAL, ROG CROSSHAIR VI HERO, ROG STRIX X570-E GAMING, ROG STRIX B450-F GAMING, X570 AORUS ELITE, B850M FORCE) e VDIMM DDR4 su più schede Gigabyte
+ - Le impostazioni vengono salvate in modo atomico e un file di impostazioni illeggibile viene copiato prima di essere sostituito
+ - Aggiornamento: la finestra resta reattiva durante il download e un aggiornamento fallito viene segnalato
+ - Richiesta di installazione di PawnIO: testo più chiaro e un pulsante che apre la pagina GitHub di PawnIO
+ - Avviso quando si attiva l'avvio automatico da una cartella in cui gli utenti non amministratori possono scrivere
+

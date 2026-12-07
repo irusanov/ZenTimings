@@ -1,11 +1,22 @@
-# v143.764 beta Nov 30, 2026
+# v143.764 Dec 7, 2026
+ - Releases zijn nu ondertekend met een gratis certificaat van SignPath Foundation
  - Interface vertaald in 24 talen, met een nieuwe optie Taal
- - I/O-driverfouten bij het opstarten leggen nu de oorzaak uit en hoe u die oplost
- - Automatisch verwijderen vraagt eerst bevestiging voordat een uitgeschakelde driverservice wordt verwijderd
- - Het foutopsporingsrapport legt uit waarom de I/O-driver niet beschikbaar is in plaats van te mislukken
- - Sneller opstarten doordat de BCLK-metingen nu op de achtergrond draaien
- - Optiesvenster opnieuw ingedeeld voor langere vertalingen
- - Het opruimen van het stuurprogramma noemt nu het programma of de service die het InpOut-stuurprogramma open houdt en herkent ook services
- - Nieuwe optie om het laden van de InpOut-driver uit te schakelen; zonder de driver zijn de AOD- en BCLK-functies niet beschikbaar
- - Als Minimaliseren naar systeemvak is ingeschakeld, wordt ook het venster Sensoren naar het systeemvak geminimaliseerd en kan het opnieuw worden getoond via het menu of door op het pictogram te klikken; de grootte en positie worden nu correct opgeslagen bij afsluiten vanuit het systeemvak
- - Nieuwe knop Sensoren naast de screenshotknop opent en sluit het venster Sensoren
+ - InpOut-stuurprogramma: duidelijkere opstartfouten met een knop Niet meer weergeven, een optie om het laden uit te schakelen (AOD en BCLK hebben het nodig) en opschoning die vermeldt wat het open houdt
+ - Sensorenvenster: nieuwe knop naast de screenshotknop; met Minimaliseren naar systeemvak wordt het ook naar het systeemvak geminimaliseerd en behoudt het formaat en positie
+ - Sensorenvenster: een CPU-sectie met de gemeten CPU- en geheugen-BCLK, een WHEA-foutenteller en ASUS WMI-sensoren op borden die ze hebben
+ - Toont bij het opstarten een duidelijke foutmelding in plaats van te crashen wanneer ZenStates-Core.dll ontbreekt of niet kan worden geladen
+ - Debugrapporten kunnen nu rechtstreeks vanuit de toepassing worden verzonden
+ - Uitgebreide SPD-decodering (tCCD-groepen) en korte fabrikantnamen voor geheugenmodules
+ - Nieuw APCB-venster (Geavanceerde modus) met de BIOS-opties die in de opgestarte APCB zijn opgeslagen, met namen en standaardwaarden
+ - BCLK: de geheugenreferentieklok wordt nu gemeten en de eCLK-modus (sync / async) wordt correct gedetecteerd; MCLK, FCLK, UCLK, geheugenfrequentie en timings in ns volgen die klok
+ - APU's: timings en geheugenfrequentie volgen de actieve geheugen-P-state
+ - Onjuiste tRFC2 / tRFC4 verholpen bij één DIMM per kanaal in de tweede sleuf
+ - Asus TUF-logo dat niet werd weergegeven opgelost
+ - Verbeterde detectie van de AGESA-versie, met SMBIOS als terugval
+ - APOB: de tabel wordt gevonden via het adres in de BIOS-image; DDR4-timings van Raven Ridge, Picasso en Dali, getrainde PHY-gegevens en DRAM-trainingsresultaten worden gedecodeerd
+ - SuperIO: gesynchroniseerd met LibreHardwareMonitor, met nieuwe borden (ROG CROSSHAIR X870E GLACIAL, ROG CROSSHAIR VI HERO, ROG STRIX X570-E GAMING, ROG STRIX B450-F GAMING, X570 AORUS ELITE, B850M FORCE) en DDR4-VDIMM op meer Gigabyte-borden
+ - Instellingen worden atomair opgeslagen en een onleesbaar instellingenbestand wordt geback-upt voordat het wordt vervangen
+ - Updater: het venster blijft responsief tijdens het downloaden en een mislukte update wordt gemeld
+ - PawnIO-installatiemelding: duidelijkere tekst en een knop die de PawnIO-GitHub-pagina opent
+ - Waarschuwing bij het inschakelen van automatisch starten vanuit een map waarin niet-beheerders kunnen schrijven
+

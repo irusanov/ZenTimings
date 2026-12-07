@@ -420,6 +420,9 @@ Aktualizacja została anulowana ze względów bezpieczeństwa.</value>
   <data name="CodeContributors" xml:space="preserve">
     <value>Współtwórcy kodu: mann1x, Erruar, tsg2k2, deadfellow34, b1zya</value>
   </data>
+  <data name="CodeSigningCredit" xml:space="preserve">
+    <value>Bezpłatne podpisywanie kodu zapewnia {0}, certyfikat od {1}</value>
+  </data>
   <data name="Collecting" xml:space="preserve">
     <value>Zbieranie...</value>
   </data>
@@ -2345,6 +2348,13 @@ Upewnij się, że sterownik PawnIO jest poprawnie zainstalowany.</value>
   </data>
   <data name="UnexpectedError" xml:space="preserve">
     <value>Wystąpił nieoczekiwany błąd: {0}</value>
+  </data>
+  <data name="CoreAssemblyMissing" xml:space="preserve">
+    <value>Program ZenTimings nie może się uruchomić, ponieważ brakuje pliku ZenStates-Core.dll lub nie można go załadować.
+
+{0}
+
+Zainstaluj ZenTimings ponownie i trzymaj wszystkie jego pliki w jednym folderze. Jeśli problem się powtarza, sprawdź, czy antywirus nie przeniósł pliku ZenStates-Core.dll do kwarantanny.</value>
   </data>
   <data name="UnexpectedErrorWithLog" xml:space="preserve">
     <value>Wystąpił nieoczekiwany błąd: {0}

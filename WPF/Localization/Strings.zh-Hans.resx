@@ -396,6 +396,9 @@
   <data name="CodeContributors" xml:space="preserve">
     <value>代码贡献者：mann1x, Erruar, tsg2k2, deadfellow34, b1zya</value>
   </data>
+  <data name="CodeSigningCredit" xml:space="preserve">
+    <value>免费代码签名由 {0} 提供，证书由 {1} 颁发</value>
+  </data>
   <data name="Collecting" xml:space="preserve">
     <value>正在收集...</value>
   </data>
@@ -2297,6 +2300,13 @@ PawnIO 是开源软件：{1}</value>
   </data>
   <data name="UnexpectedError" xml:space="preserve">
     <value>发生意外错误：{0}</value>
+  </data>
+  <data name="CoreAssemblyMissing" xml:space="preserve">
+    <value>ZenStates-Core.dll 缺失或无法加载，ZenTimings 无法启动。
+
+{0}
+
+请重新安装 ZenTimings，并将其所有文件放在同一个文件夹中。如果问题仍然存在，请检查杀毒软件是否已隔离 ZenStates-Core.dll。</value>
   </data>
   <data name="UnexpectedErrorWithLog" xml:space="preserve">
     <value>发生意外错误：{0}

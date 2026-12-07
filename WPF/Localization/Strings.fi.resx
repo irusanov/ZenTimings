@@ -396,6 +396,9 @@ Päivitys on peruttu tietoturvasyistä.</value>
   <data name="CodeContributors" xml:space="preserve">
     <value>Koodin tekijät: mann1x, Erruar, tsg2k2, deadfellow34, b1zya</value>
   </data>
+  <data name="CodeSigningCredit" xml:space="preserve">
+    <value>Ilmainen koodin allekirjoitus: {0}, varmenne: {1}</value>
+  </data>
   <data name="Collecting" xml:space="preserve">
     <value>Kerätään...</value>
   </data>
@@ -2297,6 +2300,13 @@ Varmista, että PawnIO-ajuri on asennettu oikein.</value>
   </data>
   <data name="UnexpectedError" xml:space="preserve">
     <value>Tapahtui odottamaton virhe: {0}</value>
+  </data>
+  <data name="CoreAssemblyMissing" xml:space="preserve">
+    <value>ZenTimings ei voi käynnistyä, koska ZenStates-Core.dll puuttuu tai sitä ei voi ladata.
+
+{0}
+
+Asenna ZenTimings uudelleen ja pidä kaikki sen tiedostot samassa kansiossa. Jos ongelma toistuu, tarkista, onko virustentorjuntaohjelma siirtänyt ZenStates-Core.dll-tiedoston karanteeniin.</value>
   </data>
   <data name="UnexpectedErrorWithLog" xml:space="preserve">
     <value>Tapahtui odottamaton virhe: {0}
