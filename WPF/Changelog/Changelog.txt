@@ -1,4 +1,4 @@
-# v143.764 Dec 7, 2026
+# v143.788 Dec 7, 2026
  - Releases are now code-signed with a free certificate from SignPath Foundation
  - Interface translation into 24 languages, with a new Language option
  - InpOut driver: clearer startup errors with a Don't show again button, an option to disable loading it (AOD and BCLK need it), and cleanup that names what holds it open

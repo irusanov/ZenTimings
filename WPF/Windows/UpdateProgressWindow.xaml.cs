@@ -20,17 +20,29 @@ namespace ZenTimings.Windows
             InitializeComponent();
         }
 
+        // Called from the download's progress events, which already run on the UI thread. Dispatcher.Invoke at a
+        // priority below Send would queue the call and wait in a nested message loop even on the UI thread; that loop
+        // runs the next queued progress event, which nests again, and a burst of events (a fast or local download)
+        // overflows the stack. On the UI thread the action runs directly.
+        private void RunOnUiThread(Action action)
+        {
+            if (Dispatcher.CheckAccess())
+                action();
+            else
+                Dispatcher.Invoke(DispatcherPriority.Render, action);
+        }
+
         public void SetStatus(string status)
         {
-            Dispatcher.Invoke(DispatcherPriority.Render, new Action(() =>
+            RunOnUiThread(() =>
             {
                 StatusText.Text = status;
-            }));
+            });
         }
 
         public void SetProgress(int percent, string detail = null)
         {
-            Dispatcher.Invoke(DispatcherPriority.Render, new Action(() =>
+            RunOnUiThread(() =>
             {
                 if (percent < 0)
                 {
@@ -44,25 +56,25 @@ namespace ZenTimings.Windows
 
                 if (detail != null)
                     ProgressDetail.Text = detail;
-            }));
+            });
         }
 
         public void SetIndeterminate(string status)
         {
-            Dispatcher.Invoke(DispatcherPriority.Render, new Action(() =>
+            RunOnUiThread(() =>
             {
                 StatusText.Text = status;
                 ProgressBar.IsIndeterminate = true;
                 ProgressDetail.Text = "";
-            }));
+            });
         }
 
         public void EnableClose()
         {
-            Dispatcher.Invoke(DispatcherPriority.Render, new Action(() =>
+            RunOnUiThread(() =>
             {
                 CancelButton.Content = UiText.Get("Close");
-            }));
+            });
         }
 
         /// <summary>

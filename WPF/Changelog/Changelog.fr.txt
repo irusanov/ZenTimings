@@ -1,4 +1,4 @@
-# v143.764 Dec 7, 2026
+# v143.788 Dec 7, 2026
  - Les versions sont désormais signées avec un certificat gratuit de SignPath Foundation
  - Interface traduite en 24 langues, avec une nouvelle option Langue
  - Pilote InpOut : erreurs de démarrage plus claires avec un bouton Ne plus afficher, option pour désactiver son chargement (AOD et BCLK en ont besoin) et nettoyage qui indique ce qui le garde ouvert

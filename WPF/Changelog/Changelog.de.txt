@@ -1,4 +1,4 @@
-# v143.764 Dec 7, 2026
+# v143.788 Dec 7, 2026
  - Releases sind jetzt mit einem kostenlosen Zertifikat der SignPath Foundation code-signiert
  - Oberfläche in 24 Sprachen übersetzt, mit neuer Option „Sprache“
  - InpOut-Treiber: verständlichere Startfehler mit Schaltfläche „Nicht mehr anzeigen“, Option zum Deaktivieren des Ladens (AOD und BCLK benötigen ihn) und Bereinigung, die nennt, was ihn geöffnet hält

@@ -1,4 +1,4 @@
-# v143.764 Dec 7, 2026
+# v143.788 Dec 7, 2026
  - Utgivelser er nå kodesignert med et gratis sertifikat fra SignPath Foundation
  - Grensesnittet er oversatt til 24 språk, med et nytt Språk-valg
  - InpOut-driver: tydeligere oppstartsfeil med en knapp Ikke vis igjen, et alternativ for å slå av lastingen (AOD og BCLK trenger den) og opprydding som viser hva som holder den åpen
