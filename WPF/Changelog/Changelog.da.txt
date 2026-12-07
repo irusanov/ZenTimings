@@ -1,4 +1,4 @@
-# v143.788 Dec 7, 2026
+# v143.789 Dec 7, 2026
  - Udgivelser er nu kodesigneret med et gratis certifikat fra SignPath Foundation
  - Brugerfladen er oversat til 24 sprog, med en ny Sprog-indstilling
  - InpOut-driver: tydeligere startfejl med en knap Vis ikke igen, en indstilling til at slå indlæsning fra (AOD og BCLK kræver den) og oprydning, der angiver, hvad der holder den åben

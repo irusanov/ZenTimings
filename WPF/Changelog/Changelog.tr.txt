@@ -1,4 +1,4 @@
-# v143.788 Dec 7, 2026
+# v143.789 Dec 7, 2026
  - Sürümler artık SignPath Foundation'ın ücretsiz sertifikasıyla kod imzalıdır
  - Arayüz yeni Dil seçeneğiyle 24 dile çevrildi
  - InpOut sürücüsü: Tekrar gösterme düğmeli daha anlaşılır başlangıç hataları, yüklenmesini devre dışı bırakma seçeneği (AOD ve BCLK buna ihtiyaç duyar) ve neyin açık tuttuğunu belirten temizleme

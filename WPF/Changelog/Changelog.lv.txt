@@ -1,4 +1,4 @@
-# v143.788 Dec 7, 2026
+# v143.789 Dec 7, 2026
  - Laidieni tagad ir parakstīti ar SignPath Foundation bezmaksas sertifikātu
  - Saskarne tulkota 24 valodās, ar jaunu valodas opciju
  - InpOut draiveris: skaidrākas palaišanas kļūdas ar pogu Vairs nerādīt, opcija ielādes atspējošanai (AOD un BCLK to prasa) un tīrīšana, kas norāda, kas to tur atvērtu

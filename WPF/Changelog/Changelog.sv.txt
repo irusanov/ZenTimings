@@ -1,4 +1,4 @@
-# v143.788 Dec 7, 2026
+# v143.789 Dec 7, 2026
  - Utgåvor kodsigneras nu med ett kostnadsfritt certifikat från SignPath Foundation
  - Gränssnittet översatt till 24 språk, med ett nytt Språk-alternativ
  - InpOut-drivrutin: tydligare startfel med en knapp Visa inte igen, ett alternativ för att inaktivera inläsning (AOD och BCLK behöver den) och rensning som anger vad som håller den öppen

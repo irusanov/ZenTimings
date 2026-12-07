@@ -1,4 +1,4 @@
-# v143.788 Dec 7, 2026
+# v143.789 Dec 7, 2026
  - Releases zijn nu ondertekend met een gratis certificaat van SignPath Foundation
  - Interface vertaald in 24 talen, met een nieuwe optie Taal
  - InpOut-stuurprogramma: duidelijkere opstartfouten met een knop Niet meer weergeven, een optie om het laden uit te schakelen (AOD en BCLK hebben het nodig) en opschoning die vermeldt wat het open houdt

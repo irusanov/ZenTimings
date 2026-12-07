@@ -1,4 +1,4 @@
-# v143.788 Dec 7, 2026
+# v143.789 Dec 7, 2026
  - As versões agora são assinadas com um certificado gratuito da SignPath Foundation
  - Interface traduzida para 24 idiomas, com uma nova opção de Idioma
  - Controlador InpOut: erros de arranque mais claros com um botão Não mostrar novamente, opção para desativar o seu carregamento (AOD e BCLK precisam dele) e limpeza que indica o que o mantém aberto

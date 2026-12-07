@@ -1,4 +1,4 @@
-# v143.788 Dec 7, 2026
+# v143.789 Dec 7, 2026
  - Các bản phát hành nay được ký mã bằng chứng chỉ miễn phí của SignPath Foundation
  - Giao diện được dịch sang 24 ngôn ngữ, có thêm tùy chọn Ngôn ngữ
  - Trình điều khiển InpOut: lỗi khởi động rõ ràng hơn với nút Không hiển thị lại, tùy chọn tắt việc tải nó (AOD và BCLK cần đến nó) và trình dọn dẹp cho biết thứ đang giữ nó mở

@@ -1,4 +1,4 @@
-# v143.788 Dec 7, 2026
+# v143.789 Dec 7, 2026
  - Vydania sú teraz podpísané bezplatným certifikátom od SignPath Foundation
  - Preklad rozhrania do 24 jazykov s novou voľbou Jazyk
  - Ovládač InpOut: zrozumiteľnejšie chyby pri spustení s tlačidlom Znova nezobrazovať, voľba na vypnutie jeho načítania (AOD a BCLK ho potrebujú) a vyčistenie, ktoré uvádza, čo ho drží otvorený
