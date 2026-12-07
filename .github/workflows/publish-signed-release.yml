@@ -1,22 +1,21 @@
-name: Publish Signed Release
+name: Download Signed Artifact
 
 # Run this after you have approved the signing request on the SignPath site.
-# It downloads the signed zip from SignPath and attaches it to a GitHub Release.
+# It downloads the signed zip from SignPath and attaches it to this run as a
+# workflow artifact, so you can download it from the run page and publish the
+# release manually. It does not touch GitHub Releases.
 on:
   workflow_dispatch:
     inputs:
       signing-request-id:
         description: 'SignPath signing request id (from the "Sign Release" run summary)'
         required: true
-      tag:
-        description: 'Existing release tag to attach the signed zip to (e.g. v3.1.0)'
-        required: true
 
 jobs:
-  publish:
+  download:
     runs-on: ubuntu-latest
     permissions:
-      contents: write   # needed to upload release assets
+      contents: read
     steps:
       - name: Download signed artifact from SignPath
         env:
@@ -32,13 +31,12 @@ jobs:
             echo "::error::Signing request is '$status', not 'Completed'. Approve it on SignPath first."
             exit 1
           fi
-          curl -fsS -H "Authorization: Bearer $SIGNPATH_API_TOKEN" -o signed.zip "$base/SignedArtifact"
-          ls -l signed.zip
+          mkdir signed
+          curl -fsS -H "Authorization: Bearer $SIGNPATH_API_TOKEN" -o signed/signed.zip "$base/SignedArtifact"
+          ls -l signed
 
-      - name: Attach to release
-        env:
-          GH_TOKEN: ${{ github.token }}
-          TAG: ${{ inputs.tag }}
-        run: |
-          mv signed.zip "ZenTimings-${TAG}-signed.zip"
-          gh release upload "$TAG" "ZenTimings-${TAG}-signed.zip" --clobber --repo "${{ github.repository }}"
+      - name: Upload signed artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: ZenTimings-signed-${{ inputs.signing-request-id }}
+          path: signed/signed.zip
