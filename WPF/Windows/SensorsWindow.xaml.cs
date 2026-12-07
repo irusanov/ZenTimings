@@ -193,9 +193,19 @@ namespace ZenTimings.Windows
         // referenced from code-behind to load/save it against settings_sensors.xml.
         private ColumnLayout Columns => (ColumnLayout)Resources["ColumnLayout"];
 
+        // Set by the main window when it has a tray icon the window can be restored from.
+        internal bool HideToTrayEnabled { get; set; }
+
+        // True while the window is hidden because it was minimized with "Minimize to tray" enabled.
+        internal bool IsHiddenToTray { get; private set; }
+
+        // Raised after the window hid itself, so the main window can make sure the tray icon is shown.
+        internal event EventHandler HiddenToTray;
+
         public SensorsWindow()
         {
             InitializeComponent();
+            StateChanged += Window_StateChanged_HideToTray;
             memoryConfig = CpuSingleton.Instance.memoryConfig;
 
             updateTimer = new DispatcherTimer();
@@ -1509,9 +1519,75 @@ namespace ZenTimings.Windows
             }
         }
 
+        // Minimizing hides the window to the tray instead of the taskbar. The state goes back to Normal first,
+        // so the window comes back as a normal window and its Left/Top/Width/Height stay the real bounds.
+        private void Window_StateChanged_HideToTray(object sender, EventArgs e)
+        {
+            if (_isClosed || WindowState != WindowState.Minimized)
+                return;
+
+            if (!HideToTrayEnabled || !AppSettings.Instance.MinimizeToTray)
+                return;
+
+            IsHiddenToTray = true;
+            WindowState = WindowState.Normal;
+            Hide();
+            HiddenToTray?.Invoke(this, EventArgs.Empty);
+        }
+
+        // Shows the window again after it was hidden to the tray (or restores it from the taskbar).
+        internal void RestoreFromTray()
+        {
+            if (_isClosed)
+                return;
+
+            IsHiddenToTray = false;
+
+            if (!IsVisible)
+                Show();
+
+            if (WindowState == WindowState.Minimized)
+                WindowState = WindowState.Normal;
+
+            Activate();
+        }
+
         private void Window_Closing(object sender, CancelEventArgs e)
         {
+            // Window position and size first and on their own, so that a failure saving the column widths
+            // (or anything before) can't skip them.
+            try
+            {
+                AppSettings appSettings = AppSettings.Instance;
+
+                if (appSettings.SaveWindowPosition)
+                {
+                    // Left/Top/Width/Height of a minimized window are the minimized placeholder (-32000, ...),
+                    // so use the bounds it will be restored to.
+                    // The size is the rendered one (ActualWidth/Height): Width/Height can lag behind after a resize
+                    // or snap, and then the old size comes back on the next open.
+                    Rect bounds = WindowState == WindowState.Normal && ActualWidth > 0 && ActualHeight > 0
+                        ? new Rect(Left, Top, ActualWidth, ActualHeight)
+                        : RestoreBounds;
+
+                    if (!bounds.IsEmpty && bounds.Width > 0 && bounds.Height > 0
+                        && !double.IsNaN(bounds.Left) && !double.IsNaN(bounds.Top))
+                    {
+                        appSettings.SensorsWindowLeft = bounds.Left;
+                        appSettings.SensorsWindowTop = bounds.Top;
+                        appSettings.SensorsWindowHeight = bounds.Height;
+                        appSettings.SensorsWindowWidth = bounds.Width;
+                        appSettings.Save();
+                    }
+                }
+            }
+            catch (Exception ex)
+            {
+                System.Diagnostics.Debug.WriteLine(ex.Message);
+            }
+
             _isClosed = true;
+            IsHiddenToTray = false;
             updateTimer?.Stop();
             _uptimeStatusTimer?.Stop();
             AppSettings.Instance.PropertyChanged -= AppSettings_PropertyChanged;
@@ -1520,24 +1596,19 @@ namespace ZenTimings.Windows
             sensorGroupViewModels.Clear();
 
             // Save column widths, so a manual resize survives the next time this window is opened
-            SensorSettings sensorSettings = SensorSettings.Instance;
-            sensorSettings.SensorColumnWidth = Columns.SensorColumnWidth;
-            sensorSettings.CurrentColumnWidth = Columns.CurrentColumnWidth;
-            sensorSettings.MinColumnWidth = Columns.MinColumnWidth;
-            sensorSettings.MaxColumnWidth = Columns.MaxColumnWidth;
-            sensorSettings.AverageColumnWidth = Columns.AverageColumnWidth;
-            sensorSettings.Save();
-
-            AppSettings appSettings = AppSettings.Instance;
-
-            // Save window position and size if enabled
-            if (appSettings.SaveWindowPosition)
+            try
             {
-                appSettings.SensorsWindowLeft = Left;
-                appSettings.SensorsWindowTop = Top;
-                appSettings.SensorsWindowHeight = Height;
-                appSettings.SensorsWindowWidth = Width;
-                appSettings.Save();
+                SensorSettings sensorSettings = SensorSettings.Instance;
+                sensorSettings.SensorColumnWidth = Columns.SensorColumnWidth;
+                sensorSettings.CurrentColumnWidth = Columns.CurrentColumnWidth;
+                sensorSettings.MinColumnWidth = Columns.MinColumnWidth;
+                sensorSettings.MaxColumnWidth = Columns.MaxColumnWidth;
+                sensorSettings.AverageColumnWidth = Columns.AverageColumnWidth;
+                sensorSettings.Save();
+            }
+            catch (Exception ex)
+            {
+                System.Diagnostics.Debug.WriteLine(ex.Message);
             }
         }
     }

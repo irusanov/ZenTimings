@@ -7,3 +7,5 @@
  - Innstillinger-dialogen er omorganisert for å få plass til lengre oversettelser
  - Driveropprydding navngir nå programmet eller tjenesten som holder InpOut-driveren åpen, og oppdager også tjenester
  - Nytt alternativ for å slå av innlasting av InpOut-driveren; uten den er AOD- og BCLK-funksjonene utilgjengelige
+ - Når Minimer til systemstatusfeltet er på, minimeres Sensorer-vinduet også til statusfeltet og kan vises igjen fra menyen eller ved å klikke på ikonet; størrelsen og plasseringen lagres nå riktig når appen avsluttes fra statusfeltet
+ - Ny Sensorer-knapp ved siden av skjermbildeknappen åpner og lukker Sensorer-vinduet

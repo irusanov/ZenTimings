@@ -7,3 +7,5 @@
  - Boîte de dialogue Options réorganisée pour accueillir des traductions plus longues
  - Le nettoyage du pilote indique maintenant le programme ou le service qui garde le pilote InpOut ouvert, et détecte aussi les services
  - Nouvelle option pour désactiver le chargement du pilote InpOut ; sans lui, les fonctions AOD et BCLK sont indisponibles
+ - Avec l'option Réduire dans la zone de notification activée, la fenêtre Capteurs est aussi réduite dans la zone de notification et peut être réaffichée depuis le menu ou en cliquant sur l'icône ; sa taille et sa position sont désormais enregistrées correctement en quittant depuis la zone de notification
+ - Nouveau bouton Capteurs à côté du bouton de capture d'écran pour ouvrir et fermer la fenêtre Capteurs

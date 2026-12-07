@@ -7,3 +7,5 @@
  - Asetukset-ikkuna järjestetty uudelleen pidempiä käännöksiä varten
  - Ohjaimen siivous nimeää nyt ohjelman tai palvelun, joka pitää InpOut-ohjainta auki, ja tunnistaa myös palvelut
  - Uusi asetus InpOut-ajurin latauksen poistamiseksi käytöstä; ilman sitä AOD- ja BCLK-toiminnot eivät ole käytettävissä
+ - Kun Pienennä ilmaisinalueelle on käytössä, myös Anturit-ikkuna pienenee ilmaisinalueelle ja sen voi palauttaa valikosta tai napsauttamalla kuvaketta; sen koko ja sijainti tallentuvat nyt oikein, kun sovellus suljetaan ilmaisinalueelta
+ - Uusi Anturit-painike kuvakaappauspainikkeen vieressä avaa ja sulkee Anturit-ikkunan

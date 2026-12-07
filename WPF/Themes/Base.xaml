@@ -100,8 +100,10 @@
         <Setter Property="Background" Value="{DynamicResource BottomPanelBackground}" />
     </Style>
 
+    <!--  Toolbar icon buttons: muted until hovered. The dimming is on the button's opacity, so it follows any theme colour  -->
     <Style x:Key="CameraButtonStyle" TargetType="{x:Type Button}">
         <Setter Property="Background" Value="Transparent" />
+        <Setter Property="Opacity" Value="0.6" />
         <Setter Property="Template">
             <Setter.Value>
                 <ControlTemplate TargetType="{x:Type Button}">
@@ -111,6 +113,11 @@
                 </ControlTemplate>
             </Setter.Value>
         </Setter>
+        <Style.Triggers>
+            <Trigger Property="IsMouseOver" Value="True">
+                <Setter Property="Opacity" Value="1" />
+            </Trigger>
+        </Style.Triggers>
     </Style>
 
     <Style

@@ -7,3 +7,5 @@
  - Optionen-Dialog neu angeordnet, damit längere Übersetzungen hineinpassen
  - Die Treiberbereinigung nennt jetzt das Programm oder den Dienst, der den InpOut-Treiber geöffnet hält, und erkennt auch Dienste
  - Neue Option, um das Laden des InpOut-Treibers zu deaktivieren; ohne ihn sind AOD- und BCLK-Funktionen nicht verfügbar
+ - Bei aktivierter Option „In den Infobereich minimieren“ wird auch das Sensorenfenster in den Infobereich minimiert und lässt sich über das Menü oder per Klick auf das Symbol wieder anzeigen; Größe und Position werden beim Beenden aus dem Infobereich nun korrekt gespeichert
+ - Neue Schaltfläche „Sensoren“ neben der Screenshot-Schaltfläche öffnet und schließt das Sensorenfenster

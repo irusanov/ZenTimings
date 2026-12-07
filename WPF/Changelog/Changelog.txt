@@ -7,6 +7,8 @@
  - Options dialog reorganized to fit longer translations
  - The driver cleanup now names the program or service that holds the InpOut driver open, including services
  - New option to disable loading the InpOut driver; AOD and BCLK features are unavailable without it
+ - With Minimize to tray enabled, the Sensors window also minimizes to the tray and can be shown again from the tray menu or by clicking the tray icon; its size and position are now saved correctly when exiting from the tray
+ - New Sensors button next to the screenshot button opens and closes the Sensors window
 
 # v143.754 beta Nov 25, 2026
  - Send debug reports directly from the Debug dialog

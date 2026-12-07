@@ -7,3 +7,5 @@
  - Dialogrutan Alternativ omorganiserad för att rymma längre översättningar
  - Drivrutinsrensningen anger nu programmet eller tjänsten som håller InpOut-drivrutinen öppen och upptäcker även tjänster
  - Nytt alternativ för att stänga av inläsningen av InpOut-drivrutinen; utan den är AOD- och BCLK-funktionerna inte tillgängliga
+ - När Minimera till systemfältet är aktiverat minimeras även fönstret Sensorer till systemfältet och kan visas igen från menyn eller genom att klicka på ikonen; dess storlek och position sparas nu korrekt när appen avslutas från systemfältet
+ - Ny Sensorer-knapp bredvid skärmdumpsknappen öppnar och stänger fönstret Sensorer

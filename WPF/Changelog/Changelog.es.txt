@@ -7,3 +7,5 @@
  - El diálogo de Opciones se reorganizó para dar cabida a traducciones más largas
  - La limpieza del controlador ahora indica el programa o servicio que mantiene abierto el controlador InpOut y también detecta servicios
  - Nueva opción para desactivar la carga del controlador InpOut; sin él, las funciones AOD y BCLK no están disponibles
+ - Con Minimizar a la bandeja activado, la ventana Sensores también se minimiza a la bandeja y se puede mostrar de nuevo desde el menú o haciendo clic en el icono; su tamaño y posición ahora se guardan correctamente al salir desde la bandeja
+ - Nuevo botón Sensores junto al botón de captura de pantalla que abre y cierra la ventana Sensores

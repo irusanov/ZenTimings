@@ -7,3 +7,5 @@
  - Finestra Opzioni riorganizzata per contenere traduzioni più lunghe
  - La pulizia del driver ora indica il programma o il servizio che tiene aperto il driver InpOut e rileva anche i servizi
  - Nuova opzione per disattivare il caricamento del driver InpOut; senza di esso le funzioni AOD e BCLK non sono disponibili
+ - Con Riduci nell'area di notifica attivo, anche la finestra Sensori viene ridotta nell'area di notifica e può essere mostrata di nuovo dal menu o facendo clic sull'icona; dimensione e posizione ora vengono salvate correttamente uscendo dall'area di notifica
+ - Nuovo pulsante Sensori accanto al pulsante degli screenshot che apre e chiude la finestra Sensori

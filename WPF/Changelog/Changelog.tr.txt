@@ -7,3 +7,5 @@
  - Seçenekler penceresi daha uzun çeviriler sığacak şekilde yeniden düzenlendi
  - Sürücü temizliği artık InpOut sürücüsünü açık tutan programı veya hizmeti belirtiyor ve hizmetleri de algılıyor
  - InpOut sürücüsünün yüklenmesini kapatan yeni seçenek; sürücü olmadan AOD ve BCLK özellikleri kullanılamaz
+ - Tepsiye küçült etkinken Sensörler penceresi de tepsiye küçülür ve menüden veya simgeye tıklanarak yeniden gösterilebilir; boyutu ve konumu artık tepsiden çıkılırken doğru kaydedilir
+ - Ekran görüntüsü düğmesinin yanındaki yeni Sensörler düğmesi Sensörler penceresini açar ve kapatır

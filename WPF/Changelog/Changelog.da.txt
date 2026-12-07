@@ -7,3 +7,5 @@
  - Dialogen Indstillinger er omarrangeret, så der er plads til længere oversættelser
  - Driveropryddingen navngiver nu programmet eller tjenesten, der holder InpOut-driveren åben, og registrerer også tjenester
  - Ny indstilling til at slå indlæsning af InpOut-driveren fra; AOD- og BCLK-funktioner er ikke tilgængelige uden den
+ - Når Minimer til systembakken er slået til, minimeres Sensorer-vinduet også til systembakken og kan vises igen fra bakkemenuen eller ved at klikke på ikonet; dets størrelse og placering gemmes nu korrekt, når appen lukkes fra systembakken
+ - Ny Sensorer-knap ved siden af skærmbilledeknappen åbner og lukker Sensorer-vinduet

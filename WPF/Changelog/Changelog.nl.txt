@@ -7,3 +7,5 @@
  - Optiesvenster opnieuw ingedeeld voor langere vertalingen
  - Het opruimen van het stuurprogramma noemt nu het programma of de service die het InpOut-stuurprogramma open houdt en herkent ook services
  - Nieuwe optie om het laden van de InpOut-driver uit te schakelen; zonder de driver zijn de AOD- en BCLK-functies niet beschikbaar
+ - Als Minimaliseren naar systeemvak is ingeschakeld, wordt ook het venster Sensoren naar het systeemvak geminimaliseerd en kan het opnieuw worden getoond via het menu of door op het pictogram te klikken; de grootte en positie worden nu correct opgeslagen bij afsluiten vanuit het systeemvak
+ - Nieuwe knop Sensoren naast de screenshotknop opent en sluit het venster Sensoren

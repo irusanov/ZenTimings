@@ -446,6 +446,7 @@ namespace ZenTimings
             // A debug report is a read-only snapshot: the menu and the screenshot act on the live machine. Module
             // selection needs every channel's timings, which only reports carrying the register dump provide.
             MainMenu.IsEnabled = false;
+            buttonSensors.IsEnabled = false;
         }
 
         private void AddTimingsPanel(MemType memoryType)
@@ -572,6 +573,7 @@ namespace ZenTimings
             notifyIcon.MouseClick += NotifyIcon_MouseClick;
             notifyIcon.ContextMenuStrip = new Forms.ContextMenuStrip();
             notifyIcon.ContextMenuStrip.Items.Add($"{AssemblyProduct} v{AssemblyVersion}", null, OnAppContextMenuItemClick);
+            notifyIcon.ContextMenuStrip.Items.Add(UiText.Get("Sensors"), null, OnSensorsContextMenuItemClick);
             notifyIcon.ContextMenuStrip.Items.Add("-");
             notifyIcon.ContextMenuStrip.Items.Add(UiText.Get("ReportProblem"), null, (object sender, EventArgs e) => ProblemReport.ShowSendDialog(this));
             notifyIcon.ContextMenuStrip.Items.Add(UiText.Get("Exit"), null, (object sender, EventArgs e) => ExitApplication());
@@ -584,12 +586,38 @@ namespace ZenTimings
             WindowState = WindowState.Normal;
         }
 
+        private void OnSensorsContextMenuItemClick(object sender, EventArgs e)
+        {
+            OpenSensorsWindow();
+            UpdateTrayIconVisibility();
+        }
+
+        // The Sensors window hid itself to the tray: the icon has to be there to bring it back.
+        private void SensorsWindow_HiddenToTray(object sender, EventArgs e) => UpdateTrayIconVisibility();
+
+        private bool SensorsHiddenToTray => sensorsWindw != null && sensorsWindw.IsLoaded && sensorsWindw.IsHiddenToTray;
+
+        private void UpdateTrayIconVisibility()
+        {
+            if (_notifyIcon == null)
+                return;
+
+            _notifyIcon.Visible = (WindowState == WindowState.Minimized && settings.MinimizeToTray) || SensorsHiddenToTray;
+        }
+
         private void NotifyIcon_MouseClick(object sender, Forms.MouseEventArgs e)
         {
             if (e.Button == Forms.MouseButtons.Left)
             {
+                // The first click of a double-click already brings the main window back and hides the icon, so a
+                // Sensors window hidden to the tray is restored together with it.
                 WindowState = WindowState.Normal;
                 Activate();
+
+                if (SensorsHiddenToTray)
+                    sensorsWindw.RestoreFromTray();
+
+                UpdateTrayIconVisibility();
             }
 
             // else, default = show context menu
@@ -1797,15 +1825,15 @@ namespace ZenTimings
             {
                 if (settings.MinimizeToTray)
                 {
-                    _notifyIcon.Visible = true;
                     ShowInTaskbar = false;
                 }
             }
             else
             {
-                _notifyIcon.Visible = false;
                 ShowInTaskbar = true;
             }
+
+            UpdateTrayIconVisibility();
 
             MinimizeFootprint();
         }
@@ -2199,17 +2227,23 @@ namespace ZenTimings
                 WindowStartupLocation location = WindowStartupLocation.CenterScreen;
 
                 if (settings.SaveWindowPosition
-                    && settings?.SensorsWindowHeight != 0
-                    && settings?.SensorsWindowWidth != 0
-                    && settings?.SensorsWindowLeft != -1
-                    && settings?.SensorsWindowTop != -1
-                    && IsPositionOnScreen(settings.SensorsWindowLeft, settings.SensorsWindowTop, settings.SensorsWindowWidth, settings.SensorsWindowHeight))
+                    && settings.SensorsWindowHeight > 0
+                    && settings.SensorsWindowWidth > 0)
                 {
-                    location = WindowStartupLocation.Manual;
-                    telemetryWindowLeft = settings.SensorsWindowLeft;
-                    telemetryWindowTop = settings.SensorsWindowTop;
-                    telemetryWindowHeight = settings.SensorsWindowHeight;
-                    telemetryWindowWidth = settings.SensorsWindowWidth;
+                    // The saved size is kept even when the saved position can't be used any more.
+                    telemetryWindowHeight = Math.Min(settings.SensorsWindowHeight, SystemParameters.VirtualScreenHeight);
+                    telemetryWindowWidth = Math.Min(settings.SensorsWindowWidth, SystemParameters.VirtualScreenWidth);
+
+                    // Only part of the window has to be on a screen: a window snapped to a screen edge sits a few pixels
+                    // outside it (invisible resize borders), which a fully-inside check rejected.
+                    if (settings.SensorsWindowLeft != -1
+                        && settings.SensorsWindowTop != -1
+                        && IsWindowUsablyOnScreen(settings.SensorsWindowLeft, settings.SensorsWindowTop, telemetryWindowWidth, telemetryWindowHeight))
+                    {
+                        location = WindowStartupLocation.Manual;
+                        telemetryWindowLeft = settings.SensorsWindowLeft;
+                        telemetryWindowTop = settings.SensorsWindowTop;
+                    }
                 }
 
                 if (sensorsWindw == null || !sensorsWindw.IsLoaded)
@@ -2221,8 +2255,10 @@ namespace ZenTimings
                         WindowStartupLocation = location,
                         Top = telemetryWindowTop,
                         Left = telemetryWindowLeft,
-                        ShowActivated = activate
+                        ShowActivated = activate,
+                        HideToTrayEnabled = _notifyIcon != null
                     };
+                    sensorsWindw.HiddenToTray += SensorsWindow_HiddenToTray;
 
                     // The refresh reads all ASUS WMI sensors only while a window shows them
                     Windows.SensorsWindow shownSensorsWnd = sensorsWindw;
@@ -2237,6 +2273,10 @@ namespace ZenTimings
                     if (startMinimized)
                         sensorsWindw.WindowState = WindowState.Minimized;
                 }
+                else if (sensorsWindw.IsHiddenToTray)
+                {
+                    sensorsWindw.RestoreFromTray();
+                }
                 else
                 {
                     sensorsWindw.Activate();
@@ -2245,6 +2285,19 @@ namespace ZenTimings
             catch (Exception ex)
             {
                 MessageBox.Show(UiText.Format("OpenSensorsFailed", CoreText.For(ex)), UiText.Get("Error"), MessageBoxButton.OK, MessageBoxImage.Error);
+            }
+        }
+
+        private void ButtonSensors_Click(object sender, RoutedEventArgs e)
+        {
+            if (sensorsWindw != null && sensorsWindw.IsLoaded && !sensorsWindw.IsHiddenToTray)
+            {
+                sensorsWindw.Close();
+            }
+            else
+            {
+                OpenSensorsWindow();
+                UpdateTrayIconVisibility();
             }
         }
 
@@ -2286,8 +2339,12 @@ namespace ZenTimings
 
             if (settings.SaveWindowPosition)
             {
-                settings.WindowLeft = Left;
-                settings.WindowTop = Top;
+                // A minimized window reports -32000 for Left/Top, use where it will be restored
+                Rect bounds = WindowState == WindowState.Normal
+                    ? new Rect(Left, Top, Width, Height)
+                    : RestoreBounds;
+                settings.WindowLeft = bounds.Left;
+                settings.WindowTop = bounds.Top;
                 settings.Save();
             }
 
@@ -2382,6 +2439,23 @@ namespace ZenTimings
 
             return left >= virtualLeft && top >= virtualTop &&
                    left + width <= virtualRight && top + height <= virtualBottom;
+        }
+
+        // True when enough of the window is on a screen to grab and move it: its title bar area overlaps the
+        // combined screens, and the top edge is not above them. Small overshoots (snapped windows) are fine.
+        private static bool IsWindowUsablyOnScreen(double left, double top, double width, double height)
+        {
+            const double Tolerance = 16;
+            double virtualLeft = SystemParameters.VirtualScreenLeft;
+            double virtualTop = SystemParameters.VirtualScreenTop;
+            double virtualRight = virtualLeft + SystemParameters.VirtualScreenWidth;
+            double virtualBottom = virtualTop + SystemParameters.VirtualScreenHeight;
+
+            if (top < virtualTop - Tolerance || top > virtualBottom - MinVisibleWindowHeight)
+                return false;
+
+            double visibleWidth = Math.Min(left + width, virtualRight) - Math.Max(left, virtualLeft);
+            return visibleWidth >= Math.Min(MinVisibleWindowWidth, width);
         }
 
         // The smallest part of the window, from its top-left corner, that must be on a screen for a

@@ -7,3 +7,5 @@
  - Opciju dialogs pārkārtots, lai ietilptu garāki tulkojumi
  - Draivera tīrīšana tagad norāda programmu vai pakalpojumu, kas tur atvērtu InpOut draiveri, un atpazīst arī pakalpojumus
  - Jauna opcija InpOut draivera ielādes atspējošanai; bez tā AOD un BCLK funkcijas nav pieejamas
+ - Ja ir ieslēgta minimizēšana uz paziņojumu apgabalu, arī sensoru logs tiek minimizēts uz apgabalu un to var atkal parādīt no izvēlnes vai noklikšķinot uz ikonas; tā izmērs un pozīcija tagad tiek pareizi saglabāti, izejot no paziņojumu apgabala
+ - Jauna poga Sensori blakus ekrānuzņēmuma pogai atver un aizver sensoru logu

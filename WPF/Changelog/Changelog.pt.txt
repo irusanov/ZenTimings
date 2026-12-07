@@ -7,3 +7,5 @@
  - Janela de Opções reorganizada para comportar traduções mais longas
  - A limpeza do driver agora indica o programa ou serviço que mantém o driver InpOut aberto e também deteta serviços
  - Nova opção para desativar o carregamento do driver InpOut; sem ele, as funções AOD e BCLK ficam indisponíveis
+ - Com Minimizar para a bandeja ativado, a janela Sensores também é minimizada para a bandeja e pode ser mostrada novamente pelo menu ou clicando no ícone; o tamanho e a posição agora são guardados corretamente ao sair a partir da bandeja
+ - Novo botão Sensores junto ao botão de captura de ecrã que abre e fecha a janela Sensores

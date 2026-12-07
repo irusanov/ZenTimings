@@ -7,3 +7,5 @@
  - Okno Opcje przeorganizowane, aby zmieściły się dłuższe tłumaczenia
  - Czyszczenie sterownika podaje teraz program lub usługę, która trzyma otwarty sterownik InpOut, i wykrywa także usługi
  - Nowa opcja wyłączająca ładowanie sterownika InpOut; bez niego funkcje AOD i BCLK są niedostępne
+ - Gdy włączona jest opcja Minimalizuj do zasobnika, okno Czujniki również minimalizuje się do zasobnika i można je ponownie pokazać z menu lub kliknięciem ikony; jego rozmiar i położenie są teraz poprawnie zapisywane przy zamykaniu z zasobnika
+ - Nowy przycisk Czujniki obok przycisku zrzutu ekranu otwiera i zamyka okno Czujniki

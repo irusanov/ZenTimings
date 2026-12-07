@@ -7,3 +7,5 @@
  - Dialog Možnosti byl přeuspořádán, aby se vešly delší překlady
  - Úklid ovladače nyní uvádí program nebo službu, která má ovladač InpOut otevřený, a rozpozná i služby
  - Nová volba pro vypnutí načítání ovladače InpOut; bez něj nejsou dostupné funkce AOD a BCLK
+ - Je-li zapnuto Minimalizovat do oznamovací oblasti, okno Senzory se také minimalizuje do oblasti a lze jej znovu zobrazit z nabídky nebo kliknutím na ikonu; jeho velikost a poloha se nyní při ukončení z oznamovací oblasti ukládají správně
+ - Nové tlačítko Senzory vedle tlačítka snímku obrazovky otevírá a zavírá okno Senzory

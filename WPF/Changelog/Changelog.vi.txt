@@ -7,3 +7,5 @@
  - Hộp thoại Tùy chọn được sắp xếp lại để chứa các bản dịch dài hơn
  - Dọn dẹp trình điều khiển giờ nêu tên chương trình hoặc dịch vụ đang giữ trình điều khiển InpOut và cũng phát hiện các dịch vụ
  - Tùy chọn mới để tắt việc tải trình điều khiển InpOut; không có nó, các tính năng AOD và BCLK sẽ không khả dụng
+ - Khi bật Thu nhỏ xuống khay, cửa sổ Cảm biến cũng thu nhỏ xuống khay và có thể hiện lại từ menu khay hoặc bằng cách nhấp vào biểu tượng; kích thước và vị trí của nó giờ được lưu đúng khi thoát từ khay
+ - Nút Cảm biến mới cạnh nút chụp màn hình để mở và đóng cửa sổ Cảm biến

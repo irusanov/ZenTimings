@@ -44,6 +44,7 @@
                     <Grid.ColumnDefinitions>
                         <ColumnDefinition Width="*" />
                         <ColumnDefinition Width="Auto" />
+                        <ColumnDefinition Width="Auto" />
                         <ColumnDefinition Width="20" />
                         <ColumnDefinition Width="3" />
                     </Grid.ColumnDefinitions>
@@ -134,22 +135,42 @@
                             Kind="IconRecord" />
                     </Button>
                     <Button
-                        x:Name="buttonScreenshot"
+                        x:Name="buttonSensors"
                         Grid.Column="2"
                         Width="20"
                         Height="16"
+                        Margin="0,0,4,0"
                         Padding="0"
+                        VerticalAlignment="Center"
+                        BorderThickness="0"
+                        Click="ButtonSensors_Click"
+                        Cursor="Hand"
+                        ForceCursor="True"
+                        Style="{DynamicResource CameraButtonStyle}"
+                        ToolTip="{loc:Text Sensors}">
+                        <controls:AppIcon
+                            Fill="{DynamicResource TextColor}"
+                            IconHeight="16"
+                            IconWidth="16"
+                            Kind="IconSensorsSquare" />
+                    </Button>
+                    <Button
+                        x:Name="buttonScreenshot"
+                        Grid.Column="3"
+                        Width="20"
+                        Height="16"
+                        Padding="0"
+                        VerticalAlignment="Center"
                         BorderThickness="0"
                         Click="ButtonScreenshot_Click"
                         Cursor="Hand"
                         ForceCursor="True"
                         Style="{DynamicResource CameraButtonStyle}">
-                        <Image
-                            Width="16"
-                            Height="16"
-                            HorizontalAlignment="Center"
-                            VerticalAlignment="Center"
-                            Source="{DynamicResource CameraImage}" />
+                        <controls:AppIcon
+                            Fill="{DynamicResource TextColor}"
+                            IconHeight="16"
+                            IconWidth="16"
+                            Kind="IconCamera" />
                     </Button>
                 </Grid>
             </Border>
@@ -188,6 +209,7 @@
                             Padding="0"
                             BorderThickness="0"
                             Click="MotherboardLinkButton_Click"
+                            Opacity="1"
                             Cursor="Hand"
                             ForceCursor="True"
                             Style="{DynamicResource CameraButtonStyle}"

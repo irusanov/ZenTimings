@@ -7,3 +7,5 @@
  - A Beállítások ablak átrendezve, hogy elférjenek a hosszabb fordítások
  - Az illesztőprogram-tisztítás mostantól megnevezi az InpOut illesztőprogramot megnyitva tartó programot vagy szolgáltatást, és a szolgáltatásokat is felismeri
  - Új beállítás az InpOut illesztőprogram betöltésének kikapcsolására; nélküle az AOD és a BCLK funkciók nem érhetők el
+ - Ha be van kapcsolva az Átméretezés tálcára, a Szenzorok ablak is a tálcára kerül, és a menüből vagy az ikonra kattintva újra megjeleníthető; a mérete és a pozíciója mostantól helyesen mentődik, ha a tálcáról lépünk ki
+ - Új Szenzorok gomb a képernyőkép gomb mellett, amely megnyitja és bezárja a Szenzorok ablakot
