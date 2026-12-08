@@ -2478,4 +2478,76 @@ PawnIO 是开源软件：{1}</value>
   <data name="Author" xml:space="preserve">
     <value>作者：{0}</value>
   </data>
+  <data name="SentReports" xml:space="preserve">
+    <value>已发送的调试报告</value>
+  </data>
+  <data name="SentDate" xml:space="preserve">
+    <value>发送时间</value>
+  </data>
+  <data name="OpenReport" xml:space="preserve">
+    <value>打开报告</value>
+  </data>
+  <data name="DeleteReport" xml:space="preserve">
+    <value>删除</value>
+  </data>
+  <data name="SentReportsEmptyTitle" xml:space="preserve">
+    <value>未找到已发送的调试报告</value>
+  </data>
+  <data name="SentReportsEmptyHint" xml:space="preserve">
+    <value>您发送的报告会连同参考 ID、版本、备注和可选的屏幕截图一起保存在此处。</value>
+  </data>
+  <data name="SentReportsDeleteConfirm" xml:space="preserve">
+    <value>要删除报告 {0} 的本地副本吗？已发送给开发者的报告不受影响。</value>
+  </data>
+  <data name="SentReportsActionFailed" xml:space="preserve">
+    <value>操作失败：{0}</value>
+  </data>
+  <data name="SentReportsDeleteConfirmMany" xml:space="preserve">
+    <value>要删除所选报告（数量：{0}）的本地副本吗？已发送给开发者的报告不受影响。</value>
+  </data>
+  <data name="ViewReportInApp" xml:space="preserve">
+    <value>在应用中查看</value>
+  </data>
+  <data name="ReportDetails" xml:space="preserve">
+    <value>详细信息</value>
+  </data>
+  <data name="OpenScreenshot" xml:space="preserve">
+    <value>打开截图</value>
+  </data>
+  <data name="SentReportNoDetails" xml:space="preserve">
+    <value>此报告没有保存详细信息。</value>
+  </data>
+  <data name="ShowDetails" xml:space="preserve">
+    <value>显示详细信息</value>
+  </data>
+  <data name="HideDetails" xml:space="preserve">
+    <value>隐藏详细信息</value>
+  </data>
+  <data name="ReportDescription" xml:space="preserve">
+    <value>描述</value>
+  </data>
+  <data name="ReportEmail" xml:space="preserve">
+    <value>电子邮件</value>
+  </data>
+  <data name="SentReportsSelectedOf" xml:space="preserve">
+    <value>已选择：{0} / {1}</value>
+  </data>
+  <data name="SentReportsSelectedStrip" xml:space="preserve">
+    <value>所选报告：{0}</value>
+  </data>
+  <data name="UserErrorDescription" xml:space="preserve">
+    <value>用户的错误描述</value>
+  </data>
+  <data name="ReportFileSize" xml:space="preserve">
+    <value>报告文件</value>
+  </data>
+  <data name="ScreenshotAttached" xml:space="preserve">
+    <value>已附加 ({0})</value>
+  </data>
+  <data name="SentReportsTotalSorted" xml:space="preserve">
+    <value>本地报告：{0} · 最新的在前</value>
+  </data>
+  <data name="RefreshReports" xml:space="preserve">
+    <value>刷新</value>
+  </data>
 </root>

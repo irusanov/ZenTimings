@@ -1,5 +1,6 @@
 # v143.791 Dec 8, 2026
  - inpoutx64 tanılama iletileri, sürücünün çalışmasından çok güvenliği önceleyecek şekilde güncellendi (bunların makine tarafından üretildiğini ve çevrildiğini, doğru olmayabileceğini unutmayın)
+ - Yeni Yardım > Gönderilen hata ayıklama raporları penceresi gönderilen raporları (kimlik ve tarih) listeler, açar ve yerel kopyalarını siler
  
  789 derlemesindeki tüm değişiklikleri içerir
  - Sürümler artık SignPath Foundation'ın ücretsiz sertifikasıyla kod imzalıdır

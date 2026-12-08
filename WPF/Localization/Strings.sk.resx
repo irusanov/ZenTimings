@@ -2502,4 +2502,76 @@ Aktualizácia bola z bezpečnostných dôvodov zrušená.</value>
   <data name="Author" xml:space="preserve">
     <value>Autor: {0}</value>
   </data>
+  <data name="SentReports" xml:space="preserve">
+    <value>Odoslané ladiace správy</value>
+  </data>
+  <data name="SentDate" xml:space="preserve">
+    <value>Odoslané</value>
+  </data>
+  <data name="OpenReport" xml:space="preserve">
+    <value>Otvoriť správu</value>
+  </data>
+  <data name="DeleteReport" xml:space="preserve">
+    <value>Odstrániť</value>
+  </data>
+  <data name="SentReportsEmptyTitle" xml:space="preserve">
+    <value>Nenašli sa žiadne odoslané ladiace správy</value>
+  </data>
+  <data name="SentReportsEmptyHint" xml:space="preserve">
+    <value>Odoslané správy sa tu ukladajú lokálne spolu s referenčným ID, verziou, poznámkami a voliteľným snímkou obrazovky.</value>
+  </data>
+  <data name="SentReportsDeleteConfirm" xml:space="preserve">
+    <value>Odstrániť lokálnu kópiu správy {0}? Správa, ktorá už bola odoslaná vývojárovi, tým nie je dotknutá.</value>
+  </data>
+  <data name="SentReportsActionFailed" xml:space="preserve">
+    <value>Akcia zlyhala: {0}</value>
+  </data>
+  <data name="SentReportsDeleteConfirmMany" xml:space="preserve">
+    <value>Odstrániť lokálne kópie vybraných správ (počet: {0})? Správy, ktoré už boli odoslané vývojárovi, tým nie sú dotknuté.</value>
+  </data>
+  <data name="ViewReportInApp" xml:space="preserve">
+    <value>Zobraziť v aplikácii</value>
+  </data>
+  <data name="ReportDetails" xml:space="preserve">
+    <value>Podrobnosti</value>
+  </data>
+  <data name="OpenScreenshot" xml:space="preserve">
+    <value>Otvoriť snímku obrazovky</value>
+  </data>
+  <data name="SentReportNoDetails" xml:space="preserve">
+    <value>Pre túto správu neboli uložené žiadne podrobnosti.</value>
+  </data>
+  <data name="ShowDetails" xml:space="preserve">
+    <value>Zobraziť podrobnosti</value>
+  </data>
+  <data name="HideDetails" xml:space="preserve">
+    <value>Skryť podrobnosti</value>
+  </data>
+  <data name="ReportDescription" xml:space="preserve">
+    <value>Popis</value>
+  </data>
+  <data name="ReportEmail" xml:space="preserve">
+    <value>E-mail</value>
+  </data>
+  <data name="SentReportsSelectedOf" xml:space="preserve">
+    <value>Vybrané: {0} z {1}</value>
+  </data>
+  <data name="SentReportsSelectedStrip" xml:space="preserve">
+    <value>Vybrané správy: {0}</value>
+  </data>
+  <data name="UserErrorDescription" xml:space="preserve">
+    <value>Popis chyby od používateľa</value>
+  </data>
+  <data name="ReportFileSize" xml:space="preserve">
+    <value>Súbor správy</value>
+  </data>
+  <data name="ScreenshotAttached" xml:space="preserve">
+    <value>Priložená ({0})</value>
+  </data>
+  <data name="SentReportsTotalSorted" xml:space="preserve">
+    <value>Lokálne správy: {0} · najnovšie prvé</value>
+  </data>
+  <data name="RefreshReports" xml:space="preserve">
+    <value>Obnoviť</value>
+  </data>
 </root>

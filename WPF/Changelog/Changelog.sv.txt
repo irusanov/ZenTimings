@@ -1,5 +1,6 @@
 # v143.791 Dec 8, 2026
  - Diagnosmeddelandena för inpoutx64 har uppdaterats för att prioritera säkerhet framför att få drivrutinen att fungera (observera att de är maskingenererade och maskinöversatta och kanske inte är korrekta)
+ - Nytt fönster Hjälp > Skickade felsökningsrapporter visar de skickade rapporterna (ID och datum), öppnar dem och tar bort deras lokala kopior
  
  Innehåller alla ändringar från build 789
  - Utgåvor kodsigneras nu med ett kostnadsfritt certifikat från SignPath Foundation

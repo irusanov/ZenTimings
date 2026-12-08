@@ -2478,4 +2478,76 @@ De update is om veiligheidsredenen geannuleerd.</value>
   <data name="Author" xml:space="preserve">
     <value>Auteur: {0}</value>
   </data>
+  <data name="SentReports" xml:space="preserve">
+    <value>Verzonden foutopsporingsrapporten</value>
+  </data>
+  <data name="SentDate" xml:space="preserve">
+    <value>Verzonden</value>
+  </data>
+  <data name="OpenReport" xml:space="preserve">
+    <value>Rapport openen</value>
+  </data>
+  <data name="DeleteReport" xml:space="preserve">
+    <value>Verwijderen</value>
+  </data>
+  <data name="SentReportsEmptyTitle" xml:space="preserve">
+    <value>Geen verzonden foutrapporten gevonden</value>
+  </data>
+  <data name="SentReportsEmptyHint" xml:space="preserve">
+    <value>Rapporten die u verzendt, worden hier lokaal opgeslagen met hun referentie-ID, versie, notities en optionele schermafbeelding.</value>
+  </data>
+  <data name="SentReportsDeleteConfirm" xml:space="preserve">
+    <value>De lokale kopie van rapport {0} verwijderen? Het rapport dat al naar de ontwikkelaar is verzonden, blijft ongewijzigd.</value>
+  </data>
+  <data name="SentReportsActionFailed" xml:space="preserve">
+    <value>De actie is mislukt: {0}</value>
+  </data>
+  <data name="SentReportsDeleteConfirmMany" xml:space="preserve">
+    <value>De lokale kopieën van de geselecteerde rapporten verwijderen (aantal: {0})? Rapporten die al naar de ontwikkelaar zijn verzonden, blijven ongewijzigd.</value>
+  </data>
+  <data name="ViewReportInApp" xml:space="preserve">
+    <value>Weergeven in app</value>
+  </data>
+  <data name="ReportDetails" xml:space="preserve">
+    <value>Details</value>
+  </data>
+  <data name="OpenScreenshot" xml:space="preserve">
+    <value>Schermafbeelding openen</value>
+  </data>
+  <data name="SentReportNoDetails" xml:space="preserve">
+    <value>Voor dit rapport zijn geen details opgeslagen.</value>
+  </data>
+  <data name="ShowDetails" xml:space="preserve">
+    <value>Details tonen</value>
+  </data>
+  <data name="HideDetails" xml:space="preserve">
+    <value>Details verbergen</value>
+  </data>
+  <data name="ReportDescription" xml:space="preserve">
+    <value>Beschrijving</value>
+  </data>
+  <data name="ReportEmail" xml:space="preserve">
+    <value>E-mail</value>
+  </data>
+  <data name="SentReportsSelectedOf" xml:space="preserve">
+    <value>Geselecteerd: {0} van {1}</value>
+  </data>
+  <data name="SentReportsSelectedStrip" xml:space="preserve">
+    <value>Geselecteerde rapporten: {0}</value>
+  </data>
+  <data name="UserErrorDescription" xml:space="preserve">
+    <value>Foutbeschrijving van de gebruiker</value>
+  </data>
+  <data name="ReportFileSize" xml:space="preserve">
+    <value>Rapportbestand</value>
+  </data>
+  <data name="ScreenshotAttached" xml:space="preserve">
+    <value>Bijgevoegd ({0})</value>
+  </data>
+  <data name="SentReportsTotalSorted" xml:space="preserve">
+    <value>Lokale rapporten: {0} · nieuwste eerst</value>
+  </data>
+  <data name="RefreshReports" xml:space="preserve">
+    <value>Vernieuwen</value>
+  </data>
 </root>

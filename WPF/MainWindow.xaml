@@ -108,6 +108,7 @@
                             <MenuItem Click="AboutToolStripMenuItem_Click" Header="{loc:Text AboutMenu}" />
                             <MenuItem Click="MenuItem_Click_5" Header="{loc:Text Changelog}" />
                             <MenuItem Click="ReportProblemMenuItem_Click" Header="{loc:Text ReportProblemMenu}" />
+                            <MenuItem Click="SentReportsMenuItem_Click" Header="{loc:Text SentReports}" />
                             <Separator Foreground="{DynamicResource PanelBackground}" />
                             <MenuItem Click="MenuItem_Click_2" Header="Discord" />
                             <MenuItem Click="MenuItem_Click_3" Header="GitHub" />

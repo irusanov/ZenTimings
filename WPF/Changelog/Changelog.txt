@@ -1,5 +1,6 @@
 # v143.791 Dec 8, 2026
  - Update inpoutx64 diagnostic messages to favor security over getting the driver working (please note these are machine generated and translated and might not be accurate)
+ - New Help > Sent debug reports window lists the debug reports you have sent (ID and date), opens them and deletes their local copies
  
  Includes all changes from build 789
  - Releases are now code-signed with a free certificate from SignPath Foundation

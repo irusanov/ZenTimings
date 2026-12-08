@@ -1,5 +1,6 @@
 # v143.791 Dec 8, 2026
  - inpoutx64-diagnostiikkaviestit on päivitetty asettamaan tietoturva ohjaimen toimimista tärkeämmäksi (huomaa, että ne on tuotettu ja käännetty koneellisesti, eivätkä ne välttämättä ole tarkkoja)
+ - Uusi Ohje > Lähetetyt virheenkorjausraportit -ikkuna listaa lähetetyt raportit (tunnus ja päivämäärä), avaa ne ja poistaa niiden paikalliset kopiot
  
  Sisältää kaikki koontiversion 789 muutokset
  - Julkaisut allekirjoitetaan nyt SignPath Foundationin ilmaisella varmenteella

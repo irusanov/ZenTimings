@@ -1,5 +1,6 @@
 # v143.791 Dec 8, 2026
  - Los mensajes de diagnóstico de inpoutx64 se han actualizado para priorizar la seguridad sobre lograr que el controlador funcione (tenga en cuenta que se generan y traducen automáticamente y pueden no ser exactos)
+ - Nueva ventana Ayuda > Informes de depuración enviados: muestra los informes enviados (ID y fecha), los abre y elimina sus copias locales
  
  Incluye todos los cambios de la compilación 789
  - Las versiones ahora están firmadas con un certificado gratuito de SignPath Foundation

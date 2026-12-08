@@ -1,5 +1,6 @@
 # v143.791 Dec 8, 2026
  - De diagnoseberichten van inpoutx64 zijn bijgewerkt om veiligheid boven het werkend krijgen van het stuurprogramma te stellen (let op: ze zijn machinaal gegenereerd en vertaald en kunnen onnauwkeurig zijn)
+ - Nieuw venster Help > Verzonden foutopsporingsrapporten toont de verzonden rapporten (ID en datum), opent ze en verwijdert hun lokale kopieën
  
  Bevat alle wijzigingen uit build 789
  - Releases zijn nu ondertekend met een gratis certificaat van SignPath Foundation

@@ -2478,4 +2478,76 @@ ZenTimings를 다시 설치하고 모든 파일을 한 폴더에 두세요. 문�
   <data name="Author" xml:space="preserve">
     <value>제작자: {0}</value>
   </data>
+  <data name="SentReports" xml:space="preserve">
+    <value>보낸 디버그 보고서</value>
+  </data>
+  <data name="SentDate" xml:space="preserve">
+    <value>보낸 시간</value>
+  </data>
+  <data name="OpenReport" xml:space="preserve">
+    <value>보고서 열기</value>
+  </data>
+  <data name="DeleteReport" xml:space="preserve">
+    <value>삭제</value>
+  </data>
+  <data name="SentReportsEmptyTitle" xml:space="preserve">
+    <value>전송된 디버그 보고서가 없습니다</value>
+  </data>
+  <data name="SentReportsEmptyHint" xml:space="preserve">
+    <value>전송한 보고서는 참조 ID, 버전, 메모 및 선택적 스크린샷과 함께 이곳에 로컬로 저장됩니다.</value>
+  </data>
+  <data name="SentReportsDeleteConfirm" xml:space="preserve">
+    <value>보고서 {0}의 로컬 사본을 삭제할까요? 이미 개발자에게 전송된 보고서에는 영향이 없습니다.</value>
+  </data>
+  <data name="SentReportsActionFailed" xml:space="preserve">
+    <value>작업에 실패했습니다: {0}</value>
+  </data>
+  <data name="SentReportsDeleteConfirmMany" xml:space="preserve">
+    <value>선택한 보고서(개수: {0})의 로컬 사본을 삭제할까요? 이미 개발자에게 전송된 보고서에는 영향이 없습니다.</value>
+  </data>
+  <data name="ViewReportInApp" xml:space="preserve">
+    <value>앱에서 보기</value>
+  </data>
+  <data name="ReportDetails" xml:space="preserve">
+    <value>세부 정보</value>
+  </data>
+  <data name="OpenScreenshot" xml:space="preserve">
+    <value>스크린샷 열기</value>
+  </data>
+  <data name="SentReportNoDetails" xml:space="preserve">
+    <value>이 보고서에 저장된 세부 정보가 없습니다.</value>
+  </data>
+  <data name="ShowDetails" xml:space="preserve">
+    <value>세부 정보 표시</value>
+  </data>
+  <data name="HideDetails" xml:space="preserve">
+    <value>세부 정보 숨기기</value>
+  </data>
+  <data name="ReportDescription" xml:space="preserve">
+    <value>설명</value>
+  </data>
+  <data name="ReportEmail" xml:space="preserve">
+    <value>이메일</value>
+  </data>
+  <data name="SentReportsSelectedOf" xml:space="preserve">
+    <value>선택됨: {0} / {1}</value>
+  </data>
+  <data name="SentReportsSelectedStrip" xml:space="preserve">
+    <value>선택한 보고서: {0}</value>
+  </data>
+  <data name="UserErrorDescription" xml:space="preserve">
+    <value>사용자 오류 설명</value>
+  </data>
+  <data name="ReportFileSize" xml:space="preserve">
+    <value>보고서 파일</value>
+  </data>
+  <data name="ScreenshotAttached" xml:space="preserve">
+    <value>첨부됨 ({0})</value>
+  </data>
+  <data name="SentReportsTotalSorted" xml:space="preserve">
+    <value>로컬 보고서: {0} · 최신순</value>
+  </data>
+  <data name="RefreshReports" xml:space="preserve">
+    <value>새로 고침</value>
+  </data>
 </root>

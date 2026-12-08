@@ -1,5 +1,6 @@
 # v143.791 Dec 8, 2026
  - Die inpoutx64-Diagnosemeldungen wurden aktualisiert und gewichten Sicherheit höher als die Lauffähigkeit des Treibers (bitte beachten: Sie sind maschinell erzeugt und übersetzt und möglicherweise nicht korrekt)
+ - Neues Fenster Hilfe > Gesendete Debug-Berichte listet die gesendeten Berichte (ID und Datum) auf, öffnet sie und löscht ihre lokalen Kopien
  
  Enthält alle Änderungen aus Build 789
  - Releases sind jetzt mit einem kostenlosen Zertifikat der SignPath Foundation code-signiert

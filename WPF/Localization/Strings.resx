@@ -2559,4 +2559,76 @@ The update has been cancelled for security reasons.</value>
   <data name="Author" xml:space="preserve">
     <value>Author: {0}</value>
   </data>
+  <data name="SentReports" xml:space="preserve">
+    <value>Sent debug reports</value>
+  </data>
+  <data name="SentDate" xml:space="preserve">
+    <value>Sent</value>
+  </data>
+  <data name="OpenReport" xml:space="preserve">
+    <value>Open report</value>
+  </data>
+  <data name="DeleteReport" xml:space="preserve">
+    <value>Delete</value>
+  </data>
+  <data name="SentReportsEmptyTitle" xml:space="preserve">
+    <value>No sent debug reports found</value>
+  </data>
+  <data name="SentReportsEmptyHint" xml:space="preserve">
+    <value>Reports you send are stored locally here with their reference ID, version, notes and optional screenshot.</value>
+  </data>
+  <data name="SentReportsDeleteConfirm" xml:space="preserve">
+    <value>Delete the local copy of report {0}? The report already sent to the developer is not affected.</value>
+  </data>
+  <data name="SentReportsActionFailed" xml:space="preserve">
+    <value>The action failed: {0}</value>
+  </data>
+  <data name="SentReportsDeleteConfirmMany" xml:space="preserve">
+    <value>Delete the local copies of the selected reports (count: {0})? Reports already sent to the developer are not affected.</value>
+  </data>
+  <data name="ViewReportInApp" xml:space="preserve">
+    <value>View in app</value>
+  </data>
+  <data name="ReportDetails" xml:space="preserve">
+    <value>Details</value>
+  </data>
+  <data name="OpenScreenshot" xml:space="preserve">
+    <value>Open screenshot</value>
+  </data>
+  <data name="SentReportNoDetails" xml:space="preserve">
+    <value>No details were saved for this report.</value>
+  </data>
+  <data name="ShowDetails" xml:space="preserve">
+    <value>Show details</value>
+  </data>
+  <data name="HideDetails" xml:space="preserve">
+    <value>Hide details</value>
+  </data>
+  <data name="ReportDescription" xml:space="preserve">
+    <value>Description</value>
+  </data>
+  <data name="ReportEmail" xml:space="preserve">
+    <value>Email</value>
+  </data>
+  <data name="SentReportsSelectedOf" xml:space="preserve">
+    <value>Selected: {0} of {1}</value>
+  </data>
+  <data name="SentReportsSelectedStrip" xml:space="preserve">
+    <value>Selected reports: {0}</value>
+  </data>
+  <data name="UserErrorDescription" xml:space="preserve">
+    <value>User error description</value>
+  </data>
+  <data name="ReportFileSize" xml:space="preserve">
+    <value>Report file</value>
+  </data>
+  <data name="ScreenshotAttached" xml:space="preserve">
+    <value>Attached ({0})</value>
+  </data>
+  <data name="SentReportsTotalSorted" xml:space="preserve">
+    <value>Local reports: {0} · sorted newest first</value>
+  </data>
+  <data name="RefreshReports" xml:space="preserve">
+    <value>Refresh</value>
+  </data>
 </root>

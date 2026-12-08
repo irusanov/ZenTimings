@@ -1,5 +1,6 @@
 # v143.791 Dec 8, 2026
  - inpoutx64 diagnostikas ziņojumi atjaunināti, lai drošību izvirzītu augstāk par draivera darbināšanu (lūdzu, ņemiet vērā, ka tie ir ģenerēti un tulkoti automātiski un var būt neprecīzi)
+ - Jauns logs Palīdzība > Nosūtītie atkļūdošanas pārskati rāda nosūtītos pārskatus (ID un datums), atver tos un dzēš to vietējās kopijas
  
  Iekļauj visas izmaiņas no būves 789
  - Laidieni tagad ir parakstīti ar SignPath Foundation bezmaksas sertifikātu

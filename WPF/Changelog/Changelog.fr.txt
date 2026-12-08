@@ -1,5 +1,6 @@
 # v143.791 Dec 8, 2026
  - Les messages de diagnostic d'inpoutx64 ont été mis à jour pour privilégier la sécurité plutôt que le fonctionnement du pilote (veuillez noter qu'ils sont générés et traduits automatiquement et peuvent être inexacts)
+ - Nouvelle fenêtre Aide > Rapports de débogage envoyés : liste les rapports envoyés (ID et date), les ouvre et supprime leurs copies locales
  
  Inclut toutes les modifications de la version 789
  - Les versions sont désormais signées avec un certificat gratuit de SignPath Foundation

@@ -1,5 +1,6 @@
 # v143.791 Dec 8, 2026
  - Diagnostické zprávy inpoutx64 byly upraveny tak, aby upřednostňovaly bezpečnost před zprovozněním ovladače (upozornění: jsou generovány a překládány strojově a nemusí být přesné)
+ - Nové okno Nápověda > Odeslané ladicí zprávy zobrazuje odeslané zprávy (ID a datum), otevírá je a maže jejich místní kopie
  
  Zahrnuje všechny změny ze sestavení 789
  - Vydání jsou nyní podepsána kódem pomocí bezplatného certifikátu od SignPath Foundation

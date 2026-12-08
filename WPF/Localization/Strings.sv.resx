@@ -2478,4 +2478,76 @@ Uppdateringen har avbrutits av säkerhetsskäl.</value>
   <data name="Author" xml:space="preserve">
     <value>Upphovsman: {0}</value>
   </data>
+  <data name="SentReports" xml:space="preserve">
+    <value>Skickade felsökningsrapporter</value>
+  </data>
+  <data name="SentDate" xml:space="preserve">
+    <value>Skickad</value>
+  </data>
+  <data name="OpenReport" xml:space="preserve">
+    <value>Öppna rapport</value>
+  </data>
+  <data name="DeleteReport" xml:space="preserve">
+    <value>Ta bort</value>
+  </data>
+  <data name="SentReportsEmptyTitle" xml:space="preserve">
+    <value>Inga skickade felrapporter hittades</value>
+  </data>
+  <data name="SentReportsEmptyHint" xml:space="preserve">
+    <value>Rapporter du skickar lagras lokalt här med referens-ID, version, anteckningar och eventuell skärmdump.</value>
+  </data>
+  <data name="SentReportsDeleteConfirm" xml:space="preserve">
+    <value>Vill du ta bort den lokala kopian av rapport {0}? Rapporten som redan skickats till utvecklaren påverkas inte.</value>
+  </data>
+  <data name="SentReportsActionFailed" xml:space="preserve">
+    <value>Åtgärden misslyckades: {0}</value>
+  </data>
+  <data name="SentReportsDeleteConfirmMany" xml:space="preserve">
+    <value>Vill du ta bort de lokala kopiorna av de valda rapporterna (antal: {0})? Rapporter som redan skickats till utvecklaren påverkas inte.</value>
+  </data>
+  <data name="ViewReportInApp" xml:space="preserve">
+    <value>Visa i appen</value>
+  </data>
+  <data name="ReportDetails" xml:space="preserve">
+    <value>Detaljer</value>
+  </data>
+  <data name="OpenScreenshot" xml:space="preserve">
+    <value>Öppna skärmbild</value>
+  </data>
+  <data name="SentReportNoDetails" xml:space="preserve">
+    <value>Inga detaljer sparades för den här rapporten.</value>
+  </data>
+  <data name="ShowDetails" xml:space="preserve">
+    <value>Visa detaljer</value>
+  </data>
+  <data name="HideDetails" xml:space="preserve">
+    <value>Dölj detaljer</value>
+  </data>
+  <data name="ReportDescription" xml:space="preserve">
+    <value>Beskrivning</value>
+  </data>
+  <data name="ReportEmail" xml:space="preserve">
+    <value>E-post</value>
+  </data>
+  <data name="SentReportsSelectedOf" xml:space="preserve">
+    <value>Valda: {0} av {1}</value>
+  </data>
+  <data name="SentReportsSelectedStrip" xml:space="preserve">
+    <value>Valda rapporter: {0}</value>
+  </data>
+  <data name="UserErrorDescription" xml:space="preserve">
+    <value>Användarens felbeskrivning</value>
+  </data>
+  <data name="ReportFileSize" xml:space="preserve">
+    <value>Rapportfil</value>
+  </data>
+  <data name="ScreenshotAttached" xml:space="preserve">
+    <value>Bifogad ({0})</value>
+  </data>
+  <data name="SentReportsTotalSorted" xml:space="preserve">
+    <value>Lokala rapporter: {0} · senaste först</value>
+  </data>
+  <data name="RefreshReports" xml:space="preserve">
+    <value>Uppdatera</value>
+  </data>
 </root>

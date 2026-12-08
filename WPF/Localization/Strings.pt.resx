@@ -2478,4 +2478,76 @@ A atualização foi cancelada por motivos de segurança.</value>
   <data name="Author" xml:space="preserve">
     <value>Autor: {0}</value>
   </data>
+  <data name="SentReports" xml:space="preserve">
+    <value>Relatórios de depuração enviados</value>
+  </data>
+  <data name="SentDate" xml:space="preserve">
+    <value>Enviado</value>
+  </data>
+  <data name="OpenReport" xml:space="preserve">
+    <value>Abrir relatório</value>
+  </data>
+  <data name="DeleteReport" xml:space="preserve">
+    <value>Eliminar</value>
+  </data>
+  <data name="SentReportsEmptyTitle" xml:space="preserve">
+    <value>Nenhum relatório de depuração enviado encontrado</value>
+  </data>
+  <data name="SentReportsEmptyHint" xml:space="preserve">
+    <value>Os relatórios que envia são guardados localmente aqui com o ID de referência, versão, notas e captura de ecrã opcional.</value>
+  </data>
+  <data name="SentReportsDeleteConfirm" xml:space="preserve">
+    <value>Eliminar a cópia local do relatório {0}? O relatório já enviado ao programador não é afetado.</value>
+  </data>
+  <data name="SentReportsActionFailed" xml:space="preserve">
+    <value>A ação falhou: {0}</value>
+  </data>
+  <data name="SentReportsDeleteConfirmMany" xml:space="preserve">
+    <value>Eliminar as cópias locais dos relatórios selecionados (quantidade: {0})? Os relatórios já enviados ao programador não são afetados.</value>
+  </data>
+  <data name="ViewReportInApp" xml:space="preserve">
+    <value>Ver na aplicação</value>
+  </data>
+  <data name="ReportDetails" xml:space="preserve">
+    <value>Detalhes</value>
+  </data>
+  <data name="OpenScreenshot" xml:space="preserve">
+    <value>Abrir captura de ecrã</value>
+  </data>
+  <data name="SentReportNoDetails" xml:space="preserve">
+    <value>Não foram guardados detalhes deste relatório.</value>
+  </data>
+  <data name="ShowDetails" xml:space="preserve">
+    <value>Mostrar detalhes</value>
+  </data>
+  <data name="HideDetails" xml:space="preserve">
+    <value>Ocultar detalhes</value>
+  </data>
+  <data name="ReportDescription" xml:space="preserve">
+    <value>Descrição</value>
+  </data>
+  <data name="ReportEmail" xml:space="preserve">
+    <value>E-mail</value>
+  </data>
+  <data name="SentReportsSelectedOf" xml:space="preserve">
+    <value>Selecionados: {0} de {1}</value>
+  </data>
+  <data name="SentReportsSelectedStrip" xml:space="preserve">
+    <value>Relatórios selecionados: {0}</value>
+  </data>
+  <data name="UserErrorDescription" xml:space="preserve">
+    <value>Descrição do erro pelo utilizador</value>
+  </data>
+  <data name="ReportFileSize" xml:space="preserve">
+    <value>Ficheiro do relatório</value>
+  </data>
+  <data name="ScreenshotAttached" xml:space="preserve">
+    <value>Anexada ({0})</value>
+  </data>
+  <data name="SentReportsTotalSorted" xml:space="preserve">
+    <value>Relatórios locais: {0} · mais recentes primeiro</value>
+  </data>
+  <data name="RefreshReports" xml:space="preserve">
+    <value>Atualizar</value>
+  </data>
 </root>

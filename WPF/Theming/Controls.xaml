@@ -176,7 +176,8 @@
                 <Setter Property="BorderBrush" Value="{DynamicResource {x:Static t:ThemeBrushes.AccentHoverBrush}}" />
             </Trigger>
             <Trigger Property="IsEnabled" Value="False">
-                <Setter Property="Foreground" Value="{DynamicResource {x:Static t:ThemeBrushes.DisabledForegroundBrush}}" />
+                <Setter Property="Foreground" Value="{DynamicResource {x:Static t:ThemeBrushes.AccentForegroundBrush}}" />
+                <Setter Property="Opacity" Value="0.4" />
                 <Setter Property="Background" Value="{DynamicResource {x:Static t:ThemeBrushes.AccentBrush}}" />
                 <Setter Property="BorderBrush" Value="{DynamicResource {x:Static t:ThemeBrushes.AccentBrush}}" />
             </Trigger>
@@ -207,7 +208,8 @@
                 <Setter Property="BorderBrush" Value="{DynamicResource {x:Static t:ThemeBrushes.WarningHoverBrush}}" />
             </Trigger>
             <Trigger Property="IsEnabled" Value="False">
-                <Setter Property="Foreground" Value="{DynamicResource {x:Static t:ThemeBrushes.DisabledForegroundBrush}}" />
+                <Setter Property="Foreground" Value="{DynamicResource {x:Static t:ThemeBrushes.WarningForegroundBrush}}" />
+                <Setter Property="Opacity" Value="0.4" />
                 <Setter Property="Background" Value="{DynamicResource {x:Static t:ThemeBrushes.WarningBrush}}" />
                 <Setter Property="BorderBrush" Value="{DynamicResource {x:Static t:ThemeBrushes.WarningBrush}}" />
             </Trigger>
@@ -238,7 +240,8 @@
                 <Setter Property="BorderBrush" Value="{DynamicResource {x:Static t:ThemeBrushes.ErrorHoverBrush}}" />
             </Trigger>
             <Trigger Property="IsEnabled" Value="False">
-                <Setter Property="Foreground" Value="{DynamicResource {x:Static t:ThemeBrushes.DisabledForegroundBrush}}" />
+                <Setter Property="Foreground" Value="{DynamicResource {x:Static t:ThemeBrushes.ErrorForegroundBrush}}" />
+                <Setter Property="Opacity" Value="0.4" />
                 <Setter Property="Background" Value="{DynamicResource {x:Static t:ThemeBrushes.ErrorBrush}}" />
                 <Setter Property="BorderBrush" Value="{DynamicResource {x:Static t:ThemeBrushes.ErrorBrush}}" />
             </Trigger>
