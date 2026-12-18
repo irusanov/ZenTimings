@@ -249,7 +249,7 @@ namespace ZenTimings.Export
                 .Add("pawnio_version", Text($"{DriverHelper.Version}"))
                 .Add("advanced_mode", settings.AdvancedMode)
                 .Add("auto_refresh", source.AutoRefreshActive)
-                .Add("auto_refresh_interval_ms", settings.AutoRefreshInterval);
+                .Add("auto_refresh_interval_ms", source.RefreshIntervalMs ?? settings.AutoRefreshInterval);
         }
 
         private SnapshotObject BuildExportInfo()
