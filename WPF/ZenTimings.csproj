@@ -130,6 +130,8 @@
     <Compile Include="Utils\VisualCapture.cs" />
     <Compile Include="Utils\ClipboardUtils.cs" />
     <Compile Include="Export\LiveSnapshot.cs" />
+    <Compile Include="Export\SnapshotPipe.cs" />
+    <Compile Include="MainWindow.SnapshotPipe.cs" />
     <Compile Include="Export\SnapshotBuilder.cs" />
     <Compile Include="Export\SnapshotObject.cs" />
     <Compile Include="Export\SnapshotOptions.cs" />

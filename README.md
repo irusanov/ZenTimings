@@ -2,6 +2,9 @@
 
 ![ZenTimings](screenshot.png "ZenTimings")
 
+Windows automation clients can request a one-time timings snapshot and poll the latest live readings using the
+[optional local snapshot pipe](SNAPSHOT_PIPE.md).
+
 ### Projects used  
 [Adonis UI (github)](https://benruehl.github.io/adonis-ui/)  
 [RTCSharp (github)](https://github.com/tomrus88/RTCSharp)  

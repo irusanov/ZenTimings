@@ -22,7 +22,7 @@ namespace ZenTimings.Windows
     {
         internal readonly AppSettings appSettings = AppSettings.Instance;
         internal readonly SystemInfo _systemInfo = CpuSingleton.Instance.systemInfo;
-        private readonly DispatcherTimer timerInstance;
+        private readonly Action<bool> setGuiRefresh;
         private DispatcherTimer notificationTimer;
         private Theme _Theme;
         private readonly bool _AdvancedMode;
@@ -31,9 +31,9 @@ namespace ZenTimings.Windows
         private readonly int _CornerRadius;
         private readonly MainViewModel _mainViewModel;
 
-        public OptionsDialog(DispatcherTimer timer, MainViewModel mainViewModel)
+        public OptionsDialog(Action<bool> setGuiRefresh, MainViewModel mainViewModel)
         {
-            timerInstance = timer;
+            this.setGuiRefresh = setGuiRefresh;
             _mainViewModel = mainViewModel;
             _Theme = appSettings.AppTheme;
             _AdvancedMode = appSettings.AdvancedMode;
@@ -316,16 +316,10 @@ namespace ZenTimings.Windows
             appSettings.Save();
             _mainViewModel.RefreshSensors();
 
-            timerInstance.Interval = TimeSpan.FromMilliseconds(appSettings.AutoRefreshInterval);
             _Theme = appSettings.AppTheme;
 
             if (checkBoxAutoRefresh.IsEnabled)
-            {
-                if (appSettings.AutoRefresh && !timerInstance.IsEnabled)
-                    timerInstance.Start();
-                else if (!appSettings.AutoRefresh && timerInstance.IsEnabled)
-                    timerInstance.Stop();
-            }
+                setGuiRefresh(appSettings.AutoRefresh);
 
             var restartRequired = _AdvancedMode != appSettings.AdvancedMode ||
                                    _ImpedanceTableSource != appSettings.ImpedanceTableSrc ||

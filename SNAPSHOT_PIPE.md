@@ -1,0 +1,47 @@
+# Local snapshot pipe
+
+Start the WPF app with `ZenTimings.exe --snapshot-pipe`. Once its live window has loaded, a client can connect to
+`\\.\pipe\ZenTimings.Snapshot.<PID>`. Use the PID of the ZenTimings instance you started or selected. If an existing
+single-instance copy was started without this option, enable the pipe on its next launch. The live file exporter can
+remain off. One automation client owns the connection at a time.
+
+## Requests
+
+Both directions use a four-byte little-endian byte count followed by that many UTF-8 bytes, without a BOM or a
+terminating newline. Requests are at most 256 bytes, case-sensitive ASCII. Each request receives one JSON document.
+Clients should bound their connection and read timeouts. EOF releases the session. An invalid frame closes the
+connection. A valid command that cannot be fulfilled returns an `error` string.
+
+| Request | Reply |
+|---|---|
+| `TIMINGS` | A shareable `zentimings.snapshot` with cached applied timings for the available DCTs. This works before configuring live readings. `busy` means another refresh or snapshot owns the data, so try again shortly. Check the snapshot’s `unavailable` list and actual timings. Its generation time describes serialization. |
+| `CONFIGURE 2000 dimm,power_table` | Replaces this client's subscription and returns `instance_id` and the effective hardware timer `interval_ms`. Request 1000–60000 ms and any comma-separated selection of `dimm`, `power_table`, `sensors`. Hardware and enabled devices determine the readings available in each group. Live sampling requires Advanced Mode. |
+| `LATEST` | Returns `awaiting_refresh` until the first completed pass for this configuration. Subsequent reads return the latest immutable JSON with `snapshot`, `refresh` and effective `interval_ms`. The snapshot contains only the requested reading groups and their metadata. |
+| `RELEASE` | Returns `{"ok":true}`. The connection can request fresh timings or configure another run. Disconnecting also releases the subscription. |
+
+The GUI and live client share the hardware timer. While both request updates, the shorter interval wins. The live
+request can keep the sampler active while the GUI is minimized or Auto Refresh is off. On release, the GUI again owns
+its cadence. Configuration never writes the GUI settings or Live Snapshot preferences. Timings and live responses omit
+serial numbers and raw dumps.
+
+An example `refresh` object from a live reply is
+
+```json
+{"instance_id":"6ffa0399-1ae6-4a20-9084-dbf9e49de389","sequence":42,"completed_at_unix_ms":1797572425560}
+```
+
+The sequence advances on each completed hardware pass, including when all values stay the same. Repeated polls of
+one pass return identical metadata. Compare sequences only within the same instance ID. A skipped timer tick cannot
+advance the sequence. The timestamp dates the end of the hardware pass. Individual chips can convert more slowly.
+
+## Local access
+
+The pipe accepts only connections originating on the same machine and grants access to the Windows account running ZenTimings,
+including a local client launched via Windows remoting. To allow a second local
+session under a different identity, the launcher can also pass `--snapshot-pipe-reader=<account SID>`. Use the intended
+user or group SID. The grant lasts for this process. The client needs read/write data access; connecting to a selected
+provider does not require the client to expose an elevated impersonation token. For .NET Framework clients use
+`NamedPipeClientStream(".", name, PipeAccessRights.ReadWrite, PipeOptions.Asynchronous, TokenImpersonationLevel.Identification, HandleInheritability.None)`.
+This requests specific rights, including for a secondary account. With a PID-based name, clients that need to establish
+the peer's identity should verify the connected server using Windows `GetNamedPipeServerProcessId` and their selected
+process handle before trusting its data.

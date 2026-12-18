@@ -292,6 +292,7 @@ namespace ZenTimings
 
                 if (settings.AdvancedMode)
                 {
+                    hardwareRefreshAvailable = true;
                     PowerCfgTimer.Interval = TimeSpan.FromMilliseconds(settings.AutoRefreshInterval);
                     PowerCfgTimer.Tick += PowerCfgTimer_Tick;
 
@@ -662,6 +663,7 @@ namespace ZenTimings
 
             // Nothing may tick into the core once it is disposed. (A static event, so it would keep the window alive.)
             Microsoft.Win32.SystemEvents.PowerModeChanged -= SystemEvents_PowerModeChanged;
+            snapshotPipe?.Dispose();
             StopAutoRefresh();
 
             // Nothing in the window may be used while the waits below keep the dispatcher running
@@ -1280,17 +1282,12 @@ namespace ZenTimings
 
         private void StartAutoRefresh()
         {
-            if (settings.AutoRefresh && settings.AdvancedMode && !PowerCfgTimer.IsEnabled)
-            {
-                PowerCfgTimer.Interval = TimeSpan.FromMilliseconds(settings.AutoRefreshInterval);
-                PowerCfgTimer.Start();
-            }
+            SetGuiRefresh(settings.AutoRefresh && settings.AdvancedMode);
         }
 
         private void StopAutoRefresh()
         {
-            if (PowerCfgTimer.IsEnabled)
-                PowerCfgTimer.Stop();
+            SetGuiRefresh(false);
         }
 
         private int isRefreshing = 0;
@@ -1325,6 +1322,8 @@ namespace ZenTimings
             // timings object shown for it
             int selectedIndex = comboBoxPartNumber?.SelectedIndex ?? 0;
             BaseDramTimings shownTimings = mainViewModel?.Timings;
+            var request = pipeRequest;
+            int intervalMs = (int)PowerCfgTimer.Interval.TotalMilliseconds;
 
             // Run refresh operation in a new task
             Task.Run(() =>
@@ -1376,7 +1375,7 @@ namespace ZenTimings
                     {
                         // Half the interval: the throttle measures from the start of the previous read, and
                         // a tick that runs a little early would otherwise skip every other refresh.
-                        voltagesUpdated = cpu.memoryConfig.RefreshTelemetry(settings.AutoRefreshInterval / 2);
+                        voltagesUpdated = cpu.memoryConfig.RefreshTelemetry(intervalMs / 2);
                     }
 
                     // The memory P-state and the timings are read here too, off the UI thread: the timings read waits
@@ -1427,6 +1426,7 @@ namespace ZenTimings
                         Debug.WriteLine($"Refresh: reading the timings failed: {ex.Message}");
                     }
 
+                    PublishPipeRefresh(request, intervalMs);
                     Interlocked.Exchange(ref refreshReadingHardware, 0);
 
                     if (cleanedUp)
@@ -1886,6 +1886,7 @@ namespace ZenTimings
             //#endif
             MinimizeFootprint();
             InitLiveSnapshot();
+            InitSnapshotPipe();
 
             Microsoft.Win32.SystemEvents.PowerModeChanged += SystemEvents_PowerModeChanged;
 
@@ -1906,7 +1907,7 @@ namespace ZenTimings
             Window parent = Application.Current.MainWindow;
             if ((optionsWnd == null || !optionsWnd.IsLoaded) && parent != null)
             {
-                optionsWnd = new OptionsDialog(PowerCfgTimer, mainViewModel)
+                optionsWnd = new OptionsDialog(SetGuiRefresh, mainViewModel)
                 {
                     Owner = parent,
                     //Width = parent.Width,
