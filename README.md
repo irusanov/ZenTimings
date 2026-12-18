@@ -11,3 +11,5 @@
 [Linux kernel (github)](https://github.com/torvalds/linux)  
 [AMD's public documentation](https://www.amd.com/en/support/tech-docs)  
 [Open Hardware Monitor](https://github.com/openhardwaremonitor/openhardwaremonitor)  
+
+Free code signing provided by [SignPath.io](https://about.signpath.io/), certificate by [SignPath Foundation](https://signpath.org/). Only release builds made from the public source on GitHub are signed.
