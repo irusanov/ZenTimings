@@ -36,7 +36,8 @@ advance the sequence. The timestamp dates the end of the hardware pass. Individu
 
 ## Local access
 
-The pipe grants access to the Windows account running ZenTimings and denies network logons. To allow a second local
+The pipe accepts only connections originating on the same machine and grants access to the Windows account running ZenTimings,
+including a local client launched via Windows remoting. To allow a second local
 session under a different identity, the launcher can also pass `--snapshot-pipe-reader=<account SID>`. Use the intended
 user or group SID. The grant lasts for this process. The client needs read/write data access; connecting to a selected
 provider does not require the client to expose an elevated impersonation token. For .NET Framework clients use
