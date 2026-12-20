@@ -28,7 +28,7 @@ namespace ZenTimings.Export
     public sealed class SnapshotBuilder
     {
         public const string SchemaName = "zentimings.snapshot";
-        public const string SchemaVersion = "1.0";
+        public const string SchemaVersion = "1.1";
 
         private static string osName;
 
@@ -105,6 +105,8 @@ namespace ZenTimings.Export
             root.Add("schema", SchemaName);
             root.Add("schema_version", SchemaVersion);
             root.Add("generated_at", FormatUtc(DateTime.UtcNow));
+            if (source.Refresh != null)
+                root.Add("refresh", source.Refresh.ToSnapshot());
             root.Add("app", BuildApp(cpu));
             root.Add("export", BuildExportInfo());
             if (options.IncludeLegend)
@@ -127,7 +129,7 @@ namespace ZenTimings.Export
                 root.Add("config", config);
 
             var readings = new SnapshotObject();
-            readings.Add("sampled_at", source.LastRefreshUtc.HasValue ? FormatUtc(source.LastRefreshUtc.Value) : null);
+            readings.Add("sampled_at", source.Refresh != null ? FormatUtc(source.Refresh.Completed.UtcDateTime) : null);
             readings.Add("stale", !source.AutoRefreshActive);
             int readingsHeader = readings.Count;
 

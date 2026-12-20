@@ -1427,6 +1427,8 @@ namespace ZenTimings
                         Debug.WriteLine($"Refresh: reading the timings failed: {ex.Message}");
                     }
 
+                    if (!cleanedUp)
+                        PublishCompletedRefresh();
                     Interlocked.Exchange(ref refreshReadingHardware, 0);
 
                     if (cleanedUp)
@@ -2486,18 +2488,15 @@ namespace ZenTimings
         private const int RefreshWaitStepMs = 20;
         private const int RefreshWaitLimitMs = 5000;
 
-        private DateTime? lastRefreshUtc;
+        private readonly string refreshInstanceId = Guid.NewGuid().ToString("D");
+        private long refreshSequence;
+        private volatile RefreshStamp lastRefresh;
 
         // Called once the live window is loaded, a debug report window has no live data to export
         private void InitLiveSnapshot()
         {
-            // All values were read during startup, right before the window was shown
-            lastRefreshUtc = DateTime.UtcNow;
-
             UpdateLiveSnapshotIndicator();
 
-            // The application's own auto refresh timer drives the live snapshot, with its interval and its start/stop rules
-            PowerCfgTimer.Tick += ExportTimer_Tick;
             Application.Current.Exit += (s, e) =>
             {
                 if (!ExportSettings.Instance.LiveSnapshotEnabled)
@@ -2513,23 +2512,12 @@ namespace ZenTimings
                 UpdateLiveSnapshot();
         }
 
-        // Runs right after the regular tick handler, which has just started the refresh task
-        private void ExportTimer_Tick(object sender, EventArgs e)
+        // The worker still owns isRefreshing here. Stamp the hardware pass once, even when no file is due.
+        private void PublishCompletedRefresh()
         {
-            lastRefreshUtc = DateTime.UtcNow;
-            if (!ExportSettings.Instance.LiveSnapshotEnabled || !LiveSnapshot.IsDue)
-                return;
-
-            // The one that is still writing is enough, the next tick asks again
-            if (Volatile.Read(ref snapshotsRunning) != 0)
-                return;
-
-            // Waits for that refresh to finish so that the snapshot holds the new values
-            RunSnapshotTask(() =>
-            {
-                lastRefreshUtc = DateTime.UtcNow;
+            lastRefresh = new RefreshStamp(refreshInstanceId, Interlocked.Increment(ref refreshSequence), DateTimeOffset.UtcNow);
+            if (ExportSettings.Instance.LiveSnapshotEnabled && LiveSnapshot.IsDue)
                 LiveSnapshot.Update(GetSnapshotSource(true));
-            });
         }
 
         // Number of snapshot tasks that have not finished; Cleanup waits for them like for a refresh.
@@ -2611,18 +2599,18 @@ namespace ZenTimings
                 BiosMemConfig = BMC?.Config,
                 AsusWmi = AsusWmi,
                 Plugins = plugins,
-                LastRefreshUtc = lastRefreshUtc,
+                Refresh = lastRefresh,
                 AutoRefreshActive = autoRefreshActive ?? PowerCfgTimer.IsEnabled,
             };
         }
 
         private void UpdateLiveSnapshot()
         {
-            SnapshotSource source = GetSnapshotSource();
+            bool autoRefreshActive = PowerCfgTimer.IsEnabled;
             RunSnapshotTask(() =>
             {
-                // Not Invoke: Cleanup on the UI thread may be waiting for this task
-                if (!LiveSnapshot.WriteNow(source))
+                // Capture the stamp and data together after acquiring the refresh slot.
+                if (!LiveSnapshot.WriteNow(GetSnapshotSource(autoRefreshActive)))
                     Dispatcher.BeginInvoke(new Action(() =>
                     {
                         if (!cleanedUp)
