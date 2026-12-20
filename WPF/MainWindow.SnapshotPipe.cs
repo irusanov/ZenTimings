@@ -28,7 +28,7 @@ namespace ZenTimings
         private void InitSnapshotPipe()
         {
             var args = Environment.GetCommandLineArgs();
-            if (!args.Contains("--snapshot-pipe", StringComparer.OrdinalIgnoreCase))
+            if (!App.SnapshotPipeEnabled)
                 return;
 
             try
