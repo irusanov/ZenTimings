@@ -45,6 +45,24 @@ namespace ZenTimings.Export
         public bool Has(SnapshotSections section) => (Sections & section) == section;
     }
 
+    public sealed class RefreshStamp
+    {
+        public RefreshStamp(string instanceId, long sequence, DateTimeOffset completed)
+        {
+            InstanceId = instanceId;
+            Sequence = sequence;
+            Completed = completed;
+        }
+
+        public string InstanceId { get; }
+        public long Sequence { get; }
+        public DateTimeOffset Completed { get; }
+
+        public SnapshotObject ToSnapshot() => new SnapshotObject()
+            .Add("instance_id", InstanceId).Add("sequence", Sequence)
+            .Add("completed_at_unix_ms", Completed.ToUnixTimeMilliseconds());
+    }
+
     /// <summary>
     /// Data owned by the main window which is not reachable through CpuSingleton.
     /// </summary>
@@ -57,7 +75,7 @@ namespace ZenTimings.Export
 
         public List<IPlugin> Plugins { get; set; }
 
-        public DateTime? LastRefreshUtc { get; set; }
+        public RefreshStamp Refresh { get; set; }
 
         public bool AutoRefreshActive { get; set; }
     }
