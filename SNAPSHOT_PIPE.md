@@ -27,6 +27,11 @@ request can keep the sampler active while the GUI is minimized or Auto Refresh i
 its cadence. Configuration never writes the GUI settings or Live Snapshot preferences. Timings and live responses omit
 serial numbers and raw dumps.
 
+On DDR4 and LPDDR4, `TIMINGS` also requests the optional `config.ddr4_bios_controller` section from the GUI's
+cached BIOS/controller data. This supplies named termination, drive, setup and voltage fields where available.
+An unavailable controller table leaves the applied per-channel timings usable and is reported in `unavailable`.
+On DDR5 and LPDDR5 the reply contains the ordinary per-channel timings.
+
 An example `refresh` object from a live reply is
 
 ```json

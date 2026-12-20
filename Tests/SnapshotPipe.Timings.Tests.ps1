@@ -1,0 +1,61 @@
+# Windows PowerShell 5.1, STA. Exercise the TIMINGS request with cached state and no hardware initialization.
+param([string]$ReleaseDir = (Join-Path $PSScriptRoot '../WPF/bin/Release'))
+$ErrorActionPreference = 'Stop'
+$dir = [IO.Path]::GetFullPath($ReleaseDir)
+$core = [Reflection.Assembly]::LoadFrom((Join-Path $dir 'ZenStates-Core.dll'))
+$app = [Reflection.Assembly]::LoadFrom((Join-Path $dir 'ZenTimings.exe'))
+$instance = [Reflection.BindingFlags]'NonPublic,Instance'
+$static = [Reflection.BindingFlags]'NonPublic,Static'
+function Cached([type]$type) {
+    $cached = [Runtime.Serialization.FormatterServices]::GetUninitializedObject($type)
+    [GC]::SuppressFinalize($cached)
+    $cached
+}
+function Require($condition, $message) { if (!$condition) { throw $message } }
+Add-Type -AssemblyName WindowsBase
+$main = $app.GetType('ZenTimings.MainWindow', $true)
+$window = Cached $main
+[Windows.Threading.DispatcherObject].GetField('_dispatcher', $instance).SetValue($window, [Windows.Threading.Dispatcher]::CurrentDispatcher)
+$main.GetField('PowerCfgTimer', $instance).SetValue($window, [Windows.Threading.DispatcherTimer]::new())
+$cpuType = $core.GetType('ZenStates.Core.Cpu', $true)
+$cpu = Cached $cpuType
+$main.GetField('cpu', $instance).SetValue($window, $cpu)
+$app.GetType('ZenTimings.Common.CpuSingleton').GetField('instance', $static).SetValue($null, $cpu)
+$cpuType.GetField('<Options>k__BackingField', $instance).SetValue($cpu, [ZenStates.Core.CoreOptions]::new())
+$memoryType = $core.GetType('ZenStates.Core.Hardware.DRAM.MemoryConfig', $true)
+$memory = Cached $memoryType
+$cpuType.GetField('memoryConfig').SetValue($cpu, $memory)
+$settingsType = $app.GetType('ZenTimings.Settings.AppSettings', $true)
+$settingsType.GetField('_instance', $static).SetValue($null, (Cached $settingsType))
+$channels = [Collections.Generic.List[Collections.Generic.KeyValuePair[uint32,ZenStates.Core.Hardware.DRAM.BaseDramTimings]]]::new()
+$memoryType.GetProperty('Timings').SetValue($memory, $channels)
+$controller = [ZenTimings.Common.BiosMemController]::new()
+$main.GetField('BMC', $instance).SetValue($window, $controller)
+$handler = $main.GetMethod('HandleSnapshotRequest', $instance)
+function Read-Timings { $handler.Invoke($window, @('TIMINGS')) | ConvertFrom-Json }
+foreach ($kind in @('DDR4', 'LPDDR4', 'DDR5', 'LPDDR5', 'UNKNOWN')) {
+    $memoryType.GetProperty('Type').SetValue($memory, [ZenStates.Core.Hardware.DRAM.MemType]$kind)
+    $timing = if ($kind -in @('DDR4','LPDDR4')) { [ZenStates.Core.Hardware.DRAM.Ddr4Timings]::new($null) } else { [ZenStates.Core.Hardware.DRAM.Ddr5Timings]::new($null) }
+    $timing.GetType().GetProperty('CL').SetValue($timing, [uint32]16)
+    $channels.Clear()
+    $channels.Add([Collections.Generic.KeyValuePair[uint32,ZenStates.Core.Hardware.DRAM.BaseDramTimings]]::new(0, $timing))
+    if ($kind -eq 'DDR4') {
+        $missing = Read-Timings
+        Require ($null -eq $missing.config.ddr4_bios_controller -and $missing.config.timings.per_dct[0].timings.CL -eq 16) 'Missing optional table must preserve timings'
+        Require (@($missing.unavailable | Where-Object path -eq 'config.ddr4_bios_controller').Count -eq 1) 'Explain missing table'
+        $table = [byte[]]::new(96)
+        $table[33] = 56
+        $table[86] = 34
+        $controller.Table = $table
+    }
+    $doc = Read-Timings
+    Require ($doc.config.timings.per_dct[0].timings.CL -eq 16) "$kind applied timings"
+    if ($kind -in @('DDR4','LPDDR4')) {
+        Require ($doc.config.ddr4_bios_controller.ProcODT -eq 56 -and $doc.config.ddr4_bios_controller.AddrCmdSetup -eq 34) "$kind cached controller"
+    } else {
+        Require ($null -eq $doc.config.PSObject.Properties['ddr4_bios_controller']) "$kind must not request a DDR4 controller"
+    }
+    Require ($doc.export.serial_numbers -eq 'omitted' -and $doc.export.raw_dumps -eq 'omitted') "$kind privacy"
+    Require ($null -eq $doc.PSObject.Properties['static'] -and $null -eq $doc.PSObject.Properties['readings']) "$kind unrequested data"
+}
+'Pipe one-shot timings checks passed.'

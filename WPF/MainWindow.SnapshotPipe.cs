@@ -5,6 +5,7 @@ using System.Globalization;
 using System.Linq;
 using System.Security.Principal;
 using System.Threading;
+using ZenStates.Core.Hardware.DRAM;
 using ZenTimings.Export;
 
 namespace ZenTimings
@@ -116,7 +117,8 @@ namespace ZenTimings
                         return PipeError("busy");
                     try
                     {
-                        return SnapshotWriter.ToJson(BuildPipeSnapshot(SnapshotSections.Timings, null,
+                        var timingSections = SnapshotBuilder.AppliedTimingsSections(cpu?.memoryConfig?.Type ?? MemType.UNKNOWN);
+                        return SnapshotWriter.ToJson(BuildPipeSnapshot(timingSections, null,
                             PowerCfgTimer.IsEnabled, (int)PowerCfgTimer.Interval.TotalMilliseconds));
                     }
                     finally { Interlocked.Exchange(ref isRefreshing, 0); }
@@ -161,6 +163,9 @@ namespace ZenTimings
         private SnapshotObject BuildPipeSnapshot(SnapshotSections sections, DateTime? completed, bool live, int interval)
         {
             var source = GetSnapshotSource(live);
+            // A controller object can exist before the optional WMI table has loaded.
+            if ((sections & SnapshotSections.BiosController) != 0 && BMC?.Table == null)
+                source.BiosMemConfig = null;
             source.LastRefreshUtc = completed;
             source.RefreshIntervalMs = interval;
             return CoreOptionsScope.Run(false, () => SnapshotBuilder.Build(source,
