@@ -83,9 +83,11 @@ try {
         if ($failure.StdOut -or !$failure.StdErr) { throw 'Expected an output error on stderr' }
     } finally { $lock.Dispose() }
     if ((Get-FileHash -LiteralPath $dest).Hash -ne $priorHash) { throw 'Changed the locked destination' }
-    $failure = RunCli $mock ('"' + $dest + '" invalid') 1
-    if ($failure.StdOut -or !$failure.StdErr -or (Get-FileHash -LiteralPath $dest).Hash -ne $priorHash) {
-        throw 'Changed the original file on a failed acquisition'
+    foreach ($invalid in @('invalid','missing')) {
+        $failure = RunCli $mock ('"' + $dest + '" ' + $invalid) 1
+        if ($failure.StdOut -or !$failure.StdErr -or (Get-FileHash -LiteralPath $dest).Hash -ne $priorHash) {
+            throw "Changed the original file with $invalid controller timings"
+        }
     }
 
     # A missing dependency should be reported to the caller without any desktop dialog or partial output.

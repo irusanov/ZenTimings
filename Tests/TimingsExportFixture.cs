@@ -27,13 +27,25 @@ internal static class TimingsExportFixture
         typeof(Cpu).GetField("memoryConfig").SetValue(cpu, memory);
         typeof(MemoryConfig).GetProperty("Type").SetValue(memory, MemType.DDR4);
         var channels = new List<KeyValuePair<uint, BaseDramTimings>>();
+        var controllers = new List<MemoryConfig.Channel>();
         for (uint i = 0; i < 2; ++i)
         {
+            uint offset = i << 20;
+            controllers.Add(new MemoryConfig.Channel { Offset = offset, Enabled = true });
+            if (i == 1 && args.Length > 1 && args[1] == "missing")
+                continue;
+
             var timing = new Ddr4Timings(null);
             uint cl = args.Length == 1 || i == 0 ? 14 + i * 2 : 0;
             typeof(BaseDramTimings).GetProperty("CL").SetValue(timing, cl);
-            channels.Add(new KeyValuePair<uint, BaseDramTimings>(i << 20, timing));
+            channels.Add(new KeyValuePair<uint, BaseDramTimings>(offset, timing));
+            // Two DIMMs share this controller. The core updates only the first row.
+            var alias = new Ddr4Timings(null);
+            if (i == 1 && args.Length > 1 && args[1] == "invalid")
+                typeof(BaseDramTimings).GetProperty("CL").SetValue(alias, 20u);
+            channels.Add(new KeyValuePair<uint, BaseDramTimings>(offset, alias));
         }
+        typeof(MemoryConfig).GetProperty("Channels").SetValue(memory, controllers);
         typeof(MemoryConfig).GetProperty("Timings").SetValue(memory, channels);
         var settings = AppSettings.CreateDefaults();
         settings.AutoUninstallDriver = false;
