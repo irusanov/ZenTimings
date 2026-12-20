@@ -10,6 +10,7 @@ using ZenStates.Core;
 using ZenStates.Core.Common;
 using ZenStates.Core.Hardware;
 using ZenStates.Core.Hardware.DRAM;
+using ZenStates.Core.Hardware.Apob;
 using ZenStates.Core.Hardware.DRAM.DDR4.Spd;
 using ZenStates.Core.Hardware.DRAM.DDR4.Thermal;
 using ZenStates.Core.Hardware.DRAM.DDR5.Pmic;
@@ -122,7 +123,7 @@ namespace ZenTimings.Export
             if (options.Has(SnapshotSections.Apob))
                 AddSection(config, "config", "apob", () => BuildApob(cpu));
             if (options.Has(SnapshotSections.BiosController))
-                AddSection(config, "config", "ddr4_bios_controller", () => BuildBiosController(cpu));
+                AddSection(config, "config", "ddr4_bios_controller", () => BuildBiosController(cpu.info.apob?.MemGeneralConfig?.Channels));
             if (config.Count > 0)
                 root.Add("config", config);
 
@@ -678,15 +679,71 @@ namespace ZenTimings.Export
                     .Add("tccd_l_wr2", apob.CcdlData.Tccdlwr2));
         }
 
-        private object BuildBiosController(Cpu cpu)
+        private object BuildBiosController(IEnumerable<ApobDdr4ChannelConfig> channels)
         {
-            if (!source.BiosMemConfig.HasValue)
+            var perChannel = new List<object>();
+            if (channels != null)
             {
-                Missing("config.ddr4_bios_controller", "not_supported", "BIOS memory controller table is not available");
-                return null;
+                foreach (var channel in channels.Where(ch => ch.IsPopulated))
+                {
+                    var decoded = DecodeImpedance(channel.ProcOdt, channel.RttNom, channel.RttWr, channel.RttPark,
+                        channel.ClkDrvStren, channel.AddrCmdDrvStren, channel.CsOdtCmdDrvStren, channel.CkeDrvStren);
+                    perChannel.Add(new SnapshotObject().Add("channel", channel.Channel)
+                        .Add("decoded", AddControllerSetup(decoded, channel.AddrCmdSetup, channel.CsOdtSetup, channel.CkeSetup)));
+                }
             }
 
-            return ReflectObject(source.BiosMemConfig.Value, 0, null);
+            var result = new SnapshotObject();
+            if (source.BiosMemConfig.HasValue)
+            {
+                var c = source.BiosMemConfig.Value;
+                result = ReflectObject(c, 0, null);
+                // The GUI treats an all-zero/incomplete table as unavailable.
+                if (c.ProcODT > 0)
+                {
+                    var decoded = DecodeImpedance(new Ddr4ProcOdt(c.ProcODT), new Ddr4Rtt(c.RttNom),
+                        new Ddr4RttWr(c.RttWr), new Ddr4Rtt(c.RttPark), new Ddr4DrvStren(c.ClkDrvStren),
+                        new Ddr4DrvStren(c.AddrCmdDrvStren), new Ddr4DrvStren(c.CsOdtCmdDrvStren), new Ddr4DrvStren(c.CkeDrvStren));
+                    result.Add("decoded", AddControllerSetup(decoded, new Ddr4Setup(c.AddrCmdSetup),
+                        new Ddr4Setup(c.CsOdtSetup), new Ddr4Setup(c.CkeSetup)));
+                }
+            }
+            if (perChannel.Count > 0)
+                result.Add("apob_per_channel", perChannel);
+            if (result.Count > 0)
+                return result;
+
+            Missing("config.ddr4_bios_controller", "not_supported", "no BIOS table or populated DDR4 APOB channels");
+            return null;
+        }
+
+        private SnapshotObject AddControllerSetup(SnapshotObject decoded, Ddr4Setup addrCmd, Ddr4Setup csOdt, Ddr4Setup cke) =>
+            decoded.Add("AddrCmdSetup", ToValue(addrCmd, 0)).Add("CsOdtSetup", ToValue(csOdt, 0)).Add("CkeSetup", ToValue(cke, 0));
+
+        private static SnapshotObject DecodeImpedance(Ddr4ProcOdt proc, Ddr4Rtt nominal, Ddr4RttWr write, Ddr4Rtt park,
+            Ddr4DrvStren clk, Ddr4DrvStren addr, Ddr4DrvStren cs, Ddr4DrvStren cke) =>
+            new SnapshotObject().Add("ProcODT", Ddr4Resistance(proc)).Add("RttNom", Ddr4Resistance(nominal))
+                .Add("RttWr", Ddr4Resistance(write)).Add("RttPark", Ddr4Resistance(park))
+                .Add("ClkDrvStren", Ddr4Resistance(clk)).Add("AddrCmdDrvStren", Ddr4Resistance(addr))
+                .Add("CsOdtCmdDrvStren", Ddr4Resistance(cs)).Add("CkeDrvStren", Ddr4Resistance(cke));
+
+        internal static SnapshotObject Ddr4Resistance(EncodedValueBase value)
+        {
+            if (value == null || value.IsNull)
+                return null;
+            string label = value.ToString();
+            double? ohms = null;
+            // Use the core decoder's label and ratio. The raw encoding is not the RZQ divisor.
+            if (label.StartsWith("RZQ/", StringComparison.Ordinal))
+            {
+                string divisor = label.Substring(4).Split(' ')[0];
+                if (int.TryParse(divisor, NumberStyles.None, CultureInfo.InvariantCulture, out int n) && n > 0)
+                    ohms = 240.0 / n;
+            }
+            else if (label.EndsWith(" Ω", StringComparison.Ordinal)
+                && double.TryParse(label.Substring(0, label.Length - 2), NumberStyles.Float, CultureInfo.InvariantCulture, out double number))
+                ohms = number;
+            return new SnapshotObject().Add("raw", value.RawValue).Add("text", label).Add("ohms", ohms);
         }
 
         private object BuildPowerTable(Cpu cpu)
@@ -1219,7 +1276,7 @@ namespace ZenTimings.Export
                 legend.Add("aod_apob", "aod is the ACPI table BIOS publishes with its memory settings, apob is the block the platform firmware (PSP) writes during memory training. Both hold resistances, drive strengths and voltages and they can disagree, ZenTimings shows apob by default. A value is {raw, text}: text is what BIOS shows (ohms or RZQ/x), raw is the register code. {mv} is a voltage set point in millivolts. In apob, main is what ZenTimings shows, extended is a second copy that is only used where main has no value.");
 
             if (options.Has(SnapshotSections.BiosController))
-                legend.Add("ddr4_bios_controller", "BIOS table with the DDR4 termination, drive strength and setup settings as raw register codes. MemVddio, MemVtt and MemVpp are voltage set points in millivolts.");
+                legend.Add("ddr4_bios_controller", "BIOS table with DDR4 termination, drive strength and setup codes. decoded includes the raw codes and GUI labels. Resistances also have nominal ohms. apob_per_channel contains the preferred channel values when present. MemVddio, MemVtt and MemVpp are voltage set points in millivolts.");
 
             if (options.Has(SnapshotSections.PowerTable))
                 legend.Add("power_table", "From the SMU power table. mclk = memory clock (MT/s divided by 2), uclk = unified memory controller clock, fclk = Infinity Fabric clock; mclk equal to uclk is the 1:1 mode. vddcr_soc, cldo_vddp, cldo_vddg and vdd_misc are CPU rails.");
@@ -1311,7 +1368,8 @@ namespace ZenTimings.Export
                     return Text(cpu.info.apob?.ErrorReason) ?? "The APOB table was not found on this system";
 
                 case SnapshotSections.BiosController:
-                    return source.BiosMemConfig.HasValue ? null : "The BIOS memory controller table is not available";
+                    return source.BiosMemConfig.HasValue || cpu.info.apob?.MemGeneralConfig?.Channels?.Any(c => c.IsPopulated) == true
+                        ? null : "No BIOS controller table or populated DDR4 APOB channels";
 
                 case SnapshotSections.PowerTable:
                     return cpu.powerTable == null ? "The power table is not initialized" : null;
