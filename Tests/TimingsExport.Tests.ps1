@@ -57,10 +57,12 @@ try {
     if ($LASTEXITCODE -ne 0) { throw 'Could not build the timings fixture' }
     $stdout = RunCli $mock '-' 0
     if ($stdout.StdErr) { throw $stdout.StdErr }
+    $product = [Reflection.Assembly]::LoadFrom((Join-Path ([IO.Path]::GetFullPath($ReleaseDir)) 'ZenTimings.exe'))
+    $schema = $product.GetType('ZenTimings.Export.SnapshotBuilder').GetField('SchemaVersion').GetRawConstantValue()
     function CheckSnapshot($json) {
         $doc = $json | ConvertFrom-Json
         $channels = $doc.config.timings.per_dct
-        if ($doc.schema -ne 'zentimings.snapshot' -or $doc.schema_version -ne '1.0' -or
+        if ($doc.schema -ne 'zentimings.snapshot' -or $doc.schema_version -ne $schema -or $doc.schema_version -notmatch '^1\.[0-9]+$' -or
             ($channels.dct -join ',') -ne '0,1' -or ($channels.timings.CL -join ',') -ne '14,16' -or
             ($doc.export.sections -join ',') -ne 'Timings' -or $doc.export.serial_numbers -ne 'omitted' -or
             $doc.export.raw_dumps -ne 'omitted' -or $doc.static -or $doc.readings -or
