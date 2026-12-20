@@ -2,6 +2,20 @@
 
 ![ZenTimings](screenshot.png "ZenTimings")
 
+### Export applied timings from a script
+
+Run the WPF executable from an elevated shell with the same drivers as the desktop application.
+For example, this PowerShell command writes the timings for every detected memory channel to a UTF-8 JSON file.
+
+```powershell
+Start-Process .\ZenTimings.exe -ArgumentList '--export-timings "C:\Captures\applied timings.json"' -Wait -PassThru
+```
+
+The destination directory must already exist. Use `--export-timings -` to write one JSON document to redirected
+stdout. Each invocation opens the hardware and exits. The JSON uses the existing snapshot schema and includes only
+applied timings. Module serial numbers and raw register dumps are omitted. Exit status is 0 on success, 1 on a
+hardware or output failure, and 2 for invalid arguments. Errors go to stderr. Exporting leaves GUI preferences intact.
+
 ### Projects used  
 [Adonis UI (github)](https://benruehl.github.io/adonis-ui/)  
 [RTCSharp (github)](https://github.com/tomrus88/RTCSharp)  

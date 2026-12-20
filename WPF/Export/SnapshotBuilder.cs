@@ -87,6 +87,16 @@ namespace ZenTimings.Export
             return new SnapshotBuilder(source, options).Build();
         }
 
+        internal static SnapshotObject BuildShareableTimings(SnapshotSource source)
+        {
+            var channels = CpuSingleton.Instance.GetMemoryConfig()?.Timings;
+            if (channels == null || channels.Count == 0 || channels.Any(ch => ch.Value == null || ch.Value.CL == 0))
+                throw new InvalidOperationException("The controller did not supply applied timings for every detected channel.");
+
+            var options = new SnapshotOptions { Sections = SnapshotSections.Timings, IncludeSerialNumbers = false, IncludeLegend = false };
+            return CoreOptionsScope.Run(false, () => Build(source, options));
+        }
+
         private SnapshotObject Build()
         {
             Cpu cpu = CpuSingleton.Instance;

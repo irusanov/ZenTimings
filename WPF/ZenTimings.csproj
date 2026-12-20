@@ -131,6 +131,7 @@
     <Compile Include="Utils\ClipboardUtils.cs" />
     <Compile Include="Export\LiveSnapshot.cs" />
     <Compile Include="Export\SnapshotBuilder.cs" />
+    <Compile Include="Export\TimingsExport.cs" />
     <Compile Include="Export\SnapshotObject.cs" />
     <Compile Include="Export\SnapshotOptions.cs" />
     <Compile Include="Export\SnapshotWriter.cs" />

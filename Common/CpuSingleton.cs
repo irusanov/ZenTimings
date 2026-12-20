@@ -20,6 +20,9 @@ namespace ZenTimings.Common
         /// </summary>
         public static bool LoadInpOutDriver { get; set; } = true;
 
+        // One-shot clients finish startup SPD acquisition before disposing the core.
+        public static bool SpdLoadInBackground { get; set; } = true;
+
         /// <summary>The core when it has been created, null otherwise; never creates it.</summary>
         public static Cpu Existing => instance;
 
@@ -28,7 +31,13 @@ namespace ZenTimings.Common
             get
             {
                 if (instance == null)
-                    instance = new Cpu(new CoreOptions { InitProgress = InitProgress, VerboseProgress = VerboseProgress, LoadInpOutDriver = LoadInpOutDriver });
+                    instance = new Cpu(new CoreOptions
+                    {
+                        InitProgress = InitProgress,
+                        VerboseProgress = VerboseProgress,
+                        LoadInpOutDriver = LoadInpOutDriver,
+                        SpdLoadInBackground = SpdLoadInBackground
+                    });
 
                 return instance;
             }
