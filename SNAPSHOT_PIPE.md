@@ -1,9 +1,11 @@
 # Local snapshot pipe
 
-Start the WPF app with `ZenTimings.exe --snapshot-pipe`. Once its live window has loaded, a client can connect to
-`\\.\pipe\ZenTimings.Snapshot.<PID>`. Use the PID of the ZenTimings instance you started or selected. If an existing
-single-instance copy was started without this option, enable the pipe on its next launch. The live file exporter can
-remain off. One automation client owns the connection at a time.
+Start the WPF app with `ZenTimings.exe --snapshot-pipe` (or `--snapshot-pipe=on`). Omit the switch or use `--snapshot-pipe=off`
+to leave the endpoint closed. The choice applies to this launch and leaves the Live Snapshot file setting alone.
+
+Once its live window has loaded, a client can connect to `\\.\pipe\ZenTimings.Snapshot.<PID>`. Use the PID of the
+ZenTimings instance you started or selected. If an existing single-instance copy was started without the pipe, enable
+it on its next launch. One automation client owns the connection at a time.
 
 ## Requests
 
@@ -14,8 +16,8 @@ connection. A valid command that cannot be fulfilled returns an `error` string.
 
 | Request | Reply |
 |---|---|
-| `TIMINGS` | A shareable `zentimings.snapshot` with cached applied timings for the available DCTs. This works before configuring live readings. `busy` means another refresh or snapshot owns the data, so try again shortly. Check the snapshot’s `unavailable` list and actual timings. Its generation time describes serialization. |
-| `CONFIGURE 2000 dimm,power_table` | Replaces this client's subscription and returns `instance_id` and the effective hardware timer `interval_ms`. Request 1000–60000 ms and any comma-separated selection of `dimm`, `power_table`, `sensors`. Hardware and enabled devices determine the readings available in each group. Live sampling requires Advanced Mode. |
+| `TIMINGS` | A shareable `zentimings.snapshot` with cached applied timings for the available DCTs. This works before configuring live readings. `busy` means another refresh or snapshot owns the data, so try again shortly. Check the snapshotâ€™s `unavailable` list and actual timings. Its generation time describes serialization. |
+| `CONFIGURE 2000 dimm,power_table` | Replaces this client's subscription and returns `instance_id` and the effective hardware timer `interval_ms`. Request 1000â€“60000 ms and any comma-separated selection of `dimm`, `power_table`, `sensors`. Hardware and enabled devices determine the readings available in each group. Live sampling requires Advanced Mode. |
 | `LATEST` | Returns `awaiting_refresh` until the first completed pass for this configuration. Subsequent reads return the latest immutable JSON with `snapshot`, `refresh` and effective `interval_ms`. The snapshot contains only the requested reading groups and their metadata. |
 | `RELEASE` | Returns `{"ok":true}`. The connection can request fresh timings or configure another run. Disconnecting also releases the subscription. |
 

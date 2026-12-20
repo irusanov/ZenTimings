@@ -25,6 +25,14 @@ namespace ZenTimings
     {
         internal static bool SnapshotPipeEnabled { get; private set; }
 
+        internal static bool ConfigureSnapshotPipe(string[] args)
+        {
+            if (!SnapshotStartupSwitch.TryRead(args, "--snapshot-pipe", out var value))
+                return false;
+            SnapshotPipeEnabled = value == true;
+            return true;
+        }
+
         internal const string mutexName = "Local\\ZenTimings";
 
         private const string cleanupMutexName = "Local\\ZenTimings.DriverCleanup";
@@ -68,12 +76,11 @@ namespace ZenTimings
                 return;
             }
 
-            if (!SnapshotStartupSwitch.TryRead(e.Args, "--snapshot-pipe", out var pipeOverride))
+            if (!ConfigureSnapshotPipe(e.Args))
             {
                 Shutdown(2);
                 return;
             }
-            SnapshotPipeEnabled = pipeOverride == true;
             StartApplication(e);
         }
 

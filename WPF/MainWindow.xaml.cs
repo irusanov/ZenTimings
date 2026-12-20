@@ -1280,9 +1280,32 @@ namespace ZenTimings
             return true;
         }
 
+        private bool hardwareRefreshAvailable;
+        private bool guiRefreshRequested;
+
+        private void SetGuiRefresh(bool enabled)
+        {
+            guiRefreshRequested = enabled;
+            ApplyRefreshTimer();
+        }
+
+        private void ApplyRefreshTimer()
+        {
+            bool enabled = guiRefreshRequested;
+            int interval = settings.AutoRefreshInterval;
+            var request = pipeRequest;
+            if (request != null)
+            {
+                interval = enabled ? Math.Min(interval, request.IntervalMs) : request.IntervalMs;
+                enabled = true;
+            }
+            PowerCfgTimer.Interval = TimeSpan.FromMilliseconds(interval);
+            PowerCfgTimer.IsEnabled = !cleanedUp && enabled;
+        }
+
         private void StartAutoRefresh()
         {
-            SetGuiRefresh(settings.AutoRefresh && settings.AdvancedMode);
+            SetGuiRefresh(settings.AutoRefresh && settings.AdvancedMode && hardwareRefreshAvailable);
         }
 
         private void StopAutoRefresh()

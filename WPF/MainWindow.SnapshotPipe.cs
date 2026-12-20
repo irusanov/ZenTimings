@@ -13,8 +13,6 @@ namespace ZenTimings
         private SnapshotPipe snapshotPipe;
         private string pipeInstance;
         private long pipeSequence;
-        private bool hardwareRefreshAvailable;
-        private bool guiRefreshRequested;
         private volatile LiveRequest pipeRequest;
 
         // Reconfiguration replaces the request. A refresh already in flight can publish only to its original request.
@@ -108,22 +106,6 @@ namespace ZenTimings
             pipeRequest = request;
             if (!cleanedUp)
                 ApplyRefreshTimer();
-        }
-
-        private void SetGuiRefresh(bool enabled)
-        {
-            guiRefreshRequested = enabled;
-            ApplyRefreshTimer();
-        }
-
-        private void ApplyRefreshTimer()
-        {
-            var request = pipeRequest;
-            int interval = settings.AutoRefreshInterval;
-            if (request != null)
-                interval = guiRefreshRequested ? Math.Min(interval, request.IntervalMs) : request.IntervalMs;
-            PowerCfgTimer.Interval = TimeSpan.FromMilliseconds(interval);
-            PowerCfgTimer.IsEnabled = !cleanedUp && (request != null || guiRefreshRequested);
         }
 
         private SnapshotObject BuildPipeSnapshot(SnapshotSections sections, DateTime? completed, bool live, int interval)
