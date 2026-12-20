@@ -2645,9 +2645,19 @@ namespace ZenTimings
             exportWnd = new ExportDialog(
                 (options, selectedFormat) =>
                 {
-                    // The refresh reads only the ASUS sensor it needs, so read them all for the export.
-                    AsusWmi?.Update();
-                    return SnapshotWriter.Write(SnapshotBuilder.Build(GetSnapshotSource(), options), selectedFormat);
+                    // A manual export must not take a previous stamp while the worker changes the readings.
+                    if (Interlocked.CompareExchange(ref isRefreshing, 1, 0) != 0)
+                        throw new InvalidOperationException("Hardware refresh in progress. Try the export again.");
+                    try
+                    {
+                        // The refresh reads only the ASUS sensor it needs, so read them all for the export.
+                        AsusWmi?.Update();
+                        return SnapshotWriter.Write(SnapshotBuilder.Build(GetSnapshotSource(), options), selectedFormat);
+                    }
+                    finally
+                    {
+                        Interlocked.Exchange(ref isRefreshing, 0);
+                    }
                 },
                 format,
                 false,
