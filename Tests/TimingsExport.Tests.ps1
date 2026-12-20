@@ -59,18 +59,32 @@ try {
     if ($stdout.StdErr) { throw $stdout.StdErr }
     $product = [Reflection.Assembly]::LoadFrom((Join-Path ([IO.Path]::GetFullPath($ReleaseDir)) 'ZenTimings.exe'))
     $schema = $product.GetType('ZenTimings.Export.SnapshotBuilder').GetField('SchemaVersion').GetRawConstantValue()
-    function CheckSnapshot($json) {
+    function CheckSnapshot($json, $controller = 'present') {
         $doc = $json | ConvertFrom-Json
         $channels = $doc.config.timings.per_dct
+        $sections = if ($controller -eq 'inapplicable') { 'Timings' } else { 'Timings,BiosController' }
         if ($doc.schema -ne 'zentimings.snapshot' -or $doc.schema_version -ne $schema -or $doc.schema_version -notmatch '^1\.[0-9]+$' -or
             ($channels.dct -join ',') -ne '0,1' -or ($channels.timings.CL -join ',') -ne '14,16' -or
-            ($doc.export.sections -join ',') -ne 'Timings' -or $doc.export.serial_numbers -ne 'omitted' -or
+            ($doc.export.sections -join ',') -ne $sections -or $doc.export.serial_numbers -ne 'omitted' -or
             $doc.export.raw_dumps -ne 'omitted' -or $doc.static -or $doc.readings -or
             @($channels | Where-Object { $_.PSObject.Properties['registers'] }).Count) {
             throw 'Unexpected shareable timing document'
         }
+        if ($controller -eq 'present') {
+            if ($doc.config.ddr4_bios_controller.ProcODT -ne 56 -or $doc.config.ddr4_bios_controller.AddrCmdSetup -ne 34) { throw 'Controller fields' }
+        } elseif ($doc.config.ddr4_bios_controller) {
+            throw 'Unexpected DDR4 controller'
+        } elseif ($controller -eq 'missing' -and !@($doc.unavailable | Where-Object path -eq 'config.ddr4_bios_controller').Count) {
+            throw 'No missing controller diagnostic'
+        }
     }
     CheckSnapshot $stdout.StdOut
+    CheckSnapshot (RunCli $mock '- lpddr4' 0).StdOut
+    CheckSnapshot (RunCli $mock '- ddr5' 0).StdOut 'inapplicable'
+    CheckSnapshot (RunCli $mock '- no-wmi' 0).StdOut 'missing'
+    $optionalFailure = RunCli $mock '- failed-wmi' 0
+    CheckSnapshot $optionalFailure.StdOut 'missing'
+    if ($optionalFailure.StdErr -notmatch 'fixture unavailable') { throw 'WMI failure should be reported on stderr' }
     $dest = Join-Path $fixture 'applied timings.json'
     [IO.File]::WriteAllText($dest, 'original')
     $output = RunCli $mock ('"' + $dest + '"') 0

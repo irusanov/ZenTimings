@@ -30,6 +30,10 @@ namespace ZenTimings.Export
         public const string SchemaName = "zentimings.snapshot";
         public const string SchemaVersion = "1.0";
 
+        internal static SnapshotSections AppliedTimingsSections(MemType memoryType) =>
+            memoryType == MemType.DDR4 || memoryType == MemType.LPDDR4
+                ? SnapshotSections.Timings | SnapshotSections.BiosController : SnapshotSections.Timings;
+
         private static string osName;
 
         private readonly SnapshotSource source;
@@ -95,7 +99,7 @@ namespace ZenTimings.Export
                 (memory.Channels != null && memory.Channels.Any(ch => ch.Enabled && !channels.Any(row => row.Key == ch.Offset))))
                 throw new InvalidOperationException("The controller did not supply applied timings for every detected channel.");
 
-            var options = new SnapshotOptions { Sections = SnapshotSections.Timings, IncludeSerialNumbers = false, IncludeLegend = false };
+            var options = new SnapshotOptions { Sections = AppliedTimingsSections(memory.Type), IncludeSerialNumbers = false, IncludeLegend = false };
             return CoreOptionsScope.Run(false, () => Build(source, options));
         }
 

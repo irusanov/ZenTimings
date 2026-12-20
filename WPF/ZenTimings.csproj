@@ -98,6 +98,7 @@
       <Link>Common\UpdaterPersistenceProvider.cs</Link>
     </Compile>
     <Compile Include="Converters\CountToVisibilityConverter.cs" />
+    <Compile Include="Export\BiosControllerTable.cs" />
     <Compile Include="Export\CoreOptionsScope.cs" />
     <Compile Include="Export\SnapshotHtmlWriter.cs" />
     <Compile Include="Helpers\AgesaHelper.cs" />

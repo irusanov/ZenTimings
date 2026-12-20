@@ -2,6 +2,8 @@ using System;
 using System.IO;
 using System.Linq;
 using System.Text;
+using ZenStates.Core;
+using ZenStates.Core.Hardware.DRAM;
 using ZenTimings.Common;
 using ZenTimings.Helpers;
 using ZenTimings.Settings;
@@ -26,7 +28,7 @@ namespace ZenTimings.Export
             return true;
         }
 
-        internal static void Write(string destination)
+        internal static void Write(string destination, Func<Cpu, byte[]> readControllerTable = null)
         {
             bool stdout = destination == "-";
             string path = stdout ? null : Path.GetFullPath(destination);
@@ -36,7 +38,24 @@ namespace ZenTimings.Export
             byte[] json;
             try
             {
-                var snapshot = SnapshotBuilder.BuildShareableTimings(new SnapshotSource());
+                var cpu = CpuSingleton.Instance;
+                var source = new SnapshotSource();
+                var sections = SnapshotBuilder.AppliedTimingsSections(cpu.GetMemoryConfig()?.Type ?? MemType.UNKNOWN);
+                if ((sections & SnapshotSections.BiosController) != 0)
+                {
+                    try
+                    {
+                        var table = (readControllerTable ?? BiosControllerTable.Read)(cpu);
+                        if (table != null)
+                            using (var controller = new BiosMemController(table))
+                                source.BiosMemConfig = controller.Config;
+                    }
+                    catch (Exception ex)
+                    {
+                        Console.Error.WriteLine("DDR4 BIOS controller table unavailable: " + ex.Message);
+                    }
+                }
+                var snapshot = SnapshotBuilder.BuildShareableTimings(source);
                 json = Utf8.GetBytes(SnapshotWriter.ToJson(snapshot));
             }
             finally

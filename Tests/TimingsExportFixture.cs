@@ -25,7 +25,9 @@ internal static class TimingsExportFixture
         typeof(Cpu).GetField("<Options>k__BackingField", instance).SetValue(cpu, new CoreOptions());
         var memory = (MemoryConfig)FormatterServices.GetUninitializedObject(typeof(MemoryConfig));
         typeof(Cpu).GetField("memoryConfig").SetValue(cpu, memory);
-        typeof(MemoryConfig).GetProperty("Type").SetValue(memory, MemType.DDR4);
+        string mode = args.Length > 1 ? args[1] : null;
+        MemType kind = mode == "ddr5" ? MemType.DDR5 : mode == "lpddr4" ? MemType.LPDDR4 : MemType.DDR4;
+        typeof(MemoryConfig).GetProperty("Type").SetValue(memory, kind);
         var channels = new List<KeyValuePair<uint, BaseDramTimings>>();
         var controllers = new List<MemoryConfig.Channel>();
         for (uint i = 0; i < 2; ++i)
@@ -35,12 +37,12 @@ internal static class TimingsExportFixture
             if (i == 1 && args.Length > 1 && args[1] == "missing")
                 continue;
 
-            var timing = new Ddr4Timings(null);
-            uint cl = args.Length == 1 || i == 0 ? 14 + i * 2 : 0;
+            BaseDramTimings timing = kind == MemType.DDR5 ? (BaseDramTimings)new Ddr5Timings(null) : new Ddr4Timings(null);
+            uint cl = i == 1 && mode == "invalid" ? 0 : 14 + i * 2;
             typeof(BaseDramTimings).GetProperty("CL").SetValue(timing, cl);
             channels.Add(new KeyValuePair<uint, BaseDramTimings>(offset, timing));
             // Two DIMMs share this controller. The core updates only the first row.
-            var alias = new Ddr4Timings(null);
+            BaseDramTimings alias = kind == MemType.DDR5 ? (BaseDramTimings)new Ddr5Timings(null) : new Ddr4Timings(null);
             if (i == 1 && args.Length > 1 && args[1] == "invalid")
                 typeof(BaseDramTimings).GetProperty("CL").SetValue(alias, 20u);
             channels.Add(new KeyValuePair<uint, BaseDramTimings>(offset, alias));
@@ -53,7 +55,20 @@ internal static class TimingsExportFixture
 
         try
         {
-            app.GetType("ZenTimings.Export.TimingsExport", true).GetMethod("Write", statics).Invoke(null, new object[] { args[0] });
+            int tableReads = 0;
+            Func<Cpu, byte[]> readController = unused =>
+            {
+                tableReads++;
+                if (mode == "no-wmi") return null;
+                if (mode == "failed-wmi") throw new InvalidOperationException("fixture unavailable");
+                byte[] table = new byte[96];
+                table[33] = 56;
+                table[86] = 34;
+                return table;
+            };
+            app.GetType("ZenTimings.Export.TimingsExport", true).GetMethod("Write", statics).Invoke(null, new object[] { args[0], readController });
+            if (tableReads != (kind == MemType.DDR5 ? 0 : 1))
+                throw new InvalidOperationException("Unexpected controller table reads");
         }
         catch (TargetInvocationException ex)
         {
