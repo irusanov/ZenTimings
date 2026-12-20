@@ -35,6 +35,16 @@ namespace ZenTimings
         internal static Mutex instanceMutex;
         internal bool createdNew;
 
+        internal static bool? SnapshotFileOverride { get; private set; }
+
+        internal static bool ConfigureSnapshotFile(string[] args)
+        {
+            if (!SnapshotStartupSwitch.TryRead(args, "--snapshot-file", out var value))
+                return false;
+            SnapshotFileOverride = value;
+            return true;
+        }
+
         public Updater updater;
 
         internal static bool IsDriverCleanupMode { get; private set; }
@@ -60,6 +70,12 @@ namespace ZenTimings
         /// </summary>
         protected override void OnStartup(StartupEventArgs e)
         {
+            if (!ConfigureSnapshotFile(e.Args))
+            {
+                Shutdown(2);
+                return;
+            }
+
             if (!EnsureCoreAssemblyLoads(e))
             {
                 Environment.Exit(1);

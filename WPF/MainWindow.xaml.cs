@@ -1290,7 +1290,7 @@ namespace ZenTimings
 
         private void ApplyRefreshTimer()
         {
-            bool enabled = guiRefreshRequested;
+            bool enabled = guiRefreshRequested || (hardwareRefreshAvailable && App.SnapshotFileOverride == true);
             int interval = settings.AutoRefreshInterval;
             PowerCfgTimer.Interval = TimeSpan.FromMilliseconds(interval);
             PowerCfgTimer.IsEnabled = !cleanedUp && enabled;
@@ -1366,7 +1366,7 @@ namespace ZenTimings
 
                         // Every ASUS sensor is its own WMI method call, so all of them are read only while
                         // something shows them. Otherwise the main window needs just the DRAM voltage, on DDR4.
-                        if (systemInfoWindowOpen || sensorsWindowOpen || (ExportSettings.Instance.LiveSnapshotEnabled && LiveSnapshot.IsDue))
+                        if (systemInfoWindowOpen || sensorsWindowOpen || (LiveSnapshot.Enabled && LiveSnapshot.IsDue))
                             asusWmi.Update();
                         else if (isDdr4 && sensor != null)
                             asusWmi.Update(sensor);
@@ -2513,7 +2513,7 @@ namespace ZenTimings
             PowerCfgTimer.Tick += ExportTimer_Tick;
             Application.Current.Exit += (s, e) =>
             {
-                if (!ExportSettings.Instance.LiveSnapshotEnabled)
+                if (!LiveSnapshot.Enabled)
                     return;
 
                 if (ExportSettings.Instance.LiveSnapshotDeleteOnExit)
@@ -2522,7 +2522,7 @@ namespace ZenTimings
                     LiveSnapshot.Detach();
             };
 
-            if (ExportSettings.Instance.LiveSnapshotEnabled)
+            if (LiveSnapshot.Enabled)
                 UpdateLiveSnapshot();
         }
 
@@ -2530,7 +2530,7 @@ namespace ZenTimings
         private void ExportTimer_Tick(object sender, EventArgs e)
         {
             lastRefreshUtc = DateTime.UtcNow;
-            if (!ExportSettings.Instance.LiveSnapshotEnabled || !LiveSnapshot.IsDue)
+            if (!LiveSnapshot.Enabled || !LiveSnapshot.IsDue)
                 return;
 
             // The one that is still writing is enough, the next tick asks again
@@ -2594,7 +2594,8 @@ namespace ZenTimings
         private void UpdateLiveSnapshotIndicator()
         {
             ExportSettings exportSettings = ExportSettings.Instance;
-            bool enabled = exportSettings.LiveSnapshotEnabled;
+            bool enabled = LiveSnapshot.Enabled;
+            menuItemLiveSnapshot.IsEnabled = !App.SnapshotFileOverride.HasValue;
 
             menuItemLiveSnapshot.IsChecked = enabled;
             buttonLiveSnapshot.Visibility = enabled ? Visibility.Visible : Visibility.Collapsed;
@@ -2686,7 +2687,10 @@ namespace ZenTimings
 
         private void LiveSnapshotMenuItem_Click(object sender, RoutedEventArgs e)
         {
-            bool wasEnabled = ExportSettings.Instance.LiveSnapshotEnabled;
+            if (App.SnapshotFileOverride.HasValue)
+                return;
+
+            bool wasEnabled = LiveSnapshot.Enabled;
             ExportDialog liveSnapshotWnd = new ExportDialog(null, ExportSettings.Instance.LiveSnapshotFormat, true,
                 SnapshotBuilder.GetUnavailableSections(GetSnapshotSource()))
             {
@@ -2701,7 +2705,7 @@ namespace ZenTimings
             // Turned off: the file is the user's to keep. A kept file is simply overwritten if the same
             // folder and name are used again later.
             string written = LiveSnapshot.LastWrittenPath;
-            if (wasEnabled && !ExportSettings.Instance.LiveSnapshotEnabled && written != null && System.IO.File.Exists(written))
+            if (wasEnabled && !LiveSnapshot.Enabled && written != null && System.IO.File.Exists(written))
             {
                 MessageBoxResult answer = MessageBox.Show(
                     UiText.Format("DeleteLiveSnapshot", written),
@@ -2718,7 +2722,7 @@ namespace ZenTimings
 
             // Remove the previous file, the folder, the name or the format may have changed
             LiveSnapshot.Remove();
-            if (ExportSettings.Instance.LiveSnapshotEnabled)
+            if (LiveSnapshot.Enabled)
                 UpdateLiveSnapshot();
         }
 

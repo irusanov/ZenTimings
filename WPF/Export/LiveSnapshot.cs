@@ -27,6 +27,8 @@ namespace ZenTimings.Export
         private static volatile bool stopped;
         private static string lastWrittenPath;
 
+        internal static bool Enabled => App.SnapshotFileOverride ?? ExportSettings.Instance.LiveSnapshotEnabled;
+
         public static string DefaultDirectory => AppDomain.CurrentDomain.BaseDirectory;
 
         public static string LastError { get; private set; }
@@ -142,7 +144,7 @@ namespace ZenTimings.Export
             // Checked again here: the call may have been queued before the user turned the feature off
             ExportSettings settings = ExportSettings.Instance;
             int now = Environment.TickCount;
-            if (!settings.LiveSnapshotEnabled || !IsDue)
+            if (!Enabled || !IsDue)
                 return;
 
             // The previous write is still in progress, skip this one
@@ -180,7 +182,7 @@ namespace ZenTimings.Export
         /// </summary>
         public static bool WriteNow(SnapshotSource source)
         {
-            if (stopped)
+            if (stopped || App.SnapshotFileOverride == false)
                 return false;
 
             try

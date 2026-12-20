@@ -13,3 +13,14 @@
 [Open Hardware Monitor](https://github.com/openhardwaremonitor/openhardwaremonitor)  
 
 Free code signing provided by [SignPath.io](https://about.signpath.io/), certificate by [SignPath Foundation](https://signpath.org/). Only release builds made from the public source on GitHub are signed.
+
+### Live Snapshot for one launch
+
+Use `ZenTimings.exe --snapshot-file` (or `--snapshot-file=on`) to write the Live Snapshot using its configured
+folder, name, format, sections and minimum write interval. With Advanced Mode active, this also keeps the
+hardware refresh timer running when GUI Auto Refresh is off or the window is minimized. Basic Mode can
+write the initial snapshot.
+
+Use `--snapshot-file=off` to suppress the file for this launch, including when the saved exporter is on.
+Omitting the switch follows the saved GUI setting. An explicit switch locks the Live Snapshot menu for
+this process. Start a new instance to apply a new launch setting.
