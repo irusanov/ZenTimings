@@ -2478,4 +2478,76 @@ L'aggiornamento è stato annullato per motivi di sicurezza.</value>
   <data name="Author" xml:space="preserve">
     <value>Autore: {0}</value>
   </data>
+  <data name="SentReports" xml:space="preserve">
+    <value>Report di debug inviati</value>
+  </data>
+  <data name="SentDate" xml:space="preserve">
+    <value>Inviato</value>
+  </data>
+  <data name="OpenReport" xml:space="preserve">
+    <value>Apri report</value>
+  </data>
+  <data name="DeleteReport" xml:space="preserve">
+    <value>Elimina</value>
+  </data>
+  <data name="SentReportsEmptyTitle" xml:space="preserve">
+    <value>Nessun rapporto di debug inviato trovato</value>
+  </data>
+  <data name="SentReportsEmptyHint" xml:space="preserve">
+    <value>I rapporti inviati vengono archiviati localmente qui con ID di riferimento, versione, note e screenshot facoltativo.</value>
+  </data>
+  <data name="SentReportsDeleteConfirm" xml:space="preserve">
+    <value>Eliminare la copia locale del report {0}? Il report già inviato allo sviluppatore non viene modificato.</value>
+  </data>
+  <data name="SentReportsActionFailed" xml:space="preserve">
+    <value>Azione non riuscita: {0}</value>
+  </data>
+  <data name="SentReportsDeleteConfirmMany" xml:space="preserve">
+    <value>Eliminare le copie locali dei report selezionati (numero: {0})? I report già inviati allo sviluppatore non vengono modificati.</value>
+  </data>
+  <data name="ViewReportInApp" xml:space="preserve">
+    <value>Visualizza nell’app</value>
+  </data>
+  <data name="ReportDetails" xml:space="preserve">
+    <value>Dettagli</value>
+  </data>
+  <data name="OpenScreenshot" xml:space="preserve">
+    <value>Apri screenshot</value>
+  </data>
+  <data name="SentReportNoDetails" xml:space="preserve">
+    <value>Per questo report non sono stati salvati dettagli.</value>
+  </data>
+  <data name="ShowDetails" xml:space="preserve">
+    <value>Mostra dettagli</value>
+  </data>
+  <data name="HideDetails" xml:space="preserve">
+    <value>Nascondi dettagli</value>
+  </data>
+  <data name="ReportDescription" xml:space="preserve">
+    <value>Descrizione</value>
+  </data>
+  <data name="ReportEmail" xml:space="preserve">
+    <value>Email</value>
+  </data>
+  <data name="SentReportsSelectedOf" xml:space="preserve">
+    <value>Selezionati: {0} di {1}</value>
+  </data>
+  <data name="SentReportsSelectedStrip" xml:space="preserve">
+    <value>Report selezionati: {0}</value>
+  </data>
+  <data name="UserErrorDescription" xml:space="preserve">
+    <value>Descrizione dell’errore da parte dell’utente</value>
+  </data>
+  <data name="ReportFileSize" xml:space="preserve">
+    <value>File del report</value>
+  </data>
+  <data name="ScreenshotAttached" xml:space="preserve">
+    <value>Allegato ({0})</value>
+  </data>
+  <data name="SentReportsTotalSorted" xml:space="preserve">
+    <value>Report locali: {0} · prima i più recenti</value>
+  </data>
+  <data name="RefreshReports" xml:space="preserve">
+    <value>Aggiorna</value>
+  </data>
 </root>

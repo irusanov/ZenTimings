@@ -2526,4 +2526,76 @@ PawnIO — програма з відкритим кодом: {1}</value>
   <data name="Author" xml:space="preserve">
     <value>Автор: {0}</value>
   </data>
+  <data name="SentReports" xml:space="preserve">
+    <value>Надіслані звіти про налагодження</value>
+  </data>
+  <data name="SentDate" xml:space="preserve">
+    <value>Надіслано</value>
+  </data>
+  <data name="OpenReport" xml:space="preserve">
+    <value>Відкрити звіт</value>
+  </data>
+  <data name="DeleteReport" xml:space="preserve">
+    <value>Видалити</value>
+  </data>
+  <data name="SentReportsEmptyTitle" xml:space="preserve">
+    <value>Надіслані звіти про налагодження не знайдено</value>
+  </data>
+  <data name="SentReportsEmptyHint" xml:space="preserve">
+    <value>Надіслані вами звіти зберігаються тут локально разом з ідентифікатором, версією, нотатками та необов'язковим знімком екрана.</value>
+  </data>
+  <data name="SentReportsDeleteConfirm" xml:space="preserve">
+    <value>Видалити локальну копію звіту {0}? Звіт, уже надісланий розробнику, не зміниться.</value>
+  </data>
+  <data name="SentReportsActionFailed" xml:space="preserve">
+    <value>Не вдалося виконати дію: {0}</value>
+  </data>
+  <data name="SentReportsDeleteConfirmMany" xml:space="preserve">
+    <value>Видалити локальні копії вибраних звітів (кількість: {0})? Звіти, уже надіслані розробнику, не зміняться.</value>
+  </data>
+  <data name="ViewReportInApp" xml:space="preserve">
+    <value>Переглянути в застосунку</value>
+  </data>
+  <data name="ReportDetails" xml:space="preserve">
+    <value>Подробиці</value>
+  </data>
+  <data name="OpenScreenshot" xml:space="preserve">
+    <value>Відкрити знімок екрана</value>
+  </data>
+  <data name="SentReportNoDetails" xml:space="preserve">
+    <value>Для цього звіту подробиці не збережено.</value>
+  </data>
+  <data name="ShowDetails" xml:space="preserve">
+    <value>Показати подробиці</value>
+  </data>
+  <data name="HideDetails" xml:space="preserve">
+    <value>Приховати подробиці</value>
+  </data>
+  <data name="ReportDescription" xml:space="preserve">
+    <value>Опис</value>
+  </data>
+  <data name="ReportEmail" xml:space="preserve">
+    <value>Ел. пошта</value>
+  </data>
+  <data name="SentReportsSelectedOf" xml:space="preserve">
+    <value>Вибрано: {0} з {1}</value>
+  </data>
+  <data name="SentReportsSelectedStrip" xml:space="preserve">
+    <value>Вибрані звіти: {0}</value>
+  </data>
+  <data name="UserErrorDescription" xml:space="preserve">
+    <value>Опис помилки від користувача</value>
+  </data>
+  <data name="ReportFileSize" xml:space="preserve">
+    <value>Файл звіту</value>
+  </data>
+  <data name="ScreenshotAttached" xml:space="preserve">
+    <value>Додано ({0})</value>
+  </data>
+  <data name="SentReportsTotalSorted" xml:space="preserve">
+    <value>Локальні звіти: {0} · спочатку нові</value>
+  </data>
+  <data name="RefreshReports" xml:space="preserve">
+    <value>Оновити</value>
+  </data>
 </root>

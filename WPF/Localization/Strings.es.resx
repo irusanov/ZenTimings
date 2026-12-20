@@ -2478,4 +2478,76 @@ La actualización se canceló por motivos de seguridad.</value>
   <data name="Author" xml:space="preserve">
     <value>Autor: {0}</value>
   </data>
+  <data name="SentReports" xml:space="preserve">
+    <value>Informes de depuración enviados</value>
+  </data>
+  <data name="SentDate" xml:space="preserve">
+    <value>Enviado</value>
+  </data>
+  <data name="OpenReport" xml:space="preserve">
+    <value>Abrir informe</value>
+  </data>
+  <data name="DeleteReport" xml:space="preserve">
+    <value>Eliminar</value>
+  </data>
+  <data name="SentReportsEmptyTitle" xml:space="preserve">
+    <value>No se encontraron informes de depuración enviados</value>
+  </data>
+  <data name="SentReportsEmptyHint" xml:space="preserve">
+    <value>Los informes que envíe se guardan aquí localmente con su ID de referencia, versión, notas y captura de pantalla opcional.</value>
+  </data>
+  <data name="SentReportsDeleteConfirm" xml:space="preserve">
+    <value>¿Eliminar la copia local del informe {0}? El informe ya enviado al desarrollador no se ve afectado.</value>
+  </data>
+  <data name="SentReportsActionFailed" xml:space="preserve">
+    <value>La acción ha fallado: {0}</value>
+  </data>
+  <data name="SentReportsDeleteConfirmMany" xml:space="preserve">
+    <value>¿Eliminar las copias locales de los informes seleccionados (cantidad: {0})? Los informes ya enviados al desarrollador no se ven afectados.</value>
+  </data>
+  <data name="ViewReportInApp" xml:space="preserve">
+    <value>Ver en la aplicación</value>
+  </data>
+  <data name="ReportDetails" xml:space="preserve">
+    <value>Detalles</value>
+  </data>
+  <data name="OpenScreenshot" xml:space="preserve">
+    <value>Abrir captura</value>
+  </data>
+  <data name="SentReportNoDetails" xml:space="preserve">
+    <value>No se guardaron detalles de este informe.</value>
+  </data>
+  <data name="ShowDetails" xml:space="preserve">
+    <value>Mostrar detalles</value>
+  </data>
+  <data name="HideDetails" xml:space="preserve">
+    <value>Ocultar detalles</value>
+  </data>
+  <data name="ReportDescription" xml:space="preserve">
+    <value>Descripción</value>
+  </data>
+  <data name="ReportEmail" xml:space="preserve">
+    <value>Correo electrónico</value>
+  </data>
+  <data name="SentReportsSelectedOf" xml:space="preserve">
+    <value>Seleccionados: {0} de {1}</value>
+  </data>
+  <data name="SentReportsSelectedStrip" xml:space="preserve">
+    <value>Informes seleccionados: {0}</value>
+  </data>
+  <data name="UserErrorDescription" xml:space="preserve">
+    <value>Descripción del error por el usuario</value>
+  </data>
+  <data name="ReportFileSize" xml:space="preserve">
+    <value>Archivo del informe</value>
+  </data>
+  <data name="ScreenshotAttached" xml:space="preserve">
+    <value>Adjunta ({0})</value>
+  </data>
+  <data name="SentReportsTotalSorted" xml:space="preserve">
+    <value>Informes locales: {0} · los más recientes primero</value>
+  </data>
+  <data name="RefreshReports" xml:space="preserve">
+    <value>Actualizar</value>
+  </data>
 </root>

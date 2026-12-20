@@ -1,3 +1,8 @@
+# v144 Dec 20, 2026
+ - Ryzen 7000: napięcia VDDG CCD i VDDG IOD są teraz wyświetlane
+ - Nowe okno Pomoc > Wysłane raporty debugowania pokazuje wysłane raporty (ID i data), otwiera je i usuwa ich lokalne kopie
+ - SuperIO: dodano kolejne płyty główne do listy obsługiwanych
+
 # v143.791 Dec 8, 2026
  - Komunikaty diagnostyczne inpoutx64 zaktualizowano tak, aby priorytetem było bezpieczeństwo, a nie uruchomienie sterownika (uwaga: są generowane i tłumaczone maszynowo i mogą być niedokładne)
  

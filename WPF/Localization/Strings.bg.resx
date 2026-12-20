@@ -2478,4 +2478,76 @@ PawnIO е с отворен код: {1}</value>
   <data name="Yes" xml:space="preserve">
     <value>Да</value>
   </data>
+  <data name="SentReports" xml:space="preserve">
+    <value>Изпратени доклади за отстраняване на грешки</value>
+  </data>
+  <data name="SentDate" xml:space="preserve">
+    <value>Изпратен</value>
+  </data>
+  <data name="OpenReport" xml:space="preserve">
+    <value>Отвори доклада</value>
+  </data>
+  <data name="DeleteReport" xml:space="preserve">
+    <value>Изтрий</value>
+  </data>
+  <data name="SentReportsEmptyTitle" xml:space="preserve">
+    <value>Няма намерени изпратени доклади за отстраняване на грешки</value>
+  </data>
+  <data name="SentReportsEmptyHint" xml:space="preserve">
+    <value>Изпратените от вас доклади се съхраняват локално тук с референтния им номер, версия, бележки и по избор екранна снимка.</value>
+  </data>
+  <data name="SentReportsDeleteConfirm" xml:space="preserve">
+    <value>Да се изтрие ли локалното копие на доклад {0}? Докладът, който вече е изпратен на разработчика, не се засяга.</value>
+  </data>
+  <data name="SentReportsActionFailed" xml:space="preserve">
+    <value>Действието не бе успешно: {0}</value>
+  </data>
+  <data name="SentReportsDeleteConfirmMany" xml:space="preserve">
+    <value>Да се изтрият ли локалните копия на избраните доклади (брой: {0})? Докладите, които вече са изпратени на разработчика, не се засягат.</value>
+  </data>
+  <data name="ViewReportInApp" xml:space="preserve">
+    <value>Преглед в приложението</value>
+  </data>
+  <data name="ReportDetails" xml:space="preserve">
+    <value>Подробности</value>
+  </data>
+  <data name="OpenScreenshot" xml:space="preserve">
+    <value>Отвори екранната снимка</value>
+  </data>
+  <data name="SentReportNoDetails" xml:space="preserve">
+    <value>За този доклад не са запазени подробности.</value>
+  </data>
+  <data name="ShowDetails" xml:space="preserve">
+    <value>Покажи подробностите</value>
+  </data>
+  <data name="HideDetails" xml:space="preserve">
+    <value>Скрий подробностите</value>
+  </data>
+  <data name="ReportDescription" xml:space="preserve">
+    <value>Описание</value>
+  </data>
+  <data name="ReportEmail" xml:space="preserve">
+    <value>Имейл</value>
+  </data>
+  <data name="SentReportsSelectedOf" xml:space="preserve">
+    <value>Избрани: {0} от {1}</value>
+  </data>
+  <data name="SentReportsSelectedStrip" xml:space="preserve">
+    <value>Избрани доклади: {0}</value>
+  </data>
+  <data name="UserErrorDescription" xml:space="preserve">
+    <value>Описание на грешката от потребителя</value>
+  </data>
+  <data name="ReportFileSize" xml:space="preserve">
+    <value>Файл на доклада</value>
+  </data>
+  <data name="ScreenshotAttached" xml:space="preserve">
+    <value>Прикачена ({0})</value>
+  </data>
+  <data name="SentReportsTotalSorted" xml:space="preserve">
+    <value>Локални доклади: {0} · най-новите първо</value>
+  </data>
+  <data name="RefreshReports" xml:space="preserve">
+    <value>Опресняване</value>
+  </data>
 </root>

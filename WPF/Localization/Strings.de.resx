@@ -2478,4 +2478,76 @@ Das Update wurde aus Sicherheitsgründen abgebrochen.</value>
   <data name="Author" xml:space="preserve">
     <value>Autor: {0}</value>
   </data>
+  <data name="SentReports" xml:space="preserve">
+    <value>Gesendete Debug-Berichte</value>
+  </data>
+  <data name="SentDate" xml:space="preserve">
+    <value>Gesendet</value>
+  </data>
+  <data name="OpenReport" xml:space="preserve">
+    <value>Bericht öffnen</value>
+  </data>
+  <data name="DeleteReport" xml:space="preserve">
+    <value>Löschen</value>
+  </data>
+  <data name="SentReportsEmptyTitle" xml:space="preserve">
+    <value>Keine gesendeten Debug-Berichte gefunden</value>
+  </data>
+  <data name="SentReportsEmptyHint" xml:space="preserve">
+    <value>Gesendete Berichte werden hier lokal mit Referenz-ID, Version, Notizen und optionalem Screenshot gespeichert.</value>
+  </data>
+  <data name="SentReportsDeleteConfirm" xml:space="preserve">
+    <value>Die lokale Kopie von Bericht {0} löschen? Der bereits an den Entwickler gesendete Bericht bleibt davon unberührt.</value>
+  </data>
+  <data name="SentReportsActionFailed" xml:space="preserve">
+    <value>Die Aktion ist fehlgeschlagen: {0}</value>
+  </data>
+  <data name="SentReportsDeleteConfirmMany" xml:space="preserve">
+    <value>Die lokalen Kopien der ausgewählten Berichte löschen (Anzahl: {0})? Bereits an den Entwickler gesendete Berichte bleiben davon unberührt.</value>
+  </data>
+  <data name="ViewReportInApp" xml:space="preserve">
+    <value>In der App anzeigen</value>
+  </data>
+  <data name="ReportDetails" xml:space="preserve">
+    <value>Details</value>
+  </data>
+  <data name="OpenScreenshot" xml:space="preserve">
+    <value>Screenshot öffnen</value>
+  </data>
+  <data name="SentReportNoDetails" xml:space="preserve">
+    <value>Für diesen Bericht wurden keine Details gespeichert.</value>
+  </data>
+  <data name="ShowDetails" xml:space="preserve">
+    <value>Details anzeigen</value>
+  </data>
+  <data name="HideDetails" xml:space="preserve">
+    <value>Details ausblenden</value>
+  </data>
+  <data name="ReportDescription" xml:space="preserve">
+    <value>Beschreibung</value>
+  </data>
+  <data name="ReportEmail" xml:space="preserve">
+    <value>E-Mail</value>
+  </data>
+  <data name="SentReportsSelectedOf" xml:space="preserve">
+    <value>Ausgewählt: {0} von {1}</value>
+  </data>
+  <data name="SentReportsSelectedStrip" xml:space="preserve">
+    <value>Ausgewählte Berichte: {0}</value>
+  </data>
+  <data name="UserErrorDescription" xml:space="preserve">
+    <value>Fehlerbeschreibung des Benutzers</value>
+  </data>
+  <data name="ReportFileSize" xml:space="preserve">
+    <value>Berichtsdatei</value>
+  </data>
+  <data name="ScreenshotAttached" xml:space="preserve">
+    <value>Angehängt ({0})</value>
+  </data>
+  <data name="SentReportsTotalSorted" xml:space="preserve">
+    <value>Lokale Berichte: {0} · neueste zuerst</value>
+  </data>
+  <data name="RefreshReports" xml:space="preserve">
+    <value>Aktualisieren</value>
+  </data>
 </root>
