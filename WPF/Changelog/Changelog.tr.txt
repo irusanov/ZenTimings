@@ -1,6 +1,10 @@
+# v144 Dec 20, 2026
+ - Ryzen 7000: VDDG CCD ve VDDG IOD voltajları artık gösteriliyor
+ - Yeni Yardım > Gönderilen hata ayıklama raporları penceresi gönderilen raporları (kimlik ve tarih) listeler, açar ve yerel kopyalarını siler
+ - SuperIO: desteklenenler listesine daha fazla anakart eklendi
+
 # v143.791 Dec 8, 2026
  - inpoutx64 tanılama iletileri, sürücünün çalışmasından çok güvenliği önceleyecek şekilde güncellendi (bunların makine tarafından üretildiğini ve çevrildiğini, doğru olmayabileceğini unutmayın)
- - Yeni Yardım > Gönderilen hata ayıklama raporları penceresi gönderilen raporları (kimlik ve tarih) listeler, açar ve yerel kopyalarını siler
  
  789 derlemesindeki tüm değişiklikleri içerir
  - Sürümler artık SignPath Foundation'ın ücretsiz sertifikasıyla kod imzalıdır

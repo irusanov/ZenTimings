@@ -1,6 +1,10 @@
+# v144 Dec 20, 2026
+ - Ryzen 7000: VDDG CCD- og VDDG IOD-spændingerne vises nu
+ - Nyt vindue Hjælp > Sendte fejlfindingsrapporter viser de sendte rapporter (ID og dato), åbner dem og sletter deres lokale kopier
+ - SuperIO: flere bundkort tilføjet til listen over understøttede
+
 # v143.791 Dec 8, 2026
  - inpoutx64-diagnosemeddelelser er opdateret, så sikkerhed prioriteres over at få driveren til at virke (bemærk, at de er maskingenererede og maskinoversatte og muligvis ikke er nøjagtige)
- - Nyt vindue Hjælp > Sendte fejlfindingsrapporter viser de sendte rapporter (ID og dato), åbner dem og sletter deres lokale kopier
  
  Inkluderer alle ændringer fra build 789
  - Udgivelser er nu kodesigneret med et gratis certifikat fra SignPath Foundation

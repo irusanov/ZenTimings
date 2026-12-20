@@ -1,6 +1,10 @@
+# v144 Dec 20, 2026
+ - Ryzen 7000: nové zobrazenie napätí VDDG CCD a VDDG IOD
+ - Nové okno Pomocník > Odoslané ladiace správy zobrazuje odoslané správy (ID a dátum), otvára ich a odstraňuje ich lokálne kópie
+ - SuperIO: do zoznamu podporovaných pridané ďalšie základné dosky
+
 # v143.791 Dec 8, 2026
  - Diagnostické správy inpoutx64 boli upravené tak, aby uprednostňovali bezpečnosť pred sfunkčnením ovládača (upozornenie: sú generované a prekladané strojovo a nemusia byť presné)
- - Nové okno Pomocník > Odoslané ladiace správy zobrazuje odoslané správy (ID a dátum), otvára ich a odstraňuje ich lokálne kópie
  
  Zahŕňa všetky zmeny zo zostavenia 789
  - Vydania sú teraz podpísané bezplatným certifikátom od SignPath Foundation

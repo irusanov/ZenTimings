@@ -1,6 +1,10 @@
+# v144 Dec 20, 2026
+ - Ryzen 7000: a VDDG CCD és VDDG IOD feszültségek mostantól megjelennek
+ - Új Súgó > Elküldött hibakeresési jelentések ablak: listázza az elküldött jelentéseket (azonosító és dátum), megnyitja őket, és törli a helyi másolataikat
+ - SuperIO: további alaplapok kerültek a támogatottak listájára
+
 # v143.791 Dec 8, 2026
  - Az inpoutx64 diagnosztikai üzenetei frissültek, hogy a biztonságot részesítsék előnyben az illesztőprogram működésével szemben (kérjük, vegye figyelembe, hogy gépi úton készültek és fordítottak, ezért pontatlanok lehetnek)
- - Új Súgó > Elküldött hibakeresési jelentések ablak: listázza az elküldött jelentéseket (azonosító és dátum), megnyitja őket, és törli a helyi másolataikat
  
  Tartalmazza a 789-es build összes változását
  - A kiadások mostantól kódaláírással rendelkeznek a SignPath Foundation ingyenes tanúsítványával

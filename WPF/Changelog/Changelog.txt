@@ -1,6 +1,10 @@
+# v144 Dec 20, 2026
+ - Ryzen 7000: VDDG CCD and VDDG IOD voltages are now shown
+ - New Help > Sent debug reports window lists the debug reports you have sent (ID and date), opens them and deletes their local copies
+ - SuperIO: more motherboards added to the supported list
+
 # v143.791 Dec 8, 2026
  - Update inpoutx64 diagnostic messages to favor security over getting the driver working (please note these are machine generated and translated and might not be accurate)
- - New Help > Sent debug reports window lists the debug reports you have sent (ID and date), opens them and deletes their local copies
  
  Includes all changes from build 789
  - Releases are now code-signed with a free certificate from SignPath Foundation
