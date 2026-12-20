@@ -30,6 +30,10 @@ namespace ZenTimings.Export
         public const string SchemaName = "zentimings.snapshot";
         public const string SchemaVersion = "1.0";
 
+        internal static SnapshotSections AppliedTimingsSections(MemType memoryType) =>
+            memoryType == MemType.DDR4 || memoryType == MemType.LPDDR4
+                ? SnapshotSections.Timings | SnapshotSections.BiosController : SnapshotSections.Timings;
+
         private static string osName;
 
         private readonly SnapshotSource source;
