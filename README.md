@@ -2,6 +2,16 @@
 
 ![ZenTimings](screenshot.png "ZenTimings")
 
+### Projects used  
+[Adonis UI (github)](https://benruehl.github.io/adonis-ui/)  
+[RTCSharp (github)](https://github.com/tomrus88/RTCSharp)  
+[ryzen_smu (gitlab)](https://gitlab.com/leogx9r/ryzen_smu/)  
+[ryzen_nb_smu (github)](https://github.com/flygoat/ryzen_nb_smu)  
+[zenpower (github)](https://github.com/ocerman/zenpower)  
+[Linux kernel (github)](https://github.com/torvalds/linux)  
+[AMD's public documentation](https://www.amd.com/en/support/tech-docs)  
+[Open Hardware Monitor](https://github.com/openhardwaremonitor/openhardwaremonitor)  
+
 ### Snapshot refresh time
 
 JSON snapshots use the `zentimings.snapshot` schema. Since version 1.1, the optional `refresh` object identifies the most
@@ -19,15 +29,5 @@ update intervals. Compare sequences within one instance ID and start a new compa
 Consumers can ignore unknown fields within a schema major version. Compatible fields use a minor version bump.
 A removed or renamed field, a change of unit, or a change of meaning requires a new major version. When saving
 snapshots elsewhere, preserve the schema version and credit [ZenTimings](https://github.com/irusanov/ZenTimings).
-
-### Projects used  
-[Adonis UI (github)](https://benruehl.github.io/adonis-ui/)  
-[RTCSharp (github)](https://github.com/tomrus88/RTCSharp)  
-[ryzen_smu (gitlab)](https://gitlab.com/leogx9r/ryzen_smu/)  
-[ryzen_nb_smu (github)](https://github.com/flygoat/ryzen_nb_smu)  
-[zenpower (github)](https://github.com/ocerman/zenpower)  
-[Linux kernel (github)](https://github.com/torvalds/linux)  
-[AMD's public documentation](https://www.amd.com/en/support/tech-docs)  
-[Open Hardware Monitor](https://github.com/openhardwaremonitor/openhardwaremonitor)  
 
 Free code signing provided by [SignPath.io](https://about.signpath.io/), certificate by [SignPath Foundation](https://signpath.org/). Only release builds made from the public source on GitHub are signed.
