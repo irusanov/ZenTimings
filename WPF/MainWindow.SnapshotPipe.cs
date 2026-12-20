@@ -1,4 +1,5 @@
 using System;
+using System.Collections.Generic;
 using System.Diagnostics;
 using System.Globalization;
 using System.Linq;
@@ -21,6 +22,53 @@ namespace ZenTimings
             public SnapshotSections Sections;
             public int IntervalMs;
             public volatile string Latest;
+
+            private readonly object gate = new object();
+            private SnapshotObject snapshot;
+            private SnapshotObject refresh;
+            private int effectiveInterval;
+            private long sequence;
+            private long? catalogRevision;
+
+            public void Publish(SnapshotObject next, SnapshotObject stamp, long completedSequence, int interval)
+            {
+                lock (gate)
+                {
+                    Latest = Serialize(next, stamp, interval, catalogRevision);
+                    snapshot = next;
+                    refresh = stamp;
+                    effectiveInterval = interval;
+                    sequence = completedSequence;
+                }
+            }
+
+            public string Discover()
+            {
+                lock (gate)
+                {
+                    if (snapshot == null)
+                        return PipeError("awaiting_refresh");
+                    var channels = snapshot.TryGet("readings", out object node) && node is SnapshotObject readings
+                        ? SnapshotBuilder.DescribeReadings(readings) : new List<object>();
+                    string reply = SnapshotWriter.ToJson(new SnapshotObject().Add("schema", SnapshotBuilder.SchemaName)
+                        .Add("schema_version", SnapshotBuilder.SchemaVersion).Add("refresh", refresh)
+                        .Add("catalog_revision", sequence).Add("channels", channels));
+                    if (catalogRevision != sequence)
+                    {
+                        Latest = Serialize(snapshot, refresh, effectiveInterval, sequence);
+                        catalogRevision = sequence;
+                    }
+                    return reply;
+                }
+            }
+
+            private static string Serialize(SnapshotObject snapshot, SnapshotObject refresh, int interval, long? revision)
+            {
+                var envelope = new SnapshotObject().Add("refresh", refresh).Add("interval_ms", interval).Add("snapshot", snapshot);
+                if (revision.HasValue)
+                    envelope.Add("catalog_revision", revision.Value);
+                return SnapshotWriter.ToJson(envelope);
+            }
         }
 
         private void InitSnapshotPipe()
@@ -55,6 +103,8 @@ namespace ZenTimings
         {
             if (command == "LATEST")
                 return pipeRequest?.Latest ?? PipeError(pipeRequest == null ? "configure_first" : "awaiting_refresh");
+            if (command == "CAPABILITIES LIVE")
+                return pipeRequest?.Discover() ?? PipeError("configure_first");
 
             return Dispatcher.Invoke(() =>
             {
@@ -97,7 +147,7 @@ namespace ZenTimings
                     return PipeError("advanced_mode_required");
                 ConfigurePipe(new LiveRequest { Sections = sections, IntervalMs = interval });
                 return SnapshotWriter.ToJson(new SnapshotObject().Add("interval_ms", (int)PowerCfgTimer.Interval.TotalMilliseconds)
-                    .Add("instance_id", pipeInstance));
+                    .Add("instance_id", pipeInstance).Add("capabilities_live", true));
             });
         }
 
@@ -131,8 +181,7 @@ namespace ZenTimings
                 var snapshot = BuildPipeSnapshot(request.Sections, completed.UtcDateTime, true, interval);
                 var refresh = new SnapshotObject().Add("instance_id", pipeInstance).Add("sequence", sequence)
                     .Add("completed_at_unix_ms", completed.ToUnixTimeMilliseconds());
-                request.Latest = SnapshotWriter.ToJson(new SnapshotObject().Add("refresh", refresh)
-                    .Add("interval_ms", interval).Add("snapshot", snapshot));
+                request.Publish(snapshot, refresh, sequence, interval);
             }
             catch (Exception ex)
             {

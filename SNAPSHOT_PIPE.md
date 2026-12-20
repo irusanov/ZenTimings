@@ -19,6 +19,7 @@ connection. A valid command that cannot be fulfilled returns an `error` string.
 | `TIMINGS` | A shareable `zentimings.snapshot` with cached applied timings for the available DCTs. This works before configuring live readings. `busy` means another refresh or snapshot owns the data, so try again shortly. Check the snapshotâ€™s `unavailable` list and actual timings. Its generation time describes serialization. |
 | `CONFIGURE 2000 dimm,power_table` | Replaces this client's subscription and returns `instance_id` and the effective hardware timer `interval_ms`. Request 1000â€“60000 ms and any comma-separated selection of `dimm`, `power_table`, `sensors`. Hardware and enabled devices determine the readings available in each group. Live sampling requires Advanced Mode. |
 | `LATEST` | Returns `awaiting_refresh` until the first completed pass for this configuration. Subsequent reads return the latest immutable JSON with `snapshot`, `refresh` and effective `interval_ms`. The snapshot contains only the requested reading groups and their metadata. |
+| `CAPABILITIES LIVE` | If the configuration reply advertises `capabilities_live: true`, returns one directory of the selected groups from a completed pass. Before configuration it returns `configure_first`, and before the first completed pass it returns `awaiting_refresh`. |
 | `RELEASE` | Returns `{"ok":true}`. The connection can request fresh timings or configure another run. Disconnecting also releases the subscription. |
 
 The GUI and live client share the hardware timer. While both request updates, the shorter interval wins. The live
@@ -35,6 +36,31 @@ An example `refresh` object from a live reply is
 The sequence advances on each completed hardware pass, including when all values stay the same. Repeated polls of
 one pass return identical metadata. Compare sequences only within the same instance ID. A skipped timer tick cannot
 advance the sequence. The timestamp dates the end of the hardware pass. Individual chips can convert more slowly.
+
+### Discovering channels at startup
+
+Issue `CAPABILITIES LIVE` once after `CONFIGURE`. Its JSON has `schema`, `schema_version`, `refresh`,
+`catalog_revision` and `channels`. Each channel describes an `id`, a display `label`, a `unit` and an RFC 6901
+`pointer` rooted at the nested `snapshot` in the corresponding `LATEST` reply. For example, a DIMM's
+`dimm/spd-52/vdd_mv` can point to `/readings/dimm/0/vdd_mv` with unit `mV`. DIMM IDs and directory labels use
+the SPD bus address. The existing `slot` property is a separate module-order hint. The directory does not infer a
+physical motherboard slot from it. Board sensor IDs use the hardware group and sensor type/index; identical hardware
+group names are distinguished by their occurrence within the group. IDs and catalog revisions are scoped to the provider instance.
+
+Successful discovery adds its refresh sequence as `catalog_revision` to `LATEST`. Values and nulls remain in the
+same locations as the existing protocol; ordinary polls do not repeat channel definitions. Bind array elements
+by their own `id` when reading later samples because a device can disappear or move to another index. A fixed-column
+recorder can check stable IDs and units across startup samples, then leave a missing channel empty for the run. An
+explicit second discovery takes a new directory from the latest selected pass. A new configuration, release or
+disconnect starts over. Clients that skip discovery continue to receive their original envelope.
+
+### Locating a configured Live Snapshot file
+
+For a portable installation, `settings_export.xml` beside `ZenTimings.exe` contains `LiveSnapshotDirectory`,
+`LiveSnapshotFileName` (without extension) and `LiveSnapshotFormat`. Blank directory and name select the app
+folder and `live_snapshot_device_config`. With JSON selected the default is `live_snapshot_device_config.json`.
+Use the directory and name shown in the Live Snapshot dialog for a custom export. A saved location by itself does
+not guarantee a current file or a running exporter. Pipe discovery works independently of the file setting.
 
 ## Local access
 
