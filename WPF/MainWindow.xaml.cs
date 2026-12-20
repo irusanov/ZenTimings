@@ -292,6 +292,7 @@ namespace ZenTimings
 
                 if (settings.AdvancedMode)
                 {
+                    hardwareRefreshAvailable = true;
                     PowerCfgTimer.Interval = TimeSpan.FromMilliseconds(settings.AutoRefreshInterval);
                     PowerCfgTimer.Tick += PowerCfgTimer_Tick;
 
@@ -1278,19 +1279,31 @@ namespace ZenTimings
             return true;
         }
 
+        private bool hardwareRefreshAvailable;
+        private bool guiRefreshRequested;
+
+        private void SetGuiRefresh(bool enabled)
+        {
+            guiRefreshRequested = enabled;
+            ApplyRefreshTimer();
+        }
+
+        private void ApplyRefreshTimer()
+        {
+            bool enabled = guiRefreshRequested;
+            int interval = settings.AutoRefreshInterval;
+            PowerCfgTimer.Interval = TimeSpan.FromMilliseconds(interval);
+            PowerCfgTimer.IsEnabled = !cleanedUp && enabled;
+        }
+
         private void StartAutoRefresh()
         {
-            if (settings.AutoRefresh && settings.AdvancedMode && !PowerCfgTimer.IsEnabled)
-            {
-                PowerCfgTimer.Interval = TimeSpan.FromMilliseconds(settings.AutoRefreshInterval);
-                PowerCfgTimer.Start();
-            }
+            SetGuiRefresh(settings.AutoRefresh && settings.AdvancedMode && hardwareRefreshAvailable);
         }
 
         private void StopAutoRefresh()
         {
-            if (PowerCfgTimer.IsEnabled)
-                PowerCfgTimer.Stop();
+            SetGuiRefresh(false);
         }
 
         private int isRefreshing = 0;
@@ -1906,7 +1919,7 @@ namespace ZenTimings
             Window parent = Application.Current.MainWindow;
             if ((optionsWnd == null || !optionsWnd.IsLoaded) && parent != null)
             {
-                optionsWnd = new OptionsDialog(PowerCfgTimer, mainViewModel)
+                optionsWnd = new OptionsDialog(SetGuiRefresh, mainViewModel)
                 {
                     Owner = parent,
                     //Width = parent.Width,
