@@ -27,8 +27,8 @@ function StartSubscription {
 function Publish($session, [long]$sequence, [string[]]$addresses) {
     $modules = [Collections.Generic.List[object]]::new()
     foreach ($address in $addresses) {
-        # A slot copied by ordinal is deliberately misleading in this sparse topology.
-        $modules.Add([ZenTimings.Export.SnapshotObject]::new().Add('id',"dimm/spd-$address").Add('slot','A1').Add('vdd_mv',1365))
+        $slot = if ($address -eq '52') { 'DIMMB2' } else { "SPD 0x$address" }
+        $modules.Add([ZenTimings.Export.SnapshotObject]::new().Add('id',"dimm/spd-$address").Add('slot',$slot).Add('vdd_mv',1365))
     }
     $chip = [ZenTimings.Export.SnapshotObject]::new().Add('id','hardware/chip/0/Temperature/0').Add('name','Motherboard').Add('group','chip').Add('unit','C').Add('value',35)
     $items = [Collections.Generic.List[object]]::new()
@@ -48,7 +48,7 @@ Check ($null -eq $legacy.PSObject.Properties['catalog_revision'] -and $legacy.re
 $discovery = Ask 'CAPABILITIES LIVE'
 Check ($discovery.schema -eq 'zentimings.snapshot' -and $discovery.refresh.instance_id -eq $instance -and $discovery.catalog_revision -eq 41) 'Discovery identity'
 $dimm = $discovery.channels | Where-Object id -eq 'dimm/spd-52/vdd_mv'
-Check ($dimm.unit -eq 'mV' -and $dimm.pointer -eq '/readings/dimm/0/vdd_mv' -and $dimm.label -eq 'dimm/spd-52 vdd') 'SPD address, unit and discovery location'
+Check ($dimm.unit -eq 'mV' -and $dimm.pointer -eq '/readings/dimm/0/vdd_mv' -and $dimm.label -eq 'DIMMB2 vdd') 'Stable SPD ID, display slot and discovery location'
 Check (($discovery.channels | Where-Object id -eq 'hardware/chip/0/Temperature/0').unit -eq ([string][char]0xb0 + 'C')) 'Sensor units'
 Check (($discovery.channels | Where-Object id -eq 'power_table/cldo_vddp_v').unit -eq 'V') 'Null power rail remains discoverable'
 $compact = Ask 'LATEST'
@@ -59,6 +59,7 @@ $next = Ask 'LATEST'
 Check ($next.catalog_revision -eq 41 -and $next.refresh.sequence -eq 42 -and $next.snapshot.readings.dimm[1].id -eq 'dimm/spd-52') 'Repeated polling uses stable IDs after a DIMM moves'
 $discovery = Ask 'CAPABILITIES LIVE'
 Check ($discovery.catalog_revision -eq 42 -and ($discovery.channels | Where-Object id -eq 'dimm/spd-52/vdd_mv').pointer -eq '/readings/dimm/1/vdd_mv') 'Explicit discovery reflects current positions'
+Check (($discovery.channels | Where-Object id -eq 'dimm/spd-50/vdd_mv').label -eq 'SPD 0x50 vdd') 'Unmatched address label'
 $second = StartSubscription
 Check ((Ask 'LATEST').error -eq 'awaiting_refresh') 'Reconfiguration invalidates prior directory and values'
 Publish $first 43 @('52')

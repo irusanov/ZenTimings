@@ -423,6 +423,44 @@ namespace ZenTimings.Export
                 : new List<KeyValuePair<byte, Ddr4SpdInfo>>();
         }
 
+        // SMBIOS identifies the socket, while the SMBus scan identifies the responding address. Either can be sparse.
+        // Only join the cached inventories on a unique JEDEC serial. The serial is never part of a label or ID.
+        private static Dictionary<byte, string> SpdSlots<T>(List<KeyValuePair<byte, T>> entries, Func<T, string> serialOf)
+        {
+            var slots = new Dictionary<byte, string>();
+            var devices = SystemInfo.SMBios?.MemoryDevices?.Where(d => d != null && d.Size > 0).ToList();
+            if (devices == null || devices.Count == 0)
+                return slots;
+
+            var bySerial = devices.ToLookup(d => d.SerialNumber?.Trim(), StringComparer.OrdinalIgnoreCase);
+            var byLocator = devices.ToLookup(d => Text(d.DeviceLocator), StringComparer.OrdinalIgnoreCase);
+            foreach (var group in entries.GroupBy(e => serialOf(e.Value), StringComparer.OrdinalIgnoreCase))
+            {
+                string serial = group.Key;
+                if (serial == null || serial.Length != 8 || group.Count() != 1 ||
+                    !uint.TryParse(serial, NumberStyles.AllowHexSpecifier, CultureInfo.InvariantCulture, out uint value) ||
+                    value == 0 || value == uint.MaxValue)
+                    continue;
+
+                var matching = bySerial[serial];
+                if (matching.Count() != 1)
+                    continue;
+                string locator = Text(matching.First().DeviceLocator);
+                if (locator != null && !UnknownLocators.Contains(locator) && !bySerial.Contains(locator) && byLocator[locator].Count() == 1)
+                    slots.Add(group.First().Key, locator);
+            }
+            return slots;
+        }
+
+        private static readonly HashSet<string> UnknownLocators = new HashSet<string>(StringComparer.OrdinalIgnoreCase)
+        {
+            "Unknown", "Undefined", "Invalid", "Unspecified", "Not specified", "Not available", "Not provided", "None", "N/A", "Default string",
+            "To be filled by O.E.M.", "DIMM", "SODIMM", "Bank", "Slot", "Memory", "Device Locator"
+        };
+
+        private static string SlotAt(Dictionary<byte, string> slots, byte address) =>
+            slots.TryGetValue(address, out string label) ? label : $"SPD 0x{address:X2}";
+
         private object BuildDdr4Spd(MemoryConfig mc)
         {
             var entries = GetDdr4SpdEntries(mc);
@@ -432,16 +470,16 @@ namespace ZenTimings.Export
                 return null;
             }
 
+            var slots = SpdSlots(entries, info => info.ModuleSerialNumber);
             var result = new List<object>();
             for (int i = 0; i < entries.Count; i++)
             {
                 Ddr4SpdInfo info = entries[i].Value;
                 string path = $"static.spd[{i}]";
-                var module = i < mc.Modules.Count ? mc.Modules[i] : null;
 
                 var item = new SnapshotObject()
                     .Add("module_index", i)
-                    .Add("slot", Text(module?.Slot))
+                    .Add("slot", SlotAt(slots, entries[i].Key))
                     .Add("i2c_address_hex", entries[i].Key.ToString("X2"));
 
                 SnapshotObject fields = ReflectObject(info, 0, SpdSkippedFields);
@@ -505,17 +543,21 @@ namespace ZenTimings.Export
                 return null;
             }
 
+            var slots = SpdSlots(entries, info => info.IsValid && !info.FromApob ? info.ModuleSerialNumber : null);
             var result = new List<object>();
             for (int i = 0; i < entries.Count; i++)
             {
                 Ddr5SpdInfo info = entries[i].Value;
                 string path = $"static.spd[{i}]";
-                var module = i < mc.Modules.Count ? mc.Modules[i] : null;
+                byte key = entries[i].Key;
+                // APOB SPD copies are keyed by their index in DimmSpd. Soldered memory has no SPD bus address.
+                string slot = info.FromApob ? cpu.info.apob?.DimmSpd?.ElementAtOrDefault(key)?.SlotName ?? $"APOB entry {key}"
+                    : SlotAt(slots, key);
 
                 var item = new SnapshotObject()
                     .Add("module_index", i)
-                    .Add("slot", Text(module?.Slot))
-                    .Add("i2c_address_hex", entries[i].Key.ToString("X2"));
+                    .Add("slot", slot)
+                    .Add("i2c_address_hex", info.FromApob ? null : key.ToString("X2"));
 
                 SnapshotObject fields = ReflectObject(info, 0, SpdSkippedFields);
                 if (info.IsPartial)
@@ -812,6 +854,7 @@ namespace ZenTimings.Export
                 {
                     var module = (SnapshotObject)modules[i];
                     module.TryGet("id", out object id);
+                    module.TryGet("slot", out object slot);
                     foreach (var field in module.Items)
                     {
                         string key = field.Key;
@@ -821,7 +864,7 @@ namespace ZenTimings.Export
                         if (unit == null)
                             continue;
                         string label = key.Substring(0, key.LastIndexOf('_')).Replace('_', ' ');
-                        Add($"{id}/{key}", $"{id} {label}", unit, $"/readings/dimm/{i}/{key}");
+                        Add($"{id}/{key}", $"{slot} {label}", unit, $"/readings/dimm/{i}/{key}");
                     }
                 }
             }
@@ -882,6 +925,7 @@ namespace ZenTimings.Export
         {
             MemoryConfig mc = cpu.GetMemoryConfig();
             var entries = GetSpdEntries(cpu);
+            entries.RemoveAll(e => e.Value.FromApob);
             if (entries.Count == 0)
             {
                 if (mc?.Type == MemType.DDR4)
@@ -891,18 +935,18 @@ namespace ZenTimings.Export
                 return null;
             }
 
+            var slots = SpdSlots(entries, info => info.IsValid ? info.ModuleSerialNumber : null);
             var result = new List<object>();
             for (int i = 0; i < entries.Count; i++)
             {
                 Ddr5Pmic pmic = entries[i].Value.Pmic;
                 Ddr5ThermalData thermal = entries[i].Value.ThermalData;
-                var module = i < mc.Modules.Count ? mc.Modules[i] : null;
                 string path = $"readings.dimm[{i}]";
 
                 var item = new SnapshotObject()
                     .Add("id", $"dimm/spd-{entries[i].Key:x2}")
                     .Add("module_index", i)
-                    .Add("slot", Text(module?.Slot));
+                    .Add("slot", SlotAt(slots, entries[i].Key));
 
                 if (pmic != null && pmic.IsValid)
                 {
@@ -956,17 +1000,17 @@ namespace ZenTimings.Export
                 return null;
             }
 
+            var slots = SpdSlots(GetDdr4SpdEntries(mc), info => info.ModuleSerialNumber);
             var result = new List<object>();
             for (int i = 0; i < sensors.Count; i++)
             {
                 Ddr4ThermalData sensor = sensors[i].Value;
-                var module = i < mc.Modules.Count ? mc.Modules[i] : null;
                 string path = $"readings.dimm[{i}]";
 
                 var item = new SnapshotObject()
                     .Add("id", $"dimm/spd-{sensors[i].Key:x2}")
                     .Add("module_index", i)
-                    .Add("slot", Text(module?.Slot));
+                    .Add("slot", SlotAt(slots, sensors[i].Key));
 
                 if (sensor != null && sensor.IsValid && sensor.TempSensorEnabled)
                 {

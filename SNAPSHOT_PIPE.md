@@ -47,9 +47,14 @@ advance the sequence. The timestamp dates the end of the hardware pass. Individu
 Issue `CAPABILITIES LIVE` once after `CONFIGURE`. Its JSON has `schema`, `schema_version`, `refresh`,
 `catalog_revision` and `channels`. Each channel describes an `id`, a display `label`, a `unit` and an RFC 6901
 `pointer` rooted at the nested `snapshot` in the corresponding `LATEST` reply. For example, a DIMM's
-`dimm/spd-52/vdd_mv` can point to `/readings/dimm/0/vdd_mv` with unit `mV`. DIMM IDs and directory labels use
-the SPD bus address. The existing `slot` property is a separate module-order hint. The directory does not infer a
-physical motherboard slot from it. Board sensor IDs use the hardware group and sensor type/index; identical hardware
+`dimm/spd-52/vdd_mv` can point to `/readings/dimm/0/vdd_mv` with unit `mV`. The SPD bus address keeps the DIMM
+ID stable. The display label uses the same `slot` as the exported reading. A unique JEDEC serial in the cached SPD
+and SMBIOS records links the reading to its firmware-reported device locator (e.g. `DIMMB2`). A missing, generic
+or duplicate locator, or an ambiguous module identity, leaves the address as the label (e.g. `SPD 0x52`).
+The join needs no fresh hardware read or serial export. The same mapping applies to the live file and static SPD.
+Firmware-only SPD copies on soldered systems use the recorded APOB slot and have no bus address or live DIMM sensor.
+The GUI memory picker and static memory inventory still show the controller slot (e.g. `B2`).
+Board sensor IDs use the hardware group and sensor type/index; identical hardware
 group names are distinguished by their occurrence within the group. IDs and catalog revisions are scoped to the provider instance.
 
 Successful discovery adds its refresh sequence as `catalog_revision` to `LATEST`. Values and nulls remain in the
