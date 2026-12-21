@@ -60,6 +60,81 @@ foreach ($kind in @('DDR4', 'LPDDR4', 'DDR5', 'LPDDR5', 'UNKNOWN')) {
 }
 'Pipe one-shot timings checks passed.'
 
+# Exercise the real transport and handler on one connection while controller 1's cached timings arrive.
+# Pump the test window's STA dispatcher while the pipe worker is waiting for its TIMINGS callback.
+function Read-FrameBytes($stream, [int]$count) {
+    $bytes = [byte[]]::new($count)
+    $offset = 0
+    $deadline = [Diagnostics.Stopwatch]::StartNew()
+    while ($offset -lt $count) {
+        $read = $stream.ReadAsync($bytes, $offset, $count - $offset)
+        while (!$read.IsCompleted) {
+            if ($deadline.Elapsed.TotalSeconds -gt 5) { throw 'Timed out reading a pipe reply' }
+            [Windows.Threading.Dispatcher]::CurrentDispatcher.Invoke([Action]{}, [Windows.Threading.DispatcherPriority]::Background)
+            [Threading.Thread]::Sleep(1)
+        }
+        if ($read.Result -eq 0) { throw 'TIMINGS disconnected the client' }
+        $offset += $read.Result
+    }
+    return ,$bytes
+}
+function Ask-PipeTimings($stream) {
+    $command = [Text.Encoding]::ASCII.GetBytes('TIMINGS')
+    $stream.Write([BitConverter]::GetBytes($command.Length), 0, 4)
+    $stream.Write($command, 0, $command.Length)
+    $length = [BitConverter]::ToInt32((Read-FrameBytes $stream 4), 0)
+    Require ($length -gt 0 -and $length -lt 1048576) 'Unexpected TIMINGS frame length'
+    [Text.Encoding]::UTF8.GetString((Read-FrameBytes $stream $length)) | ConvertFrom-Json
+}
+$memoryType.GetProperty('Type').SetValue($memory, [ZenStates.Core.Hardware.DRAM.MemType]::DDR5)
+$controllers = [Collections.Generic.List[ZenStates.Core.Hardware.DRAM.MemoryConfig+Channel]]::new()
+foreach ($offset in 0, 1048576) {
+    $controllers.Add([ZenStates.Core.Hardware.DRAM.MemoryConfig+Channel]@{ Enabled = $true; Offset = $offset })
+}
+$memoryType.GetProperty('Channels').SetValue($memory, $controllers)
+$row = [Collections.Generic.KeyValuePair[uint32,ZenStates.Core.Hardware.DRAM.BaseDramTimings]]
+$first = [ZenStates.Core.Hardware.DRAM.Ddr5Timings]::new($null)
+$second = [ZenStates.Core.Hardware.DRAM.Ddr5Timings]::new($null)
+$alias = [ZenStates.Core.Hardware.DRAM.Ddr5Timings]::new($null)
+$cl = $first.GetType().GetProperty('CL')
+$cl.SetValue($first, [uint32]14)
+$channels.Clear()
+$channels.Add($row::new(0, $first))
+$channels.Add($row::new(0, $alias))
+$pipeName = 'ZenTimings.Test.Timings.' + [Guid]::NewGuid().ToString('N')
+$callback = $handler.CreateDelegate([Func[string,string]], $window)
+$disconnected = [Threading.ManualResetEventSlim]::new()
+$onDisconnect = [Delegate]::CreateDelegate([Action], $disconnected, 'Set')
+$pipeType = $app.GetType('ZenTimings.Export.SnapshotPipe', $true)
+$server = $pipeType.GetConstructors()[0].Invoke(@($pipeName, $null, $callback, $onDisconnect))
+$client = [IO.Pipes.NamedPipeClientStream]::new('.', $pipeName, [IO.Pipes.PipeDirection]::InOut, [IO.Pipes.PipeOptions]::Asynchronous)
+try {
+    $client.Connect(5000)
+    $guard = $main.GetField('isRefreshing', $instance)
+    $guard.SetValue($window, 1)
+    Require ((Ask-PipeTimings $client).error -eq 'busy') 'An active refresh remains distinct from incomplete timings'
+    $guard.SetValue($window, 0)
+    $reply = Ask-PipeTimings $client
+    Require ($reply.error -eq 'incomplete_timings' -and $null -eq $reply.config) 'A missing enabled controller must not produce a partial header'
+    $channels.Add($row::new(1048576, $second))
+    $channels.Add($row::new(1048576, $alias))
+    $cl.SetValue($alias, [uint32]20)
+    $reply = Ask-PipeTimings $client
+    Require ($reply.error -eq 'incomplete_timings' -and $null -eq $reply.config) 'An alias cannot substitute for the zero-CL controller row'
+    $cl.SetValue($second, [uint32]16)
+    $reply = Ask-PipeTimings $client
+    $applied = $reply.config.timings.per_dct
+    Require ($applied.Count -eq 2 -and $applied[0].dct -eq 0 -and $applied[0].timings.CL -eq 14 -and
+        $applied[1].dct -eq 1 -and $applied[1].timings.CL -eq 16) 'Four DIMMs on two ready controllers produce two timing rows on the same connection'
+    $client.Dispose()
+    Require ($disconnected.Wait(5000)) 'The server did not observe the client leaving'
+} finally {
+    $client.Dispose()
+    $server.Dispose()
+    $disconnected.Dispose()
+}
+'Incomplete TIMINGS and same-connection recovery checks passed.'
+
 $settings = $settingsType.GetField('_instance', $static).GetValue($null)
 $settings.AutoRefresh = $false
 $settings.AutoRefreshInterval = 2000
@@ -94,7 +169,6 @@ Require ($null -eq (Ask 'PREVIEW power_table').snapshot.export.PSObject.Properti
 Require ((Ask 'LATEST').error -eq 'configure_first') 'Idle preview must not subscribe'
 $null = Ask 'RELEASE'
 Require (!$timer.IsEnabled -and $timer.Interval.TotalMilliseconds -eq 3000) 'Passive client leaving must not reset timer'
-$guard = $main.GetField('isRefreshing', $instance)
 $guard.SetValue($window, 1)
 $power.MCLK = 1800
 Require ((Ask 'PREVIEW power_table').snapshot.readings.power_table.mclk_mhz -eq 1600 -and $guard.GetValue($window) -eq 1) 'A partial refresh must not leak or block preview'

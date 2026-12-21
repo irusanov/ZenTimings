@@ -4,7 +4,6 @@ using System.Globalization;
 using System.Linq;
 using System.Security.Principal;
 using System.Threading;
-using ZenStates.Core.Hardware.DRAM;
 using ZenTimings.Export;
 
 namespace ZenTimings
@@ -100,10 +99,14 @@ namespace ZenTimings
                         return PipeError("busy");
                     try
                     {
-                        var timingSections = SnapshotBuilder.AppliedTimingsSections(cpu?.memoryConfig?.Type ?? MemType.UNKNOWN);
-                        return SnapshotWriter.ToJson(BuildPipeSnapshot(timingSections, null,
-                            PowerCfgTimer.IsEnabled, (int)PowerCfgTimer.Interval.TotalMilliseconds));
+                        var source = GetSnapshotSource();
+                        // The GUI can create the controller object before the optional WMI table arrives.
+                        if (BMC?.Table == null)
+                            source.BiosMemConfig = null;
+                        source.RefreshIntervalMs = (int)PowerCfgTimer.Interval.TotalMilliseconds;
+                        return SnapshotWriter.ToJson(SnapshotBuilder.BuildShareableTimings(source));
                     }
+                    catch (IncompleteTimingsException) { return PipeError("incomplete_timings"); }
                     finally { Interlocked.Exchange(ref isRefreshing, 0); }
                 }
                 if (command == "RELEASE")
@@ -151,9 +154,6 @@ namespace ZenTimings
         private SnapshotObject BuildPipeSnapshot(SnapshotSections sections, DateTime? completed, bool live, int interval)
         {
             var source = GetSnapshotSource(live);
-            // A controller object can exist before the optional WMI table has loaded.
-            if ((sections & SnapshotSections.BiosController) != 0 && BMC?.Table == null)
-                source.BiosMemConfig = null;
             source.LastRefreshUtc = completed;
             source.RefreshIntervalMs = interval;
             return CoreOptionsScope.Run(false, () => SnapshotBuilder.Build(source,
