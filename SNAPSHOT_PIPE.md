@@ -20,12 +20,18 @@ connection. A valid command that cannot be fulfilled returns an `error` string.
 | `CONFIGURE 2000 dimm,power_table` | Replaces this client's subscription and returns `instance_id` and the effective hardware timer `interval_ms`. Request 1000â€“60000 ms and any comma-separated selection of `dimm`, `power_table`, `sensors`. Hardware and enabled devices determine the readings available in each group. Live sampling requires Advanced Mode. |
 | `LATEST` | Returns `awaiting_refresh` until the first completed pass for this configuration. Subsequent reads return the latest immutable JSON with `snapshot`, `refresh` and effective `interval_ms`. The snapshot contains only the requested reading groups and their metadata. |
 | `CAPABILITIES LIVE` | If the configuration reply advertises `capabilities_live: true`, returns one directory of the selected groups from a completed pass. Before configuration it returns `configure_first`, and before the first completed pass it returns `awaiting_refresh`. |
+| `PREVIEW dimm,power_table,sensors` | Reads the selected groups from the last completed hardware pass, before or during a subscription. The reply uses the `LATEST` envelope with that pass's instance, sequence, UTC completion time and interval. It returns `awaiting_refresh` before the first complete pass. |
 | `RELEASE` | Returns `{"ok":true}`. The connection can request fresh timings or configure another run. Disconnecting also releases the subscription. |
 
 The GUI and live client share the hardware timer. While both request updates, the shorter interval wins. The live
 request can keep the sampler active while the GUI is minimized or Auto Refresh is off. On release, the GUI again owns
 its cadence. Configuration never writes the GUI settings or Live Snapshot preferences. Timings and live responses omit
 serial numbers and raw dumps.
+
+`PREVIEW` leaves the timer, subscription and saved preferences alone. For example, an idle dashboard can preview
+`dimm` without starting the sampler. While the pipe is enabled, a successful hardware pass freezes the available
+values for all three groups in memory. Each request selects from that pass. If Auto Refresh stops, or the next pass
+is still running, the cache retains the previous pass's values and timestamp. Use the completion time to judge freshness.
 
 On DDR4 and LPDDR4, `TIMINGS` also requests the optional `config.ddr4_bios_controller` section from the GUI's
 cached BIOS/controller data. This supplies named termination, drive, setup and voltage fields where available.

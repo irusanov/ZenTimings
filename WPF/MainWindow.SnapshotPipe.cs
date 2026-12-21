@@ -15,7 +15,29 @@ namespace ZenTimings
         private SnapshotPipe snapshotPipe;
         private string pipeInstance;
         private long pipeSequence;
+        private volatile CompletedReadings lastPipeReadings;
         private volatile LiveRequest pipeRequest;
+
+        // Every object in this snapshot tree is detached from the hardware and read-only after publication.
+        private sealed class CompletedReadings
+        {
+            private readonly SnapshotObject snapshot;
+            private readonly SnapshotObject refresh;
+            private readonly int interval;
+
+            public CompletedReadings(SnapshotObject snapshot, SnapshotObject refresh, int interval)
+            {
+                this.snapshot = snapshot;
+                this.refresh = refresh;
+                this.interval = interval;
+            }
+
+            public string Serialize(SnapshotSections sections)
+            {
+                var selected = SnapshotBuilder.SelectLiveSections(snapshot, sections);
+                return SerializeReadings(selected, refresh, interval);
+            }
+        }
 
         // Reconfiguration replaces the request. A refresh already in flight can publish only to its original request.
         private sealed class LiveRequest
@@ -35,7 +57,7 @@ namespace ZenTimings
             {
                 lock (gate)
                 {
-                    Latest = Serialize(next, stamp, interval, catalogRevision);
+                    Latest = SerializeReadings(next, stamp, interval, catalogRevision);
                     snapshot = next;
                     refresh = stamp;
                     effectiveInterval = interval;
@@ -56,20 +78,20 @@ namespace ZenTimings
                         .Add("catalog_revision", sequence).Add("channels", channels));
                     if (catalogRevision != sequence)
                     {
-                        Latest = Serialize(snapshot, refresh, effectiveInterval, sequence);
+                        Latest = SerializeReadings(snapshot, refresh, effectiveInterval, sequence);
                         catalogRevision = sequence;
                     }
                     return reply;
                 }
             }
+        }
 
-            private static string Serialize(SnapshotObject snapshot, SnapshotObject refresh, int interval, long? revision)
-            {
-                var envelope = new SnapshotObject().Add("refresh", refresh).Add("interval_ms", interval).Add("snapshot", snapshot);
-                if (revision.HasValue)
-                    envelope.Add("catalog_revision", revision.Value);
-                return SnapshotWriter.ToJson(envelope);
-            }
+        private static string SerializeReadings(SnapshotObject snapshot, SnapshotObject refresh, int interval, long? revision = null)
+        {
+            var envelope = new SnapshotObject().Add("refresh", refresh).Add("interval_ms", interval).Add("snapshot", snapshot);
+            if (revision.HasValue)
+                envelope.Add("catalog_revision", revision.Value);
+            return SnapshotWriter.ToJson(envelope);
         }
 
         private void InitSnapshotPipe()
@@ -91,6 +113,7 @@ namespace ZenTimings
             }
             catch (Exception ex)
             {
+                pipeInstance = null;
                 Debug.WriteLine("Could not open snapshot pipe: " + ex.Message);
             }
         }
@@ -106,6 +129,14 @@ namespace ZenTimings
                 return pipeRequest?.Latest ?? PipeError(pipeRequest == null ? "configure_first" : "awaiting_refresh");
             if (command == "CAPABILITIES LIVE")
                 return pipeRequest?.Discover() ?? PipeError("configure_first");
+
+            var parts = command.Split(' ');
+            if (parts.Length == 2 && parts[0] == "PREVIEW")
+            {
+                if (!TryGetGroups(parts[1], out var previewSections))
+                    return PipeError("invalid_group");
+                return lastPipeReadings?.Serialize(previewSections) ?? PipeError("awaiting_refresh");
+            }
 
             return Dispatcher.Invoke(() =>
             {
@@ -128,23 +159,13 @@ namespace ZenTimings
                     ConfigurePipe(null);
                     return "{\"ok\":true}";
                 }
-                var parts = command.Split(' ');
                 if (parts.Length != 3 || parts[0] != "CONFIGURE"
                     || !int.TryParse(parts[1], NumberStyles.None, CultureInfo.InvariantCulture, out int interval)
                     || interval < LiveSnapshot.MinIntervalMs || interval > 60000)
                     return PipeError("invalid_request");
 
-                SnapshotSections sections = SnapshotSections.None;
-                foreach (string group in parts[2].Split(','))
-                {
-                    switch (group)
-                    {
-                        case "dimm": sections |= SnapshotSections.DimmTelemetry; break;
-                        case "power_table": sections |= SnapshotSections.PowerTable; break;
-                        case "sensors": sections |= SnapshotSections.Sensors; break;
-                        default: return PipeError("invalid_group");
-                    }
-                }
+                if (!TryGetGroups(parts[2], out var sections))
+                    return PipeError("invalid_group");
                 if (!hardwareRefreshAvailable)
                     return PipeError("advanced_mode_required");
                 ConfigurePipe(new LiveRequest { Sections = sections, IntervalMs = interval });
@@ -153,8 +174,23 @@ namespace ZenTimings
             });
         }
 
+        private static bool TryGetGroups(string names, out SnapshotSections sections)
+        {
+            sections = SnapshotSections.None;
+            foreach (string group in names.Split(','))
+            {
+                var section = SnapshotBuilder.LiveGroup(group);
+                if (section == SnapshotSections.None)
+                    return false;
+                sections |= section;
+            }
+            return true;
+        }
+
         private void ConfigurePipe(LiveRequest request)
         {
+            if (pipeRequest == request)
+                return;
             pipeRequest = request;
             if (!cleanedUp)
                 ApplyRefreshTimer();
@@ -179,14 +215,14 @@ namespace ZenTimings
                 return;
             var completed = DateTimeOffset.UtcNow;
             long sequence = ++pipeSequence;
-            if (request == null || request != pipeRequest)
-                return;
             try
             {
-                var snapshot = BuildPipeSnapshot(request.Sections, completed.UtcDateTime, true, interval);
+                var snapshot = BuildPipeSnapshot(SnapshotBuilder.LiveReadings, completed.UtcDateTime, true, interval);
                 var refresh = new SnapshotObject().Add("instance_id", pipeInstance).Add("sequence", sequence)
                     .Add("completed_at_unix_ms", completed.ToUnixTimeMilliseconds());
-                request.Publish(snapshot, refresh, sequence, interval);
+                lastPipeReadings = new CompletedReadings(snapshot, refresh, interval);
+                if (request != null && request == pipeRequest)
+                    request.Publish(SnapshotBuilder.SelectLiveSections(snapshot, request.Sections), refresh, sequence, interval);
             }
             catch (Exception ex)
             {
