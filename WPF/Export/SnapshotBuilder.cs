@@ -21,6 +21,11 @@ using CpuSingleton = ZenTimings.Common.CpuSingleton;
 
 namespace ZenTimings.Export
 {
+    internal sealed class IncompleteTimingsException : InvalidOperationException
+    {
+        internal IncompleteTimingsException() : base("The controller did not supply applied timings for every detected channel.") { }
+    }
+
     /// <summary>
     /// Builds a snapshot tree from the values the application already holds in memory.
     /// Nothing here triggers a hardware read, the data is as fresh as the last auto refresh.
@@ -29,10 +34,6 @@ namespace ZenTimings.Export
     {
         public const string SchemaName = "zentimings.snapshot";
         public const string SchemaVersion = "1.0";
-
-        internal static SnapshotSections AppliedTimingsSections(MemType memoryType) =>
-            memoryType == MemType.DDR4 || memoryType == MemType.LPDDR4
-                ? SnapshotSections.Timings | SnapshotSections.BiosController : SnapshotSections.Timings;
 
         private static string osName;
 
@@ -91,13 +92,17 @@ namespace ZenTimings.Export
             return new SnapshotBuilder(source, options).Build();
         }
 
+        internal static SnapshotSections AppliedTimingsSections(MemType memoryType) =>
+            memoryType == MemType.DDR4 || memoryType == MemType.LPDDR4
+                ? SnapshotSections.Timings | SnapshotSections.BiosController : SnapshotSections.Timings;
+
         internal static SnapshotObject BuildShareableTimings(SnapshotSource source)
         {
             var memory = CpuSingleton.Instance.GetMemoryConfig();
             var channels = PerDctTimings(memory);
             if (channels.Count == 0 || channels.Any(ch => ch.Value == null || ch.Value.CL == 0) ||
                 (memory.Channels != null && memory.Channels.Any(ch => ch.Enabled && !channels.Any(row => row.Key == ch.Offset))))
-                throw new InvalidOperationException("The controller did not supply applied timings for every detected channel.");
+                throw new IncompleteTimingsException();
 
             var options = new SnapshotOptions { Sections = AppliedTimingsSections(memory.Type), IncludeSerialNumbers = false, IncludeLegend = false };
             return CoreOptionsScope.Run(false, () => Build(source, options));
