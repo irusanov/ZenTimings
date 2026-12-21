@@ -3,7 +3,6 @@ using System.Collections.Generic;
 using System.Diagnostics;
 using System.IO;
 using System.Linq;
-using System.Management;
 using System.Reflection;
 using System.Runtime.InteropServices;
 using System.Threading;
@@ -51,7 +50,6 @@ namespace ZenTimings
     /// </summary>
     public partial class MainWindow : ThemedWindow
     {
-        private readonly List<BiosACPIFunction> biosFunctions = new List<BiosACPIFunction>();
         private readonly BiosMemController BMC;
         private readonly Cpu cpu;
         private readonly DispatcherTimer PowerCfgTimer = new DispatcherTimer();
@@ -844,10 +842,6 @@ namespace ZenTimings
             }
         }
 
-        private BiosACPIFunction GetFunctionByIdString(string name)
-        {
-            return biosFunctions.Find(x => x.IDString == name);
-        }
 
         private void ReadMemoryModulesInfo(List<MemoryModule> modules)
         {
@@ -1131,75 +1125,9 @@ namespace ZenTimings
 
         private void ReadDDR4MemoryConfig()
         {
-            string scope = @"root\wmi";
-            string className = "AMD_ACPI";
-
             try
             {
-                WMI.Connect($@"{scope}");
-
-                string instanceName = WMI.GetInstanceName(scope, className);
-
-                using (ManagementObject classInstance = new ManagementObject(scope, $"{className}.InstanceName='{instanceName}'", null))
-                {
-                    /* // Get possible values (index) of a memory option in BIOS
-                    var dvaluesPack = WMI.InvokeMethodAndGetValue(classInstance, "Getdvalues", "pack", "ID", 0x20035);
-                    if (dvaluesPack != null)
-                    {
-                        uint[] DValuesBuffer = (uint[])dvaluesPack.GetPropertyValue("DValuesBuffer");
-                        for (var i = 0; i < DValuesBuffer.Length; i++)
-                        {
-                            Debug.WriteLine("{0}", DValuesBuffer[i]);
-                        }
-                    }*/
-
-                    // Get function names with their IDs
-                    var wmiFunctionsDict = AOD.GetWmiFunctions();
-                    if (wmiFunctionsDict != null)
-                    {
-                        foreach (var kvp in wmiFunctionsDict)
-                        {
-                            biosFunctions.Add(new BiosACPIFunction(kvp.Key, kvp.Value));
-                        }
-                    }
-
-                    // Get APCB config from BIOS. Holds memory parameters.
-                    // A table shorter than the Resistances layout would be read past its end, so it is skipped
-                    // and the ODT, RTT, drive strength and setup rows stay empty, as in a debug report.
-                    int minTableLength = Marshal.SizeOf(typeof(BiosMemController.Resistances));
-                    BiosACPIFunction cmd = GetFunctionByIdString("Get APCB Config");
-                    if (cmd == null)
-                    {
-                        // throw new Exception("Could not get memory controller config");
-                        // Use AOD table as an alternative path for now
-                        byte[] aodTable = cpu.info.aod?.Table?.RawAodTable;
-                        if (aodTable != null && aodTable.Length >= minTableLength)
-                            BMC.Table = aodTable;
-                    }
-                    else
-                    {
-                        byte[] apcbConfig = WMI.RunCommand(classInstance, cmd.ID);
-                        // BiosACPIFunction cmd = new BiosACPIFunction("Get APCB Config", 0x00010001);
-                        cmd = GetFunctionByIdString("Get memory voltages");
-                        if (cmd != null && apcbConfig != null && apcbConfig.Length > 30)
-                        {
-                            byte[] voltages = WMI.RunCommand(classInstance, cmd.ID);
-
-                            // MEM_VDDIO is ushort, offset 27
-                            // MEM_VTT is ushort, offset 29
-                            for (int i = 27; voltages != null && i <= 30 && i < voltages.Length; i++)
-                            {
-                                byte value = voltages[i];
-                                if (value > 0)
-                                    apcbConfig[i] = value;
-                            }
-                        }
-
-                        if (apcbConfig != null && apcbConfig.Length >= minTableLength)
-                            BMC.Table = apcbConfig;
-                    }
-                }
-
+                BMC.Table = BiosControllerTable.Read(cpu);
                 ApplyDdr4MemoryConfig(timingsPanel as DDR4TimingsPanel);
                 ddr4MemoryConfigApplied = true;
             }

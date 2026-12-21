@@ -98,6 +98,7 @@
       <Link>Common\UpdaterPersistenceProvider.cs</Link>
     </Compile>
     <Compile Include="Converters\CountToVisibilityConverter.cs" />
+    <Compile Include="Export\BiosControllerTable.cs" />
     <Compile Include="Export\CoreOptionsScope.cs" />
     <Compile Include="Export\SnapshotHtmlWriter.cs" />
     <Compile Include="Helpers\AgesaHelper.cs" />
@@ -131,6 +132,7 @@
     <Compile Include="Utils\ClipboardUtils.cs" />
     <Compile Include="Export\LiveSnapshot.cs" />
     <Compile Include="Export\SnapshotBuilder.cs" />
+    <Compile Include="Export\TimingsExport.cs" />
     <Compile Include="Export\SnapshotObject.cs" />
     <Compile Include="Export\SnapshotOptions.cs" />
     <Compile Include="Export\SnapshotWriter.cs" />

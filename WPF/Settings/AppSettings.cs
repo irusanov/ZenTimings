@@ -27,6 +27,9 @@ namespace ZenTimings.Settings
 
         private AppSettings() { }
 
+        // One-shot exports honor the user's driver options but must never create, migrate or back up their preferences.
+        internal static bool ReadOnlyForSession { get; set; }
+
         public static AppSettings CreateDefaults() => new AppSettings();
 
         public static AppSettings Instance
@@ -233,6 +236,9 @@ namespace ZenTimings.Settings
         // The file is replaced with defaults when it can't be read, so the old one is kept for the user to look at or repair
         private static string BackupUnreadableFile()
         {
+            if (ReadOnlyForSession)
+                return null;
+
             try
             {
                 string backup = Filename + ".bak";
@@ -248,6 +254,9 @@ namespace ZenTimings.Settings
 
         public void Save()
         {
+            if (ReadOnlyForSession)
+                return;
+
             try
             {
                 // Without the driver the app does not start, so a file made now would only hold defaults. An existing

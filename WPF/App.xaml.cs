@@ -10,6 +10,7 @@ using System.Threading.Tasks;
 using System.Windows;
 using System.Windows.Markup;
 using ZenStates.Core.OHWM;
+using ZenTimings.Export;
 using ZenTimings.Helpers;
 using ZenTimings.Localization;
 using ZenTimings.Settings;
@@ -49,6 +50,7 @@ namespace ZenTimings
             // Before App.xaml's resources load, as their styles hold texts too. The driver cleanup process takes the
             // language of the app that started it (see StartDriverCleanup) and does not read the settings.
             string[] args = Environment.GetCommandLineArgs();
+            AppSettings.ReadOnlyForSession = TimingsExport.Requested(args);
             bool cleanup = args.Any(a => string.Equals(a, "/driver-cleanup", StringComparison.OrdinalIgnoreCase));
             UiText.SetLanguage(cleanup ? GetArgument(args, "/language:") : AppSettings.Instance.Language);
         }
@@ -60,6 +62,21 @@ namespace ZenTimings
         /// </summary>
         protected override void OnStartup(StartupEventArgs e)
         {
+            if (TimingsExport.Requested(e.Args))
+            {
+                ShutdownMode = ShutdownMode.OnExplicitShutdown;
+                if (TimingsExport.TryGetDestination(e.Args, out string destination))
+                {
+                    Shutdown(EnsureCoreAssemblyLoads(e) ? RunTimingsExport(destination) : 1);
+                }
+                else
+                {
+                    Console.Error.WriteLine("Usage: ZenTimings --export-timings <file|->");
+                    Shutdown(2);
+                }
+                return;
+            }
+
             if (!EnsureCoreAssemblyLoads(e))
             {
                 Environment.Exit(1);
@@ -92,7 +109,9 @@ namespace ZenTimings
                 // The driver cleanup process is hidden and unattended: log only
                 bool cleanup = e.Args.Any(a => string.Equals(a, "/driver-cleanup", StringComparison.OrdinalIgnoreCase));
 
-                if (!cleanup)
+                if (TimingsExport.Requested(e.Args))
+                    Console.Error.WriteLine(ex.Message);
+                else if (!cleanup)
                 {
                     try
                     {
@@ -160,6 +179,7 @@ namespace ZenTimings
 
             SplashWindow.Start(startedFromScheduledTask && settings.AutostartWithWindows);
 
+            StartupUri = new Uri("MainWindow.xaml", UriKind.Relative);
             base.OnStartup(e);
         }
 
@@ -306,7 +326,24 @@ namespace ZenTimings
             return NotificationLevel.All;
         }
 
-        private static void WaitForDriverCleanup()
+        [MethodImpl(MethodImplOptions.NoInlining)]
+        private static int RunTimingsExport(string destination)
+        {
+            try
+            {
+                ApplyCultures();
+                WaitForDriverCleanup(showSplash: false);
+                TimingsExport.Write(destination);
+                return 0;
+            }
+            catch (Exception ex)
+            {
+                Console.Error.WriteLine("ZenTimings: " + ex.Message);
+                return 1;
+            }
+        }
+
+        private static void WaitForDriverCleanup(bool showSplash = true)
         {
             using (Mutex cleanupMutex = new Mutex(false, cleanupMutexName))
             {
@@ -318,8 +355,11 @@ namespace ZenTimings
 
                 // Defer the update check here; it is performed by the regular
                 // SplashWindow.Start() call in OnStartup once cleanup has finished.
-                SplashWindow.Start(true);
-                SplashWindow.Loading(UiText.Get("WaitingForDriverCleanup"));
+                if (showSplash)
+                {
+                    SplashWindow.Start(true);
+                    SplashWindow.Loading(UiText.Get("WaitingForDriverCleanup"));
+                }
 
                 AcquireMutex(cleanupMutex);
                 cleanupMutex.ReleaseMutex();
