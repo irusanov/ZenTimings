@@ -21,6 +21,11 @@ using CpuSingleton = ZenTimings.Common.CpuSingleton;
 
 namespace ZenTimings.Export
 {
+    internal sealed class IncompleteTimingsException : InvalidOperationException
+    {
+        internal IncompleteTimingsException() : base("The controller did not supply applied timings for every detected channel.") { }
+    }
+
     /// <summary>
     /// Builds a snapshot tree from the values the application already holds in memory.
     /// Nothing here triggers a hardware read, the data is as fresh as the last auto refresh.
@@ -105,10 +110,6 @@ namespace ZenTimings.Export
             return result;
         }
 
-        internal static SnapshotSections AppliedTimingsSections(MemType memoryType) =>
-            memoryType == MemType.DDR4 || memoryType == MemType.LPDDR4
-                ? SnapshotSections.Timings | SnapshotSections.BiosController : SnapshotSections.Timings;
-
         private static string osName;
 
         private readonly SnapshotSource source;
@@ -164,6 +165,22 @@ namespace ZenTimings.Export
         public static SnapshotObject Build(SnapshotSource source, SnapshotOptions options)
         {
             return new SnapshotBuilder(source, options).Build();
+        }
+
+        internal static SnapshotSections AppliedTimingsSections(MemType memoryType) =>
+            memoryType == MemType.DDR4 || memoryType == MemType.LPDDR4
+                ? SnapshotSections.Timings | SnapshotSections.BiosController : SnapshotSections.Timings;
+
+        internal static SnapshotObject BuildShareableTimings(SnapshotSource source)
+        {
+            var memory = CpuSingleton.Instance.GetMemoryConfig();
+            var channels = PerDctTimings(memory);
+            if (channels.Count == 0 || channels.Any(ch => ch.Value == null || ch.Value.CL == 0) ||
+                (memory.Channels != null && memory.Channels.Any(ch => ch.Enabled && !channels.Any(row => row.Key == ch.Offset))))
+                throw new IncompleteTimingsException();
+
+            var options = new SnapshotOptions { Sections = AppliedTimingsSections(memory.Type), IncludeSerialNumbers = false, IncludeLegend = false };
+            return CoreOptionsScope.Run(false, () => Build(source, options));
         }
 
         private SnapshotObject Build()
@@ -696,16 +713,20 @@ namespace ZenTimings.Export
             return member.DeclaringType != typeof(BaseDramTimings) && !DerivedTimingNames.Contains(member.Name);
         }
 
+        // The core allocates a row per DIMM, but ReadTimingsInternal reads only the first row for each DCT offset.
+        // Additional DIMMs on that controller retain their zero-initialized timing rows.
+        private static List<KeyValuePair<uint, BaseDramTimings>> PerDctTimings(MemoryConfig memory) =>
+            memory?.Timings?.GroupBy(row => row.Key).Select(group => group.First()).ToList()
+            ?? new List<KeyValuePair<uint, BaseDramTimings>>();
+
         private object BuildTimings(Cpu cpu)
         {
-            var all = cpu.GetMemoryConfig()?.Timings;
-            if (all == null || all.Count == 0)
+            var unique = PerDctTimings(cpu.GetMemoryConfig());
+            if (unique.Count == 0)
             {
                 Missing("config.timings", "read_failed", "no memory timings available");
                 return null;
             }
-
-            var unique = all.GroupBy(t => t.Key).Select(g => g.First()).ToList();
 
             // Frequency and the ns values fall back to a MMIO read when the power table has no MCLK
             bool hasMclk = cpu.powerTable != null && cpu.powerTable.MCLK > 0;

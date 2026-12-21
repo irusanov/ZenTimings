@@ -16,7 +16,7 @@ connection. A valid command that cannot be fulfilled returns an `error` string.
 
 | Request | Reply |
 |---|---|
-| `TIMINGS` | A shareable `zentimings.snapshot` with cached applied timings for the available DCTs. This works before configuring live readings. `busy` means another refresh or snapshot owns the data, so try again shortly. Check the snapshotâ€™s `unavailable` list and actual timings. Its generation time describes serialization. |
+| `TIMINGS` | Returns one shareable snapshot containing the cached applied timings for every enabled memory controller, before or during a live subscription. `incomplete_timings` means a controller's timing row is missing or its CAS latency is still zero. `busy` means another refresh or snapshot owns the data. Both errors allow a retry on the same connection. |
 | `CONFIGURE 2000 dimm,power_table` | Replaces this client's subscription and returns `instance_id` and the effective hardware timer `interval_ms`. Request 1000â€“60000 ms and any comma-separated selection of `dimm`, `power_table`, `sensors`. Hardware and enabled devices determine the readings available in each group. Live sampling requires Advanced Mode. |
 | `LATEST` | Returns `awaiting_refresh` until the first completed pass for this configuration. Subsequent reads return the latest immutable JSON with `snapshot`, `refresh` and effective `interval_ms`. The snapshot contains only the requested reading groups and their metadata. |
 | `CAPABILITIES LIVE` | If the configuration reply advertises `capabilities_live: true`, returns one directory of the selected groups from a completed pass. Before configuration it returns `configure_first`, and before the first completed pass it returns `awaiting_refresh`. |
@@ -37,6 +37,10 @@ On DDR4 and LPDDR4, `TIMINGS` also requests the optional `config.ddr4_bios_contr
 cached BIOS/controller data. This supplies named termination, drive, setup and voltage fields where available.
 An unavailable controller table leaves the applied per-channel timings usable and is reported in `unavailable`.
 On DDR5 and LPDDR5 the reply contains the ordinary per-channel timings.
+
+The timings snapshot contains one row per controller, including when two DIMMs share a controller. Only the
+first cached row for each controller holds its applied timings. If any enabled controller is incomplete, the
+pipe returns only the error and a later `TIMINGS` request checks the current cache again.
 
 An example `refresh` object from a live reply is
 
