@@ -30,6 +30,81 @@ namespace ZenTimings.Export
         public const string SchemaName = "zentimings.snapshot";
         public const string SchemaVersion = "1.0";
 
+        internal const SnapshotSections LiveReadings = SnapshotSections.DimmTelemetry | SnapshotSections.PowerTable | SnapshotSections.Sensors;
+
+        internal static SnapshotSections LiveGroup(string name)
+        {
+            switch (name)
+            {
+                case "dimm": return SnapshotSections.DimmTelemetry;
+                case "power_table": return SnapshotSections.PowerTable;
+                case "sensors": return SnapshotSections.Sensors;
+                default: return SnapshotSections.None;
+            }
+        }
+
+        // Project a completed pipe pass without revisiting the mutable SPD, sensor or settings objects.
+        // A subset needs new containers only for the section list, the selected reading groups and their unavailable entries.
+        internal static SnapshotObject SelectLiveSections(SnapshotObject snapshot, SnapshotSections sections)
+        {
+            if (sections == LiveReadings)
+                return snapshot;
+
+            var result = new SnapshotObject();
+            foreach (var item in snapshot.Items)
+            {
+                if (item.Key == "export")
+                {
+                    var export = new SnapshotObject();
+                    foreach (var field in ((SnapshotObject)item.Value).Items)
+                    {
+                        // Both sections and the optional not_applicable_to_* lists name section flags.
+                        if (field.Value is List<object> names)
+                        {
+                            var selected = names.Where(n => Enum.TryParse((string)n, out SnapshotSections section) && (sections & section) != 0).ToList();
+                            if (field.Key == "sections" || selected.Count > 0)
+                                export.Add(field.Key, selected);
+                        }
+                        else
+                            export.Add(field.Key, field.Value);
+                    }
+                    result.Add(item.Key, export);
+                }
+                else if (item.Key == "readings")
+                {
+                    var readings = new SnapshotObject();
+                    bool hasGroup = false;
+                    foreach (var field in ((SnapshotObject)item.Value).Items)
+                    {
+                        var group = LiveGroup(field.Key);
+                        if (group == SnapshotSections.None || (sections & group) != 0)
+                            readings.Add(field.Key, field.Value);
+                        hasGroup |= (sections & group) != 0;
+                    }
+                    if (hasGroup)
+                        result.Add(item.Key, readings);
+                }
+                else if (item.Key == "unavailable")
+                {
+                    var unavailable = new List<object>();
+                    foreach (SnapshotObject entry in (List<object>)item.Value)
+                    {
+                        if (entry.TryGet("path", out object path) && path is string key && key.StartsWith("readings.", StringComparison.Ordinal))
+                        {
+                            string group = key.Substring("readings.".Length).Split('.', '[')[0];
+                            if ((sections & LiveGroup(group)) == 0)
+                                continue;
+                        }
+                        unavailable.Add(entry);
+                    }
+                    result.Add(item.Key, unavailable);
+                }
+                else
+                    result.Add(item.Key, item.Value);
+            }
+            return result;
+        }
+
         internal static SnapshotSections AppliedTimingsSections(MemType memoryType) =>
             memoryType == MemType.DDR4 || memoryType == MemType.LPDDR4
                 ? SnapshotSections.Timings | SnapshotSections.BiosController : SnapshotSections.Timings;
