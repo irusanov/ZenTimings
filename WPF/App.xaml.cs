@@ -23,14 +23,24 @@ namespace ZenTimings
     /// </summary>
     public partial class App
     {
-        internal static bool SnapshotPipeEnabled { get; private set; }
+        private static bool? snapshotPipeOverride;
+        internal static bool SnapshotPipeEnabled => snapshotPipeOverride ?? ExportSettings.Instance.LiveSnapshotPipeEnabled;
 
         internal static bool ConfigureSnapshotPipe(string[] args)
         {
             if (!SnapshotStartupSwitch.TryRead(args, "--snapshot-pipe", out var value))
                 return false;
-            SnapshotPipeEnabled = value == true;
+            snapshotPipeOverride = value;
             return true;
+        }
+
+        internal static void ApplySnapshotPipe(bool enabled)
+        {
+            if (enabled != SnapshotPipeEnabled)
+            {
+                snapshotPipeOverride = null;
+                ExportSettings.Instance.LiveSnapshotPipeEnabled = enabled;
+            }
         }
 
         internal const string mutexName = "Local\\ZenTimings";

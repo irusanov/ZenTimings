@@ -1909,7 +1909,8 @@ namespace ZenTimings
             //#endif
             MinimizeFootprint();
             InitLiveSnapshot();
-            InitSnapshotPipe();
+            SetSnapshotPipeEnabled(App.SnapshotPipeEnabled);
+            UpdateLiveSnapshotIndicator();
 
             Microsoft.Win32.SystemEvents.PowerModeChanged += SystemEvents_PowerModeChanged;
 
@@ -2605,7 +2606,7 @@ namespace ZenTimings
         private void UpdateLiveSnapshotIndicator()
         {
             ExportSettings exportSettings = ExportSettings.Instance;
-            bool enabled = exportSettings.LiveSnapshotEnabled;
+            bool enabled = exportSettings.LiveSnapshotEnabled || snapshotPipe != null;
 
             menuItemLiveSnapshot.IsChecked = enabled;
             buttonLiveSnapshot.Visibility = enabled ? Visibility.Visible : Visibility.Collapsed;
@@ -2623,9 +2624,15 @@ namespace ZenTimings
                     RepeatBehavior = RepeatBehavior.Forever
                 });
 
+            if (!exportSettings.LiveSnapshotEnabled)
+            {
+                buttonLiveSnapshot.ToolTip = UiText.Get("LocalSnapshotPipe");
+                return;
+            }
             string path = LiveSnapshot.GetFilePath(exportSettings.LiveSnapshotDirectory, exportSettings.LiveSnapshotFileName, exportSettings.LiveSnapshotFormat);
             double seconds = Math.Max(LiveSnapshot.MinIntervalMs, exportSettings.LiveSnapshotIntervalMs) / 1000.0;
-            buttonLiveSnapshot.ToolTip = UiText.Format("LiveSnapshotActiveHint", path, seconds);
+            buttonLiveSnapshot.ToolTip = UiText.Format("LiveSnapshotActiveHint", path, seconds) +
+                (snapshotPipe == null ? "" : Environment.NewLine + UiText.Get("LocalSnapshotPipe"));
         }
 
         private SnapshotSource GetSnapshotSource(bool? autoRefreshActive = null)
@@ -2698,6 +2705,8 @@ namespace ZenTimings
         private void LiveSnapshotMenuItem_Click(object sender, RoutedEventArgs e)
         {
             bool wasEnabled = ExportSettings.Instance.LiveSnapshotEnabled;
+            var options = ExportSettings.Instance;
+            string oldPath = LiveSnapshot.GetFilePath(options.LiveSnapshotDirectory, options.LiveSnapshotFileName, options.LiveSnapshotFormat);
             ExportDialog liveSnapshotWnd = new ExportDialog(null, ExportSettings.Instance.LiveSnapshotFormat, true,
                 SnapshotBuilder.GetUnavailableSections(GetSnapshotSource()))
             {
@@ -2707,7 +2716,10 @@ namespace ZenTimings
             if (liveSnapshotWnd.ShowDialog() != true)
                 return;
 
+            SetSnapshotPipeEnabled(App.SnapshotPipeEnabled, interactive: true);
             UpdateLiveSnapshotIndicator();
+            if (!wasEnabled && !ExportSettings.Instance.LiveSnapshotEnabled)
+                return;
 
             // Turned off: the file is the user's to keep. A kept file is simply overwritten if the same
             // folder and name are used again later.
@@ -2727,8 +2739,9 @@ namespace ZenTimings
                 }
             }
 
-            // Remove the previous file, the folder, the name or the format may have changed
-            LiveSnapshot.Remove();
+            string newPath = LiveSnapshot.GetFilePath(options.LiveSnapshotDirectory, options.LiveSnapshotFileName, options.LiveSnapshotFormat);
+            if (!options.LiveSnapshotEnabled || !string.Equals(oldPath, newPath, StringComparison.OrdinalIgnoreCase))
+                LiveSnapshot.Remove();
             if (ExportSettings.Instance.LiveSnapshotEnabled)
                 UpdateLiveSnapshot();
         }

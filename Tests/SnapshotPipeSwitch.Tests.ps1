@@ -10,6 +10,8 @@ function Require($condition, $message) { if (!$condition) { throw $message } }
 
 $configure = $appType.GetMethod('ConfigureSnapshotPipe', $static)
 $enabled = $appType.GetProperty('SnapshotPipeEnabled', $static)
+$settings = $assembly.GetType('ZenTimings.Settings.ExportSettings', $true)::Instance
+$settings.LiveSnapshotPipeEnabled = $false
 foreach ($switch in @('', '--snapshot-pipe', '--SNAPSHOT-PIPE=ON', '--snapshot-pipe=off')) {
     $arguments = [string[]]@($switch | Where-Object { $_ })
     Require ($configure.Invoke($null, (, $arguments))) "Parse $switch"
@@ -21,4 +23,15 @@ Require (!$enabled.GetValue($null)) 'Last pipe switch should win'
 foreach ($invalid in @('--snapshot-pipe=', '--snapshot-pipe=maybe')) {
     Require (!$configure.Invoke($null, (, [string[]]@($invalid)))) "Invalid switch $invalid"
 }
+$apply = $appType.GetMethod('ApplySnapshotPipe', $static)
+Require ($configure.Invoke($null, (, [string[]]@('--snapshot-pipe')))) 'Enable for this launch'
+$apply.Invoke($null, @($true))
+Require (!$settings.LiveSnapshotPipeEnabled) 'Confirming unchanged launch choice must keep the saved value'
+$apply.Invoke($null, @($false))
+Require (!$enabled.GetValue($null)) 'Turn the pipe off while running'
+$apply.Invoke($null, @($true))
+Require ($settings.LiveSnapshotPipeEnabled) 'Explicit edit must update the saved preference'
+Require ($configure.Invoke($null, (, [string[]]@()))) 'Launch with no argument'
+Require ($enabled.GetValue($null)) 'Omission uses the saved choice'
+$settings.LiveSnapshotPipeEnabled = $false
 'Snapshot pipe launch checks passed.'

@@ -1460,6 +1460,15 @@ Written with auto refresh, every {1:0.#} s at most</value>
   <data name="LiveSnapshotFileCollision" xml:space="preserve">
     <value>{0} already exists and is not a ZenTimings snapshot, choose another file name.</value>
   </data>
+  <data name="LocalSnapshotPipe" xml:space="preserve">
+    <value>Local named pipe</value>
+  </data>
+  <data name="SnapshotOutputsDescription" xml:space="preserve">
+    <value>The file updates after hardware refreshes. A local pipe client can request its own readings and interval.</value>
+  </data>
+  <data name="SnapshotPipeOpenFailed" xml:space="preserve">
+    <value>Could not open the local snapshot pipe. {0}</value>
+  </data>
   <data name="LiveSnapshotFolder" xml:space="preserve">
     <value>Folder for the live snapshot file</value>
   </data>

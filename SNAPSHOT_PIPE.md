@@ -1,11 +1,14 @@
 # Local snapshot pipe
 
-Start the WPF app with `ZenTimings.exe --snapshot-pipe` (or `--snapshot-pipe=on`). Omit the switch or use `--snapshot-pipe=off`
-to leave the endpoint closed. The choice applies to this launch and leaves the Live Snapshot file setting alone.
+Start the WPF app with `ZenTimings.exe --snapshot-pipe` (or `--snapshot-pipe=on`). Use `--snapshot-pipe=off`
+to leave the endpoint closed for this launch. Omission uses the saved **Local named pipe** preference, initially off.
+In **File → Live snapshot**, you can change the pipe while the app is running, independently of the export file.
+Saving other settings keeps a command-line pipe override temporary.
 
 Once its live window has loaded, a client can connect to `\\.\pipe\ZenTimings.Snapshot.<PID>`. Use the PID of the
-ZenTimings instance you started or selected. If an existing single-instance copy was started without the pipe, enable
-it on its next launch. One automation client owns the connection at a time.
+ZenTimings instance you started or selected. One automation client owns the connection at a time. Turning the pipe
+off closes the current connection and releases its requested hardware refresh. Windows clients can check the
+`ZenTimings.SnapshotPipe/1` token in the executable's VERSIONINFO Comments before selecting this transport.
 
 ## Requests
 
