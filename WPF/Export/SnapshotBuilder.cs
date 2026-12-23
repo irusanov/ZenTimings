@@ -21,6 +21,11 @@ using CpuSingleton = ZenTimings.Common.CpuSingleton;
 
 namespace ZenTimings.Export
 {
+    internal sealed class IncompleteTimingsException : InvalidOperationException
+    {
+        internal IncompleteTimingsException() : base("The controller did not supply applied timings for every detected channel.") { }
+    }
+
     /// <summary>
     /// Builds a snapshot tree from the values the application already holds in memory.
     /// Nothing here triggers a hardware read, the data is as fresh as the last auto refresh.
@@ -29,6 +34,81 @@ namespace ZenTimings.Export
     {
         public const string SchemaName = "zentimings.snapshot";
         public const string SchemaVersion = "1.0";
+
+        internal const SnapshotSections LiveReadings = SnapshotSections.DimmTelemetry | SnapshotSections.PowerTable | SnapshotSections.Sensors;
+
+        internal static SnapshotSections LiveGroup(string name)
+        {
+            switch (name)
+            {
+                case "dimm": return SnapshotSections.DimmTelemetry;
+                case "power_table": return SnapshotSections.PowerTable;
+                case "sensors": return SnapshotSections.Sensors;
+                default: return SnapshotSections.None;
+            }
+        }
+
+        // Project a completed pipe pass without revisiting the mutable SPD, sensor or settings objects.
+        // A subset needs new containers only for the section list, the selected reading groups and their unavailable entries.
+        internal static SnapshotObject SelectLiveSections(SnapshotObject snapshot, SnapshotSections sections)
+        {
+            if (sections == LiveReadings)
+                return snapshot;
+
+            var result = new SnapshotObject();
+            foreach (var item in snapshot.Items)
+            {
+                if (item.Key == "export")
+                {
+                    var export = new SnapshotObject();
+                    foreach (var field in ((SnapshotObject)item.Value).Items)
+                    {
+                        // Both sections and the optional not_applicable_to_* lists name section flags.
+                        if (field.Value is List<object> names)
+                        {
+                            var selected = names.Where(n => Enum.TryParse((string)n, out SnapshotSections section) && (sections & section) != 0).ToList();
+                            if (field.Key == "sections" || selected.Count > 0)
+                                export.Add(field.Key, selected);
+                        }
+                        else
+                            export.Add(field.Key, field.Value);
+                    }
+                    result.Add(item.Key, export);
+                }
+                else if (item.Key == "readings")
+                {
+                    var readings = new SnapshotObject();
+                    bool hasGroup = false;
+                    foreach (var field in ((SnapshotObject)item.Value).Items)
+                    {
+                        var group = LiveGroup(field.Key);
+                        if (group == SnapshotSections.None || (sections & group) != 0)
+                            readings.Add(field.Key, field.Value);
+                        hasGroup |= (sections & group) != 0;
+                    }
+                    if (hasGroup)
+                        result.Add(item.Key, readings);
+                }
+                else if (item.Key == "unavailable")
+                {
+                    var unavailable = new List<object>();
+                    foreach (SnapshotObject entry in (List<object>)item.Value)
+                    {
+                        if (entry.TryGet("path", out object path) && path is string key && key.StartsWith("readings.", StringComparison.Ordinal))
+                        {
+                            string group = key.Substring("readings.".Length).Split('.', '[')[0];
+                            if ((sections & LiveGroup(group)) == 0)
+                                continue;
+                        }
+                        unavailable.Add(entry);
+                    }
+                    result.Add(item.Key, unavailable);
+                }
+                else
+                    result.Add(item.Key, item.Value);
+            }
+            return result;
+        }
 
         private static string osName;
 
@@ -85,6 +165,22 @@ namespace ZenTimings.Export
         public static SnapshotObject Build(SnapshotSource source, SnapshotOptions options)
         {
             return new SnapshotBuilder(source, options).Build();
+        }
+
+        internal static SnapshotSections AppliedTimingsSections(MemType memoryType) =>
+            memoryType == MemType.DDR4 || memoryType == MemType.LPDDR4
+                ? SnapshotSections.Timings | SnapshotSections.BiosController : SnapshotSections.Timings;
+
+        internal static SnapshotObject BuildShareableTimings(SnapshotSource source)
+        {
+            var memory = CpuSingleton.Instance.GetMemoryConfig();
+            var channels = PerDctTimings(memory);
+            if (channels.Count == 0 || channels.Any(ch => ch.Value == null || ch.Value.CL == 0) ||
+                (memory.Channels != null && memory.Channels.Any(ch => ch.Enabled && !channels.Any(row => row.Key == ch.Offset))))
+                throw new IncompleteTimingsException();
+
+            var options = new SnapshotOptions { Sections = AppliedTimingsSections(memory.Type), IncludeSerialNumbers = false, IncludeLegend = false };
+            return CoreOptionsScope.Run(false, () => Build(source, options));
         }
 
         private SnapshotObject Build()
@@ -249,7 +345,7 @@ namespace ZenTimings.Export
                 .Add("pawnio_version", Text($"{DriverHelper.Version}"))
                 .Add("advanced_mode", settings.AdvancedMode)
                 .Add("auto_refresh", source.AutoRefreshActive)
-                .Add("auto_refresh_interval_ms", settings.AutoRefreshInterval);
+                .Add("auto_refresh_interval_ms", source.RefreshIntervalMs ?? settings.AutoRefreshInterval);
         }
 
         private SnapshotObject BuildExportInfo()
@@ -419,6 +515,44 @@ namespace ZenTimings.Export
                 : new List<KeyValuePair<byte, Ddr4SpdInfo>>();
         }
 
+        // SMBIOS identifies the socket, while the SMBus scan identifies the responding address. Either can be sparse.
+        // Only join the cached inventories on a unique JEDEC serial. The serial is never part of a label or ID.
+        private static Dictionary<byte, string> SpdSlots<T>(List<KeyValuePair<byte, T>> entries, Func<T, string> serialOf)
+        {
+            var slots = new Dictionary<byte, string>();
+            var devices = SystemInfo.SMBios?.MemoryDevices?.Where(d => d != null && d.Size > 0).ToList();
+            if (devices == null || devices.Count == 0)
+                return slots;
+
+            var bySerial = devices.ToLookup(d => d.SerialNumber?.Trim(), StringComparer.OrdinalIgnoreCase);
+            var byLocator = devices.ToLookup(d => Text(d.DeviceLocator), StringComparer.OrdinalIgnoreCase);
+            foreach (var group in entries.GroupBy(e => serialOf(e.Value), StringComparer.OrdinalIgnoreCase))
+            {
+                string serial = group.Key;
+                if (serial == null || serial.Length != 8 || group.Count() != 1 ||
+                    !uint.TryParse(serial, NumberStyles.AllowHexSpecifier, CultureInfo.InvariantCulture, out uint value) ||
+                    value == 0 || value == uint.MaxValue)
+                    continue;
+
+                var matching = bySerial[serial];
+                if (matching.Count() != 1)
+                    continue;
+                string locator = Text(matching.First().DeviceLocator);
+                if (locator != null && !UnknownLocators.Contains(locator) && !bySerial.Contains(locator) && byLocator[locator].Count() == 1)
+                    slots.Add(group.First().Key, locator);
+            }
+            return slots;
+        }
+
+        private static readonly HashSet<string> UnknownLocators = new HashSet<string>(StringComparer.OrdinalIgnoreCase)
+        {
+            "Unknown", "Undefined", "Invalid", "Unspecified", "Not specified", "Not available", "Not provided", "None", "N/A", "Default string",
+            "To be filled by O.E.M.", "DIMM", "SODIMM", "Bank", "Slot", "Memory", "Device Locator"
+        };
+
+        private static string SlotAt(Dictionary<byte, string> slots, byte address) =>
+            slots.TryGetValue(address, out string label) ? label : $"SPD 0x{address:X2}";
+
         private object BuildDdr4Spd(MemoryConfig mc)
         {
             var entries = GetDdr4SpdEntries(mc);
@@ -428,16 +562,16 @@ namespace ZenTimings.Export
                 return null;
             }
 
+            var slots = SpdSlots(entries, info => info.ModuleSerialNumber);
             var result = new List<object>();
             for (int i = 0; i < entries.Count; i++)
             {
                 Ddr4SpdInfo info = entries[i].Value;
                 string path = $"static.spd[{i}]";
-                var module = i < mc.Modules.Count ? mc.Modules[i] : null;
 
                 var item = new SnapshotObject()
                     .Add("module_index", i)
-                    .Add("slot", Text(module?.Slot))
+                    .Add("slot", SlotAt(slots, entries[i].Key))
                     .Add("i2c_address_hex", entries[i].Key.ToString("X2"));
 
                 SnapshotObject fields = ReflectObject(info, 0, SpdSkippedFields);
@@ -501,17 +635,21 @@ namespace ZenTimings.Export
                 return null;
             }
 
+            var slots = SpdSlots(entries, info => info.IsValid && !info.FromApob ? info.ModuleSerialNumber : null);
             var result = new List<object>();
             for (int i = 0; i < entries.Count; i++)
             {
                 Ddr5SpdInfo info = entries[i].Value;
                 string path = $"static.spd[{i}]";
-                var module = i < mc.Modules.Count ? mc.Modules[i] : null;
+                byte key = entries[i].Key;
+                // APOB SPD copies are keyed by their index in DimmSpd. Soldered memory has no SPD bus address.
+                string slot = info.FromApob ? cpu.info.apob?.DimmSpd?.ElementAtOrDefault(key)?.SlotName ?? $"APOB entry {key}"
+                    : SlotAt(slots, key);
 
                 var item = new SnapshotObject()
                     .Add("module_index", i)
-                    .Add("slot", Text(module?.Slot))
-                    .Add("i2c_address_hex", entries[i].Key.ToString("X2"));
+                    .Add("slot", slot)
+                    .Add("i2c_address_hex", info.FromApob ? null : key.ToString("X2"));
 
                 SnapshotObject fields = ReflectObject(info, 0, SpdSkippedFields);
                 if (info.IsPartial)
@@ -575,16 +713,20 @@ namespace ZenTimings.Export
             return member.DeclaringType != typeof(BaseDramTimings) && !DerivedTimingNames.Contains(member.Name);
         }
 
+        // The core allocates a row per DIMM, but ReadTimingsInternal reads only the first row for each DCT offset.
+        // Additional DIMMs on that controller retain their zero-initialized timing rows.
+        private static List<KeyValuePair<uint, BaseDramTimings>> PerDctTimings(MemoryConfig memory) =>
+            memory?.Timings?.GroupBy(row => row.Key).Select(group => group.First()).ToList()
+            ?? new List<KeyValuePair<uint, BaseDramTimings>>();
+
         private object BuildTimings(Cpu cpu)
         {
-            var all = cpu.GetMemoryConfig()?.Timings;
-            if (all == null || all.Count == 0)
+            var unique = PerDctTimings(cpu.GetMemoryConfig());
+            if (unique.Count == 0)
             {
                 Missing("config.timings", "read_failed", "no memory timings available");
                 return null;
             }
-
-            var unique = all.GroupBy(t => t.Key).Select(g => g.First()).ToList();
 
             // Frequency and the ns values fall back to a MMIO read when the power table has no MCLK
             bool hasMclk = cpu.powerTable != null && cpu.powerTable.MCLK > 0;
@@ -729,11 +871,15 @@ namespace ZenTimings.Export
             var items = new List<object>();
             int hiddenCount = 0;
 
+            var groupCounts = new Dictionary<string, int>(StringComparer.Ordinal);
             foreach (var group in cpu.systemInfo.SensorGroups)
             {
                 if (group.Sensors == null)
                     continue;
 
+                string groupId = $"hardware/{group.HardwareType}/{Uri.EscapeDataString(group.Name)}";
+                groupCounts.TryGetValue(groupId, out int ordinal);
+                groupCounts[groupId] = ordinal + 1;
                 foreach (Sensor sensor in group.Sensors)
                 {
                     if (hidden.Count > 0 && hidden.Contains($"{group.Name}|{sensor.Name}"))
@@ -742,7 +888,7 @@ namespace ZenTimings.Export
                         continue;
                     }
 
-                    items.Add(BuildSensor(group.Name, sensor));
+                    items.Add(BuildSensor(groupId + "/" + ordinal.ToString(CultureInfo.InvariantCulture), group.Name, sensor));
                 }
             }
 
@@ -756,7 +902,7 @@ namespace ZenTimings.Export
                     foreach (Sensor sensor in plugin.Sensors)
                     {
                         if (sensor.Value.HasValue)
-                            items.Add(BuildSensor(plugin.Name, sensor));
+                            items.Add(BuildSensor("plugin/" + Uri.EscapeDataString(plugin.Name), plugin.Name, sensor));
                     }
                 }
             }
@@ -769,9 +915,10 @@ namespace ZenTimings.Export
                 .Add("items", items);
         }
 
-        private SnapshotObject BuildSensor(string group, Sensor sensor)
+        private SnapshotObject BuildSensor(string groupId, string group, Sensor sensor)
         {
             return new SnapshotObject()
+                .Add("id", $"{groupId}/{sensor.SensorType}/{sensor.Index.ToString(CultureInfo.InvariantCulture)}")
                 .Add("group", Text(group))
                 .Add("name", Text(sensor.Name))
                 .Add("type", sensor.SensorType.ToString().ToLowerInvariant())
@@ -779,6 +926,58 @@ namespace ZenTimings.Export
                 .Add("value", Round(sensor.Value, sensor.SensorType))
                 .Add("min", Round(sensor.Min, sensor.SensorType))
                 .Add("max", Round(sensor.Max, sensor.SensorType));
+        }
+
+        // RFC 6901 pointers select existing values. Sensor IDs remain independent of array ordering and display labels.
+        internal static List<object> DescribeReadings(SnapshotObject readings)
+        {
+            var channels = new List<object>();
+            void Add(string id, string label, string unit, string pointer) =>
+                channels.Add(new SnapshotObject().Add("id", id).Add("label", label).Add("unit", unit).Add("pointer", pointer));
+
+            if (readings.TryGet("power_table", out object pt) && pt is SnapshotObject power)
+            {
+                foreach (var field in power.Items)
+                {
+                    bool clock = field.Key.EndsWith("_mhz", StringComparison.Ordinal);
+                    string label = field.Key.Substring(0, field.Key.LastIndexOf('_')).ToUpperInvariant();
+                    Add("power_table/" + field.Key, label, clock ? "MHz" : "V", "/readings/power_table/" + field.Key);
+                }
+            }
+            if (readings.TryGet("dimm", out object dimms) && dimms is List<object> modules)
+            {
+                for (int i = 0; i < modules.Count; i++)
+                {
+                    var module = (SnapshotObject)modules[i];
+                    module.TryGet("id", out object id);
+                    module.TryGet("slot", out object slot);
+                    foreach (var field in module.Items)
+                    {
+                        string key = field.Key;
+                        string unit = key.EndsWith("_c", StringComparison.Ordinal) ? "°C"
+                            : key.EndsWith("_mv", StringComparison.Ordinal) ? "mV"
+                            : key.EndsWith("_w", StringComparison.Ordinal) ? "W" : null;
+                        if (unit == null)
+                            continue;
+                        string label = key.Substring(0, key.LastIndexOf('_')).Replace('_', ' ');
+                        Add($"{id}/{key}", $"{slot} {label}", unit, $"/readings/dimm/{i}/{key}");
+                    }
+                }
+            }
+            if (readings.TryGet("sensors", out object sensors) && sensors is SnapshotObject board
+                && board.TryGet("items", out object items) && items is List<object> list)
+            {
+                for (int i = 0; i < list.Count; i++)
+                {
+                    var item = (SnapshotObject)list[i];
+                    item.TryGet("id", out object id);
+                    item.TryGet("group", out object group);
+                    item.TryGet("name", out object name);
+                    item.TryGet("unit", out object unit);
+                    Add((string)id, $"{group} / {name}", (string)unit == "C" ? "°C" : (string)unit, $"/readings/sensors/items/{i}/value");
+                }
+            }
+            return channels;
         }
 
         // Fan speeds are whole numbers in the sensors window as well
@@ -822,6 +1021,7 @@ namespace ZenTimings.Export
         {
             MemoryConfig mc = cpu.GetMemoryConfig();
             var entries = GetSpdEntries(cpu);
+            entries.RemoveAll(e => e.Value.FromApob);
             if (entries.Count == 0)
             {
                 if (mc?.Type == MemType.DDR4)
@@ -831,17 +1031,18 @@ namespace ZenTimings.Export
                 return null;
             }
 
+            var slots = SpdSlots(entries, info => info.IsValid ? info.ModuleSerialNumber : null);
             var result = new List<object>();
             for (int i = 0; i < entries.Count; i++)
             {
                 Ddr5Pmic pmic = entries[i].Value.Pmic;
                 Ddr5ThermalData thermal = entries[i].Value.ThermalData;
-                var module = i < mc.Modules.Count ? mc.Modules[i] : null;
                 string path = $"readings.dimm[{i}]";
 
                 var item = new SnapshotObject()
+                    .Add("id", $"dimm/spd-{entries[i].Key:x2}")
                     .Add("module_index", i)
-                    .Add("slot", Text(module?.Slot));
+                    .Add("slot", SlotAt(slots, entries[i].Key));
 
                 if (pmic != null && pmic.IsValid)
                 {
@@ -888,23 +1089,24 @@ namespace ZenTimings.Export
         // DDR4: the module thermal sensor (TSOD) is the only live source on the module
         private object BuildDdr4DimmTelemetry(MemoryConfig mc)
         {
-            List<Ddr4ThermalData> sensors = GetDdr4ThermalSensors(mc);
+            var sensors = GetDdr4ThermalSensors(mc);
             if (sensors.Count == 0)
             {
                 Missing("readings.dimm", "not_present", "No module SPD was found on the SMBus");
                 return null;
             }
 
+            var slots = SpdSlots(GetDdr4SpdEntries(mc), info => info.ModuleSerialNumber);
             var result = new List<object>();
             for (int i = 0; i < sensors.Count; i++)
             {
-                Ddr4ThermalData sensor = sensors[i];
-                var module = i < mc.Modules.Count ? mc.Modules[i] : null;
+                Ddr4ThermalData sensor = sensors[i].Value;
                 string path = $"readings.dimm[{i}]";
 
                 var item = new SnapshotObject()
+                    .Add("id", $"dimm/spd-{sensors[i].Key:x2}")
                     .Add("module_index", i)
-                    .Add("slot", Text(module?.Slot));
+                    .Add("slot", SlotAt(slots, sensors[i].Key));
 
                 if (sensor != null && sensor.IsValid && sensor.TempSensorEnabled)
                 {
@@ -928,10 +1130,10 @@ namespace ZenTimings.Export
             return result;
         }
 
-        private static List<Ddr4ThermalData> GetDdr4ThermalSensors(MemoryConfig mc)
+        private static List<KeyValuePair<byte, Ddr4ThermalData>> GetDdr4ThermalSensors(MemoryConfig mc)
         {
             Dictionary<byte, Ddr4ThermalData> sensors = mc?.Ddr4ThermalSensors;
-            return sensors != null ? sensors.Values.ToList() : new List<Ddr4ThermalData>();
+            return sensors?.ToList() ?? new List<KeyValuePair<byte, Ddr4ThermalData>>();
         }
 
         private static object ParseTemperature(string value)
@@ -1292,7 +1494,7 @@ namespace ZenTimings.Export
                 case SnapshotSections.DimmTelemetry:
                     if (memory?.Type == MemType.DDR4)
                     {
-                        return GetDdr4ThermalSensors(memory).Any(s => s != null && s.IsValid && s.TempSensorEnabled)
+                        return GetDdr4ThermalSensors(memory).Any(s => s.Value != null && s.Value.IsValid && s.Value.TempSensorEnabled)
                             ? null
                             : "The modules have no thermal sensor";
                     }

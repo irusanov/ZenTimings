@@ -292,6 +292,7 @@ namespace ZenTimings
 
                 if (settings.AdvancedMode)
                 {
+                    hardwareRefreshAvailable = true;
                     PowerCfgTimer.Interval = TimeSpan.FromMilliseconds(settings.AutoRefreshInterval);
                     PowerCfgTimer.Tick += PowerCfgTimer_Tick;
 
@@ -388,6 +389,9 @@ namespace ZenTimings
 
         private void ShowChangelog()
         {
+            if (App.IsSnapshotProviderLaunch)
+                return;
+
             if (!settings.NotifiedChangelog.Equals(AssemblyVersion))
             {
                 SplashWindow.HideIfOpen();
@@ -722,6 +726,7 @@ namespace ZenTimings
 
             // Nothing may tick into the core once it is disposed. (A static event, so it would keep the window alive.)
             Microsoft.Win32.SystemEvents.PowerModeChanged -= SystemEvents_PowerModeChanged;
+            snapshotPipe?.Dispose();
             StopAutoRefresh();
 
             // Nothing in the window may be used while the waits below keep the dispatcher running
@@ -1339,19 +1344,37 @@ namespace ZenTimings
             return true;
         }
 
+        private bool hardwareRefreshAvailable;
+        private bool guiRefreshRequested;
+
+        private void SetGuiRefresh(bool enabled)
+        {
+            guiRefreshRequested = enabled;
+            ApplyRefreshTimer();
+        }
+
+        private void ApplyRefreshTimer()
+        {
+            bool enabled = guiRefreshRequested;
+            int interval = settings.AutoRefreshInterval;
+            var request = pipeRequest;
+            if (request != null)
+            {
+                interval = enabled ? Math.Min(interval, request.IntervalMs) : request.IntervalMs;
+                enabled = true;
+            }
+            PowerCfgTimer.Interval = TimeSpan.FromMilliseconds(interval);
+            PowerCfgTimer.IsEnabled = !cleanedUp && enabled;
+        }
+
         private void StartAutoRefresh()
         {
-            if (settings.AutoRefresh && settings.AdvancedMode && !PowerCfgTimer.IsEnabled)
-            {
-                PowerCfgTimer.Interval = TimeSpan.FromMilliseconds(settings.AutoRefreshInterval);
-                PowerCfgTimer.Start();
-            }
+            SetGuiRefresh(settings.AutoRefresh && settings.AdvancedMode && hardwareRefreshAvailable);
         }
 
         private void StopAutoRefresh()
         {
-            if (PowerCfgTimer.IsEnabled)
-                PowerCfgTimer.Stop();
+            SetGuiRefresh(false);
         }
 
         private int isRefreshing = 0;
@@ -1386,6 +1409,8 @@ namespace ZenTimings
             // timings object shown for it
             int selectedIndex = comboBoxPartNumber?.SelectedIndex ?? 0;
             BaseDramTimings shownTimings = mainViewModel?.Timings;
+            var request = pipeRequest;
+            int intervalMs = (int)PowerCfgTimer.Interval.TotalMilliseconds;
 
             // Run refresh operation in a new task
             Task.Run(() =>
@@ -1437,7 +1462,7 @@ namespace ZenTimings
                     {
                         // Half the interval: the throttle measures from the start of the previous read, and
                         // a tick that runs a little early would otherwise skip every other refresh.
-                        voltagesUpdated = cpu.memoryConfig.RefreshTelemetry(settings.AutoRefreshInterval / 2);
+                        voltagesUpdated = cpu.memoryConfig.RefreshTelemetry(intervalMs / 2);
                     }
 
                     // The memory P-state and the timings are read here too, off the UI thread: the timings read waits
@@ -1488,6 +1513,7 @@ namespace ZenTimings
                         Debug.WriteLine($"Refresh: reading the timings failed: {ex.Message}");
                     }
 
+                    PublishPipeRefresh(request, intervalMs);
                     Interlocked.Exchange(ref refreshReadingHardware, 0);
 
                     if (cleanedUp)
@@ -1963,6 +1989,8 @@ namespace ZenTimings
             //#endif
             MinimizeFootprint();
             InitLiveSnapshot();
+            SetSnapshotPipeEnabled(App.SnapshotPipeEnabled);
+            UpdateLiveSnapshotIndicator();
 
             Microsoft.Win32.SystemEvents.PowerModeChanged += SystemEvents_PowerModeChanged;
 
@@ -1983,7 +2011,7 @@ namespace ZenTimings
             Window parent = Application.Current.MainWindow;
             if ((optionsWnd == null || !optionsWnd.IsLoaded) && parent != null)
             {
-                optionsWnd = new OptionsDialog(PowerCfgTimer, mainViewModel)
+                optionsWnd = new OptionsDialog(SetGuiRefresh, mainViewModel)
                 {
                     Owner = parent,
                     //Width = parent.Width,
@@ -2658,7 +2686,7 @@ namespace ZenTimings
         private void UpdateLiveSnapshotIndicator()
         {
             ExportSettings exportSettings = ExportSettings.Instance;
-            bool enabled = exportSettings.LiveSnapshotEnabled;
+            bool enabled = exportSettings.LiveSnapshotEnabled || snapshotPipe != null;
 
             menuItemLiveSnapshot.IsChecked = enabled;
             buttonLiveSnapshot.Visibility = enabled ? Visibility.Visible : Visibility.Collapsed;
@@ -2676,9 +2704,15 @@ namespace ZenTimings
                     RepeatBehavior = RepeatBehavior.Forever
                 });
 
+            if (!exportSettings.LiveSnapshotEnabled)
+            {
+                buttonLiveSnapshot.ToolTip = UiText.Get("LocalSnapshotPipe");
+                return;
+            }
             string path = LiveSnapshot.GetFilePath(exportSettings.LiveSnapshotDirectory, exportSettings.LiveSnapshotFileName, exportSettings.LiveSnapshotFormat);
             double seconds = Math.Max(LiveSnapshot.MinIntervalMs, exportSettings.LiveSnapshotIntervalMs) / 1000.0;
-            buttonLiveSnapshot.ToolTip = UiText.Format("LiveSnapshotActiveHint", path, seconds);
+            buttonLiveSnapshot.ToolTip = UiText.Format("LiveSnapshotActiveHint", path, seconds) +
+                (snapshotPipe == null ? "" : Environment.NewLine + UiText.Get("LocalSnapshotPipe"));
         }
 
         private SnapshotSource GetSnapshotSource(bool? autoRefreshActive = null)
@@ -2751,6 +2785,8 @@ namespace ZenTimings
         private void LiveSnapshotMenuItem_Click(object sender, RoutedEventArgs e)
         {
             bool wasEnabled = ExportSettings.Instance.LiveSnapshotEnabled;
+            var options = ExportSettings.Instance;
+            string oldPath = LiveSnapshot.GetFilePath(options.LiveSnapshotDirectory, options.LiveSnapshotFileName, options.LiveSnapshotFormat);
             ExportDialog liveSnapshotWnd = new ExportDialog(null, ExportSettings.Instance.LiveSnapshotFormat, true,
                 SnapshotBuilder.GetUnavailableSections(GetSnapshotSource()))
             {
@@ -2760,7 +2796,10 @@ namespace ZenTimings
             if (liveSnapshotWnd.ShowDialog() != true)
                 return;
 
+            SetSnapshotPipeEnabled(App.SnapshotPipeEnabled, interactive: true);
             UpdateLiveSnapshotIndicator();
+            if (!wasEnabled && !ExportSettings.Instance.LiveSnapshotEnabled)
+                return;
 
             // Turned off: the file is the user's to keep. A kept file is simply overwritten if the same
             // folder and name are used again later.
@@ -2780,8 +2819,9 @@ namespace ZenTimings
                 }
             }
 
-            // Remove the previous file, the folder, the name or the format may have changed
-            LiveSnapshot.Remove();
+            string newPath = LiveSnapshot.GetFilePath(options.LiveSnapshotDirectory, options.LiveSnapshotFileName, options.LiveSnapshotFormat);
+            if (!options.LiveSnapshotEnabled || !string.Equals(oldPath, newPath, StringComparison.OrdinalIgnoreCase))
+                LiveSnapshot.Remove();
             if (ExportSettings.Instance.LiveSnapshotEnabled)
                 UpdateLiveSnapshot();
         }

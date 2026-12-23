@@ -27,6 +27,7 @@ namespace ZenTimings.Settings
         public SnapshotSections ExportSections { get; set; } = SnapshotSections.Default;
         public bool IncludeLegend { get; set; } = true;
         public bool LiveSnapshotEnabled { get; set; } = false;
+        public bool LiveSnapshotPipeEnabled { get; set; } = false;
         public SnapshotFormat LiveSnapshotFormat { get; set; } = SnapshotFormat.Json;
         public SnapshotSections LiveSnapshotSections { get; set; } = SnapshotSections.Default;
         public int LiveSnapshotIntervalMs { get; set; } = 5000;

@@ -23,6 +23,28 @@ namespace ZenTimings
     /// </summary>
     public partial class App
     {
+        private static bool? snapshotPipeOverride;
+        internal static bool SnapshotPipeEnabled => snapshotPipeOverride ?? ExportSettings.Instance.LiveSnapshotPipeEnabled;
+        internal static bool IsSnapshotProviderLaunch { get; private set; }
+
+        internal static bool ConfigureSnapshotPipe(string[] args)
+        {
+            if (!SnapshotStartupSwitch.TryRead(args, "--snapshot-pipe", out var value))
+                return false;
+            snapshotPipeOverride = value;
+            IsSnapshotProviderLaunch = value == true;
+            return true;
+        }
+
+        internal static void ApplySnapshotPipe(bool enabled)
+        {
+            if (enabled != SnapshotPipeEnabled)
+            {
+                snapshotPipeOverride = null;
+                ExportSettings.Instance.LiveSnapshotPipeEnabled = enabled;
+            }
+        }
+
         internal const string mutexName = "Local\\ZenTimings";
 
         private const string cleanupMutexName = "Local\\ZenTimings.DriverCleanup";
@@ -66,6 +88,11 @@ namespace ZenTimings
                 return;
             }
 
+            if (!ConfigureSnapshotPipe(e.Args))
+            {
+                Shutdown(2);
+                return;
+            }
             StartApplication(e);
         }
 

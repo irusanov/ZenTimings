@@ -60,5 +60,7 @@ namespace ZenTimings.Export
         public DateTime? LastRefreshUtc { get; set; }
 
         public bool AutoRefreshActive { get; set; }
+
+        public int? RefreshIntervalMs { get; set; }
     }
 }
