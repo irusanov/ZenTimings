@@ -101,7 +101,7 @@ namespace ZenTimings.Windows
 
             if (liveMode)
             {
-                Title = UiText.Get("LiveSnapshotFile");
+                Title = UiText.Get("LiveSnapshot");
                 format = settings.LiveSnapshotFormat;
                 liveDirectory = settings.LiveSnapshotDirectory;
                 TextLiveFileName.Text = LiveSnapshot.CleanFileName(settings.LiveSnapshotFileName);
@@ -115,6 +115,7 @@ namespace ZenTimings.Windows
                 ButtonOk.Visibility = Visibility.Visible;
                 ButtonOk.IsDefault = true;
                 CheckLiveEnabled.IsChecked = settings.LiveSnapshotEnabled;
+                CheckPipeEnabled.IsChecked = App.SnapshotPipeEnabled;
                 UpdateLiveEnabledState();
                 TextInterval.Text = Math.Max(1, settings.LiveSnapshotIntervalMs / 1000).ToString(CultureInfo.InvariantCulture);
                 CheckDeleteOnExit.IsChecked = settings.LiveSnapshotDeleteOnExit;
@@ -374,6 +375,7 @@ namespace ZenTimings.Windows
             settings.IncludeLegend = CheckLegend.IsChecked == true;
             settings.LiveSnapshotFileName = fileName == LiveSnapshot.DefaultFileName ? "" : fileName;
             settings.LiveSnapshotEnabled = enabled;
+            App.ApplySnapshotPipe(CheckPipeEnabled.IsChecked == true);
             settings.LiveSnapshotFormat = SelectedFormat;
             settings.LiveSnapshotIntervalMs = seconds * 1000;
             settings.LiveSnapshotDeleteOnExit = CheckDeleteOnExit.IsChecked == true;

@@ -21,6 +21,11 @@ using CpuSingleton = ZenTimings.Common.CpuSingleton;
 
 namespace ZenTimings.Export
 {
+    internal sealed class IncompleteTimingsException : InvalidOperationException
+    {
+        internal IncompleteTimingsException() : base("The controller did not supply applied timings for every detected channel.") { }
+    }
+
     /// <summary>
     /// Builds a snapshot tree from the values the application already holds in memory.
     /// Nothing here triggers a hardware read, the data is as fresh as the last auto refresh.
@@ -29,6 +34,81 @@ namespace ZenTimings.Export
     {
         public const string SchemaName = "zentimings.snapshot";
         public const string SchemaVersion = "1.0";
+
+        internal const SnapshotSections LiveReadings = SnapshotSections.DimmTelemetry | SnapshotSections.PowerTable | SnapshotSections.Sensors;
+
+        internal static SnapshotSections LiveGroup(string name)
+        {
+            switch (name)
+            {
+                case "dimm": return SnapshotSections.DimmTelemetry;
+                case "power_table": return SnapshotSections.PowerTable;
+                case "sensors": return SnapshotSections.Sensors;
+                default: return SnapshotSections.None;
+            }
+        }
+
+        // Project a completed pipe pass without revisiting the mutable SPD, sensor or settings objects.
+        // A subset needs new containers only for the section list, the selected reading groups and their unavailable entries.
+        internal static SnapshotObject SelectLiveSections(SnapshotObject snapshot, SnapshotSections sections)
+        {
+            if (sections == LiveReadings)
+                return snapshot;
+
+            var result = new SnapshotObject();
+            foreach (var item in snapshot.Items)
+            {
+                if (item.Key == "export")
+                {
+                    var export = new SnapshotObject();
+                    foreach (var field in ((SnapshotObject)item.Value).Items)
+                    {
+                        // Both sections and the optional not_applicable_to_* lists name section flags.
+                        if (field.Value is List<object> names)
+                        {
+                            var selected = names.Where(n => Enum.TryParse((string)n, out SnapshotSections section) && (sections & section) != 0).ToList();
+                            if (field.Key == "sections" || selected.Count > 0)
+                                export.Add(field.Key, selected);
+                        }
+                        else
+                            export.Add(field.Key, field.Value);
+                    }
+                    result.Add(item.Key, export);
+                }
+                else if (item.Key == "readings")
+                {
+                    var readings = new SnapshotObject();
+                    bool hasGroup = false;
+                    foreach (var field in ((SnapshotObject)item.Value).Items)
+                    {
+                        var group = LiveGroup(field.Key);
+                        if (group == SnapshotSections.None || (sections & group) != 0)
+                            readings.Add(field.Key, field.Value);
+                        hasGroup |= (sections & group) != 0;
+                    }
+                    if (hasGroup)
+                        result.Add(item.Key, readings);
+                }
+                else if (item.Key == "unavailable")
+                {
+                    var unavailable = new List<object>();
+                    foreach (SnapshotObject entry in (List<object>)item.Value)
+                    {
+                        if (entry.TryGet("path", out object path) && path is string key && key.StartsWith("readings.", StringComparison.Ordinal))
+                        {
+                            string group = key.Substring("readings.".Length).Split('.', '[')[0];
+                            if ((sections & LiveGroup(group)) == 0)
+                                continue;
+                        }
+                        unavailable.Add(entry);
+                    }
+                    result.Add(item.Key, unavailable);
+                }
+                else
+                    result.Add(item.Key, item.Value);
+            }
+            return result;
+        }
 
         private static string osName;
 
@@ -85,6 +165,22 @@ namespace ZenTimings.Export
         public static SnapshotObject Build(SnapshotSource source, SnapshotOptions options)
         {
             return new SnapshotBuilder(source, options).Build();
+        }
+
+        internal static SnapshotSections AppliedTimingsSections(MemType memoryType) =>
+            memoryType == MemType.DDR4 || memoryType == MemType.LPDDR4
+                ? SnapshotSections.Timings | SnapshotSections.BiosController : SnapshotSections.Timings;
+
+        internal static SnapshotObject BuildShareableTimings(SnapshotSource source)
+        {
+            var memory = CpuSingleton.Instance.GetMemoryConfig();
+            var channels = PerDctTimings(memory);
+            if (channels.Count == 0 || channels.Any(ch => ch.Value == null || ch.Value.CL == 0) ||
+                (memory.Channels != null && memory.Channels.Any(ch => ch.Enabled && !channels.Any(row => row.Key == ch.Offset))))
+                throw new IncompleteTimingsException();
+
+            var options = new SnapshotOptions { Sections = AppliedTimingsSections(memory.Type), IncludeSerialNumbers = false, IncludeLegend = false };
+            return CoreOptionsScope.Run(false, () => Build(source, options));
         }
 
         private SnapshotObject Build()
@@ -249,7 +345,7 @@ namespace ZenTimings.Export
                 .Add("pawnio_version", Text($"{DriverHelper.Version}"))
                 .Add("advanced_mode", settings.AdvancedMode)
                 .Add("auto_refresh", source.AutoRefreshActive)
-                .Add("auto_refresh_interval_ms", settings.AutoRefreshInterval);
+                .Add("auto_refresh_interval_ms", source.RefreshIntervalMs ?? settings.AutoRefreshInterval);
         }
 
         private SnapshotObject BuildExportInfo()
@@ -575,16 +671,20 @@ namespace ZenTimings.Export
             return member.DeclaringType != typeof(BaseDramTimings) && !DerivedTimingNames.Contains(member.Name);
         }
 
+        // The core allocates a row per DIMM, but ReadTimingsInternal reads only the first row for each DCT offset.
+        // Additional DIMMs on that controller retain their zero-initialized timing rows.
+        private static List<KeyValuePair<uint, BaseDramTimings>> PerDctTimings(MemoryConfig memory) =>
+            memory?.Timings?.GroupBy(row => row.Key).Select(group => group.First()).ToList()
+            ?? new List<KeyValuePair<uint, BaseDramTimings>>();
+
         private object BuildTimings(Cpu cpu)
         {
-            var all = cpu.GetMemoryConfig()?.Timings;
-            if (all == null || all.Count == 0)
+            var unique = PerDctTimings(cpu.GetMemoryConfig());
+            if (unique.Count == 0)
             {
                 Missing("config.timings", "read_failed", "no memory timings available");
                 return null;
             }
-
-            var unique = all.GroupBy(t => t.Key).Select(g => g.First()).ToList();
 
             // Frequency and the ns values fall back to a MMIO read when the power table has no MCLK
             bool hasMclk = cpu.powerTable != null && cpu.powerTable.MCLK > 0;
