@@ -1,3 +1,8 @@
+# v144 Dec 20, 2026
+ - Ryzen 7000: giờ đây hiển thị điện áp VDDG CCD và VDDG IOD
+ - Cửa sổ mới Trợ giúp > Báo cáo gỡ lỗi đã gửi liệt kê các báo cáo đã gửi (ID và ngày), mở chúng và xóa bản sao cục bộ
+ - SuperIO: thêm nhiều bo mạch chủ hơn vào danh sách được hỗ trợ
+
 # v143.791 Dec 8, 2026
  - Cập nhật thông báo chẩn đoán inpoutx64 để ưu tiên bảo mật hơn việc làm cho trình điều khiển hoạt động (lưu ý: các thông báo được tạo và dịch tự động nên có thể không chính xác)
  

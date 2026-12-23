@@ -8,6 +8,7 @@ $requestType = $main.GetNestedType('LiveRequest', [Reflection.BindingFlags]'NonP
 $requestField = $main.GetField('pipeRequest', $flags)
 $handler = $main.GetMethod('HandleSnapshotRequest', $flags)
 $window = [Runtime.Serialization.FormatterServices]::GetUninitializedObject($main)
+$generation = $main.GetField('pipeGeneration', $flags).GetValue($window)
 $instance = [Guid]::NewGuid().ToString()
 Add-Type -AssemblyName WindowsBase
 [Windows.Threading.DispatcherObject].GetField('_dispatcher', $flags).SetValue($window, [Windows.Threading.Dispatcher]::CurrentDispatcher)
@@ -18,7 +19,7 @@ $settings = [Runtime.Serialization.FormatterServices]::GetUninitializedObject($a
 $settings.AutoRefreshInterval = 2000
 $main.GetField('settings', $flags).SetValue($window, $settings)
 function Check($condition, $failure) { if (!$condition) { throw $failure } }
-function Ask([string]$command) { $handler.Invoke($window, @( $command )) | ConvertFrom-Json }
+function Ask([string]$command, [int]$listenerGeneration = $generation) { $handler.Invoke($window, @($command, $listenerGeneration)) | ConvertFrom-Json }
 function StartSubscription {
     $ack = Ask 'CONFIGURE 2000 dimm,power_table,sensors'
     Check ($ack.capabilities_live -eq $true -and $ack.instance_id -eq $instance -and $ack.interval_ms -eq 2000) 'Discovery advertisement'
@@ -43,6 +44,8 @@ Check ((Ask 'CAPABILITIES LIVE').error -eq 'configure_first') 'Discovery require
 $first = StartSubscription
 Check ((Ask 'CAPABILITIES LIVE').error -eq 'awaiting_refresh') 'Cold subscription has no completed pass'
 Publish $first 41 @('52')
+$stale = Ask 'CAPABILITIES LIVE' ($generation - 1)
+Check ($stale.error -eq 'shutting_down') 'A previous listener cannot negotiate discovery on the active subscription'
 $legacy = Ask 'LATEST'
 Check ($null -eq $legacy.PSObject.Properties['catalog_revision'] -and $legacy.refresh.sequence -eq 41) 'Legacy envelope'
 $discovery = Ask 'CAPABILITIES LIVE'

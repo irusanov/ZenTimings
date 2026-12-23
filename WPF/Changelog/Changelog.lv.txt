@@ -1,3 +1,8 @@
+# v144 Dec 20, 2026
+ - Ryzen 7000: tagad tiek rādīti VDDG CCD un VDDG IOD spriegumi
+ - Jauns logs Palīdzība > Nosūtītie atkļūdošanas pārskati rāda nosūtītos pārskatus (ID un datums), atver tos un dzēš to vietējās kopijas
+ - SuperIO: atbalstīto sarakstam pievienotas papildu mātesplates
+
 # v143.791 Dec 8, 2026
  - inpoutx64 diagnostikas ziņojumi atjaunināti, lai drošību izvirzītu augstāk par draivera darbināšanu (lūdzu, ņemiet vērā, ka tie ir ģenerēti un tulkoti automātiski un var būt neprecīzi)
  

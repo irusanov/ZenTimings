@@ -32,7 +32,7 @@ $memoryType.GetProperty('Timings').SetValue($memory, $channels)
 $controller = [ZenTimings.Common.BiosMemController]::new()
 $main.GetField('BMC', $instance).SetValue($window, $controller)
 $handler = $main.GetMethod('HandleSnapshotRequest', $instance)
-function Read-Timings { $handler.Invoke($window, @('TIMINGS')) | ConvertFrom-Json }
+function Read-Timings { $handler.Invoke($window, @('TIMINGS', 0)) | ConvertFrom-Json }
 foreach ($kind in @('DDR4', 'LPDDR4', 'DDR5', 'LPDDR5', 'UNKNOWN')) {
     $memoryType.GetProperty('Type').SetValue($memory, [ZenStates.Core.Hardware.DRAM.MemType]$kind)
     $timing = if ($kind -in @('DDR4','LPDDR4')) { [ZenStates.Core.Hardware.DRAM.Ddr4Timings]::new($null) } else { [ZenStates.Core.Hardware.DRAM.Ddr5Timings]::new($null) }
@@ -101,12 +101,10 @@ $cl.SetValue($first, [uint32]14)
 $channels.Clear()
 $channels.Add($row::new(0, $first))
 $channels.Add($row::new(0, $alias))
-$pipeName = 'ZenTimings.Test.Timings.' + [Guid]::NewGuid().ToString('N')
-$callback = $handler.CreateDelegate([Func[string,string]], $window)
-$disconnected = [Threading.ManualResetEventSlim]::new()
-$onDisconnect = [Delegate]::CreateDelegate([Action], $disconnected, 'Set')
-$pipeType = $app.GetType('ZenTimings.Export.SnapshotPipe', $true)
-$server = $pipeType.GetConstructors()[0].Invoke(@($pipeName, $null, $callback, $onDisconnect))
+$pipeName = 'ZenTimings.Snapshot.' + $PID
+$toggle = $main.GetMethod('SetSnapshotPipeEnabled', $instance)
+$generation = $main.GetField('pipeGeneration', $instance)
+$toggle.Invoke($window, @($true, $false))
 $client = [IO.Pipes.NamedPipeClientStream]::new('.', $pipeName, [IO.Pipes.PipeDirection]::InOut, [IO.Pipes.PipeOptions]::Asynchronous)
 try {
     $client.Connect(5000)
@@ -126,12 +124,19 @@ try {
     $applied = $reply.config.timings.per_dct
     Require ($applied.Count -eq 2 -and $applied[0].dct -eq 0 -and $applied[0].timings.CL -eq 14 -and
         $applied[1].dct -eq 1 -and $applied[1].timings.CL -eq 16) 'Four DIMMs on two ready controllers produce two timing rows on the same connection'
-    $client.Dispose()
-    Require ($disconnected.Wait(5000)) 'The server did not observe the client leaving'
 } finally {
+    $toggle.Invoke($window, @($false, $false))
     $client.Dispose()
-    $server.Dispose()
-    $disconnected.Dispose()
+}
+'Turning off the listener closed the live connection.'
+$toggle.Invoke($window, @($true, $false))
+$reopened = [IO.Pipes.NamedPipeClientStream]::new('.', $pipeName, [IO.Pipes.PipeDirection]::InOut, [IO.Pipes.PipeOptions]::Asynchronous)
+try {
+    $reopened.Connect(5000)
+    Require (@((Ask-PipeTimings $reopened).config.timings.per_dct).Count -eq 2) 'Reopened listener serves fresh clients'
+} finally {
+    $toggle.Invoke($window, @($false, $false))
+    $reopened.Dispose()
 }
 'Incomplete TIMINGS and same-connection recovery checks passed.'
 
@@ -149,7 +154,8 @@ $publish = $main.GetMethod('PublishPipeRefresh', $instance)
 $power = Cached ($cpuType.GetField('powerTable').FieldType)
 $power.MCLK = 1600
 $cpuType.GetField('powerTable').SetValue($cpu, $power)
-function Ask([string]$command) { $handler.Invoke($window, @($command)) | ConvertFrom-Json }
+$currentGeneration = $generation.GetValue($window)
+function Ask([string]$command) { $handler.Invoke($window, @($command, $currentGeneration)) | ConvertFrom-Json }
 
 Require ((Ask 'PREVIEW power_table').error -eq 'awaiting_refresh') 'Preview before first pass'
 Require ((Ask 'PREVIEW timings').error -eq 'invalid_group') 'Unsupported preview group'
@@ -179,18 +185,20 @@ $null = Ask 'CONFIGURE 1000 dimm,power_table'
 Require ((Ask 'PREVIEW power_table').refresh.sequence -eq 2 -and (Ask 'LATEST').error -eq 'awaiting_refresh') 'Warm preview cannot publish a subscribed pass'
 $power.MCLK = 1866
 $publish.Invoke($window, @($request.GetValue($window), 1000))
-$latest = $handler.Invoke($window, @('LATEST'))
+$latest = $handler.Invoke($window, @('LATEST', $currentGeneration))
 $active = Ask 'PREVIEW power_table'
 Require ($active.refresh.sequence -eq 3 -and $active.refresh.completed_at_unix_ms -eq ($latest | ConvertFrom-Json).refresh.completed_at_unix_ms) 'Preview and subscription share one pass'
 Require ($active.snapshot.readings.power_table.mclk_mhz -eq 1866 -and !$active.snapshot.readings.stale) 'Read the newly completed pass'
-Require ($handler.Invoke($window, @('LATEST')) -ceq $latest -and $timer.Interval.TotalMilliseconds -eq 1000) 'Preview preserves live reply and cadence'
+Require ($handler.Invoke($window, @('LATEST', $currentGeneration)) -ceq $latest -and $timer.Interval.TotalMilliseconds -eq 1000) 'Preview preserves live reply and cadence'
 $catalog = Ask 'CAPABILITIES LIVE'
 Require ($catalog.refresh.sequence -eq $active.refresh.sequence -and ($catalog.channels.id -contains 'power_table/mclk_mhz')) 'Subscribed directory describes the published pass'
-$negotiated = $handler.Invoke($window, @('LATEST'))
+$negotiated = $handler.Invoke($window, @('LATEST', $currentGeneration))
 $other = Ask 'PREVIEW sensors'
 Require ($other.refresh.sequence -eq $catalog.catalog_revision -and !$other.PSObject.Properties['catalog_revision']) 'Preview has its own selection and no negotiated directory'
 Require ($null -eq $other.snapshot.readings.power_table -and $other.snapshot.export.sections -contains 'Sensors') 'Only the requested preview group is returned'
-Require ($handler.Invoke($window, @('LATEST')) -ceq $negotiated) 'Preview leaves the negotiated values and revision intact'
+Require ($handler.Invoke($window, @('LATEST', $currentGeneration)) -ceq $negotiated) 'Preview leaves the negotiated values and revision intact'
+$old = $handler.Invoke($window, @('RELEASE', -1)) | ConvertFrom-Json
+Require ($old.error -eq 'shutting_down' -and $timer.Interval.TotalMilliseconds -eq 1000) 'A previous listener cannot release the active subscription'
 $null = Ask 'RELEASE'
 Require (!$timer.IsEnabled -and $timer.Interval.TotalMilliseconds -eq 2000 -and !$settings.AutoRefresh -and $settings.AutoRefreshInterval -eq 2000) 'Leave GUI settings intact'
 'Passive preview and subscription checks passed.'
