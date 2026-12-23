@@ -1,3 +1,8 @@
+# v144 Dec 20, 2026
+ - Ryzen 7000: de VDDG CCD- en VDDG IOD-spanningen worden nu getoond
+ - Nieuw venster Help > Verzonden foutopsporingsrapporten toont de verzonden rapporten (ID en datum), opent ze en verwijdert hun lokale kopieën
+ - SuperIO: meer moederborden toegevoegd aan de lijst met ondersteunde borden
+
 # v143.791 Dec 8, 2026
  - De diagnoseberichten van inpoutx64 zijn bijgewerkt om veiligheid boven het werkend krijgen van het stuurprogramma te stellen (let op: ze zijn machinaal gegenereerd en vertaald en kunnen onnauwkeurig zijn)
  

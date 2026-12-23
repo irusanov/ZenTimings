@@ -39,21 +39,17 @@
                 x:Name="CheckLiveEnabled"
                 Margin="2,3"
                 Checked="CheckLiveEnabled_Changed"
+                AutomationProperties.Name="{loc:Text LiveSnapshotFile}"
                 Content="{loc:Text EnableLiveSnapshot}"
                 FontWeight="SemiBold"
                 Foreground="{DynamicResource TextColor}"
+                ToolTip="{loc:Text LiveSnapshotDescription}"
                 Unchecked="CheckLiveEnabled_Changed" />
             <CheckBox
                 x:Name="CheckPipeEnabled"
                 Margin="2,3"
                 Content="{loc:Text LocalSnapshotPipe}"
                 Foreground="{DynamicResource TextColor}" />
-            <TextBlock
-                Margin="2,3"
-                Foreground="{DynamicResource TextColor}"
-                Opacity="0.75"
-                Text="{loc:Text SnapshotOutputsDescription}"
-                TextWrapping="Wrap" />
         </StackPanel>
 
         <DockPanel

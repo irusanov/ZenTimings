@@ -41,7 +41,7 @@
     <ApplicationIcon>Resources\ZenTimings2022.ico</ApplicationIcon>
   </PropertyGroup>
   <PropertyGroup>
-    <VersionMajor>143</VersionMajor>
+    <VersionMajor>144</VersionMajor>
     <VersionMinor>0</VersionMinor>
     <VersionBase>$(VersionMajor)</VersionBase>
   </PropertyGroup>
@@ -219,6 +219,9 @@
     </Compile>
     <Compile Include="Windows\SendReportDialog.xaml.cs">
       <DependentUpon>SendReportDialog.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Windows\SentReportsWindow.xaml.cs">
+      <DependentUpon>SentReportsWindow.xaml</DependentUpon>
     </Compile>
     <Compile Include="Windows\SaveScreenshotWindow.xaml.cs">
       <DependentUpon>SaveScreenshotWindow.xaml</DependentUpon>
@@ -465,6 +468,10 @@
       <Generator>MSBuild:Compile</Generator>
     </Page>
     <Page Include="Windows\SendReportDialog.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Windows\SentReportsWindow.xaml">
       <SubType>Designer</SubType>
       <Generator>MSBuild:Compile</Generator>
     </Page>

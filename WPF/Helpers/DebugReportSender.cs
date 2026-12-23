@@ -1,4 +1,5 @@
 using System;
+using System.Collections.Generic;
 using System.Globalization;
 using System.IO;
 using System.IO.Compression;
@@ -141,6 +142,39 @@ namespace ZenTimings.Helpers
         }
     }
 
+    /// <summary>One report kept by <see cref="SentReportArchive"/>.</summary>
+    internal sealed class SentReportEntry
+    {
+        public string Id { get; set; }
+        public DateTime SentAt { get; set; }
+        public string Folder { get; set; }
+
+        /// <summary>The ZenTimings version the report was made with, read from its first line; empty when unknown.</summary>
+        public string AppVersion { get; set; }
+
+        /// <summary>Whether the report-info file could be read.</summary>
+        public bool HasInfo { get; set; }
+
+        /// <summary>The email the user gave, empty for none.</summary>
+        public string Email { get; set; }
+
+        /// <summary>The description the user wrote (it carries the error), empty for none.</summary>
+        public string Description { get; set; }
+
+        /// <summary>The first non-empty line of the description, for the list.</summary>
+        public string DescriptionLine { get; set; }
+
+        public bool HasScreenshot { get; set; }
+
+        /// <summary>Size in bytes of the saved report text, -1 when missing.</summary>
+        public long ReportSize { get; set; }
+
+        /// <summary>Size in bytes of the saved screenshot, 0 when there is none.</summary>
+        public long ScreenshotSize { get; set; }
+
+        public string SentAtText => SentAt.ToString("g", CultureInfo.CurrentCulture);
+    }
+
     /// <summary>
     /// Keeps a copy of each report sent, so the user can find the reference ID and what was sent with it: a folder
     /// per report under "Sent Reports" next to the executable (the app is portable), or under
@@ -149,6 +183,197 @@ namespace ZenTimings.Helpers
     internal static class SentReportArchive
     {
         public const string FolderName = "Sent Reports";
+        public const string ReportFileName = "debug-report.txt";
+        public const string InfoFileName = "report-info.txt";
+        public const string ScreenshotFileName = "screenshot.png";
+
+        private const string TimestampFormat = "yyyy-MM-dd_HH-mm-ss";
+
+        private static IEnumerable<string> Roots()
+        {
+            yield return AppDomain.CurrentDomain.BaseDirectory;
+            yield return Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "ZenTimings");
+        }
+
+        /// <summary>The reports kept in either location, newest first.</summary>
+        public static List<SentReportEntry> List()
+        {
+            var entries = new List<SentReportEntry>();
+            foreach (string root in Roots())
+            {
+                string archive = Path.Combine(root, FolderName);
+                if (!Directory.Exists(archive))
+                    continue;
+
+                string[] folders;
+                try
+                {
+                    folders = Directory.GetDirectories(archive);
+                }
+                catch (Exception)
+                {
+                    continue;
+                }
+
+                foreach (string folder in folders)
+                {
+                    SentReportEntry entry = Parse(folder);
+                    if (entry != null)
+                        entries.Add(entry);
+                }
+            }
+
+            entries.Sort((a, b) => b.SentAt.CompareTo(a.SentAt));
+            return entries;
+        }
+
+        /// <summary>Removes the local copy of a report. The report already sent to the server is not affected.</summary>
+        public static void Delete(SentReportEntry entry)
+        {
+            if (entry == null || string.IsNullOrEmpty(entry.Folder))
+                return;
+
+            // Only folders directly inside a "Sent Reports" folder of ours
+            string full = Path.GetFullPath(entry.Folder).TrimEnd(Path.DirectorySeparatorChar);
+            string parent = Path.GetDirectoryName(full);
+            bool known = false;
+            foreach (string root in Roots())
+            {
+                string archive = Path.GetFullPath(Path.Combine(root, FolderName)).TrimEnd(Path.DirectorySeparatorChar);
+                if (string.Equals(parent, archive, StringComparison.OrdinalIgnoreCase))
+                    known = true;
+            }
+
+            if (!known)
+                throw new IOException(full);
+
+            if (Directory.Exists(full))
+                Directory.Delete(full, true);
+        }
+
+        // Folder names are "<yyyy-MM-dd_HH-mm-ss>_<reference ID>", see Save
+        private static SentReportEntry Parse(string folder)
+        {
+            string name = Path.GetFileName(folder);
+            if (name.Length <= TimestampFormat.Length + 1 || name[TimestampFormat.Length] != '_')
+                return null;
+
+            DateTime sentAt;
+            if (!DateTime.TryParseExact(name.Substring(0, TimestampFormat.Length), TimestampFormat,
+                    CultureInfo.InvariantCulture, DateTimeStyles.None, out sentAt))
+                return null;
+
+            var entry = new SentReportEntry
+            {
+                Id = name.Substring(TimestampFormat.Length + 1),
+                SentAt = sentAt,
+                Folder = folder,
+                AppVersion = ReadAppVersion(folder),
+                HasScreenshot = File.Exists(Path.Combine(folder, ScreenshotFileName)),
+                ReportSize = SizeOf(Path.Combine(folder, ReportFileName)),
+                ScreenshotSize = Math.Max(0, SizeOf(Path.Combine(folder, ScreenshotFileName))),
+                Description = "",
+                Email = "",
+                DescriptionLine = "",
+            };
+            ReadInfo(entry);
+            return entry;
+        }
+
+        private static long SizeOf(string file)
+        {
+            try
+            {
+                var info = new FileInfo(file);
+                return info.Exists ? info.Length : -1;
+            }
+            catch (Exception)
+            {
+                return -1;
+            }
+        }
+
+        // The report-info file written by BuildInfo: "Email:" line (when given), then "Description:" and the text
+        private static void ReadInfo(SentReportEntry entry)
+        {
+            try
+            {
+                string file = Path.Combine(entry.Folder, InfoFileName);
+                if (!File.Exists(file))
+                    return;
+
+                string[] lines = File.ReadAllLines(file, Encoding.UTF8);
+                entry.HasInfo = true;
+
+                var description = new StringBuilder();
+                bool inDescription = false;
+                foreach (string line in lines)
+                {
+                    if (inDescription)
+                    {
+                        description.AppendLine(line);
+                    }
+                    else if (line.StartsWith("Description:", StringComparison.Ordinal))
+                    {
+                        inDescription = true;
+                    }
+                    else if (line.StartsWith("Email:", StringComparison.Ordinal))
+                    {
+                        entry.Email = line.Substring("Email:".Length).Trim();
+                    }
+                }
+
+                string text = description.ToString().Trim();
+                if (text == "(none)")
+                    text = "";
+
+                entry.Description = text;
+                foreach (string line in text.Split('\n'))
+                {
+                    string trimmed = line.Trim();
+                    if (trimmed.Length > 0)
+                    {
+                        entry.DescriptionLine = trimmed;
+                        break;
+                    }
+                }
+            }
+            catch (Exception)
+            {
+                // The entry stays listed without its details
+            }
+        }
+
+        // The first line of a report is "<product> <version> Debug Report", see DebugReportGenerator.ProductHeader
+        private static string ReadAppVersion(string folder)
+        {
+            try
+            {
+                string file = Path.Combine(folder, ReportFileName);
+                if (!File.Exists(file))
+                    return "";
+
+                using (var reader = new StreamReader(file, Encoding.UTF8))
+                {
+                    string line = reader.ReadLine();
+                    if (line == null)
+                        return "";
+
+                    Match match = Regex.Match(line, @"^\s*\S+\s+(\S+)\s+Debug Report");
+                    if (!match.Success)
+                        return "";
+
+                    // "1.2.3+abc1234": the part after '+' is the git hash
+                    string version = match.Groups[1].Value;
+                    int plus = version.IndexOf('+');
+                    return plus >= 0 ? version.Substring(0, plus) : version;
+                }
+            }
+            catch (Exception)
+            {
+                return "";
+            }
+        }
 
         /// <summary>
         /// Saves the report, the screenshot (when sent) and a summary with the reference ID.
@@ -158,7 +383,7 @@ namespace ZenTimings.Helpers
         public static string Save(string referenceId, DebugReportSubmission submission)
         {
             DateTime sentAt = DateTime.Now;
-            string name = sentAt.ToString("yyyy-MM-dd_HH-mm-ss", CultureInfo.InvariantCulture) + "_" + SafeName(referenceId);
+            string name = sentAt.ToString(TimestampFormat, CultureInfo.InvariantCulture) + "_" + SafeName(referenceId);
 
             Exception lastError = null;
             foreach (string root in new[]
@@ -172,10 +397,10 @@ namespace ZenTimings.Helpers
                     string folder = Path.Combine(root, FolderName, name);
                     Directory.CreateDirectory(folder);
 
-                    File.WriteAllText(Path.Combine(folder, "debug-report.txt"), submission.Report ?? "", Encoding.UTF8);
+                    File.WriteAllText(Path.Combine(folder, ReportFileName), submission.Report ?? "", Encoding.UTF8);
                     if (submission.ScreenshotPng != null && submission.ScreenshotPng.Length > 0)
-                        File.WriteAllBytes(Path.Combine(folder, "screenshot.png"), submission.ScreenshotPng);
-                    File.WriteAllText(Path.Combine(folder, "report-info.txt"), BuildInfo(referenceId, sentAt, submission), Encoding.UTF8);
+                        File.WriteAllBytes(Path.Combine(folder, ScreenshotFileName), submission.ScreenshotPng);
+                    File.WriteAllText(Path.Combine(folder, InfoFileName), BuildInfo(referenceId, sentAt, submission), Encoding.UTF8);
 
                     return folder;
                 }

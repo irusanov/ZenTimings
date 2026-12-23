@@ -88,7 +88,7 @@ namespace ZenTimings
                 pipeInstance = null;
                 Debug.WriteLine("Could not open snapshot pipe: " + ex.Message);
                 if (interactive)
-                    HandleError(UiText.Format("SnapshotPipeOpenFailed", ex.Message), UiText.Get("LiveSnapshot"), offerReport: false);
+                    HandleError(ex.Message, UiText.Get("LocalSnapshotPipe"), offerReport: false);
             }
         }
 

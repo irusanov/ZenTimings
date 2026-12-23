@@ -1,3 +1,8 @@
+# v144 Dec 20, 2026
+ - Ryzen 7000: as tensões VDDG CCD e VDDG IOD agora são mostradas
+ - Nova janela Ajuda > Relatórios de depuração enviados: lista os relatórios enviados (ID e data), abre-os e elimina as respetivas cópias locais
+ - SuperIO: adicionadas mais placas-mãe à lista de compatíveis
+
 # v143.791 Dec 8, 2026
  - As mensagens de diagnóstico do inpoutx64 foram atualizadas para dar prioridade à segurança em vez de fazer o controlador funcionar (note que são geradas e traduzidas automaticamente e podem não ser precisas)
  
