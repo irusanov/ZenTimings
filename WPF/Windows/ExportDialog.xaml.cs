@@ -67,6 +67,7 @@ namespace ZenTimings.Windows
         private readonly bool liveMode;
         private readonly IDictionary<SnapshotSections, string> unavailable;
         private string liveDirectory;
+        private string manualIntervalText;
 
         public ObservableCollection<ExportSectionGroup> Groups { get; } = new ObservableCollection<ExportSectionGroup>();
 
@@ -118,9 +119,9 @@ namespace ZenTimings.Windows
                 TextRefreshMs.Text = App.ResolveRefreshInterval(AppSettings.Instance.AutoRefreshInterval).ToString(CultureInfo.InvariantCulture);
                 UpdateLiveEnabledState();
                 int interval = App.SnapshotWriteInterval;
-                CheckEveryRefresh.IsChecked = interval == 0;
                 int manualInterval = interval == 0 ? settings.LiveSnapshotIntervalMs : interval;
                 TextInterval.Text = (manualInterval == 0 ? TextInterval.FallbackValue : manualInterval).ToString(CultureInfo.InvariantCulture);
+                CheckEveryRefresh.IsChecked = interval == 0;
                 CheckDeleteOnExit.IsChecked = settings.LiveSnapshotDeleteOnExit;
             }
 
@@ -204,8 +205,13 @@ namespace ZenTimings.Windows
 
         private void CheckEveryRefresh_Changed(object sender, RoutedEventArgs e)
         {
-            if (ManualIntervalPanel != null)
-                ManualIntervalPanel.Visibility = CheckEveryRefresh.IsChecked == true ? Visibility.Collapsed : Visibility.Visible;
+            bool everyRefresh = CheckEveryRefresh.IsChecked == true;
+            if (everyRefresh)
+                manualIntervalText = TextInterval.Text;
+
+            TextInterval.Minimum = everyRefresh ? 0 : LiveSnapshot.MinIntervalMs;
+            TextInterval.Text = everyRefresh ? "0" : manualIntervalText;
+            TextInterval.IsEnabled = !everyRefresh;
         }
 
         // The settings stay visible but inactive while the live snapshot is off

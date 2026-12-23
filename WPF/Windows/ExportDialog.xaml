@@ -181,29 +181,36 @@
                 Content="{loc:Text IncludeSerialNumbers}" />
 
             <StackPanel x:Name="LivePanel" Visibility="Collapsed">
-                <CheckBox x:Name="CheckEveryRefresh" Margin="2,3" Content="{loc:Text SnapshotEveryRefresh}"
-                    Checked="CheckEveryRefresh_Changed" Unchecked="CheckEveryRefresh_Changed"
-                    Foreground="{DynamicResource TextColor}" />
-                <StackPanel x:Name="ManualIntervalPanel" Margin="2,3" Orientation="Horizontal">
-                    <TextBlock
-                        VerticalAlignment="Center"
-                        Foreground="{DynamicResource TextColor}"
-                        Text="{loc:Text LiveSnapshotInterval}" />
-
+                <TextBlock
+                    x:Name="IntervalLabel"
+                    Margin="2,3,2,0"
+                    Foreground="{DynamicResource TextColor}"
+                    Text="{loc:Text LiveSnapshotInterval}" />
+                <DockPanel Margin="2,3">
                     <controls:NumericTextBox
                         x:Name="TextInterval"
                         Width="70"
-                        Margin="6,0"
                         AllowEmpty="False"
+                        AutomationProperties.LabeledBy="{Binding ElementName=IntervalLabel}"
                         FallbackValue="5000"
                         Increment="100"
                         Maximum="3600000"
                         Minimum="1000" />
                     <TextBlock
+                        Margin="6,0,12,0"
                         VerticalAlignment="Center"
                         Foreground="{DynamicResource TextColor}"
                         Text="ms" />
-                </StackPanel>
+                    <CheckBox
+                        x:Name="CheckEveryRefresh"
+                        VerticalAlignment="Center"
+                        AutomationProperties.Name="{loc:Text SnapshotEveryRefresh}"
+                        Checked="CheckEveryRefresh_Changed"
+                        Foreground="{DynamicResource TextColor}"
+                        Unchecked="CheckEveryRefresh_Changed">
+                        <TextBlock x:Name="IntervalHint" TextWrapping="Wrap"><Run Text="0 ms = " /><Run Text="{loc:Text SnapshotEveryRefresh}" /></TextBlock>
+                    </CheckBox>
+                </DockPanel>
                 <CheckBox
                     x:Name="CheckDeleteOnExit"
                     Margin="2,3"
