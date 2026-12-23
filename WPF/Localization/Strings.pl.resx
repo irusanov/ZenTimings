@@ -1391,16 +1391,26 @@ Szczegóły:
   <data name="LiveSnapshot" xml:space="preserve">
     <value>Migawka na żywo</value>
   </data>
-  <data name="LiveSnapshotActiveHint" xml:space="preserve">
-    <value>Migawka na żywo jest włączona, kliknij, aby zmienić
-{0}
-Zapisywana z autoodświeżaniem, co najwyżej co {1:0.#} s</value>
+  <data name="SnapshotOutputsMenu" xml:space="preserve">
+    <value>Migawka na żywo...</value>
+  </data>
+  <data name="SnapshotHardwareInterval" xml:space="preserve">
+    <value>Interwał odświeżania danych sprzętowych</value>
+  </data>
+  <data name="SnapshotEveryRefresh" xml:space="preserve">
+    <value>Zapisuj po każdym zakończonym odświeżeniu</value>
+  </data>
+  <data name="SnapshotWriteLimit" xml:space="preserve">
+    <value>Zapisuj nie częściej niż co {0} ms</value>
+  </data>
+  <data name="SnapshotRefreshMinimum" xml:space="preserve">
+    <value>Interwał odświeżania danych sprzętowych musi wynosić co najmniej {0} ms.</value>
+  </data>
+  <data name="SnapshotWriteIntervalRangeMs" xml:space="preserve">
+    <value>Interwał zapisu musi wynosić od {0} do {1} ms.</value>
   </data>
   <data name="LiveSnapshotDescription" xml:space="preserve">
     <value>Domyślnie wyłączone. Gdy jest włączone, plik jest zapisywany ponownie wraz z odświeżeniem okna głównego (autoodświeżanie w trybie zaawansowanym), bez dodatkowych odczytów sprzętu. Wyłącz to tutaj i naciśnij OK, aby zatrzymać zapisywanie i usunąć plik.</value>
-  </data>
-  <data name="LiveSnapshotFile" xml:space="preserve">
-    <value>Plik migawki na żywo</value>
   </data>
   <data name="LiveSnapshotFileCollision" xml:space="preserve">
     <value>{0} już istnieje i nie jest migawką ZenTimings, wybierz inną nazwę pliku.</value>
@@ -1411,17 +1421,11 @@ Zapisywana z autoodświeżaniem, co najwyżej co {1:0.#} s</value>
   <data name="LiveSnapshotInterval" xml:space="preserve">
     <value>Zapisuj co najwyżej co</value>
   </data>
-  <data name="LiveSnapshotIntervalRange" xml:space="preserve">
-    <value>Interwał musi wynosić od {0} do {1} sekund.</value>
-  </data>
   <data name="LiveSnapshotInvalidName" xml:space="preserve">
     <value>Tej nazwy pliku nie można użyć, spróbuj "{0}".</value>
   </data>
   <data name="LiveSnapshotLinkedFolder" xml:space="preserve">
     <value>{0} jest dowiązaniem, zapis do niego odrzucony.</value>
-  </data>
-  <data name="LiveSnapshotMenu" xml:space="preserve">
-    <value>Plik migawki na żywo...</value>
   </data>
   <data name="LiveSnapshotPrivacyHint" xml:space="preserve">
     <value>Numery seryjne nigdy nie są zapisywane w pliku. Każdy, kto może zapisywać w wybranym folderze, może podmienić plik; jeśli korzystają z niego inne programy, trzymaj go w zaufanym folderze.</value>
@@ -1981,9 +1985,6 @@ Pomijanie.</value>
   <data name="Second" xml:space="preserve">
     <value>s</value>
   </data>
-  <data name="Seconds" xml:space="preserve">
-    <value>s</value>
-  </data>
   <data name="SelectScreenshotFolder" xml:space="preserve">
     <value>Wybierz folder do zapisywania zrzutów ekranu</value>
   </data>
@@ -2525,5 +2526,77 @@ Aktualizacja została anulowana ze względów bezpieczeństwa.</value>
   </data>
   <data name="Author" xml:space="preserve">
     <value>Autor: {0}</value>
+  </data>
+  <data name="SentReports" xml:space="preserve">
+    <value>Wysłane raporty debugowania</value>
+  </data>
+  <data name="SentDate" xml:space="preserve">
+    <value>Wysłano</value>
+  </data>
+  <data name="OpenReport" xml:space="preserve">
+    <value>Otwórz raport</value>
+  </data>
+  <data name="DeleteReport" xml:space="preserve">
+    <value>Usuń</value>
+  </data>
+  <data name="SentReportsEmptyTitle" xml:space="preserve">
+    <value>Nie znaleziono wysłanych raportów debugowania</value>
+  </data>
+  <data name="SentReportsEmptyHint" xml:space="preserve">
+    <value>Wysłane raporty są przechowywane tutaj lokalnie wraz z identyfikatorem referencyjnym, wersją, notatkami i opcjonalnym zrzutem ekranu.</value>
+  </data>
+  <data name="SentReportsDeleteConfirm" xml:space="preserve">
+    <value>Usunąć lokalną kopię raportu {0}? Raport już wysłany do twórcy nie zostanie zmieniony.</value>
+  </data>
+  <data name="SentReportsActionFailed" xml:space="preserve">
+    <value>Operacja nie powiodła się: {0}</value>
+  </data>
+  <data name="SentReportsDeleteConfirmMany" xml:space="preserve">
+    <value>Usunąć lokalne kopie zaznaczonych raportów (liczba: {0})? Raporty już wysłane do twórcy nie zostaną zmienione.</value>
+  </data>
+  <data name="ViewReportInApp" xml:space="preserve">
+    <value>Wyświetl w aplikacji</value>
+  </data>
+  <data name="ReportDetails" xml:space="preserve">
+    <value>Szczegóły</value>
+  </data>
+  <data name="OpenScreenshot" xml:space="preserve">
+    <value>Otwórz zrzut ekranu</value>
+  </data>
+  <data name="SentReportNoDetails" xml:space="preserve">
+    <value>Dla tego raportu nie zapisano szczegółów.</value>
+  </data>
+  <data name="ShowDetails" xml:space="preserve">
+    <value>Pokaż szczegóły</value>
+  </data>
+  <data name="HideDetails" xml:space="preserve">
+    <value>Ukryj szczegóły</value>
+  </data>
+  <data name="ReportDescription" xml:space="preserve">
+    <value>Opis</value>
+  </data>
+  <data name="ReportEmail" xml:space="preserve">
+    <value>E-mail</value>
+  </data>
+  <data name="SentReportsSelectedOf" xml:space="preserve">
+    <value>Zaznaczono: {0} z {1}</value>
+  </data>
+  <data name="SentReportsSelectedStrip" xml:space="preserve">
+    <value>Zaznaczone raporty: {0}</value>
+  </data>
+  <data name="UserErrorDescription" xml:space="preserve">
+    <value>Opis błędu od użytkownika</value>
+  </data>
+  <data name="ReportFileSize" xml:space="preserve">
+    <value>Plik raportu</value>
+  </data>
+  <data name="ScreenshotAttached" xml:space="preserve">
+    <value>Załączony ({0})</value>
+  </data>
+  <data name="SentReportsTotalSorted" xml:space="preserve">
+    <value>Raporty lokalne: {0} · najnowsze pierwsze</value>
+  </data>
+  <data name="RefreshReports" xml:space="preserve">
+    <value>Odśwież</value>
   </data>
 </root>

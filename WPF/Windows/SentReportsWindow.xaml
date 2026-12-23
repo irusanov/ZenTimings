@@ -1,0 +1,425 @@
+<local:ThemedWindow
+    x:Class="ZenTimings.Windows.SentReportsWindow"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:loc="clr-namespace:ZenTimings.Localization"
+    xmlns:local="clr-namespace:ZenTimings"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    xmlns:theming="clr-namespace:ZenTimings.Theming"
+    Title="{loc:Text SentReports}"
+    Width="720"
+    Height="500"
+    MinWidth="520"
+    MinHeight="340"
+    BorderThickness="1"
+    Icon="/ZenTimings;component/Resources/new-icon/16.png"
+    ShowInTaskbar="True"
+    Style="{DynamicResource WindowStyles}"
+    UseLayoutRounding="True"
+    WindowStartupLocation="CenterOwner"
+    mc:Ignorable="d">
+
+    <local:ThemedWindow.Resources>
+        <!--  The read-only section grid, made interactive: it is disabled and unfocusable by default  -->
+        <Style
+            x:Key="ReportsGridStyle"
+            BasedOn="{StaticResource SectionDataGridStyle}"
+            TargetType="DataGrid">
+            <Setter Property="IsEnabled" Value="True" />
+            <Setter Property="Focusable" Value="True" />
+            <Setter Property="HorizontalScrollBarVisibility" Value="Disabled" />
+            <Setter Property="VerticalScrollBarVisibility" Value="Auto" />
+            <Setter Property="ScrollViewer.CanContentScroll" Value="True" />
+            <Setter Property="HeadersVisibility" Value="Column" />
+            <Setter Property="RowHeight" Value="26" />
+            <Setter Property="ColumnHeaderHeight" Value="26" />
+            <Setter Property="FontSize" Value="12" />
+        </Style>
+
+        <!--  Icon-only toolbar button; the label is its tooltip  -->
+        <Style
+            x:Key="ToolbarButtonStyle"
+            BasedOn="{StaticResource IconButtonStyle}"
+            TargetType="Button">
+            <Setter Property="Width" Value="30" />
+            <Setter Property="Height" Value="26" />
+            <Setter Property="Margin" Value="0,0,2,0" />
+            <Setter Property="Opacity" Value="0.85" />
+            <Style.Triggers>
+                <Trigger Property="IsEnabled" Value="False">
+                    <Setter Property="Opacity" Value="0.35" />
+                </Trigger>
+                <Trigger Property="IsMouseOver" Value="True">
+                    <Setter Property="Opacity" Value="1" />
+                </Trigger>
+            </Style.Triggers>
+        </Style>
+
+        <Style x:Key="ToolbarIconStyle" TargetType="Path">
+            <Setter Property="Stroke" Value="{DynamicResource TextColor}" />
+            <Setter Property="StrokeThickness" Value="1.3" />
+            <Setter Property="StrokeStartLineCap" Value="Round" />
+            <Setter Property="StrokeEndLineCap" Value="Round" />
+            <Setter Property="StrokeLineJoin" Value="Round" />
+            <Setter Property="Width" Value="16" />
+            <Setter Property="Height" Value="16" />
+            <Setter Property="Stretch" Value="None" />
+        </Style>
+
+        <Style
+            x:Key="DeleteIconStyle"
+            BasedOn="{StaticResource ToolbarIconStyle}"
+            TargetType="Path">
+            <Setter Property="Stroke" Value="{DynamicResource {x:Static theming:ThemeBrushes.ErrorBrush}}" />
+        </Style>
+
+        <Style x:Key="ScreenshotMarkStyle" TargetType="Path" BasedOn="{StaticResource ToolbarIconStyle}">
+            <Setter Property="Stroke" Value="{DynamicResource {x:Static theming:ThemeBrushes.SecondaryForegroundBrush}}" />
+            <Setter Property="StrokeThickness" Value="1.1" />
+            <Setter Property="HorizontalAlignment" Value="Left" />
+            <Setter Property="VerticalAlignment" Value="Center" />
+            <Setter Property="Margin" Value="10,0,0,0" />
+            <Setter Property="ToolTip" Value="{loc:Text Screenshot}" />
+            <Style.Triggers>
+                <DataTrigger Binding="{Binding HasScreenshot}" Value="False">
+                    <Setter Property="Visibility" Value="Collapsed" />
+                </DataTrigger>
+            </Style.Triggers>
+        </Style>
+
+        <!--  Cell texts padded like the column headers (8 px) so both line up  -->
+        <Style x:Key="CellNameStyle" BasedOn="{StaticResource SectionNameTextStyle}" TargetType="TextBlock">
+            <Setter Property="Padding" Value="8,0" />
+        </Style>
+        <Style x:Key="CellValueStyle" BasedOn="{StaticResource SectionValueTextStyle}" TargetType="TextBlock">
+            <Setter Property="Padding" Value="8,0" />
+        </Style>
+        <Style x:Key="DescriptionTextStyle" BasedOn="{StaticResource CellNameStyle}" TargetType="TextBlock">
+            <Setter Property="Foreground" Value="{DynamicResource {x:Static theming:ThemeBrushes.SecondaryForegroundBrush}}" />
+            <Setter Property="TextTrimming" Value="CharacterEllipsis" />
+        </Style>
+
+        <Style x:Key="DetailLabel" TargetType="TextBlock">
+            <Setter Property="Foreground" Value="{DynamicResource {x:Static theming:ThemeBrushes.SecondaryForegroundBrush}}" />
+            <Setter Property="Margin" Value="0,0,14,0" />
+        </Style>
+        <Style x:Key="DetailValue" TargetType="TextBlock">
+            <Setter Property="Margin" Value="0" />
+            <Setter Property="TextTrimming" Value="CharacterEllipsis" />
+        </Style>
+    </local:ThemedWindow.Resources>
+
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" MinHeight="110" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+        </Grid.RowDefinitions>
+
+        <!--  Toolbar: actions on the selected report; the labels are the tooltips  -->
+        <Border
+            Grid.Row="0"
+            Padding="8,5"
+            BorderBrush="{DynamicResource SensorRowDivider}"
+            BorderThickness="0,0,0,1">
+            <DockPanel>
+                <Button
+                    x:Name="DetailsToggle"
+                    Height="26"
+                    Margin="8,0,0,0"
+                    Padding="10,0"
+                    Click="DetailsToggle_Click"
+                    DockPanel.Dock="Right"
+                    ToolTip="{loc:Text ShowDetails}">
+                    <StackPanel Orientation="Horizontal">
+                        <TextBlock
+                            VerticalAlignment="Center"
+                            Foreground="{DynamicResource AccentTextColor}"
+                            Text="{loc:Text ReportDetails}" />
+                        <Path
+                            x:Name="Chevron"
+                            Width="16"
+                            Height="16"
+                            Margin="4,0,0,0"
+                            VerticalAlignment="Center"
+                            Data="M4,10 L8,6 L12,10"
+                            Stroke="{DynamicResource AccentTextColor}"
+                            StrokeEndLineCap="Round"
+                            StrokeLineJoin="Round"
+                            StrokeStartLineCap="Round"
+                            StrokeThickness="1.3" />
+                    </StackPanel>
+                </Button>
+                <StackPanel Orientation="Horizontal">
+                <Button
+                    x:Name="OpenButton"
+                    Click="OpenButton_Click"
+                    IsEnabled="False"
+                    Style="{StaticResource ToolbarButtonStyle}"
+                    ToolTip="{loc:Text OpenReport}">
+                    <Path Data="M4,1.5 L9,1.5 L12,4.5 L12,14.5 L4,14.5 Z M9,1.5 L9,4.5 L12,4.5 M6,8 L10,8 M6,10.5 L10,10.5" Style="{StaticResource ToolbarIconStyle}" />
+                </Button>
+                <Button
+                    x:Name="ViewButton"
+                    Click="ViewButton_Click"
+                    IsEnabled="False"
+                    Style="{StaticResource ToolbarButtonStyle}"
+                    ToolTip="{loc:Text ViewReportInApp}">
+                    <Path Data="M3.5,3 L12.5,3 A1.5,1.5 0 0 1 14,4.5 L14,10.5 A1.5,1.5 0 0 1 12.5,12 L3.5,12 A1.5,1.5 0 0 1 2,10.5 L2,4.5 A1.5,1.5 0 0 1 3.5,3 Z M5,14 L11,14 M8,12 L8,14" Style="{StaticResource ToolbarIconStyle}" />
+                </Button>
+                <Button
+                    x:Name="ScreenshotButton"
+                    Click="ScreenshotButton_Click"
+                    IsEnabled="False"
+                    Style="{StaticResource ToolbarButtonStyle}"
+                    ToolTip="{loc:Text OpenScreenshot}">
+                    <Path Data="M3.5,3 L12.5,3 A1.5,1.5 0 0 1 14,4.5 L14,11.5 A1.5,1.5 0 0 1 12.5,13 L3.5,13 A1.5,1.5 0 0 1 2,11.5 L2,4.5 A1.5,1.5 0 0 1 3.5,3 Z M2.5,12 L6,9 L8.5,11 L10.5,9.5 L13.5,12 M7.2,6.2 A1.2,1.2 0 1 1 4.8,6.2 A1.2,1.2 0 1 1 7.2,6.2" Style="{StaticResource ToolbarIconStyle}" />
+                </Button>
+                <Button
+                    x:Name="OpenFolderButton"
+                    Click="OpenFolderButton_Click"
+                    IsEnabled="False"
+                    Style="{StaticResource ToolbarButtonStyle}"
+                    ToolTip="{loc:Text OpenFolder}">
+                    <Path Data="M1.8,4.5 A1,1 0 0 1 2.8,3.5 L5.8,3.5 L7.3,5 L13.2,5 A1,1 0 0 1 14.2,6 L14.2,12.5 A1,1 0 0 1 13.2,13.5 L2.8,13.5 A1,1 0 0 1 1.8,12.5 Z" Style="{StaticResource ToolbarIconStyle}" />
+                </Button>
+                <Rectangle
+                    Width="1"
+                    Height="18"
+                    Margin="6,0,8,0"
+                    Fill="{DynamicResource SensorRowDivider}" />
+                <Button
+                    x:Name="DeleteButton"
+                    Click="DeleteButton_Click"
+                    IsEnabled="False"
+                    Style="{StaticResource ToolbarButtonStyle}"
+                    ToolTip="{loc:Text DeleteReport}">
+                    <Path Data="M3,4.5 L13,4.5 M6.5,4.5 L6.5,3 L9.5,3 L9.5,4.5 M4.5,4.5 L5.1,13 L10.9,13 L11.5,4.5 M7,7 L7,11 M9,7 L9,11" Style="{StaticResource DeleteIconStyle}" />
+                </Button>
+                </StackPanel>
+            </DockPanel>
+        </Border>
+
+        <DataGrid
+            x:Name="ReportsGrid"
+            Grid.Row="1"
+            AutoGenerateColumns="False"
+            BorderThickness="0"
+            CanUserAddRows="False"
+            CanUserDeleteRows="False"
+            CanUserReorderColumns="False"
+            CanUserResizeRows="False"
+            CanUserSortColumns="False"
+            IsReadOnly="True"
+            KeyDown="ReportsGrid_KeyDown"
+            MouseDoubleClick="ReportsGrid_MouseDoubleClick"
+            SelectionChanged="ReportsGrid_SelectionChanged"
+            SelectionMode="Extended"
+            SelectionUnit="FullRow"
+            Style="{StaticResource ReportsGridStyle}">
+            <DataGrid.Columns>
+                <DataGridTemplateColumn Width="36">
+                    <DataGridTemplateColumn.CellTemplate>
+                        <DataTemplate>
+                            <Path Data="M3.5,3 L12.5,3 A1.5,1.5 0 0 1 14,4.5 L14,11.5 A1.5,1.5 0 0 1 12.5,13 L3.5,13 A1.5,1.5 0 0 1 2,11.5 L2,4.5 A1.5,1.5 0 0 1 3.5,3 Z M2.5,12 L6,9 L8.5,11 L10.5,9.5 L13.5,12 M7.2,6.2 A1.2,1.2 0 1 1 4.8,6.2 A1.2,1.2 0 1 1 7.2,6.2" Style="{StaticResource ScreenshotMarkStyle}" />
+                        </DataTemplate>
+                    </DataGridTemplateColumn.CellTemplate>
+                </DataGridTemplateColumn>
+                <DataGridTextColumn
+                    Width="120"
+                    Binding="{Binding Id}"
+                    ElementStyle="{StaticResource CellValueStyle}"
+                    Header="{loc:Text ReferenceId}" />
+                <DataGridTextColumn
+                    Width="72"
+                    Binding="{Binding AppVersion}"
+                    ElementStyle="{StaticResource CellNameStyle}"
+                    Header="{loc:Text Version}" />
+                <DataGridTextColumn
+                    Width="140"
+                    Binding="{Binding SentAtText}"
+                    ElementStyle="{StaticResource CellNameStyle}"
+                    Header="{loc:Text SentDate}" />
+                <DataGridTextColumn
+                    Width="*"
+                    Binding="{Binding DescriptionLine}"
+                    ElementStyle="{StaticResource DescriptionTextStyle}"
+                    Header="{loc:Text ReportDescription}" />
+            </DataGrid.Columns>
+        </DataGrid>
+
+        <StackPanel
+            x:Name="EmptyState"
+            Grid.Row="1"
+            Margin="30,50,30,0"
+            HorizontalAlignment="Center"
+            VerticalAlignment="Top"
+            Visibility="Collapsed">
+            <Border
+                Width="44"
+                Height="44"
+                Margin="0,0,0,14"
+                HorizontalAlignment="Center"
+                Background="{DynamicResource SensorColumnHeaderBackground}"
+                BorderBrush="{DynamicResource SensorColumnHeaderBorder}"
+                BorderThickness="1"
+                CornerRadius="6">
+                <Path
+                    Width="16"
+                    Height="16"
+                    HorizontalAlignment="Center"
+                    VerticalAlignment="Center"
+                    Data="M3,1.5 L10,1.5 L13,4.5 L13,14.5 L3,14.5 Z M10,1.5 L10,4.5 L13,4.5 M5.5,8 L10.5,8 M5.5,10.5 L10.5,10.5"
+                    Stretch="None"
+                    Stroke="{DynamicResource {x:Static theming:ThemeBrushes.SecondaryForegroundBrush}}"
+                    StrokeEndLineCap="Round"
+                    StrokeLineJoin="Round"
+                    StrokeStartLineCap="Round"
+                    StrokeThickness="1.2" />
+            </Border>
+            <TextBlock
+                HorizontalAlignment="Center"
+                FontSize="14"
+                FontWeight="SemiBold"
+                Text="{loc:Text SentReportsEmptyTitle}" />
+            <TextBlock
+                MaxWidth="380"
+                Margin="0,6,0,0"
+                HorizontalAlignment="Center"
+                Foreground="{DynamicResource {x:Static theming:ThemeBrushes.SecondaryForegroundBrush}}"
+                Text="{loc:Text SentReportsEmptyHint}"
+                TextAlignment="Center"
+                TextWrapping="Wrap" />
+        </StackPanel>
+
+        <!--  Details panel, collapsed by default: the description on the left, the facts about the report on the right  -->
+        <Border
+            x:Name="DetailsPanel"
+            Grid.Row="2"
+            Height="150"
+            Background="{DynamicResource SensorColumnHeaderBackground}"
+            BorderBrush="{DynamicResource SensorColumnHeaderBorder}"
+            BorderThickness="0,2,0,0"
+            Visibility="Collapsed">
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="280" />
+                </Grid.ColumnDefinitions>
+
+                <DockPanel Margin="12,10,12,12">
+                    <TextBlock
+                        x:Name="DescriptionLabel"
+                        Margin="0,0,0,6"
+                        DockPanel.Dock="Top"
+                        FontWeight="SemiBold"
+                        Text="{loc:Text UserErrorDescription}" />
+                    <TextBox
+                        x:Name="DetailsText"
+                        Height="104"
+                        Padding="4"
+                        VerticalContentAlignment="Top"
+                        IsReadOnly="True"
+                        TextWrapping="Wrap"
+                        VerticalScrollBarVisibility="Auto" />
+                </DockPanel>
+
+                <Border
+                    x:Name="FactsPanel"
+                    Grid.Column="1"
+                    Padding="14,10,12,12"
+                    BorderBrush="{DynamicResource SensorRowDivider}"
+                    BorderThickness="1,0,0,0">
+                    <Grid VerticalAlignment="Top">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="110" />
+                            <ColumnDefinition Width="*" />
+                        </Grid.ColumnDefinitions>
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="22" />
+                            <RowDefinition Height="22" />
+                            <RowDefinition Height="22" />
+                            <RowDefinition Height="22" />
+                            <RowDefinition Height="22" />
+                        </Grid.RowDefinitions>
+                        <TextBlock Grid.Row="0" Style="{StaticResource DetailLabel}" Text="{loc:Text ReferenceId}" />
+                        <TextBlock
+                            x:Name="DetailId"
+                            Grid.Row="0"
+                            Grid.Column="1"
+                            HorizontalAlignment="Right"
+                            FontWeight="SemiBold"
+                            Foreground="{DynamicResource AccentTextColor}"
+                            Style="{StaticResource DetailValue}" />
+                        <TextBlock Grid.Row="1" Style="{StaticResource DetailLabel}" Text="ZenTimings" />
+                        <TextBlock
+                            x:Name="DetailVersion"
+                            Grid.Row="1"
+                            Grid.Column="1"
+                            HorizontalAlignment="Right"
+                            FontWeight="SemiBold"
+                            Style="{StaticResource DetailValue}" />
+                        <TextBlock Grid.Row="2" Style="{StaticResource DetailLabel}" Text="{loc:Text ReportFileSize}" />
+                        <TextBlock
+                            x:Name="DetailReportSize"
+                            Grid.Row="2"
+                            Grid.Column="1"
+                            HorizontalAlignment="Right"
+                            FontWeight="SemiBold"
+                            Style="{StaticResource DetailValue}" />
+                        <TextBlock Grid.Row="3" Style="{StaticResource DetailLabel}" Text="{loc:Text Screenshot}" />
+                        <TextBlock
+                            x:Name="DetailScreenshot"
+                            Grid.Row="3"
+                            Grid.Column="1"
+                            HorizontalAlignment="Right"
+                            Style="{StaticResource DetailValue}" />
+                        <TextBlock
+                            x:Name="EmailLabel"
+                            Grid.Row="4"
+                            Style="{StaticResource DetailLabel}"
+                            Text="{loc:Text ReportEmail}" />
+                        <TextBlock
+                            x:Name="DetailEmail"
+                            Grid.Row="4"
+                            Grid.Column="1"
+                            HorizontalAlignment="Right"
+                            Style="{StaticResource DetailValue}" />
+                    </Grid>
+                </Border>
+            </Grid>
+        </Border>
+
+        <!--  Footer: the count on the left, Close alone on the right  -->
+        <Border
+            Grid.Row="3"
+            Height="46"
+            Padding="12,0"
+            BorderBrush="{DynamicResource SensorRowDivider}"
+            BorderThickness="0,1,0,0">
+            <DockPanel>
+                <Button
+                    Width="84"
+                    VerticalAlignment="Center"
+                    Click="CloseButton_Click"
+                    Content="{loc:Text Close}"
+                    DockPanel.Dock="Right"
+                    IsCancel="True" />
+                <Button
+                    x:Name="RefreshButton"
+                    MinWidth="84"
+                    Margin="0,0,8,0"
+                    VerticalAlignment="Center"
+                    Click="RefreshButton_Click"
+                    Content="{loc:Text RefreshReports}"
+                    DockPanel.Dock="Right" />
+                <TextBlock
+                    x:Name="CountText"
+                    VerticalAlignment="Center"
+                    Foreground="{DynamicResource {x:Static theming:ThemeBrushes.SecondaryForegroundBrush}}" />
+            </DockPanel>
+        </Border>
+    </Grid>
+</local:ThemedWindow>

@@ -572,15 +572,74 @@ namespace ZenTimings
             };
 
             notifyIcon.MouseClick += NotifyIcon_MouseClick;
-            notifyIcon.ContextMenuStrip = new Forms.ContextMenuStrip();
-            notifyIcon.ContextMenuStrip.Items.Add($"{AssemblyProduct} v{AssemblyVersion}", null, OnAppContextMenuItemClick);
-            notifyIcon.ContextMenuStrip.Items.Add(UiText.Get("Sensors"), null, OnSensorsContextMenuItemClick);
-            notifyIcon.ContextMenuStrip.Items.Add("-");
-            notifyIcon.ContextMenuStrip.Items.Add(UiText.Get("ReportProblem"), null, (object sender, EventArgs e) => ProblemReport.ShowSendDialog(this));
-            notifyIcon.ContextMenuStrip.Items.Add(UiText.Get("Exit"), null, (object sender, EventArgs e) => ExitApplication());
 
+            // The right-click menu is a WPF ContextMenu (see ShowTrayContextMenu), so it follows the selected theme.
             return notifyIcon;
         }
+
+        // Hidden helper window that owns the tray menu: the menu closes on a click elsewhere only when its owner
+        // is the foreground window.
+        private Window trayMenuOwner;
+
+        private void ShowTrayContextMenu()
+        {
+            if (trayMenuOwner == null)
+            {
+                trayMenuOwner = new Window
+                {
+                    Style = null,
+                    WindowStyle = WindowStyle.None,
+                    ShowInTaskbar = false,
+                    ShowActivated = false,
+                    ResizeMode = ResizeMode.NoResize,
+                    Width = 1,
+                    Height = 1,
+                    Left = -10000,
+                    Top = -10000,
+                    Opacity = 0
+                };
+            }
+
+            if (!trayMenuOwner.IsVisible)
+                trayMenuOwner.Show();
+
+            SetForegroundWindow(new WindowInteropHelper(trayMenuOwner).Handle);
+
+            // Built on every open: texts are current and the implicit styles come from the active theme.
+            var menu = new ContextMenu { StaysOpen = false };
+
+            // Same border as the themed windows.
+            menu.SetResourceReference(Control.BorderBrushProperty, "WindowBorderColor");
+            menu.SetResourceReference(Control.BorderThicknessProperty, "WindowBorderThickness");
+            menu.Items.Add(CreateTrayMenuItem($"{AssemblyProduct} v{AssemblyVersion}", OnAppContextMenuItemClick));
+            menu.Items.Add(CreateTrayMenuItem(UiText.Get("Sensors"), OnSensorsContextMenuItemClick));
+            menu.Items.Add(new Separator());
+            menu.Items.Add(CreateTrayMenuItem(UiText.Get("ReportProblem"), (s, e) => ProblemReport.ShowSendDialog(this)));
+            menu.Items.Add(CreateTrayMenuItem(UiText.Get("Exit"), (s, e) => ExitApplication()));
+
+            // Cursor position is in device pixels, the popup placement is in device independent units.
+            var cursor = Forms.Cursor.Position;
+            Point position = new Point(cursor.X, cursor.Y);
+            PresentationSource source = PresentationSource.FromVisual(trayMenuOwner);
+            if (source?.CompositionTarget != null)
+                position = source.CompositionTarget.TransformFromDevice.Transform(position);
+
+            menu.Placement = System.Windows.Controls.Primitives.PlacementMode.AbsolutePoint;
+            menu.PlacementRectangle = new Rect(position, new Size(0, 0));
+            menu.PlacementTarget = trayMenuOwner;
+            menu.Closed += (s, e) => trayMenuOwner?.Hide();
+            menu.IsOpen = true;
+        }
+
+        private static MenuItem CreateTrayMenuItem(string header, RoutedEventHandler click)
+        {
+            var item = new MenuItem { Header = header };
+            item.Click += click;
+            return item;
+        }
+
+        [DllImport("user32.dll")]
+        private static extern bool SetForegroundWindow(IntPtr hWnd);
 
         private void OnAppContextMenuItemClick(object sender, EventArgs e)
         {
@@ -621,7 +680,8 @@ namespace ZenTimings
                 UpdateTrayIconVisibility();
             }
 
-            // else, default = show context menu
+            else if (e.Button == Forms.MouseButtons.Right)
+                ShowTrayContextMenu();
         }
 
         // Read by the refresh task on a background thread.
@@ -689,6 +749,7 @@ namespace ZenTimings
             TryCleanup(() => optionsWnd?.Close());
             TryCleanup(() => exportWnd?.Close());
             TryCleanup(() => _notifyIcon?.Dispose());
+            TryCleanup(() => trayMenuOwner?.Close());
 
             if (refreshStillRunning)
                 return;
@@ -1860,6 +1921,22 @@ namespace ZenTimings
 
         private void ReportProblemMenuItem_Click(object sender, RoutedEventArgs e) => ProblemReport.ShowSendDialog(this);
 
+        private SentReportsWindow sentReportsWindow;
+
+        private void SentReportsMenuItem_Click(object sender, RoutedEventArgs e)
+        {
+            // Not modal: a replayed report opens its own window next to it
+            if (sentReportsWindow != null)
+            {
+                sentReportsWindow.Activate();
+                return;
+            }
+
+            sentReportsWindow = new SentReportsWindow { Owner = this };
+            sentReportsWindow.Closed += (s, args) => sentReportsWindow = null;
+            sentReportsWindow.Show();
+        }
+
         private void Window_Loaded(object sender, RoutedEventArgs e)
         {
             this.Topmost = true;
@@ -2757,12 +2834,25 @@ namespace ZenTimings
                 if (openFileDialog.ShowDialog() != Forms.DialogResult.OK)
                     return;
 
-                string debugReportText = File.ReadAllText(openFileDialog.FileName);
+                OpenDebugReportFile(openFileDialog.FileName);
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show(UiText.Format("OpenDebugReportFailed", ex.Message), UiText.Get("DebugReportWindow"), MessageBoxButton.OK, MessageBoxImage.Error);
+            }
+        }
+
+        /// <summary>Shows a debug report file in a window of its own, as if it were the live system.</summary>
+        internal void OpenDebugReportFile(string fileName)
+        {
+            try
+            {
+                string debugReportText = File.ReadAllText(fileName);
                 MockSystemData mockData = MockSystemData.CreateFromDebugReport(debugReportText);
 
                 if (mockData.Warnings.Count > 0)
                 {
-                    Debug.WriteLine($"MockSystemData warnings for {openFileDialog.FileName}:");
+                    Debug.WriteLine($"MockSystemData warnings for {fileName}:");
                     foreach (string warning in mockData.Warnings)
                         Debug.WriteLine(" - " + warning);
                 }

@@ -1367,16 +1367,26 @@ Détails :
   <data name="LiveSnapshot" xml:space="preserve">
     <value>Instantané en direct</value>
   </data>
-  <data name="LiveSnapshotActiveHint" xml:space="preserve">
-    <value>L'instantané en direct est activé, cliquez pour le modifier
-{0}
-Écrit avec l'actualisation auto, au plus toutes les {1:0.#} s</value>
+  <data name="SnapshotOutputsMenu" xml:space="preserve">
+    <value>Instantané en direct...</value>
+  </data>
+  <data name="SnapshotHardwareInterval" xml:space="preserve">
+    <value>Intervalle d’actualisation des mesures matérielles</value>
+  </data>
+  <data name="SnapshotEveryRefresh" xml:space="preserve">
+    <value>Écrire après chaque actualisation terminée</value>
+  </data>
+  <data name="SnapshotWriteLimit" xml:space="preserve">
+    <value>Écrire au plus une fois toutes les {0} ms</value>
+  </data>
+  <data name="SnapshotRefreshMinimum" xml:space="preserve">
+    <value>L’intervalle d’actualisation des mesures matérielles doit être d’au moins {0} ms.</value>
+  </data>
+  <data name="SnapshotWriteIntervalRangeMs" xml:space="preserve">
+    <value>L’intervalle d’écriture doit être compris entre {0} et {1} ms.</value>
   </data>
   <data name="LiveSnapshotDescription" xml:space="preserve">
     <value>Désactivé par défaut. Lorsqu'il est activé, le fichier est réécrit avec l'actualisation de la fenêtre principale (actualisation auto en mode avancé), sans lecture matérielle supplémentaire. Désactivez-le ici et appuyez sur OK pour arrêter l'écriture et supprimer le fichier.</value>
-  </data>
-  <data name="LiveSnapshotFile" xml:space="preserve">
-    <value>Fichier d'instantané en direct</value>
   </data>
   <data name="LiveSnapshotFileCollision" xml:space="preserve">
     <value>{0} existe déjà et n'est pas un instantané ZenTimings, choisissez un autre nom de fichier.</value>
@@ -1387,17 +1397,11 @@ Détails :
   <data name="LiveSnapshotInterval" xml:space="preserve">
     <value>Écrire au plus toutes les</value>
   </data>
-  <data name="LiveSnapshotIntervalRange" xml:space="preserve">
-    <value>L'intervalle doit être compris entre {0} et {1} secondes.</value>
-  </data>
   <data name="LiveSnapshotInvalidName" xml:space="preserve">
     <value>Ce nom de fichier ne peut pas être utilisé, essayez "{0}".</value>
   </data>
   <data name="LiveSnapshotLinkedFolder" xml:space="preserve">
     <value>{0} est un lien, écriture refusée.</value>
-  </data>
-  <data name="LiveSnapshotMenu" xml:space="preserve">
-    <value>Fichier d'instantané en direct...</value>
   </data>
   <data name="LiveSnapshotPrivacyHint" xml:space="preserve">
     <value>Les numéros de série ne sont jamais écrits dans le fichier. Toute personne pouvant écrire dans le dossier choisi peut remplacer le fichier ; placez-le dans un dossier de confiance si d'autres programmes l'utilisent.</value>
@@ -1957,9 +1961,6 @@ Ignorée.</value>
   <data name="Second" xml:space="preserve">
     <value>s</value>
   </data>
-  <data name="Seconds" xml:space="preserve">
-    <value>secondes</value>
-  </data>
   <data name="SelectScreenshotFolder" xml:space="preserve">
     <value>Sélectionnez le dossier d'enregistrement des captures d'écran</value>
   </data>
@@ -2477,5 +2478,77 @@ La mise à jour a été annulée pour des raisons de sécurité.</value>
   </data>
   <data name="Author" xml:space="preserve">
     <value>Auteur : {0}</value>
+  </data>
+  <data name="SentReports" xml:space="preserve">
+    <value>Rapports de débogage envoyés</value>
+  </data>
+  <data name="SentDate" xml:space="preserve">
+    <value>Envoyé</value>
+  </data>
+  <data name="OpenReport" xml:space="preserve">
+    <value>Ouvrir le rapport</value>
+  </data>
+  <data name="DeleteReport" xml:space="preserve">
+    <value>Supprimer</value>
+  </data>
+  <data name="SentReportsEmptyTitle" xml:space="preserve">
+    <value>Aucun rapport de débogage envoyé</value>
+  </data>
+  <data name="SentReportsEmptyHint" xml:space="preserve">
+    <value>Les rapports que vous envoyez sont stockés localement ici avec leur ID de référence, leur version, leurs notes et une capture d'écran facultative.</value>
+  </data>
+  <data name="SentReportsDeleteConfirm" xml:space="preserve">
+    <value>Supprimer la copie locale du rapport {0} ? Le rapport déjà envoyé au développeur n’est pas concerné.</value>
+  </data>
+  <data name="SentReportsActionFailed" xml:space="preserve">
+    <value>L’action a échoué : {0}</value>
+  </data>
+  <data name="SentReportsDeleteConfirmMany" xml:space="preserve">
+    <value>Supprimer les copies locales des rapports sélectionnés (nombre : {0}) ? Les rapports déjà envoyés au développeur ne sont pas concernés.</value>
+  </data>
+  <data name="ViewReportInApp" xml:space="preserve">
+    <value>Afficher dans l’application</value>
+  </data>
+  <data name="ReportDetails" xml:space="preserve">
+    <value>Détails</value>
+  </data>
+  <data name="OpenScreenshot" xml:space="preserve">
+    <value>Ouvrir la capture d’écran</value>
+  </data>
+  <data name="SentReportNoDetails" xml:space="preserve">
+    <value>Aucun détail n’a été enregistré pour ce rapport.</value>
+  </data>
+  <data name="ShowDetails" xml:space="preserve">
+    <value>Afficher les détails</value>
+  </data>
+  <data name="HideDetails" xml:space="preserve">
+    <value>Masquer les détails</value>
+  </data>
+  <data name="ReportDescription" xml:space="preserve">
+    <value>Description</value>
+  </data>
+  <data name="ReportEmail" xml:space="preserve">
+    <value>E-mail</value>
+  </data>
+  <data name="SentReportsSelectedOf" xml:space="preserve">
+    <value>Sélectionnés : {0} sur {1}</value>
+  </data>
+  <data name="SentReportsSelectedStrip" xml:space="preserve">
+    <value>Rapports sélectionnés : {0}</value>
+  </data>
+  <data name="UserErrorDescription" xml:space="preserve">
+    <value>Description de l’erreur par l’utilisateur</value>
+  </data>
+  <data name="ReportFileSize" xml:space="preserve">
+    <value>Fichier du rapport</value>
+  </data>
+  <data name="ScreenshotAttached" xml:space="preserve">
+    <value>Jointe ({0})</value>
+  </data>
+  <data name="SentReportsTotalSorted" xml:space="preserve">
+    <value>Rapports locaux : {0} · les plus récents d’abord</value>
+  </data>
+  <data name="RefreshReports" xml:space="preserve">
+    <value>Actualiser</value>
   </data>
 </root>

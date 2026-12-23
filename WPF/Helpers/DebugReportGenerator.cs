@@ -1,4 +1,4 @@
-﻿using Microsoft.VisualBasic.Devices;
+using Microsoft.VisualBasic.Devices;
 using System;
 using System.Collections.Generic;
 using System.Management;
@@ -559,6 +559,26 @@ namespace ZenTimings.Helpers
                     AddLine(ex.Message);
                 }
             }
+
+            // VDDG as the SMU reports it for each enabled CCD, also where the power table has its own values
+            AddLine();
+            AddHeading("SMU: VDDG");
+            AddReport(() =>
+            {
+                var lines = new List<string>();
+                uint enableMap = cpu.info.topology.ccdEnableMap;
+                for (int ccd = 0; ccd < 32; ccd++)
+                {
+                    if ((enableMap & (1u << ccd)) == 0)
+                        continue;
+
+                    Cpu.VddgVoltages? vddg = cpu.GetVddgVoltages((uint)ccd);
+                    lines.Add(vddg != null
+                        ? $"CCD {ccd}: 0x{vddg.Value.Raw:X8} = VDDG CCD {vddg.Value.Ccd * 1000:F0} mV, VDDG IOD {vddg.Value.Iod * 1000:F0} mV"
+                        : $"CCD {ccd}: not available");
+                }
+                return lines.Count > 0 ? string.Join(Environment.NewLine, lines.ToArray()) : "not available";
+            });
 
             // SMU power table
             AddLine();
