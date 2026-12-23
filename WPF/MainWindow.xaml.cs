@@ -389,6 +389,8 @@ namespace ZenTimings
 
         private void ShowChangelog()
         {
+            if (App.IsSnapshotProviderLaunch)
+                return; // Leave the release notes unread for the next interactive startup.
             if (!settings.NotifiedChangelog.Equals(AssemblyVersion))
             {
                 SplashWindow.HideIfOpen();

@@ -36,6 +36,7 @@ namespace ZenTimings
         internal bool createdNew;
 
         internal static bool? SnapshotFileOverride { get; private set; }
+        internal static bool IsSnapshotProviderLaunch { get; private set; }
 
         private static int? refreshOverrideMs;
         private static int? writeIntervalOverrideMs;
@@ -74,6 +75,7 @@ namespace ZenTimings
                 || !TryReadInterval(args, "--snapshot-interval-ms", 3600000, true, out var writeInterval))
                 return false;
             SnapshotFileOverride = value;
+            IsSnapshotProviderLaunch = value == true;
             refreshOverrideMs = refresh;
             writeIntervalOverrideMs = writeInterval;
             return true;

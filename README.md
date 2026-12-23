@@ -19,7 +19,8 @@ Free code signing provided by [SignPath.io](https://about.signpath.io/), certifi
 Use `ZenTimings.exe --snapshot-file` (or `--snapshot-file=on`) to write the Live Snapshot using its configured
 folder, name, format, sections and minimum write interval. With Advanced Mode active, this also keeps the
 hardware refresh timer running when GUI Auto Refresh is off or the window is minimized. Basic Mode can
-write the initial snapshot.
+write the initial snapshot. Explicitly enabling the file at launch defers the automatic update check and release notes
+until the next ordinary launch. You can still check for updates from the menu. Required driver setup remains interactive.
 
 Use `--snapshot-file=off` to suppress the file for this launch, including when the saved exporter is on.
 Omitting the switch follows the saved GUI setting. Open **File → Live snapshot** or click the status dot

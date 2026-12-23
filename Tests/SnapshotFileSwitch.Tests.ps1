@@ -9,6 +9,7 @@ $static = [Reflection.BindingFlags]'Static,Public,NonPublic'
 function Require($condition, $message) { if (!$condition) { throw $message } }
 
 $configure = $appType.GetMethod('ConfigureSnapshotFile', $static)
+$provider = $appType.GetProperty('IsSnapshotProviderLaunch', $static)
 $live = $assembly.GetType('ZenTimings.Export.LiveSnapshot', $true)
 $settings = [ZenTimings.Settings.ExportSettings]::Instance
 $instance = [Reflection.BindingFlags]'Instance,NonPublic'
@@ -25,6 +26,7 @@ foreach ($saved in @($false, $true)) {
         $arguments = [string[]]@($switch | Where-Object { $_ })
         Require ($configure.Invoke($null, (, $arguments))) "Parse $switch"
         $forced = $switch -in @('--snapshot-file', '--snapshot-file=on')
+        Require ($provider.GetValue($null) -eq $forced) "Provider launch for $switch, saved $saved"
         $enabled = if ($switch) { $forced } else { $saved }
         Require ($live.GetProperty('Enabled', $static).GetValue($null) -eq $enabled) "File $switch, saved $saved"
         Require ($settings.LiveSnapshotEnabled -eq $saved) 'Saved checkbox changed'
@@ -59,6 +61,17 @@ $applyFile = $appType.GetMethod('ApplySnapshotFile', $static)
 $applyFile.Invoke($null, @($true, 0))
 Require (!$settings.LiveSnapshotEnabled -and $settings.LiveSnapshotIntervalMs -eq 5000) 'Opening the dialog must preserve saved preferences'
 $applyFile.Invoke($null, @($false, 1300))
+Require ($provider.GetValue($null)) 'Changing file export in the GUI keeps the original launch mode'
+# Both automatic startup paths must return before touching the network or showing a dialog.
+$updaterType = $assembly.GetType('ZenTimings.Updater', $true)
+$updater = [Runtime.Serialization.FormatterServices]::GetUninitializedObject($updaterType)
+$manual = $updaterType.GetField('manual', $static)
+$manual.SetValue($null, $true)
+$updater.CheckForUpdate($false, $false)
+$updater.CheckForUpdate($false, $true)
+Require ($manual.GetValue($null)) 'An automatic update check ran during provider startup'
+$windowType.GetMethod('ShowChangelog', $instance).Invoke($window, @())
+Require (!$refreshSettings.NotifiedChangelog) 'Provider startup acknowledged the release notes'
 Require (!$live.GetProperty('Enabled', $static).GetValue($null) -and $writeInterval.GetValue($null) -eq 1300) 'Dialog cannot edit the launch override'
 foreach ($bad in @('--refresh-interval-ms=0', '--refresh-interval-ms=60001', '--snapshot-interval-ms=999', '--snapshot-interval-ms=abc')) {
     Require (!$configure.Invoke($null, (, [string[]]@($bad)))) "Accepted invalid interval $bad"
