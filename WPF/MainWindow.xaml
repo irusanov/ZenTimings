@@ -57,7 +57,7 @@
                             <MenuItem
                                 x:Name="menuItemLiveSnapshot"
                                 Click="LiveSnapshotMenuItem_Click"
-                                Header="{loc:Text LiveSnapshotMenu}" />
+                                Header="{loc:Text SnapshotOutputsMenu}" />
                             <Separator Foreground="{DynamicResource PanelBackground}" />
                             <MenuItem Click="ExitToolStripMenuItem_Click" Header="{loc:Text ExitMenu}" />
                         </MenuItem>

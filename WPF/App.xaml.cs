@@ -35,6 +35,72 @@ namespace ZenTimings
         internal static Mutex instanceMutex;
         internal bool createdNew;
 
+        internal static bool? SnapshotFileOverride { get; private set; }
+        internal static bool IsSnapshotProviderLaunch { get; private set; }
+
+        private static int? refreshOverrideMs;
+        private static int? writeIntervalOverrideMs;
+        internal static int ResolveRefreshInterval(int saved) => refreshOverrideMs ?? saved;
+        internal static int SnapshotWriteInterval => writeIntervalOverrideMs ?? ExportSettings.Instance.LiveSnapshotIntervalMs;
+
+        internal static bool ApplyRefreshInterval(int value)
+        {
+            var settings = AppSettings.Instance;
+            if (value == ResolveRefreshInterval(settings.AutoRefreshInterval))
+                return false;
+            refreshOverrideMs = null;
+            settings.AutoRefreshInterval = value;
+            return true;
+        }
+
+        internal static void ApplySnapshotFile(bool enabled, int intervalMs)
+        {
+            var settings = ExportSettings.Instance;
+            if (enabled != (SnapshotFileOverride ?? settings.LiveSnapshotEnabled))
+            {
+                SnapshotFileOverride = null;
+                settings.LiveSnapshotEnabled = enabled;
+            }
+            if (intervalMs != SnapshotWriteInterval)
+            {
+                writeIntervalOverrideMs = null;
+                settings.LiveSnapshotIntervalMs = intervalMs;
+            }
+        }
+
+        internal static bool ConfigureSnapshotFile(string[] args)
+        {
+            if (!SnapshotStartupSwitch.TryRead(args, "--snapshot-file", out var value)
+                || !TryReadInterval(args, "--refresh-interval-ms", 60000, false, out var refresh)
+                || !TryReadInterval(args, "--snapshot-interval-ms", 3600000, true, out var writeInterval))
+                return false;
+            SnapshotFileOverride = value;
+            IsSnapshotProviderLaunch = value == true;
+            refreshOverrideMs = refresh;
+            writeIntervalOverrideMs = writeInterval;
+            return true;
+        }
+
+        private static bool TryReadInterval(string[] args, string name, int maximum, bool allowEveryRefresh, out int? value)
+        {
+            value = null;
+            foreach (string arg in args)
+            {
+                int equals = arg.IndexOf('=');
+                if (!string.Equals(equals < 0 ? arg : arg.Substring(0, equals), name, StringComparison.OrdinalIgnoreCase))
+                    continue;
+                if (equals < 0 || !int.TryParse(arg.Substring(equals + 1), System.Globalization.NumberStyles.None,
+                    System.Globalization.CultureInfo.InvariantCulture, out int ms)
+                    || !((ms >= 1000 && ms <= maximum) || (allowEveryRefresh && ms == 0)))
+                {
+                    Console.Error.WriteLine(name + " accepts " + (allowEveryRefresh ? "0 or " : "") + "1000.." + maximum + " milliseconds.");
+                    return false;
+                }
+                value = ms;
+            }
+            return true;
+        }
+
         public Updater updater;
 
         internal static bool IsDriverCleanupMode { get; private set; }
@@ -60,6 +126,12 @@ namespace ZenTimings
         /// </summary>
         protected override void OnStartup(StartupEventArgs e)
         {
+            if (!ConfigureSnapshotFile(e.Args))
+            {
+                Shutdown(2);
+                return;
+            }
+
             if (!EnsureCoreAssemblyLoads(e))
             {
                 Environment.Exit(1);
