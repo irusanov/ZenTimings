@@ -69,6 +69,9 @@ namespace ZenTimings
         /// <summary>Checks for an update and waits for the answer of the server. Used on startup.</summary>
         public void CheckForUpdate(bool manualUpdate = false, bool suppressNetworkErrorDialog = false)
         {
+            if (!manualUpdate && App.IsSnapshotProviderLaunch)
+                return;
+
             if (!manualUpdate) SplashWindow.Loading(UiText.Get("CheckingForUpdates"));
 
             manual = manualUpdate;

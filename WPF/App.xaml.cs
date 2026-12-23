@@ -25,12 +25,14 @@ namespace ZenTimings
     {
         private static bool? snapshotPipeOverride;
         internal static bool SnapshotPipeEnabled => snapshotPipeOverride ?? ExportSettings.Instance.LiveSnapshotPipeEnabled;
+        internal static bool IsSnapshotProviderLaunch { get; private set; }
 
         internal static bool ConfigureSnapshotPipe(string[] args)
         {
             if (!SnapshotStartupSwitch.TryRead(args, "--snapshot-pipe", out var value))
                 return false;
             snapshotPipeOverride = value;
+            IsSnapshotProviderLaunch = value == true;
             return true;
         }
 

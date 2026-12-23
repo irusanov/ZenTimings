@@ -5,6 +5,10 @@ to leave the endpoint closed for this launch. Omission uses the saved **Local na
 In **File → Live snapshot**, you can change the pipe while the app is running, independently of the export file.
 Saving other settings keeps a command-line pipe override temporary.
 
+Explicitly enabling the pipe at launch skips the automatic update check and startup changelog so a client can connect
+without dismissing either dialog. The next ordinary launch can show the changelog, and **About → Check for updates**
+remains available. Opening the pipe from a saved setting keeps the ordinary startup behavior.
+
 Once its live window has loaded, a client can connect to `\\.\pipe\ZenTimings.Snapshot.<PID>`. Use the PID of the
 ZenTimings instance you started or selected. One automation client owns the connection at a time. Turning the pipe
 off closes the current connection and releases its requested hardware refresh. Windows clients can check the
