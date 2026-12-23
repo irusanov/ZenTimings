@@ -143,7 +143,7 @@ namespace ZenTimings.Windows
             comboBoxCornerRadius.ToolTip = cornersSupported ? null : UiText.Get("RequiresWindows11");
             System.Windows.Controls.ToolTipService.SetShowOnDisabled(comboBoxCornerRadius, true);
             numericUpDownRefreshInterval.IsEnabled = settings.AutoRefresh && settings.AdvancedMode;
-            numericUpDownRefreshInterval.Text = settings.AutoRefreshInterval.ToString();
+            numericUpDownRefreshInterval.Text = (sourceSettings == null ? App.ResolveRefreshInterval(settings.AutoRefreshInterval) : settings.AutoRefreshInterval).ToString();
             msText.IsEnabled = numericUpDownRefreshInterval.IsEnabled;
             comboBoxTheme.SelectedItem = FindThemeItem(settings.AppTheme);
             comboBoxScreenshot.SelectedIndex = (int)settings.ScreenshotMode;
@@ -220,7 +220,7 @@ namespace ZenTimings.Windows
         private void SaveSettingsFromUi()
         {
             appSettings.AutoRefresh = (bool)checkBoxAutoRefresh.IsChecked;
-            appSettings.AutoRefreshInterval = Convert.ToInt32(numericUpDownRefreshInterval.Text);
+            App.ApplyRefreshInterval(Convert.ToInt32(numericUpDownRefreshInterval.Text));
             appSettings.AdvancedMode = (bool)checkBoxAdvancedMode.IsChecked;
             appSettings.CheckForUpdates = (bool)checkBoxCheckUpdate.IsChecked;
             appSettings.UpdateReleaseChannel = (ReleaseChannel)comboBoxReleaseChannel.SelectedIndex;

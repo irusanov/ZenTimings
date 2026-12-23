@@ -43,6 +43,12 @@
                 FontWeight="SemiBold"
                 Foreground="{DynamicResource TextColor}"
                 Unchecked="CheckLiveEnabled_Changed" />
+            <StackPanel Margin="2,3" Orientation="Horizontal">
+                <TextBlock VerticalAlignment="Center" Foreground="{DynamicResource TextColor}" Text="{loc:Text SnapshotHardwareInterval}" />
+                <controls:NumericTextBox x:Name="TextRefreshMs" Width="70" Margin="6,0"
+                    AllowEmpty="False" FallbackValue="2000" Minimum="20" Increment="100" />
+                <TextBlock VerticalAlignment="Center" Foreground="{DynamicResource TextColor}" Text="ms" />
+            </StackPanel>
             <TextBlock
                 Margin="2,3"
                 Foreground="{DynamicResource TextColor}"
@@ -175,6 +181,9 @@
                 Content="{loc:Text IncludeSerialNumbers}" />
 
             <StackPanel x:Name="LivePanel" Visibility="Collapsed">
+                <CheckBox x:Name="CheckEveryRefresh" Margin="2,3" Content="{loc:Text SnapshotEveryRefresh}"
+                    Checked="CheckEveryRefresh_Changed" Unchecked="CheckEveryRefresh_Changed"
+                    Foreground="{DynamicResource TextColor}" />
                 <StackPanel Margin="2,3" Orientation="Horizontal">
                     <TextBlock
                         VerticalAlignment="Center"
@@ -183,16 +192,17 @@
 
                     <controls:NumericTextBox
                         x:Name="TextInterval"
-                        Width="62"
+                        Width="70"
                         Margin="6,0"
                         AllowEmpty="False"
-                        FallbackValue="5"
-                        Maximum="3600"
-                        Minimum="1" />
+                        FallbackValue="5000"
+                        Increment="100"
+                        Maximum="3600000"
+                        Minimum="1000" />
                     <TextBlock
                         VerticalAlignment="Center"
                         Foreground="{DynamicResource TextColor}"
-                        Text="{loc:Text Seconds}" />
+                        Text="ms" />
                 </StackPanel>
                 <CheckBox
                     x:Name="CheckDeleteOnExit"

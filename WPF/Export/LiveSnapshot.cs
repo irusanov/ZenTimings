@@ -1,5 +1,7 @@
 using System;
 using System.IO;
+using System.Security.AccessControl;
+using System.Security.Principal;
 using System.Text;
 using System.Threading;
 using System.Threading.Tasks;
@@ -26,8 +28,38 @@ namespace ZenTimings.Export
         private static int generation;
         private static volatile bool stopped;
         private static string lastWrittenPath;
+        private static Mutex activeMarker;
 
         internal static bool Enabled => App.SnapshotFileOverride ?? ExportSettings.Instance.LiveSnapshotEnabled;
+
+        // Called on the window thread. A client can briefly open this handle to discover a session-only
+        // file override; the marker supplies no file path, readings or proof of the process's identity.
+        internal static void AdvertiseFile(bool enabled)
+        {
+            if (enabled == (activeMarker != null))
+                return;
+            if (!enabled)
+            {
+                activeMarker.Dispose();
+                activeMarker = null;
+                return;
+            }
+
+            try
+            {
+                var acl = new MutexSecurity();
+                using (var identity = WindowsIdentity.GetCurrent())
+                    acl.AddAccessRule(new MutexAccessRule(identity.User, MutexRights.FullControl, AccessControlType.Allow));
+                acl.AddAccessRule(new MutexAccessRule(new SecurityIdentifier(WellKnownSidType.AuthenticatedUserSid, null),
+                    MutexRights.Synchronize, AccessControlType.Allow));
+                using (var process = System.Diagnostics.Process.GetCurrentProcess())
+                    activeMarker = new Mutex(false, @"Global\ZenTimings.LiveSnapshot.File." + process.Id, out _, acl);
+            }
+            catch (Exception ex) when (ex is IOException || ex is UnauthorizedAccessException || ex is WaitHandleCannotBeOpenedException)
+            {
+                System.Diagnostics.Debug.WriteLine("Could not advertise the live snapshot file: " + ex.Message);
+            }
+        }
 
         public static string DefaultDirectory => AppDomain.CurrentDomain.BaseDirectory;
 
@@ -130,8 +162,8 @@ namespace ZenTimings.Export
                 if (stopped)
                     return false;
 
-                int interval = Math.Max(MinIntervalMs, ExportSettings.Instance.LiveSnapshotIntervalMs);
-                return !hasWritten || unchecked(Environment.TickCount - lastWriteTick) >= interval;
+                int interval = App.SnapshotWriteInterval;
+                return interval == 0 || !hasWritten || unchecked((uint)(Environment.TickCount - lastWriteTick)) >= Math.Max(MinIntervalMs, interval);
             }
         }
 
@@ -143,6 +175,7 @@ namespace ZenTimings.Export
         {
             // Checked again here: the call may have been queued before the user turned the feature off
             ExportSettings settings = ExportSettings.Instance;
+            int current = Volatile.Read(ref generation);
             int now = Environment.TickCount;
             if (!Enabled || !IsDue)
                 return;
@@ -154,7 +187,6 @@ namespace ZenTimings.Export
             try
             {
                 string content = Build(source, settings, out string target);
-                int current = generation;
                 lastWriteTick = now;
                 hasWritten = true;
 
@@ -182,7 +214,8 @@ namespace ZenTimings.Export
         /// </summary>
         public static bool WriteNow(SnapshotSource source)
         {
-            if (stopped || App.SnapshotFileOverride == false)
+            int current = Volatile.Read(ref generation);
+            if (stopped || !Enabled)
                 return false;
 
             try
@@ -190,7 +223,7 @@ namespace ZenTimings.Export
                 string content = Build(source, ExportSettings.Instance, out string target);
                 lastWriteTick = Environment.TickCount;
                 hasWritten = true;
-                return Write(content, target, generation);
+                return Write(content, target, current);
             }
             catch (Exception ex)
             {

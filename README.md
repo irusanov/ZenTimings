@@ -22,5 +22,15 @@ hardware refresh timer running when GUI Auto Refresh is off or the window is min
 write the initial snapshot.
 
 Use `--snapshot-file=off` to suppress the file for this launch, including when the saved exporter is on.
-Omitting the switch follows the saved GUI setting. An explicit switch locks the Live Snapshot menu for
-this process. Start a new instance to apply a new launch setting.
+Omitting the switch follows the saved GUI setting. Open **File → Live snapshot** or click the status dot
+to change the active settings. Clicking OK keeps an unchanged launch override temporary.
+
+Use `--refresh-interval-ms=2000 --snapshot-interval-ms=0` to write after each completed two-second hardware
+refresh. The hardware interval accepts 1000–60000 milliseconds. The file interval accepts 0 (each refresh)
+or 1000–3600000 milliseconds (minimum time between writes). A skipped hardware read produces no periodic
+file update. Launchers can look for the exact token `ZenTimings.SnapshotCadence/1` in the executable's
+version-resource Comments field before passing these switches.
+
+A running exporter advertises its current file-on state through the Windows mutex
+`Global\ZenTimings.LiveSnapshot.File.<PID>`. This lets a reader find an active file even when the saved
+checkbox is off. Readers still check the process image, the local JSON path, schema and sample freshness.

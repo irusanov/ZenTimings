@@ -32,7 +32,7 @@ foreach ($saved in @($false, $true)) {
         foreach ($advanced in @($true, $false)) {
             $windowType.GetField('hardwareRefreshAvailable', $instance).SetValue($window, $advanced)
             $windowType.GetMethod('SetGuiRefresh', $instance).Invoke($window, (, $false))
-            Require ($timer.IsEnabled -eq ($advanced -and $forced)) "Refresh timer, $switch, advanced $advanced"
+            Require ($timer.IsEnabled -eq ($advanced -and $enabled)) "Refresh timer, $switch, advanced $advanced"
         }
         if ($switch -eq '--snapshot-file=off') {
             Require (!$live.GetMethod('WriteNow', $static).Invoke($null, (, $null))) 'Forced off allowed a file write'
@@ -45,5 +45,27 @@ Require ($live.GetProperty('Enabled', $static).GetValue($null)) 'Last file switc
 foreach ($invalid in @('--snapshot-file=', '--snapshot-file=maybe')) {
     Require (!$configure.Invoke($null, (, [string[]]@($invalid)))) "Invalid switch $invalid"
 }
+$parseArgs = [string[]]@('--snapshot-file=on', '--refresh-interval-ms=1750', '--snapshot-interval-ms=0')
+Require ($configure.Invoke($null, (, $parseArgs))) 'Parse per-refresh cadence'
+$settings.LiveSnapshotIntervalMs = 5000
+$settings.LiveSnapshotEnabled = $false
+$windowType.GetField('hardwareRefreshAvailable', $instance).SetValue($window, $true)
+$windowType.GetMethod('SetGuiRefresh', $instance).Invoke($window, (, $false))
+Require ($timer.Interval.TotalMilliseconds -eq 1750) 'Launch cadence did not reach the hardware timer'
+$writeInterval = $appType.GetProperty('SnapshotWriteInterval', $static)
+Require ($writeInterval.GetValue($null) -eq 0) 'Per-refresh export was throttled'
+Require ([Diagnostics.FileVersionInfo]::GetVersionInfo($assembly.Location).Comments.Split() -contains 'ZenTimings.SnapshotCadence/1') 'Missing version-resource marker'
+$applyFile = $appType.GetMethod('ApplySnapshotFile', $static)
+$applyFile.Invoke($null, @($true, 0))
+Require (!$settings.LiveSnapshotEnabled -and $settings.LiveSnapshotIntervalMs -eq 5000) 'Opening the dialog must preserve saved preferences'
+$applyFile.Invoke($null, @($false, 1300))
+Require (!$live.GetProperty('Enabled', $static).GetValue($null) -and $writeInterval.GetValue($null) -eq 1300) 'Dialog cannot edit the launch override'
+foreach ($bad in @('--refresh-interval-ms=0', '--refresh-interval-ms=60001', '--snapshot-interval-ms=999', '--snapshot-interval-ms=abc')) {
+    Require (!$configure.Invoke($null, (, [string[]]@($bad)))) "Accepted invalid interval $bad"
+}
+$configure.Invoke($null, (, [string[]]@('--snapshot-file=off'))) | Out-Null
+$applyFile.Invoke($null, @($true, 0))
+$windowType.GetMethod('SetGuiRefresh', $instance).Invoke($window, (, $false))
+Require $timer.IsEnabled 'Re-enabling file export must resume refresh with GUI auto refresh off'
 $timer.Stop()
 'Live Snapshot launch checks passed.'

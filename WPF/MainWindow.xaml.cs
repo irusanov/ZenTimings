@@ -293,7 +293,7 @@ namespace ZenTimings
                 if (settings.AdvancedMode)
                 {
                     hardwareRefreshAvailable = true;
-                    PowerCfgTimer.Interval = TimeSpan.FromMilliseconds(settings.AutoRefreshInterval);
+                    PowerCfgTimer.Interval = TimeSpan.FromMilliseconds(App.ResolveRefreshInterval(settings.AutoRefreshInterval));
                     PowerCfgTimer.Tick += PowerCfgTimer_Tick;
 
                     SplashWindow.Loading(UiText.Get("ReadingPowerTable"));
@@ -663,6 +663,7 @@ namespace ZenTimings
 
             // Nothing may tick into the core once it is disposed. (A static event, so it would keep the window alive.)
             Microsoft.Win32.SystemEvents.PowerModeChanged -= SystemEvents_PowerModeChanged;
+            LiveSnapshot.AdvertiseFile(false);
             StopAutoRefresh();
 
             // Nothing in the window may be used while the waits below keep the dispatcher running
@@ -1290,8 +1291,8 @@ namespace ZenTimings
 
         private void ApplyRefreshTimer()
         {
-            bool enabled = guiRefreshRequested || (hardwareRefreshAvailable && App.SnapshotFileOverride == true);
-            int interval = settings.AutoRefreshInterval;
+            bool enabled = guiRefreshRequested || (hardwareRefreshAvailable && LiveSnapshot.Enabled);
+            int interval = App.ResolveRefreshInterval(settings.AutoRefreshInterval);
             PowerCfgTimer.Interval = TimeSpan.FromMilliseconds(interval);
             PowerCfgTimer.IsEnabled = !cleanedUp && enabled;
         }
@@ -1389,7 +1390,7 @@ namespace ZenTimings
                     {
                         // Half the interval: the throttle measures from the start of the previous read, and
                         // a tick that runs a little early would otherwise skip every other refresh.
-                        voltagesUpdated = cpu.memoryConfig.RefreshTelemetry(settings.AutoRefreshInterval / 2);
+                        voltagesUpdated = cpu.memoryConfig.RefreshTelemetry(App.ResolveRefreshInterval(settings.AutoRefreshInterval) / 2);
                     }
 
                     // The memory P-state and the timings are read here too, off the UI thread: the timings read waits
@@ -1488,7 +1489,7 @@ namespace ZenTimings
                             if (timingsPanel is DDR4TimingsPanel ddr4Panel && isDdr4)
                                 ApplyDdr4Vsoc(ddr4Panel, false);
                             // SetFrequencyString();
-                            // RefreshSensors();
+                            OnSnapshotRefreshCompleted();
                         }
                         catch (Exception ex)
                         {
@@ -2504,13 +2505,11 @@ namespace ZenTimings
         // Called once the live window is loaded, a debug report window has no live data to export
         private void InitLiveSnapshot()
         {
+            LiveSnapshot.AdvertiseFile(LiveSnapshot.Enabled);
             // All values were read during startup, right before the window was shown
-            lastRefreshUtc = DateTime.UtcNow;
 
             UpdateLiveSnapshotIndicator();
 
-            // The application's own auto refresh timer drives the live snapshot, with its interval and its start/stop rules
-            PowerCfgTimer.Tick += ExportTimer_Tick;
             Application.Current.Exit += (s, e) =>
             {
                 if (!LiveSnapshot.Enabled)
@@ -2522,27 +2521,18 @@ namespace ZenTimings
                     LiveSnapshot.Detach();
             };
 
-            if (LiveSnapshot.Enabled)
+            if (LiveSnapshot.Enabled && (!hardwareRefreshAvailable || App.SnapshotWriteInterval != 0))
                 UpdateLiveSnapshot();
         }
 
-        // Runs right after the regular tick handler, which has just started the refresh task
-        private void ExportTimer_Tick(object sender, EventArgs e)
+        private void OnSnapshotRefreshCompleted()
         {
             lastRefreshUtc = DateTime.UtcNow;
-            if (!LiveSnapshot.Enabled || !LiveSnapshot.IsDue)
-                return;
-
-            // The one that is still writing is enough, the next tick asks again
-            if (Volatile.Read(ref snapshotsRunning) != 0)
-                return;
-
-            // Waits for that refresh to finish so that the snapshot holds the new values
-            RunSnapshotTask(() =>
+            if (LiveSnapshot.Enabled && LiveSnapshot.IsDue && Volatile.Read(ref snapshotsRunning) == 0)
             {
-                lastRefreshUtc = DateTime.UtcNow;
-                LiveSnapshot.Update(GetSnapshotSource(true));
-            });
+                var source = GetSnapshotSource(true);
+                RunSnapshotTask(() => LiveSnapshot.Update(source));
+            }
         }
 
         // Number of snapshot tasks that have not finished; Cleanup waits for them like for a refresh.
@@ -2595,7 +2585,6 @@ namespace ZenTimings
         {
             ExportSettings exportSettings = ExportSettings.Instance;
             bool enabled = LiveSnapshot.Enabled;
-            menuItemLiveSnapshot.IsEnabled = !App.SnapshotFileOverride.HasValue;
 
             menuItemLiveSnapshot.IsChecked = enabled;
             buttonLiveSnapshot.Visibility = enabled ? Visibility.Visible : Visibility.Collapsed;
@@ -2614,8 +2603,9 @@ namespace ZenTimings
                 });
 
             string path = LiveSnapshot.GetFilePath(exportSettings.LiveSnapshotDirectory, exportSettings.LiveSnapshotFileName, exportSettings.LiveSnapshotFormat);
-            double seconds = Math.Max(LiveSnapshot.MinIntervalMs, exportSettings.LiveSnapshotIntervalMs) / 1000.0;
-            buttonLiveSnapshot.ToolTip = UiText.Format("LiveSnapshotActiveHint", path, seconds);
+            int interval = App.SnapshotWriteInterval;
+            string frequency = interval == 0 ? UiText.Get("SnapshotEveryRefresh") : UiText.Format("SnapshotWriteLimit", interval);
+            buttonLiveSnapshot.ToolTip = string.Join(Environment.NewLine, UiText.Get("LiveSnapshot"), path, frequency);
         }
 
         private SnapshotSource GetSnapshotSource(bool? autoRefreshActive = null)
@@ -2687,10 +2677,9 @@ namespace ZenTimings
 
         private void LiveSnapshotMenuItem_Click(object sender, RoutedEventArgs e)
         {
-            if (App.SnapshotFileOverride.HasValue)
-                return;
-
             bool wasEnabled = LiveSnapshot.Enabled;
+            var settings = ExportSettings.Instance;
+            string oldPath = LiveSnapshot.GetFilePath(settings.LiveSnapshotDirectory, settings.LiveSnapshotFileName, settings.LiveSnapshotFormat);
             ExportDialog liveSnapshotWnd = new ExportDialog(null, ExportSettings.Instance.LiveSnapshotFormat, true,
                 SnapshotBuilder.GetUnavailableSections(GetSnapshotSource()))
             {
@@ -2700,7 +2689,11 @@ namespace ZenTimings
             if (liveSnapshotWnd.ShowDialog() != true)
                 return;
 
+            LiveSnapshot.AdvertiseFile(LiveSnapshot.Enabled);
+            ApplyRefreshTimer();
             UpdateLiveSnapshotIndicator();
+            if (!wasEnabled && !LiveSnapshot.Enabled)
+                return;
 
             // Turned off: the file is the user's to keep. A kept file is simply overwritten if the same
             // folder and name are used again later.
@@ -2720,9 +2713,13 @@ namespace ZenTimings
                 }
             }
 
-            // Remove the previous file, the folder, the name or the format may have changed
-            LiveSnapshot.Remove();
-            if (LiveSnapshot.Enabled)
+            if (!LiveSnapshot.Enabled && written == null)
+                LiveSnapshot.Detach();
+            else if (!LiveSnapshot.Enabled || !oldPath.Equals(
+                LiveSnapshot.GetFilePath(settings.LiveSnapshotDirectory, settings.LiveSnapshotFileName, settings.LiveSnapshotFormat),
+                StringComparison.OrdinalIgnoreCase))
+                LiveSnapshot.Remove();
+            if (LiveSnapshot.Enabled && (!hardwareRefreshAvailable || App.SnapshotWriteInterval != 0))
                 UpdateLiveSnapshot();
         }
 

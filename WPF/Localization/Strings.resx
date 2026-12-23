@@ -1446,6 +1446,24 @@ Details:
   <data name="LiveSnapshot" xml:space="preserve">
     <value>Live snapshot</value>
   </data>
+  <data name="SnapshotOutputsMenu" xml:space="preserve">
+    <value>Live snapshot...</value>
+  </data>
+  <data name="SnapshotHardwareInterval" xml:space="preserve">
+    <value>Hardware refresh interval</value>
+  </data>
+  <data name="SnapshotEveryRefresh" xml:space="preserve">
+    <value>Write every completed refresh</value>
+  </data>
+  <data name="SnapshotWriteLimit" xml:space="preserve">
+    <value>Write at most every {0} ms</value>
+  </data>
+  <data name="SnapshotRefreshMinimum" xml:space="preserve">
+    <value>The hardware refresh interval must be at least {0} ms.</value>
+  </data>
+  <data name="SnapshotWriteIntervalRangeMs" xml:space="preserve">
+    <value>The write interval must be between {0} and {1} ms.</value>
+  </data>
   <data name="LiveSnapshotActiveHint" xml:space="preserve">
     <value>Live snapshot is on, click to change
 {0}

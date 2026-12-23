@@ -101,7 +101,7 @@ namespace ZenTimings.Windows
 
             if (liveMode)
             {
-                Title = UiText.Get("LiveSnapshotFile");
+                Title = UiText.Get("LiveSnapshot");
                 format = settings.LiveSnapshotFormat;
                 liveDirectory = settings.LiveSnapshotDirectory;
                 TextLiveFileName.Text = LiveSnapshot.CleanFileName(settings.LiveSnapshotFileName);
@@ -114,9 +114,12 @@ namespace ZenTimings.Windows
                 ButtonSave.IsDefault = false;
                 ButtonOk.Visibility = Visibility.Visible;
                 ButtonOk.IsDefault = true;
-                CheckLiveEnabled.IsChecked = settings.LiveSnapshotEnabled;
+                CheckLiveEnabled.IsChecked = LiveSnapshot.Enabled;
+                TextRefreshMs.Text = App.ResolveRefreshInterval(AppSettings.Instance.AutoRefreshInterval).ToString(CultureInfo.InvariantCulture);
                 UpdateLiveEnabledState();
-                TextInterval.Text = Math.Max(1, settings.LiveSnapshotIntervalMs / 1000).ToString(CultureInfo.InvariantCulture);
+                int interval = App.SnapshotWriteInterval;
+                TextInterval.Text = (interval == 0 ? 5000 : interval).ToString(CultureInfo.InvariantCulture);
+                CheckEveryRefresh.IsChecked = interval == 0;
                 CheckDeleteOnExit.IsChecked = settings.LiveSnapshotDeleteOnExit;
             }
 
@@ -196,6 +199,12 @@ namespace ZenTimings.Windows
         private void CheckLiveEnabled_Changed(object sender, RoutedEventArgs e)
         {
             UpdateLiveEnabledState();
+        }
+
+        private void CheckEveryRefresh_Changed(object sender, RoutedEventArgs e)
+        {
+            if (TextInterval != null)
+                TextInterval.IsEnabled = CheckEveryRefresh.IsChecked != true;
         }
 
         // The settings stay visible but inactive while the live snapshot is off
@@ -351,17 +360,20 @@ namespace ZenTimings.Windows
                 return;
             }
 
-            if (!int.TryParse(TextInterval.Text, NumberStyles.Integer, CultureInfo.InvariantCulture, out int seconds))
+            if (!int.TryParse(TextRefreshMs.Text, NumberStyles.None, CultureInfo.InvariantCulture, out int refreshMs)
+                || refreshMs < TextRefreshMs.Minimum)
             {
-                StatusText.Text = UiText.Format("LiveSnapshotIntervalRange", TextInterval.Minimum, TextInterval.Maximum);
+                StatusText.Text = UiText.Format("SnapshotRefreshMinimum", TextRefreshMs.Minimum);
                 return;
             }
-
-            // The control only clamps on lost focus / Enter, so enforce the range here too.
-            if (seconds < TextInterval.Minimum)
-                seconds = TextInterval.Minimum;
-            else if (seconds > TextInterval.Maximum)
-                seconds = TextInterval.Maximum;
+            int intervalMs = 0;
+            if (CheckEveryRefresh.IsChecked != true &&
+                (!int.TryParse(TextInterval.Text, NumberStyles.None, CultureInfo.InvariantCulture, out intervalMs)
+                 || intervalMs < TextInterval.Minimum || intervalMs > TextInterval.Maximum))
+            {
+                StatusText.Text = UiText.Format("SnapshotWriteIntervalRangeMs", TextInterval.Minimum, TextInterval.Maximum);
+                return;
+            }
 
             string fileName = LiveSnapshot.CleanFileName(TextLiveFileName.Text);
             string typed = TextLiveFileName.Text.Trim();
@@ -373,9 +385,10 @@ namespace ZenTimings.Windows
 
             settings.IncludeLegend = CheckLegend.IsChecked == true;
             settings.LiveSnapshotFileName = fileName == LiveSnapshot.DefaultFileName ? "" : fileName;
-            settings.LiveSnapshotEnabled = enabled;
+            App.ApplySnapshotFile(enabled, intervalMs);
+            if (App.ApplyRefreshInterval(refreshMs))
+                AppSettings.Instance.Save();
             settings.LiveSnapshotFormat = SelectedFormat;
-            settings.LiveSnapshotIntervalMs = seconds * 1000;
             settings.LiveSnapshotDeleteOnExit = CheckDeleteOnExit.IsChecked == true;
             settings.LiveSnapshotDirectory = liveDirectory ?? "";
 
