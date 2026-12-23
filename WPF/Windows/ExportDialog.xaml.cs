@@ -118,8 +118,9 @@ namespace ZenTimings.Windows
                 TextRefreshMs.Text = App.ResolveRefreshInterval(AppSettings.Instance.AutoRefreshInterval).ToString(CultureInfo.InvariantCulture);
                 UpdateLiveEnabledState();
                 int interval = App.SnapshotWriteInterval;
-                TextInterval.Text = (interval == 0 ? 5000 : interval).ToString(CultureInfo.InvariantCulture);
                 CheckEveryRefresh.IsChecked = interval == 0;
+                int manualInterval = interval == 0 ? settings.LiveSnapshotIntervalMs : interval;
+                TextInterval.Text = (manualInterval == 0 ? TextInterval.FallbackValue : manualInterval).ToString(CultureInfo.InvariantCulture);
                 CheckDeleteOnExit.IsChecked = settings.LiveSnapshotDeleteOnExit;
             }
 
@@ -203,8 +204,8 @@ namespace ZenTimings.Windows
 
         private void CheckEveryRefresh_Changed(object sender, RoutedEventArgs e)
         {
-            if (TextInterval != null)
-                TextInterval.IsEnabled = CheckEveryRefresh.IsChecked != true;
+            if (ManualIntervalPanel != null)
+                ManualIntervalPanel.Visibility = CheckEveryRefresh.IsChecked == true ? Visibility.Collapsed : Visibility.Visible;
         }
 
         // The settings stay visible but inactive while the live snapshot is off

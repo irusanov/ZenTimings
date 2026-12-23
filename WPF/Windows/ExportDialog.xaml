@@ -184,7 +184,7 @@
                 <CheckBox x:Name="CheckEveryRefresh" Margin="2,3" Content="{loc:Text SnapshotEveryRefresh}"
                     Checked="CheckEveryRefresh_Changed" Unchecked="CheckEveryRefresh_Changed"
                     Foreground="{DynamicResource TextColor}" />
-                <StackPanel Margin="2,3" Orientation="Horizontal">
+                <StackPanel x:Name="ManualIntervalPanel" Margin="2,3" Orientation="Horizontal">
                     <TextBlock
                         VerticalAlignment="Center"
                         Foreground="{DynamicResource TextColor}"
